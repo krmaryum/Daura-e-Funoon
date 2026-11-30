@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="ur" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>علمِ میراث — دوسرا سبق — فلیش کارڈز</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Naskh Arabic','Jameel Noori Nastaleeq','Segoe UI','Tahoma',serif;
+ background:linear-gradient(160deg,#eef3fb,#fdf7ec);min-height:100vh;color:#1d2433;direction:rtl}
+.wrap{max-width:720px;margin:0 auto;padding:18px}
+h1{text-align:center;color:#1f3a5f;font-size:1.6rem;margin:8px 0 2px}
+.meta{text-align:center;color:#5a6577;margin-bottom:12px}
+.bar{height:8px;background:#dde5f1;border-radius:6px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:#1f3a5f;width:0;transition:width .3s}
+.scene{perspective:1200px;cursor:pointer;user-select:none}
+.card{position:relative;min-height:300px;transition:transform .55s;transform-style:preserve-3d}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;
+ padding:28px 26px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+ box-shadow:0 10px 30px rgba(31,58,95,.15)}
+.front{background:#fff;border-top:6px solid #1f3a5f}
+.back{background:#fffaf0;border-top:6px solid #c08a2b;transform:rotateY(180deg)}
+.lbl{font-size:.85rem;color:#7a879a;margin-bottom:12px;letter-spacing:.5px}
+.txt{font-size:1.45rem;line-height:2;white-space:pre-wrap}
+.front .txt{font-weight:700;color:#1f3a5f}
+.hint{font-size:.8rem;color:#9aa4b2;margin-top:14px}
+.ctl{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+button{font:inherit;font-size:1rem;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;
+ background:#1f3a5f;color:#fff}
+button.alt{background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f}
+button.ok{background:#2e7d4f}button.no{background:#b5473a}
+.stats{text-align:center;margin-top:12px;color:#5a6577}
+.done{text-align:center;padding:30px;background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(31,58,95,.15)}
+.list{margin-top:22px;background:#fff;border-radius:14px;padding:6px 14px;display:none}
+.list details{border-bottom:1px solid #eee;padding:10px 0}
+.list summary{cursor:pointer;font-weight:700;color:#1f3a5f;line-height:1.9}
+.list p{margin:6px 0 0;line-height:1.9}
+</style></head><body><div class="wrap">
+<h1>علمِ میراث — دوسرا سبق</h1><div class="meta">فلیش کارڈز · کارڈ پر ٹیپ کریں تو جواب پلٹ جائے گا</div>
+<div class="bar"><i id="bar"></i></div>
+<div id="main"></div>
+<div class="ctl">
+ <button class="alt" onclick="prev()">→ پچھلا</button>
+ <button onclick="flip()">پلٹیں</button>
+ <button class="alt" onclick="next()">اگلا ←</button>
+</div>
+<div class="ctl">
+ <button class="ok" onclick="mark(1)">✓ یاد ہے</button>
+ <button class="no" onclick="mark(0)">✗ دوبارہ</button>
+</div>
+<div class="ctl">
+ <button class="alt" onclick="shuffle()">ترتیب بدلیں</button>
+ <button class="alt" onclick="onlyWrong()">صرف «دوبارہ» والے</button>
+ <button class="alt" onclick="reset()">شروع سے</button>
+ <button class="alt" onclick="toggleList()">سب کارڈ فہرست میں</button>
+</div>
+<div class="stats" id="stats"></div>
+<div class="list" id="list"></div>
+</div>
+<script>
+const ALL=[["گروی رکھی گاڑی ترکے میں شامل ہے؟", "جب تک قرض ادا نہ ہو، نہیں — اس سے قرض دینے والے کا حق وابستہ ہے؛ چھوٹ جائے تو ترکہ ہے۔"], ["فرضِ عین اور فرضِ کفایہ میں فرق؟", "فرضِ عین ہر ایک پر لازم (نماز)؛ فرضِ کفایہ کچھ کے ادا کرنے سے سب سے ساقط (علمِ میراث)۔"], ["نصفِ علم کی پانچ وجوہات؟", "۱ حیات و موت ۲ ثواب زیادہ ۳ مسائل کی کثرت ۴ اٹھائے جانے کا خدشہ (ترغیب) ۵ ملکیت کا غیر اختیاری سبب۔"], ["زندگی میں اولاد میں تقسیم کیسے ہو؟", "برابر برابر (بیٹا بیٹی یکساں) اور پورا قبضہ دے کر؛ صرف کاغذ کافی نہیں۔"], ["کیا انبیاء کے مال میں میراث ہے؟", "نہیں — «لَا نُوْرَثُ، مَا تَرَكْنَا صَدَقَةٌ» (بخاری)۔"], ["حضرت فاطمہ رضی اللہ عنہا کا ردِ عمل؟", "حضرت ابوبکر رضی اللہ عنہ نے حدیث بتائی تو مطمئن ہو گئیں، پھر کبھی سوال نہیں کیا۔"], ["حضور ﷺ کی زمین کی پیداوار کہاں خرچ ہوتی؟", "ازواجِ مطہرات کا نفقہ، زائد مسلمانوں کے کاموں میں۔"], ["انبیاء کے مال میں میراث نہ ہونے کی حکمت؟", "انبیاء ساری امت کے روحانی باپ؛ ان کا مال سب مسلمانوں کے کام آئے۔"], ["حیاتِ انبیاء کے بارے میں اہلِ سنت کا عقیدہ؟", "انبیاء اپنی قبور میں زندہ ہیں — نہایت قوی برزخی زندگی، شہداء سے بھی اعلیٰ۔"], ["عالمِ برزخ کسے کہتے ہیں؟", "موت کے بعد سے قیامت تک کا عالم جس میں روح رہتی ہے۔"], ["«يَرِثُنِيْ وَيَرِثُ مِنْ آلِ يَعْقُوْبَ» کا جواب؟", "علم و نبوت کی وراثت مراد ہے؛ مال میں بیٹا پورے آلِ یعقوب کا وارث نہیں بنتا۔"], ["«وَوَرِثَ سُلَيْمَانُ دَاوُوْدَ» کا جواب؟", "داؤد علیہ السلام کے غالباً 19 بیٹے تھے؛ مال ہوتا تو سب کا ذکر ہوتا — نبوت و علم کی وراثت مراد ہے۔"], ["«فَإِنَّهَا نِصْفُ الْعِلْمِ» میں «ف» کا ترجمہ؟", "«کیونکہ» — فاء سببیہ/تعلیلیہ۔"], ["ترکے سے متعلق چار حقوق ترتیب وار؟", "۱ تجہیز و تکفین ۲ قرضوں کی ادائیگی ۳ وصیت (باقی کے ثلث میں) ۴ ورثاء میں تقسیم۔"], ["تبذیر اور تقتیر؟", "تبذیر = فضول خرچی؛ تقتیر = کنجوسی — کفن دفن ان دونوں کے بغیر، متوسط۔"], ["قرض کس مال سے ادا ہوگا؟", "تجہیز کے بعد باقی سارے مال سے۔"], ["وصیت کتنے مال میں نافذ ہوگی؟", "قرض کے بعد باقی مال کے صرف ثلث (تہائی) میں۔"], ["مثال: 50 لاکھ، قرض 20، وصیت 20 — تقسیم؟", "باقی 30؛ وصیت صرف 10 (ثلث)؛ ورثاء کو 20 لاکھ۔"], ["ثلث سے زائد وصیت؟", "وارثوں کا حق ہے؛ وہ خوشی سے دیں تو نافذ، ورنہ نہیں۔"], ["سرکاری فنڈ اور پنشن ترکہ ہیں؟", "جمع شدہ فنڈ ترکہ ہے؛ ماہانہ پنشن نہیں — حکومت جسے دے وہی مالک۔"], ["مسنون کفن کتنے کپڑے؟", "مرد: 3، عورت: 5۔"], ["بیوی کے کفن دفن کا خرچ کس پر؟", "شوہر پر (اگر زندہ ہو)۔"], ["مفلس میت کا کفن دفن؟", "وارثوں پر؛ وارث نہ ہوں تو محلے دار؛ پھر بیت المال۔"], ["بیوی کا قرض کون ادا کرے؟", "اسی کے مال سے؛ شوہر پر لازم نہیں، دے دے تو بہت اچھا۔"], ["مقروض کے جنازے پر حضور ﷺ کا طریقہ؟", "نمازِ جنازہ نہ پڑھاتے جب تک کوئی صحابی ضامن نہ بنتا۔"], ["اولاد میں غیر منصفانہ ہبہ پر حدیث؟", "«میں ظلم پر گواہ نہیں بن سکتا»۔"], ["کیا اولاد باپ سے زندگی میں حصہ مانگ سکتی ہے؟", "نہیں، کوئی حق نہیں؛ مال باپ کا ہے، مرنے کے بعد ملے گا۔"], ["گھر ہبہ کرنے میں قبضہ کیسے؟", "بیوہ اور اس کا سامان باہر نکلے، بیٹا اندر جائے؛ پھر سامان واپس رکھ لے۔"]];
+let order=ALL.map((_,i)=>i),pos=0,known={},wrong={};
+const $=id=>document.getElementById(id);
+function render(){
+ const m=$('main');
+ if(pos>=order.length){m.innerHTML='<div class="done"><div class="txt">ماشاء اللہ! یہ دور مکمل ہوا 🎉</div><p>یاد: '+Object.keys(known).length+' · دوبارہ: '+Object.keys(wrong).length+'</p></div>';upd();return;}
+ const c=ALL[order[pos]];
+ m.innerHTML='<div class="scene" onclick="flip()"><div class="card" id="card"><div class="face front"><div class="lbl">سوال '+(pos+1)+' / '+order.length+'</div><div class="txt"></div><div class="hint">جواب دیکھنے کے لیے ٹیپ کریں</div></div><div class="face back"><div class="lbl">جواب</div><div class="txt"></div></div></div></div>';
+ const t=m.querySelectorAll('.txt');t[0].textContent=c[0];t[1].textContent=c[1];
+ fit();upd();
+}
+function fit(){const card=$('card');if(!card)return;let h=300;card.querySelectorAll('.face').forEach(f=>{f.style.position='relative';h=Math.max(h,f.scrollHeight);f.style.position='';});card.style.minHeight=h+'px';}
+function upd(){$('bar').style.width=(Math.min(pos,order.length)/order.length*100)+'%';
+ $('stats').textContent='یاد ہے: '+Object.keys(known).length+' · دوبارہ: '+Object.keys(wrong).length+' · کل: '+ALL.length;}
+function flip(){const c=$('card');if(c)c.classList.toggle('flip');}
+function next(){if(pos<order.length){pos++;render();}}
+function prev(){if(pos>0){pos--;render();}}
+function mark(k){if(pos>=order.length)return;const i=order[pos];if(k){known[i]=1;delete wrong[i];}else{wrong[i]=1;delete known[i];}next();}
+function shuffle(){for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}pos=0;render();}
+function onlyWrong(){const w=Object.keys(wrong).map(Number);if(!w.length){alertBox();return;}order=w;pos=0;render();}
+function alertBox(){$('stats').textContent='ابھی کوئی کارڈ «دوبارہ» میں نہیں ہے۔';}
+function reset(){order=ALL.map((_,i)=>i);pos=0;known={};wrong={};render();}
+function toggleList(){const l=$('list');if(!l.innerHTML){ALL.forEach((c,i)=>{const d=document.createElement('details');const s=document.createElement('summary');s.textContent=(i+1)+'. '+c[0];const p=document.createElement('p');p.textContent=c[1];d.append(s,p);l.append(d);});}
+ l.style.display=l.style.display==='block'?'none':'block';}
+document.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();flip();}else if(e.key==='ArrowLeft')next();else if(e.key==='ArrowRight')prev();});
+window.addEventListener('resize',fit);
+render();
+</script></body></html>

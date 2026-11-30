@@ -1,0 +1,39 @@
+# ── Videos / class recordings (too big for GitHub) ──
+*.mp4
+*.MP4
+*.mkv
+*.mov
+*.MOV
+*.avi
+*.wmv
+*.webm
+*.m4v
+*.flv
+*.3gp
+
+# ── Audio recordings ──
+*.mp3
+*.m4a
+*.wav
+*.aac
+*.ogg
+*.opus
+
+# ── Zip / archive files ──
+*.zip
+*.rar
+*.7z
+
+# ── Windows / OneDrive junk ──
+Thumbs.db
+desktop.ini
+ehthumbs.db
+*.lnk
+~$*
+*.tmp
+
+# ── Mac junk ──
+.DS_Store
+
+# ── Editors ──
+.vscode/
