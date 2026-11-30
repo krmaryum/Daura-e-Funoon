@@ -1,0 +1,99 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* ── Daura-e-Funoon: page darmiyan mein, dark aur saaf ── */
+
+body {
+  background: #12161f !important;
+  color: #e6e9ef;
+  margin: 0;
+}
+
+/* Saara mawad darmiyan mein, dono taraf jagah */
+body > *,
+#container,
+.inner,
+#main_content,
+header,
+section {
+  max-width: 980px;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+body { padding: 24px 28px 48px; }
+.inner, #main_content { padding-left: 0; padding-right: 0; }
+
+/* Upar repo ka naam */
+header h1, header h1 a, #header h1 a {
+  color: #9cc4ff;
+}
+
+/* Headings */
+h1, h2, h3 { color: #cfe0ff; }
+h1 { font-size: 2rem; border-bottom: 1px solid #2c3342; padding-bottom: 8px; }
+h2 { font-size: 1.5rem; border-bottom: 1px solid #2c3342; padding-bottom: 6px; margin-top: 32px; }
+
+/* Links */
+a { color: #8ab4f8; }
+a:hover { color: #b8d3ff; }
+
+/* Table: card jaisa, saaf lakeeren */
+table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0 24px;
+  background: #1a2030;
+  border-radius: 10px;
+  overflow: hidden;
+}
+th {
+  background: #232b3d;
+  color: #cfe0ff;
+  font-weight: 600;
+  text-align: left;
+  padding: 10px 14px;
+}
+td {
+  padding: 10px 14px;
+  border-top: 1px solid #2c3342;
+}
+tr:hover td { background: #212838; }
+
+/* Code aur links ke naam */
+code {
+  background: #1f2636;
+  color: #f0c674;
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: .9em;
+}
+pre {
+  background: #1a2030;
+  border: 1px solid #2c3342;
+  border-radius: 10px;
+  padding: 14px;
+  overflow-x: auto;
+}
+pre code { background: none; padding: 0; color: #e6e9ef; }
+
+/* Note / disclaimer */
+blockquote {
+  background: #2e2717;
+  border-left: 4px solid #d4a24c;
+  color: #f0e2c0;
+  margin: 16px 0;
+  padding: 10px 16px;
+  border-radius: 6px;
+}
+
+hr { border: 0; border-top: 1px solid #2c3342; margin: 28px 0; }
+
+/* Phone par */
+@media (max-width: 640px) {
+  body { padding: 14px 12px 32px; }
+  table { font-size: .9rem; }
+  th, td { padding: 8px 8px; }
+}
