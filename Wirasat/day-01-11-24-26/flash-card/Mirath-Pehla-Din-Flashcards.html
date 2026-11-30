@@ -1,52 +1,75 @@
 <!DOCTYPE html><html lang="ur" dir="rtl"><head><meta charset="utf-8">
+<meta name="topic" content="Taarif, mauzu, tarka, arkan-e-mirath">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>علمِ میراث — پہلا دن (السراجی) — فلیش کارڈز</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:'Noto Naskh Arabic','Jameel Noori Nastaleeq','Segoe UI','Tahoma',serif;
- background:linear-gradient(160deg,#eef3fb,#fdf7ec);min-height:100vh;color:#1d2433;direction:rtl}
+ background:linear-gradient(160deg,#0f1420,#161b26);min-height:100vh;color:#e6e9ef;direction:rtl}
+a{color:#8ab4f8}
 .wrap{max-width:720px;margin:0 auto;padding:18px}
-h1{text-align:center;color:#1f3a5f;font-size:1.6rem;margin:8px 0 2px}
-.meta{text-align:center;color:#5a6577;margin-bottom:12px}
-.bar{height:8px;background:#dde5f1;border-radius:6px;overflow:hidden;margin-bottom:14px}
-.bar i{display:block;height:100%;background:#1f3a5f;width:0;transition:width .3s}
+h1{text-align:center;color:#cfe0ff;font-size:1.6rem;margin:8px 0 2px}
+.meta{text-align:center;color:#9aa4b5;margin-bottom:12px}
+.disc{text-align:center;font-size:.8rem;color:#f0c674;background:#2e2717;border:1px solid #4a3d1f;border-radius:10px;padding:6px 10px;margin-bottom:10px}
+.yt{text-align:center;margin-bottom:8px}
+.bar{height:8px;background:#2a3245;border-radius:6px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:#6ea8fe;width:0;transition:width .3s}
 .scene{perspective:1200px;cursor:pointer;user-select:none}
 .card{position:relative;min-height:300px;transition:transform .55s;transform-style:preserve-3d}
 .card.flip{transform:rotateY(180deg)}
 .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;
  padding:28px 26px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
- box-shadow:0 10px 30px rgba(31,58,95,.15)}
-.front{background:#fff;border-top:6px solid #1f3a5f}
-.back{background:#fffaf0;border-top:6px solid #c08a2b;transform:rotateY(180deg)}
-.lbl{font-size:.85rem;color:#7a879a;margin-bottom:12px;letter-spacing:.5px}
+ box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.front{background:#1c2333;border-top:6px solid #6ea8fe}
+.back{background:#262119;border-top:6px solid #d4a24c;transform:rotateY(180deg)}
+.lbl{font-size:.85rem;color:#8a94a7;margin-bottom:12px;letter-spacing:.5px}
 .txt{font-size:1.45rem;line-height:2;white-space:pre-wrap}
-.front .txt{font-weight:700;color:#1f3a5f}
-.hint{font-size:.8rem;color:#9aa4b2;margin-top:14px}
+.front .txt{font-weight:700;color:#cfe0ff}
+.back .txt{color:#f3e9d6}
+.hint{font-size:.8rem;color:#6f7a8e;margin-top:14px}
 .ctl{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
 button{font:inherit;font-size:1rem;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;
- background:#1f3a5f;color:#fff}
-button.alt{background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f}
-button.ok{background:#2e7d4f}button.no{background:#b5473a}
-.stats{text-align:center;margin-top:12px;color:#5a6577}
-.done{text-align:center;padding:30px;background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(31,58,95,.15)}
-.list{margin-top:22px;background:#fff;border-radius:14px;padding:6px 14px;display:none}
-.list details{border-bottom:1px solid #eee;padding:10px 0}
-.list summary{cursor:pointer;font-weight:700;color:#1f3a5f;line-height:1.9}
-.list p{margin:6px 0 0;line-height:1.9}
+ background:#2f5597;color:#fff}
+button.alt{background:transparent;color:#9cc4ff;border:1.5px solid #4a6fa5}
+button.ok{background:#2e7d4f}button.no{background:#a8443a}
+.stats{text-align:center;margin-top:12px;color:#9aa4b5}
+.done{text-align:center;padding:30px;background:#1c2333;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.list{margin-top:22px;background:#1c2333;border-radius:14px;padding:6px 14px;display:none}
+.list details{border-bottom:1px solid #2a3245;padding:10px 0}
+.list summary{cursor:pointer;font-weight:700;color:#9cc4ff;line-height:1.9}
+.list p{margin:6px 0 0;line-height:1.9;color:#e6e9ef}
+
+.tabs{display:flex;gap:8px;justify-content:center;margin:4px 0 12px}
+.tabs button{background:transparent;color:#9cc4ff;border:1.5px solid #4a6fa5;min-width:130px}
+.tabs button.on{background:#2f5597;color:#fff;border-color:#2f5597}
+body.quiz .fc,body.quiz #stats,body.quiz #list{display:none!important}
+.qz{background:#1c2333;border-radius:18px;padding:22px 20px;box-shadow:0 10px 30px rgba(0,0,0,.45);border-top:6px solid #b48ef0}
+.qq{font-size:1.35rem;line-height:2;font-weight:700;color:#cfe0ff;text-align:center;white-space:pre-wrap;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:10px}
+.qopt{background:#232b3d;color:#e6e9ef;border:1.5px solid #34405a;text-align:right;line-height:1.9;padding:10px 14px;white-space:pre-wrap}
+.qopt:hover:not(:disabled){border-color:#6ea8fe}
+.qopt:disabled{cursor:default;opacity:.9}
+.qopt.right{background:#1f4d33;border-color:#3fb36b;color:#fff;opacity:1}
+.qopt.wrong{background:#5a2420;border-color:#e0675a;color:#fff;opacity:1}
+.qnext{text-align:center;margin-top:14px}
+.fb{font-weight:700;margin-bottom:10px}.fb.g{color:#6fdc9a}.fb.r{color:#ff8a7d}
+.kkfoot{direction:rtl;text-align:right;font-size:.8rem;color:#8a94a7;border-top:1px solid #2a3347;max-width:760px;margin:26px auto 14px;padding:6px 14px 0}
 </style></head><body><div class="wrap">
 <h1>علمِ میراث — پہلا دن (السراجی)</h1><div class="meta">فلیش کارڈز · کارڈ پر ٹیپ کریں تو جواب پلٹ جائے گا</div>
+<div class="disc">⚠️ یہ فائل AI کی مدد سے تیار کی گئی ہے، اس میں غلطیاں یا کوتاہیاں ہو سکتی ہیں؛ اصل کتاب اور استاد صاحب کی ریکارڈنگ سے تصدیق کر لیں۔</div>
+<div class="tabs"><button id="tFC" class="on" onclick="setMode(0)">🃏 فلیش کارڈ</button><button id="tQZ" onclick="setMode(1)">📝 کوئز (MCQ)</button></div>
 <div class="bar"><i id="bar"></i></div>
 <div id="main"></div>
-<div class="ctl">
+<div class="ctl fc">
  <button class="alt" onclick="prev()">→ پچھلا</button>
  <button onclick="flip()">پلٹیں</button>
  <button class="alt" onclick="next()">اگلا ←</button>
 </div>
-<div class="ctl">
+<div class="ctl fc">
  <button class="ok" onclick="mark(1)">✓ یاد ہے</button>
  <button class="no" onclick="mark(0)">✗ دوبارہ</button>
 </div>
-<div class="ctl">
+<div class="ctl fc">
  <button class="alt" onclick="shuffle()">ترتیب بدلیں</button>
  <button class="alt" onclick="onlyWrong()">صرف «دوبارہ» والے</button>
  <button class="alt" onclick="reset()">شروع سے</button>
@@ -55,6 +78,7 @@ button.ok{background:#2e7d4f}button.no{background:#b5473a}
 <div class="stats" id="stats"></div>
 <div class="list" id="list"></div>
 </div>
+<div class="kkfoot">تیار کردہ: محمد خالد خان</div>
 <script>
 const ALL=[["علمِ میراث کا دوسرا نام؟", "علمُ الفرائض — دونوں ایک ہی علم کے نام ہیں۔"], ["«تَعَلَّمُوا الْفَرَائِضَ...» حدیث کا مضمون؟", "علمِ فرائض سیکھو اور سکھاؤ، یہ آدھا علم ہے، بھلا دیا جائے گا، اور امت سے سب سے پہلے یہی اٹھایا جائے گا۔"], ["دوسری حدیث میں کیا پیش گوئی ہے؟", "علم اٹھا لیا جائے گا، فتنے ظاہر ہوں گے، یہاں تک کہ دو آدمی میراث میں اختلاف کریں گے اور کوئی فیصلہ کرنے والا نہ ملے گا۔"], ["صحابہ میں سب سے بڑے عالمِ فرائض؟", "حضرت زید بن ثابت رضی اللہ عنہ — «أَفْرَضُكُمْ زَيْدٌ»۔"], ["علمِ فرائض کی تعریف؟", "فقہ اور حساب کے ان اصول (قوانین) کا علم جن سے ترکے میں وارثوں کا حق پہچانا جائے۔"], ["«اصول» کا مطلب؟", "«اصل» کی جمع؛ قانون اور ضابطے۔"], ["علمِ میراث کا موضوع؟", "میت کا ترکہ اور اس کے وارث۔"], ["غرض و غایت؟", "وارثوں کے شرعی حصے معلوم کرنا؛ ہر حقدار کو اس کا حق پہنچانا۔"], ["«فرائض» کیوں کہتے ہیں؟", "فرائض جمع فریضہ؛ فریضہ = مقررہ حصہ۔ یہ حصے اللہ نے مقرر کیے ہیں۔"], ["میراث کی تین بنیادی آیات؟", "سورۃ النساء: 11، 12 اور 176۔"], ["علمِ فرائض سیکھنے کا حکم؟", "فرضِ کفایہ — کچھ لوگ سیکھ لیں تو سب کی طرف سے ادا۔"], ["ترکہ کی تعریف؟", "میت کا چھوڑا ہوا وہ مال جس سے کسی غیر کا حق وابستہ نہ ہو۔"], ["دیت اور صلح کا مال؟", "یہ بھی ترکے میں شمار ہوگا۔"], ["ارکانِ میراث؟", "وارث، مورِّث اور ترکہ۔"], ["میراث ملنے کی شرط (وارث کے متعلق)؟", "مورِّث کی موت کے وقت وارث کا زندہ ہونا ضروری ہے۔"], ["«حَمْدَ الشَّاكِرِيْنَ» کی نحوی حیثیت؟", "مفعولِ مطلق، جس کا عامل (اَحْمَدُ/نَحْمَدُ) حذف کرنا واجب ہے۔"], ["«آل» سے یہاں کیا مراد ہے؟", "حضور ﷺ کی ازواجِ مطہرات (آیتِ تطہیر کی مناسبت سے)۔"], ["طیّبین اور طاہرین میں فرق؟", "طیّبین = دل پاک (گناہ کا خیال نہیں)؛ طاہرین = اعضاء پاک (گناہ نہیں ہوتا)۔"], ["نصفِ علم ہونے کی پہلی وجہ؟", "انسان کی دو حالتیں: زندگی اور موت؛ میراث موت سے متعلق ہے۔"], ["میراث کا مسئلہ بتانے کا ثواب؟", "سو نیکیاں؛ فقہ کا دوسرا مسئلہ بتانے پر دس۔"], ["ملکیت کے دو اسباب؟", "اختیاری (خریدنا، تحفہ) اور غیر اختیاری (میراث — خود بخود مالک)۔"], ["کیا باپ اولاد کو عاق کر سکتا ہے؟", "نہیں؛ عاق کا کوئی اثر نہیں، نافرمان بیٹا بھی پورا حصہ لے گا۔"], ["زندگی میں تقسیم کس حکم میں ہے؟", "میراث نہیں، ہبہ/تحفہ ہے؛ قبضہ دینا ضروری ہے۔"]];
 let order=ALL.map((_,i)=>i),pos=0,known={},wrong={};
@@ -80,7 +104,26 @@ function alertBox(){$('stats').textContent='ابھی کوئی کارڈ «دوب�
 function reset(){order=ALL.map((_,i)=>i);pos=0;known={};wrong={};render();}
 function toggleList(){const l=$('list');if(!l.innerHTML){ALL.forEach((c,i)=>{const d=document.createElement('details');const s=document.createElement('summary');s.textContent=(i+1)+'. '+c[0];const p=document.createElement('p');p.textContent=c[1];d.append(s,p);l.append(d);});}
  l.style.display=l.style.display==='block'?'none':'block';}
-document.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();flip();}else if(e.key==='ArrowLeft')next();else if(e.key==='ArrowRight')prev();});
+
+var QM=0,qo=[],qp=0,qs=0,qw=[];
+function mix(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function setMode(m){QM=m;document.body.classList.toggle('quiz',!!m);$('tFC').classList.toggle('on',!m);$('tQZ').classList.toggle('on',!!m);if(m)qStart();else render();}
+function qStart(list){qo=mix((list||ALL.map((_,i)=>i)).slice());qp=0;qs=0;qw=[];qRender();}
+function pick(n,ex){const seen=new Set([ALL[ex][1]]),out=[];for(const i of mix(ALL.map((_,i)=>i))){if(out.length>=n)break;if(seen.has(ALL[i][1]))continue;seen.add(ALL[i][1]);out.push(i);}return out;}
+function qRender(){const m=$('main');$('bar').style.width=(qp/qo.length*100)+'%';
+ if(qp>=qo.length){const p=Math.round(qs/qo.length*100);
+  const msg=p>=80?'ماشاء اللہ! بہت عمدہ 🌟':p>=50?'اچھا ہے، تھوڑی اور دہرائی کر لیں 👍':'فلیش کارڈ سے دوبارہ پڑھ کر پھر کوشش کریں 📖';
+  m.innerHTML='<div class="done"><div class="txt">نتیجہ: '+qs+' / '+qo.length+' ('+p+'%)</div><p>'+msg+'</p><div class="ctl fc"><button onclick="qStart()">نیا کوئز</button>'+(qw.length?'<button class="no" onclick="qStart(qw)">صرف غلط والے ('+qw.length+')</button>':'')+'<button class="alt" onclick="setMode(0)">فلیش کارڈ پر واپس</button></div></div>';return;}
+ const i=qo[qp],opts=mix([i].concat(pick(3,i)));
+ m.innerHTML='<div class="qz"><div class="lbl">سوال '+(qp+1)+' / '+qo.length+' · درست: '+qs+'</div><div class="qq"></div><div class="qopts"></div><div class="qnext"></div></div>';
+ m.querySelector('.qq').textContent=ALL[i][0];
+ const box=m.querySelector('.qopts');
+ opts.forEach((o,k)=>{const b=document.createElement('button');b.className='qopt';b.textContent=['الف','ب','ج','د'][k]+') '+ALL[o][1];if(o===i)b.dataset.ok='1';b.onclick=()=>qAns(b,o===i,box,i);box.append(b);});}
+function qAns(b,ok,box,i){if(box.dataset.done)return;box.dataset.done='1';
+ box.querySelectorAll('.qopt').forEach(x=>{x.disabled=true;if(x.dataset.ok)x.classList.add('right');});
+ if(ok)qs++;else{b.classList.add('wrong');qw.push(i);}
+ document.querySelector('.qnext').innerHTML='<div class="fb '+(ok?'g':'r')+'">'+(ok?'✓ درست!':'✗ غلط — صحیح جواب سبز رنگ میں ہے')+'</div><button onclick="qp++;qRender()">اگلا سوال ←</button>';}
+document.addEventListener('keydown',e=>{if(QM)return;if(e.key===' '){e.preventDefault();flip();}else if(e.key==='ArrowLeft')next();else if(e.key==='ArrowRight')prev();});
 window.addEventListener('resize',fit);
 render();
 </script></body></html>

@@ -1,55 +1,75 @@
 <!DOCTYPE html><html lang="ur" dir="rtl"><head><meta charset="utf-8">
+<meta name="topic" content="Dain-e-sehat / marz, wasiyyat ke ahkam">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>علمِ میراث — تیسرا سبق — فلیش کارڈز</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:'Noto Naskh Arabic','Jameel Noori Nastaleeq','Segoe UI','Tahoma',serif;
- background:linear-gradient(160deg,#eef3fb,#fdf7ec);min-height:100vh;color:#1d2433;direction:rtl}
+ background:linear-gradient(160deg,#0f1420,#161b26);min-height:100vh;color:#e6e9ef;direction:rtl}
+a{color:#8ab4f8}
 .wrap{max-width:720px;margin:0 auto;padding:18px}
-h1{text-align:center;color:#1f3a5f;font-size:1.6rem;margin:8px 0 2px}
-.meta{text-align:center;color:#5a6577;margin-bottom:12px}
-.disc{text-align:center;font-size:.8rem;color:#8a4b00;background:#fff4e0;border-radius:10px;padding:6px 10px;margin-bottom:10px}
+h1{text-align:center;color:#cfe0ff;font-size:1.6rem;margin:8px 0 2px}
+.meta{text-align:center;color:#9aa4b5;margin-bottom:12px}
+.disc{text-align:center;font-size:.8rem;color:#f0c674;background:#2e2717;border:1px solid #4a3d1f;border-radius:10px;padding:6px 10px;margin-bottom:10px}
 .yt{text-align:center;margin-bottom:8px}
-.bar{height:8px;background:#dde5f1;border-radius:6px;overflow:hidden;margin-bottom:14px}
-.bar i{display:block;height:100%;background:#1f3a5f;width:0;transition:width .3s}
+.bar{height:8px;background:#2a3245;border-radius:6px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:#6ea8fe;width:0;transition:width .3s}
 .scene{perspective:1200px;cursor:pointer;user-select:none}
 .card{position:relative;min-height:300px;transition:transform .55s;transform-style:preserve-3d}
 .card.flip{transform:rotateY(180deg)}
 .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;
  padding:28px 26px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
- box-shadow:0 10px 30px rgba(31,58,95,.15)}
-.front{background:#fff;border-top:6px solid #1f3a5f}
-.back{background:#fffaf0;border-top:6px solid #c08a2b;transform:rotateY(180deg)}
-.lbl{font-size:.85rem;color:#7a879a;margin-bottom:12px;letter-spacing:.5px}
+ box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.front{background:#1c2333;border-top:6px solid #6ea8fe}
+.back{background:#262119;border-top:6px solid #d4a24c;transform:rotateY(180deg)}
+.lbl{font-size:.85rem;color:#8a94a7;margin-bottom:12px;letter-spacing:.5px}
 .txt{font-size:1.45rem;line-height:2;white-space:pre-wrap}
-.front .txt{font-weight:700;color:#1f3a5f}
-.hint{font-size:.8rem;color:#9aa4b2;margin-top:14px}
+.front .txt{font-weight:700;color:#cfe0ff}
+.back .txt{color:#f3e9d6}
+.hint{font-size:.8rem;color:#6f7a8e;margin-top:14px}
 .ctl{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
 button{font:inherit;font-size:1rem;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;
- background:#1f3a5f;color:#fff}
-button.alt{background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f}
-button.ok{background:#2e7d4f}button.no{background:#b5473a}
-.stats{text-align:center;margin-top:12px;color:#5a6577}
-.done{text-align:center;padding:30px;background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(31,58,95,.15)}
-.list{margin-top:22px;background:#fff;border-radius:14px;padding:6px 14px;display:none}
-.list details{border-bottom:1px solid #eee;padding:10px 0}
-.list summary{cursor:pointer;font-weight:700;color:#1f3a5f;line-height:1.9}
-.list p{margin:6px 0 0;line-height:1.9}
+ background:#2f5597;color:#fff}
+button.alt{background:transparent;color:#9cc4ff;border:1.5px solid #4a6fa5}
+button.ok{background:#2e7d4f}button.no{background:#a8443a}
+.stats{text-align:center;margin-top:12px;color:#9aa4b5}
+.done{text-align:center;padding:30px;background:#1c2333;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.list{margin-top:22px;background:#1c2333;border-radius:14px;padding:6px 14px;display:none}
+.list details{border-bottom:1px solid #2a3245;padding:10px 0}
+.list summary{cursor:pointer;font-weight:700;color:#9cc4ff;line-height:1.9}
+.list p{margin:6px 0 0;line-height:1.9;color:#e6e9ef}
+
+.tabs{display:flex;gap:8px;justify-content:center;margin:4px 0 12px}
+.tabs button{background:transparent;color:#9cc4ff;border:1.5px solid #4a6fa5;min-width:130px}
+.tabs button.on{background:#2f5597;color:#fff;border-color:#2f5597}
+body.quiz .fc,body.quiz #stats,body.quiz #list{display:none!important}
+.qz{background:#1c2333;border-radius:18px;padding:22px 20px;box-shadow:0 10px 30px rgba(0,0,0,.45);border-top:6px solid #b48ef0}
+.qq{font-size:1.35rem;line-height:2;font-weight:700;color:#cfe0ff;text-align:center;white-space:pre-wrap;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:10px}
+.qopt{background:#232b3d;color:#e6e9ef;border:1.5px solid #34405a;text-align:right;line-height:1.9;padding:10px 14px;white-space:pre-wrap}
+.qopt:hover:not(:disabled){border-color:#6ea8fe}
+.qopt:disabled{cursor:default;opacity:.9}
+.qopt.right{background:#1f4d33;border-color:#3fb36b;color:#fff;opacity:1}
+.qopt.wrong{background:#5a2420;border-color:#e0675a;color:#fff;opacity:1}
+.qnext{text-align:center;margin-top:14px}
+.fb{font-weight:700;margin-bottom:10px}.fb.g{color:#6fdc9a}.fb.r{color:#ff8a7d}
+.kkfoot{direction:rtl;text-align:right;font-size:.8rem;color:#8a94a7;border-top:1px solid #2a3347;max-width:760px;margin:26px auto 14px;padding:6px 14px 0}
 </style></head><body><div class="wrap">
-<h1>علمِ میراث — تیسرا سبق</h1><div class="meta">فلیش کارڈز · تیار کردہ: Muhammad Khalid Khan · کارڈ پر ٹیپ کریں تو جواب پلٹ جائے گا</div><div class="yt">YouTube: <a href="https://youtu.be/Cle9ElHUF60?si=yaN6z0Mx00WuCAxb">https://youtu.be/Cle9ElHUF60</a></div>
+<h1>علمِ میراث — تیسرا سبق</h1><div class="meta">فلیش کارڈز · کارڈ پر ٹیپ کریں تو جواب پلٹ جائے گا</div><div class="yt">YouTube: <a href="https://youtu.be/Cle9ElHUF60?si=yaN6z0Mx00WuCAxb">https://youtu.be/Cle9ElHUF60</a></div>
 <div class="disc">⚠️ یہ فائل AI کی مدد سے تیار کی گئی ہے، اس میں غلطیاں یا کوتاہیاں ہو سکتی ہیں؛ اصل کتاب اور استاد صاحب کی ریکارڈنگ سے تصدیق کر لیں۔</div>
+<div class="tabs"><button id="tFC" class="on" onclick="setMode(0)">🃏 فلیش کارڈ</button><button id="tQZ" onclick="setMode(1)">📝 کوئز (MCQ)</button></div>
 <div class="bar"><i id="bar"></i></div>
 <div id="main"></div>
-<div class="ctl">
+<div class="ctl fc">
  <button class="alt" onclick="prev()">→ پچھلا</button>
  <button onclick="flip()">پلٹیں</button>
  <button class="alt" onclick="next()">اگلا ←</button>
 </div>
-<div class="ctl">
+<div class="ctl fc">
  <button class="ok" onclick="mark(1)">✓ یاد ہے</button>
  <button class="no" onclick="mark(0)">✗ دوبارہ</button>
 </div>
-<div class="ctl">
+<div class="ctl fc">
  <button class="alt" onclick="shuffle()">ترتیب بدلیں</button>
  <button class="alt" onclick="onlyWrong()">صرف «دوبارہ» والے</button>
  <button class="alt" onclick="reset()">شروع سے</button>
@@ -58,6 +78,7 @@ button.ok{background:#2e7d4f}button.no{background:#b5473a}
 <div class="stats" id="stats"></div>
 <div class="list" id="list"></div>
 </div>
+<div class="kkfoot">تیار کردہ: محمد خالد خان</div>
 <script>
 const ALL=[["کفن دفن کا خرچ کوئی اور کر دے تو؟", "یہ تو اور اچھی بات ہے؛ میت کا مال بچ جائے گا۔ میت کے مال سے کرنا ضروری نہیں۔"], ["چار حقوق کی ترتیب کا اصل مطلب؟", "ہر ایک میں ضرور خرچ کرنا نہیں، بلکہ ترتیب سے: پہلے کفن دفن، قرض ہوں تو قرض، وصیت ہو تو ثلث تک، پھر وارث۔"], ["قبر کی جگہ خریدنی پڑے تو؟", "یہ بھی تجہیز و تکفین میں داخل ہے۔"], ["کفن دفن میں خرچ کا معیار؟", "متوسط — نہ اسراف (حد سے زیادہ) نہ بُخل (کنجوسی)۔"], ["«ثُمَّ تُقْضَى دُيُوْنُهُ مِنْ جَمِيْعِ مَا بَقِيَ مِنْ مَالِهِ» کا ترجمہ؟", "پھر اس کے باقی سارے مال سے اس کے قرضے ادا کیے جائیں گے۔"], ["دَیْن کسے کہتے ہیں؟", "کسی شخص کے ذمے جو کسی کا حق ہو؛ جمع دُیُوْن۔ آسان ترجمہ قرضہ، مگر اس میں وسعت ہے۔"], ["دین کی دو قسمیں؟", "دَیْنُ اللّٰہ (اللہ کا دین) اور دَیْنُ الْعَبْد (بندے کا دین)۔"], ["دین اللہ کی مثالیں؟", "ذمے باقی زکوٰۃ، روزوں کا فدیہ، فرض حج جو ادا نہیں کیا۔"], ["دین اللہ کا حکم کیا ہے؟", "وصیت والا — تیسرے درجے میں؛ وصیت کی ہو تو ثلث سے ادا۔"], ["دین العبد کیوں مقدم ہے؟", "اللہ کو مال کی حاجت نہیں، بندے محتاج ہیں؛ اس لیے شریعت نے بندوں کا حق مقدم کیا۔"], ["میت نے دین اللہ کی وصیت نہیں کی تو؟", "وارثوں پر شرعاً لازم نہیں، پکڑ نہیں ہوگی؛ لیکن کرنا چاہیے تاکہ اس کی آخرت اچھی ہو۔"], ["دین اللہ کی وصیت ثلث سے زیادہ ہو تو؟", "وارث اجازت دیں تو سارا ادا کیا جا سکتا ہے۔"], ["دین العبد کی دو قسمیں؟", "دَیْنِ صِحَّت اور دَیْنِ مَرَض۔"], ["دین صحت کی تعریف؟", "جس پر گواہ موجود ہوں، یا لوگوں کو علم ہو، یا جس کا اقرار صحت کی حالت میں کیا ہو۔"], ["دین مرض کی تعریف؟", "جس کا اقرار مرض الموت میں کیا، اور نہ گواہ ہوں نہ کسی کو علم — صرف اقرار سے پتہ چلے۔"], ["مرض الموت کسے کہتے ہیں؟", "شدید بیماری جس میں آدمی بستر سے لگ جائے اور سب کو نظر آئے کہ اب بچے گا نہیں۔"], ["دو تین سال بیمار رہ کر فوت ہوا — سارا عرصہ مرض الموت؟", "نہیں؛ صرف آخری دن (مثلاً آخری تین مہینے) جب حالت بگڑی اور بستر سے لگ گیا۔"], ["مرض الموت کا پتہ کب چلتا ہے؟", "مرنے کے بعد؛ اس سے پہلے نہیں کہہ سکتے، آدمی تندرست بھی ہو سکتا ہے۔"], ["مرض الموت میں اقرار کیا، پھر تندرست ہو گیا؟", "وہ اقرار دین صحت بن جائے گا۔"], ["مرض الموت میں اقرار، مگر گواہ موجود ہیں؟", "دین صحت — جس پر گواہ ہوں وہ دین صحت ہے۔"], ["دین صحت اور دین مرض میں ادائیگی کی ترتیب؟", "دونوں سارے ادا ہوں گے؛ پہلے دین صحت، پھر بچے تو دین مرض۔ وارثوں کا حق ابھی نہیں۔"], ["جب دونوں ادا ہونے ہیں تو تقسیم کیوں؟", "دین صحت کا درجہ بڑا ہے (گواہ یا صحت میں اقرار)؛ فقہاء نے دین مرض کا درجہ کم رکھا۔"], ["مرض الموت میں اپنے وارث کے لیے قرض کا اقرار؟", "درست نہیں (بدگمانی کہ ایک وارث کو زیادہ دلانا چاہتا ہے) — مگر گواہ ہوں یا باقی وارث تصدیق کر دیں۔"], ["صحت میں اپنے وارث کے لیے اقرار؟", "صحیح ہے، دین صحت میں داخل۔"], ["وصیت کتنے مال میں نافذ؟", "قرضوں کے بعد باقی مال کے ثلث (تہائی) میں؛ دو تہائی وارثوں کا۔"], ["«إِنَّ اللّٰهَ قَدْ أَعْطٰى كُلَّ ذِيْ حَقٍّ حَقَّهُ...» کا حکم؟", "«فَلَا وَصِيَّةَ لِوَارِثٍ» — وارث کے لیے وصیت جائز نہیں۔"], ["وارث کے لیے وصیت ناجائز ہونے کی دو وجہیں؟", "۱) اللہ نے حصے مقرر کر دیے؛ ۲) دوسرے وارثوں کی حق تلفی ہوگی۔"], ["محروم وارث کے لیے وصیت؟", "جائز بلکہ کرنی چاہیے — مثلاً بیٹے کے ہوتے ہوئے محروم پوتا؛ ثلث تک نافذ۔"], ["بیٹے کی زندگی میں فوت ہونے سے پوتوں کا حکم؟", "چچا زندہ ہوں تو پوتوں کو کچھ نہیں ملتا؛ دادا زندگی میں دے دے یا وصیت کر جائے۔"], ["تقسیم ترکہ کی وصیت (اس کو 60٪، اس کو 40٪)؟", "جائز نہیں — اللہ تقسیم فرما چکے، کسی کو نئے طریقے سے تقسیم کی اجازت نہیں۔"], ["«دو راتیں بھی بغیر لکھی وصیت نہ گزریں» والی حدیث کس صورت کی ہے؟", "جب کسی کا مال آپ کے ذمے ہو اور اس کے پاس نہ گواہ ہوں نہ کسی کو علم — لکھ کر رکھیں تاکہ اس کا حق نہ مارا جائے۔"], ["وصیت کی چار قسمیں (موقع کے اعتبار سے)؟", "واجب، مستحب، مکروہ، حرام۔"], ["واجب وصیت کی مثال؟", "کسی کے پیسے دینے ہیں اور اس کے پاس گواہ نہیں — وصیت نہ کی تو اس کا حق مارا جائے گا۔"], ["مستحب وصیت کی مثال؟", "مرنے کے بعد رونا پیٹنا نہیں؛ مسنون کفن اور مسنون قبر۔"], ["ترکہ 50 لاکھ اور قرضہ بھی 50 لاکھ؟", "پورا قرضہ ادا، وارثوں کو کچھ نہیں — پہلے میت کی آخرت سنبھلے۔"], ["قرضے زیادہ، ترکہ کم؟", "قرض خواہوں میں تناسب سے تقسیم؛ باقی آخرت کا معاملہ؛ ورثاء جیب سے دیں تو بہت اچھا۔"], ["الگ رکھی زکوٰۃ جو ابھی دی نہیں گئی؟", "بظاہر ترکے میں آئے گی، کیونکہ غریب کو دیے بغیر زکوٰۃ ادا نہیں ہوئی؛ مفتی حضرات سے پوچھیں۔"], ["گروی گاڑی اور بینک کے پیسے میں فرق؟", "گروی میں حق عینِ گاڑی سے وابستہ؛ قرضہ شخص کے ذمے ہے، بینک کا مال ترکہ ہے، پھر اس سے دین ادا ہوگا۔"], ["چچا اور پھوپیاں محروم پوتے کو اپنے حصے سے دیں؟", "بالکل دے سکتے ہیں، اچھی بات ہے، دینا چاہیے۔"], ["شرعی مسائل جاننے کی ذمہ داری کس پر؟", "ہر مسلمان کی اپنی ذمہ داری ہے۔"], ["گردانوں میں «ضَرَبَ» کیوں زیادہ؟", "ابتدائی طلبہ کو پڑھائی جاتی ہیں تاکہ بچہ محنت کرے، ورنہ «ضَرْب» حقیقت میں بھی ہو سکتا ہے 🙂"], ["درس اور ریکارڈنگ کے لنک؟", "ایک ہی لنک ہے؛ پرانا لنک بھی کام کرتا ہے۔"]];
 let order=ALL.map((_,i)=>i),pos=0,known={},wrong={};
@@ -83,7 +104,26 @@ function alertBox(){$('stats').textContent='ابھی کوئی کارڈ «دوب�
 function reset(){order=ALL.map((_,i)=>i);pos=0;known={};wrong={};render();}
 function toggleList(){const l=$('list');if(!l.innerHTML){ALL.forEach((c,i)=>{const d=document.createElement('details');const s=document.createElement('summary');s.textContent=(i+1)+'. '+c[0];const p=document.createElement('p');p.textContent=c[1];d.append(s,p);l.append(d);});}
  l.style.display=l.style.display==='block'?'none':'block';}
-document.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();flip();}else if(e.key==='ArrowLeft')next();else if(e.key==='ArrowRight')prev();});
+
+var QM=0,qo=[],qp=0,qs=0,qw=[];
+function mix(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function setMode(m){QM=m;document.body.classList.toggle('quiz',!!m);$('tFC').classList.toggle('on',!m);$('tQZ').classList.toggle('on',!!m);if(m)qStart();else render();}
+function qStart(list){qo=mix((list||ALL.map((_,i)=>i)).slice());qp=0;qs=0;qw=[];qRender();}
+function pick(n,ex){const seen=new Set([ALL[ex][1]]),out=[];for(const i of mix(ALL.map((_,i)=>i))){if(out.length>=n)break;if(seen.has(ALL[i][1]))continue;seen.add(ALL[i][1]);out.push(i);}return out;}
+function qRender(){const m=$('main');$('bar').style.width=(qp/qo.length*100)+'%';
+ if(qp>=qo.length){const p=Math.round(qs/qo.length*100);
+  const msg=p>=80?'ماشاء اللہ! بہت عمدہ 🌟':p>=50?'اچھا ہے، تھوڑی اور دہرائی کر لیں 👍':'فلیش کارڈ سے دوبارہ پڑھ کر پھر کوشش کریں 📖';
+  m.innerHTML='<div class="done"><div class="txt">نتیجہ: '+qs+' / '+qo.length+' ('+p+'%)</div><p>'+msg+'</p><div class="ctl fc"><button onclick="qStart()">نیا کوئز</button>'+(qw.length?'<button class="no" onclick="qStart(qw)">صرف غلط والے ('+qw.length+')</button>':'')+'<button class="alt" onclick="setMode(0)">فلیش کارڈ پر واپس</button></div></div>';return;}
+ const i=qo[qp],opts=mix([i].concat(pick(3,i)));
+ m.innerHTML='<div class="qz"><div class="lbl">سوال '+(qp+1)+' / '+qo.length+' · درست: '+qs+'</div><div class="qq"></div><div class="qopts"></div><div class="qnext"></div></div>';
+ m.querySelector('.qq').textContent=ALL[i][0];
+ const box=m.querySelector('.qopts');
+ opts.forEach((o,k)=>{const b=document.createElement('button');b.className='qopt';b.textContent=['الف','ب','ج','د'][k]+') '+ALL[o][1];if(o===i)b.dataset.ok='1';b.onclick=()=>qAns(b,o===i,box,i);box.append(b);});}
+function qAns(b,ok,box,i){if(box.dataset.done)return;box.dataset.done='1';
+ box.querySelectorAll('.qopt').forEach(x=>{x.disabled=true;if(x.dataset.ok)x.classList.add('right');});
+ if(ok)qs++;else{b.classList.add('wrong');qw.push(i);}
+ document.querySelector('.qnext').innerHTML='<div class="fb '+(ok?'g':'r')+'">'+(ok?'✓ درست!':'✗ غلط — صحیح جواب سبز رنگ میں ہے')+'</div><button onclick="qp++;qRender()">اگلا سوال ←</button>';}
+document.addEventListener('keydown',e=>{if(QM)return;if(e.key===' '){e.preventDefault();flip();}else if(e.key==='ArrowLeft')next();else if(e.key==='ArrowRight')prev();});
 window.addEventListener('resize',fit);
 render();
 </script></body></html>
