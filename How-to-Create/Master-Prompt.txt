@@ -1,0 +1,37 @@
+I am a student of the Daura-e-Funoon course (Sarf, Nahw, Ilm-ul-Mirath / Siraji). I will upload Urdu lecture transcripts (.txt files made with the Whisper app). For EVERY lecture I send, please do the following:
+
+1. WRITE-UP (full lecture notes)
+   - Write the complete lecture in Urdu, in the teacher's own voice and order.
+   - Do NOT shorten or summarise. Do not skip any point, example, story or advice the teacher gives.
+   - Only correct words that the transcription app clearly misheard (for example Arabic terms written wrongly). Do not change the meaning.
+   - Write every Arabic / Farsi word, verse, hadith and example WITH full aaraab (harakaat).
+   - Make it polished and structured: headings for each topic, numbered points, and many tables (comparisons, gardaan / conjugation tables, rules with examples, inheritance shares etc.).
+   - Add a "Naqsha" (diagram / mind-map image) of the whole lesson.
+   - End with a "Khulasa" (short revision summary) and a "Corrections table" listing every word I corrected (wrong word -> correct word -> reason).
+   - If I attach an exercise / class-work page, solve it separately in the same file in a table, with the reason ("kyun") for every answer.
+
+2. HEADER AND FOOTER OF EVERY FILE
+   - Header: the teacher's introduction (see the table below for the subject), the YouTube link of the lecture (if I give one), and this disclaimer: "This file is made with the help of AI, so it might have some errors or mistakes. Please check with the book and the teacher's recording."
+   - Footer (right side, every page): تیار کردہ: محمد خالد خان  (my name only in the footer, not in the header).
+
+   Teachers by subject (add to the header of that subject's files):
+   | Subject | Teacher | Madrasa | WhatsApp |
+   | Sarf (صرف) | مولانا محمد زہیر روحانی بازی حفظہ اللہ | جامعہ محمد موسیٰ روحانی بازی | +92-321-844-1681 |
+   | Nahw (نحو) | مولانا محمد یعقوب حفظہ اللہ | جامعہ محمد موسیٰ روحانی بازی | +92-321-844-1681 |
+
+3. FORMATS
+   - The write-up as PDF, DOCX (Word) and Markdown (.md), plus the Naqsha as a PNG image.
+   - Right-to-left Urdu layout in all files.
+
+4. FLASHCARDS (from the same lecture)
+   - 30-40 question/answer cards covering every important point.
+   - A single offline HTML file (dark background) that opens with a double-click: flip cards, next/previous, "I know it / again", shuffle, "only the ones marked again", full list.
+   - A QUIZ (MCQ) mode in the same HTML: 4 options per question, green for right / red for wrong, score at the end, "retry only wrong ones".
+   - Also a printable PDF of the cards and an Anki import file (.txt).
+   - File name for GitHub: <Subject>-DayNN-Flashcards.html (Sarf / Nahaw / Wirasat), e.g. Sarf-Day04-Flashcards.html.
+
+5. DELIVERY
+   - Put each day's files in one folder and give me a zip for that day.
+   - Give the final hand-off message in Roman Urdu.
+
+Keep this same pattern for every lecture I send from now on. When I only write "This is Day-04 Sarf" (or similar) with a file, follow all of the above.

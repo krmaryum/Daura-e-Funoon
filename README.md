@@ -11,8 +11,8 @@ Har mazmoon ke flashcards alag folder mein hain. **Open list** par click karein,
 <!-- QUIZZES:START -->
 | Mazmoon | Din | Open online | Folder |
 |---|---|---|---|
-| Al-Sarf (علم الصرف) | Day 01 – 03 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/) | [Quizzes/Sarf](Quizzes/Sarf) |
-| Al-Nahw — Nahw Mir (علم النحو) | Day 01 – 03 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/) | [Quizzes/Nahaw](Quizzes/Nahaw) |
+| Al-Sarf (علم الصرف) | Day 01 – 04 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/) | [Quizzes/Sarf](Quizzes/Sarf) |
+| Al-Nahw — Nahw Mir (علم النحو) | Day 01 – 04 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/) | [Quizzes/Nahaw](Quizzes/Nahaw) |
 | Ilm-ul-Mirath — Siraji (علم میراث) | Day 01 – 03 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/) | [Quizzes/Wirasat](Quizzes/Wirasat) |
 <!-- QUIZZES:END -->
 

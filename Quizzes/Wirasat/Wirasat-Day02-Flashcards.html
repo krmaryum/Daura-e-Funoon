@@ -38,21 +38,38 @@ button.ok{background:#2e7d4f}button.no{background:#a8443a}
 .list details{border-bottom:1px solid #2a3245;padding:10px 0}
 .list summary{cursor:pointer;font-weight:700;color:#9cc4ff;line-height:1.9}
 .list p{margin:6px 0 0;line-height:1.9;color:#e6e9ef}
+
+.tabs{display:flex;gap:8px;justify-content:center;margin:4px 0 12px}
+.tabs button{background:transparent;color:#9cc4ff;border:1.5px solid #4a6fa5;min-width:130px}
+.tabs button.on{background:#2f5597;color:#fff;border-color:#2f5597}
+body.quiz .fc,body.quiz #stats,body.quiz #list{display:none!important}
+.qz{background:#1c2333;border-radius:18px;padding:22px 20px;box-shadow:0 10px 30px rgba(0,0,0,.45);border-top:6px solid #b48ef0}
+.qq{font-size:1.35rem;line-height:2;font-weight:700;color:#cfe0ff;text-align:center;white-space:pre-wrap;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:10px}
+.qopt{background:#232b3d;color:#e6e9ef;border:1.5px solid #34405a;text-align:right;line-height:1.9;padding:10px 14px;white-space:pre-wrap}
+.qopt:hover:not(:disabled){border-color:#6ea8fe}
+.qopt:disabled{cursor:default;opacity:.9}
+.qopt.right{background:#1f4d33;border-color:#3fb36b;color:#fff;opacity:1}
+.qopt.wrong{background:#5a2420;border-color:#e0675a;color:#fff;opacity:1}
+.qnext{text-align:center;margin-top:14px}
+.fb{font-weight:700;margin-bottom:10px}.fb.g{color:#6fdc9a}.fb.r{color:#ff8a7d}
+.kkfoot{direction:rtl;text-align:right;font-size:.8rem;color:#8a94a7;border-top:1px solid #2a3347;max-width:760px;margin:26px auto 14px;padding:6px 14px 0}
 </style></head><body><div class="wrap">
-<h1>علمِ میراث — دوسرا سبق</h1><div class="meta">فلیش کارڈز · تیار کردہ: Muhammad Khalid Khan · کارڈ پر ٹیپ کریں تو جواب پلٹ جائے گا</div>
+<h1>علمِ میراث — دوسرا سبق</h1><div class="meta">فلیش کارڈز · کارڈ پر ٹیپ کریں تو جواب پلٹ جائے گا</div>
 <div class="disc">⚠️ یہ فائل AI کی مدد سے تیار کی گئی ہے، اس میں غلطیاں یا کوتاہیاں ہو سکتی ہیں؛ اصل کتاب اور استاد صاحب کی ریکارڈنگ سے تصدیق کر لیں۔</div>
+<div class="tabs"><button id="tFC" class="on" onclick="setMode(0)">🃏 فلیش کارڈ</button><button id="tQZ" onclick="setMode(1)">📝 کوئز (MCQ)</button></div>
 <div class="bar"><i id="bar"></i></div>
 <div id="main"></div>
-<div class="ctl">
+<div class="ctl fc">
  <button class="alt" onclick="prev()">→ پچھلا</button>
  <button onclick="flip()">پلٹیں</button>
  <button class="alt" onclick="next()">اگلا ←</button>
 </div>
-<div class="ctl">
+<div class="ctl fc">
  <button class="ok" onclick="mark(1)">✓ یاد ہے</button>
  <button class="no" onclick="mark(0)">✗ دوبارہ</button>
 </div>
-<div class="ctl">
+<div class="ctl fc">
  <button class="alt" onclick="shuffle()">ترتیب بدلیں</button>
  <button class="alt" onclick="onlyWrong()">صرف «دوبارہ» والے</button>
  <button class="alt" onclick="reset()">شروع سے</button>
@@ -61,6 +78,7 @@ button.ok{background:#2e7d4f}button.no{background:#a8443a}
 <div class="stats" id="stats"></div>
 <div class="list" id="list"></div>
 </div>
+<div class="kkfoot">تیار کردہ: محمد خالد خان</div>
 <script>
 const ALL=[["گروی رکھی گاڑی ترکے میں شامل ہے؟", "جب تک قرض ادا نہ ہو، نہیں — اس سے قرض دینے والے کا حق وابستہ ہے؛ چھوٹ جائے تو ترکہ ہے۔"], ["فرضِ عین اور فرضِ کفایہ میں فرق؟", "فرضِ عین ہر ایک پر لازم (نماز)؛ فرضِ کفایہ کچھ کے ادا کرنے سے سب سے ساقط (علمِ میراث)۔"], ["نصفِ علم کی پانچ وجوہات؟", "۱ حیات و موت ۲ ثواب زیادہ ۳ مسائل کی کثرت ۴ اٹھائے جانے کا خدشہ (ترغیب) ۵ ملکیت کا غیر اختیاری سبب۔"], ["زندگی میں اولاد میں تقسیم کیسے ہو؟", "برابر برابر (بیٹا بیٹی یکساں) اور پورا قبضہ دے کر؛ صرف کاغذ کافی نہیں۔"], ["کیا انبیاء کے مال میں میراث ہے؟", "نہیں — «لَا نُوْرَثُ، مَا تَرَكْنَا صَدَقَةٌ» (بخاری)۔"], ["حضرت فاطمہ رضی اللہ عنہا کا ردِ عمل؟", "حضرت ابوبکر رضی اللہ عنہ نے حدیث بتائی تو مطمئن ہو گئیں، پھر کبھی سوال نہیں کیا۔"], ["حضور ﷺ کی زمین کی پیداوار کہاں خرچ ہوتی؟", "ازواجِ مطہرات کا نفقہ، زائد مسلمانوں کے کاموں میں۔"], ["انبیاء کے مال میں میراث نہ ہونے کی حکمت؟", "انبیاء ساری امت کے روحانی باپ؛ ان کا مال سب مسلمانوں کے کام آئے۔"], ["حیاتِ انبیاء کے بارے میں اہلِ سنت کا عقیدہ؟", "انبیاء اپنی قبور میں زندہ ہیں — نہایت قوی برزخی زندگی، شہداء سے بھی اعلیٰ۔"], ["عالمِ برزخ کسے کہتے ہیں؟", "موت کے بعد سے قیامت تک کا عالم جس میں روح رہتی ہے۔"], ["«يَرِثُنِيْ وَيَرِثُ مِنْ آلِ يَعْقُوْبَ» کا جواب؟", "علم و نبوت کی وراثت مراد ہے؛ مال میں بیٹا پورے آلِ یعقوب کا وارث نہیں بنتا۔"], ["«وَوَرِثَ سُلَيْمَانُ دَاوُوْدَ» کا جواب؟", "داؤد علیہ السلام کے غالباً 19 بیٹے تھے؛ مال ہوتا تو سب کا ذکر ہوتا — نبوت و علم کی وراثت مراد ہے۔"], ["«فَإِنَّهَا نِصْفُ الْعِلْمِ» میں «ف» کا ترجمہ؟", "«کیونکہ» — فاء سببیہ/تعلیلیہ۔"], ["ترکے سے متعلق چار حقوق ترتیب وار؟", "۱ تجہیز و تکفین ۲ قرضوں کی ادائیگی ۳ وصیت (باقی کے ثلث میں) ۴ ورثاء میں تقسیم۔"], ["تبذیر اور تقتیر؟", "تبذیر = فضول خرچی؛ تقتیر = کنجوسی — کفن دفن ان دونوں کے بغیر، متوسط۔"], ["قرض کس مال سے ادا ہوگا؟", "تجہیز کے بعد باقی سارے مال سے۔"], ["وصیت کتنے مال میں نافذ ہوگی؟", "قرض کے بعد باقی مال کے صرف ثلث (تہائی) میں۔"], ["مثال: 50 لاکھ، قرض 20، وصیت 20 — تقسیم؟", "باقی 30؛ وصیت صرف 10 (ثلث)؛ ورثاء کو 20 لاکھ۔"], ["ثلث سے زائد وصیت؟", "وارثوں کا حق ہے؛ وہ خوشی سے دیں تو نافذ، ورنہ نہیں۔"], ["سرکاری فنڈ اور پنشن ترکہ ہیں؟", "جمع شدہ فنڈ ترکہ ہے؛ ماہانہ پنشن نہیں — حکومت جسے دے وہی مالک۔"], ["مسنون کفن کتنے کپڑے؟", "مرد: 3، عورت: 5۔"], ["بیوی کے کفن دفن کا خرچ کس پر؟", "شوہر پر (اگر زندہ ہو)۔"], ["مفلس میت کا کفن دفن؟", "وارثوں پر؛ وارث نہ ہوں تو محلے دار؛ پھر بیت المال۔"], ["بیوی کا قرض کون ادا کرے؟", "اسی کے مال سے؛ شوہر پر لازم نہیں، دے دے تو بہت اچھا۔"], ["مقروض کے جنازے پر حضور ﷺ کا طریقہ؟", "نمازِ جنازہ نہ پڑھاتے جب تک کوئی صحابی ضامن نہ بنتا۔"], ["اولاد میں غیر منصفانہ ہبہ پر حدیث؟", "«میں ظلم پر گواہ نہیں بن سکتا»۔"], ["کیا اولاد باپ سے زندگی میں حصہ مانگ سکتی ہے؟", "نہیں، کوئی حق نہیں؛ مال باپ کا ہے، مرنے کے بعد ملے گا۔"], ["گھر ہبہ کرنے میں قبضہ کیسے؟", "بیوہ اور اس کا سامان باہر نکلے، بیٹا اندر جائے؛ پھر سامان واپس رکھ لے۔"]];
 let order=ALL.map((_,i)=>i),pos=0,known={},wrong={};
@@ -86,7 +104,26 @@ function alertBox(){$('stats').textContent='ابھی کوئی کارڈ «دوب�
 function reset(){order=ALL.map((_,i)=>i);pos=0;known={};wrong={};render();}
 function toggleList(){const l=$('list');if(!l.innerHTML){ALL.forEach((c,i)=>{const d=document.createElement('details');const s=document.createElement('summary');s.textContent=(i+1)+'. '+c[0];const p=document.createElement('p');p.textContent=c[1];d.append(s,p);l.append(d);});}
  l.style.display=l.style.display==='block'?'none':'block';}
-document.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();flip();}else if(e.key==='ArrowLeft')next();else if(e.key==='ArrowRight')prev();});
+
+var QM=0,qo=[],qp=0,qs=0,qw=[];
+function mix(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function setMode(m){QM=m;document.body.classList.toggle('quiz',!!m);$('tFC').classList.toggle('on',!m);$('tQZ').classList.toggle('on',!!m);if(m)qStart();else render();}
+function qStart(list){qo=mix((list||ALL.map((_,i)=>i)).slice());qp=0;qs=0;qw=[];qRender();}
+function pick(n,ex){const seen=new Set([ALL[ex][1]]),out=[];for(const i of mix(ALL.map((_,i)=>i))){if(out.length>=n)break;if(seen.has(ALL[i][1]))continue;seen.add(ALL[i][1]);out.push(i);}return out;}
+function qRender(){const m=$('main');$('bar').style.width=(qp/qo.length*100)+'%';
+ if(qp>=qo.length){const p=Math.round(qs/qo.length*100);
+  const msg=p>=80?'ماشاء اللہ! بہت عمدہ 🌟':p>=50?'اچھا ہے، تھوڑی اور دہرائی کر لیں 👍':'فلیش کارڈ سے دوبارہ پڑھ کر پھر کوشش کریں 📖';
+  m.innerHTML='<div class="done"><div class="txt">نتیجہ: '+qs+' / '+qo.length+' ('+p+'%)</div><p>'+msg+'</p><div class="ctl fc"><button onclick="qStart()">نیا کوئز</button>'+(qw.length?'<button class="no" onclick="qStart(qw)">صرف غلط والے ('+qw.length+')</button>':'')+'<button class="alt" onclick="setMode(0)">فلیش کارڈ پر واپس</button></div></div>';return;}
+ const i=qo[qp],opts=mix([i].concat(pick(3,i)));
+ m.innerHTML='<div class="qz"><div class="lbl">سوال '+(qp+1)+' / '+qo.length+' · درست: '+qs+'</div><div class="qq"></div><div class="qopts"></div><div class="qnext"></div></div>';
+ m.querySelector('.qq').textContent=ALL[i][0];
+ const box=m.querySelector('.qopts');
+ opts.forEach((o,k)=>{const b=document.createElement('button');b.className='qopt';b.textContent=['الف','ب','ج','د'][k]+') '+ALL[o][1];if(o===i)b.dataset.ok='1';b.onclick=()=>qAns(b,o===i,box,i);box.append(b);});}
+function qAns(b,ok,box,i){if(box.dataset.done)return;box.dataset.done='1';
+ box.querySelectorAll('.qopt').forEach(x=>{x.disabled=true;if(x.dataset.ok)x.classList.add('right');});
+ if(ok)qs++;else{b.classList.add('wrong');qw.push(i);}
+ document.querySelector('.qnext').innerHTML='<div class="fb '+(ok?'g':'r')+'">'+(ok?'✓ درست!':'✗ غلط — صحیح جواب سبز رنگ میں ہے')+'</div><button onclick="qp++;qRender()">اگلا سوال ←</button>';}
+document.addEventListener('keydown',e=>{if(QM)return;if(e.key===' '){e.preventDefault();flip();}else if(e.key==='ArrowLeft')next();else if(e.key==='ArrowRight')prev();});
 window.addEventListener('resize',fit);
 render();
 </script></body></html>

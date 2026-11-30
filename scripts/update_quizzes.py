@@ -27,6 +27,22 @@ TITLES = {
 }
 ORDER = ["Sarf", "Nahaw", "Wirasat"]
 
+# Har subject ka taaruf (ustaad / madrasa) — README ke shuru mein dikhega
+INTRO = {
+    "Sarf": """| تعارف | |
+|---|---|
+| **استاذِ صرف** | مولانا محمد زہیر روحانی بازی حفظہ اللہ |
+| **مدرسہ** | جامعہ محمد موسیٰ روحانی بازی |
+| **WhatsApp** | [‎+92-321-844-1681‎](https://wa.me/923218441681) |
+""",
+    "Nahaw": """| تعارف | |
+|---|---|
+| **استاذِ نحو** | مولانا محمد یعقوب حفظہ اللہ |
+| **مدرسہ** | جامعہ محمد موسیٰ روحانی بازی |
+| **WhatsApp** | [‎+92-321-844-1681‎](https://wa.me/923218441681) |
+""",
+}
+
 DAY_RE = re.compile(r"Day[-_]?(\d+)(.*?)\.html$", re.I)
 
 
@@ -74,9 +90,11 @@ def build_folder(name):
     next_day = (max([k[0] for k, _, _ in files if k[0] != 999], default=0) + 1)
     prefix = files[0][1].split("-Day")[0] if files else name
 
+    intro = INTRO.get(name, "")
+    intro = intro + "\n" if intro else ""
     readme = f"""# {title}
 
-Click **Open quiz** to use it in your browser (no download needed). It works on phone and computer.
+{intro}Click **Open quiz** to use it in your browser (no download needed). It works on phone and computer.
 
 **Online page for this list:** {url}
 

@@ -38,21 +38,38 @@ button.ok{background:#2e7d4f}button.no{background:#a8443a}
 .list details{border-bottom:1px solid #2a3245;padding:10px 0}
 .list summary{cursor:pointer;font-weight:700;color:#9cc4ff;line-height:1.9}
 .list p{margin:6px 0 0;line-height:1.9;color:#e6e9ef}
+
+.tabs{display:flex;gap:8px;justify-content:center;margin:4px 0 12px}
+.tabs button{background:transparent;color:#9cc4ff;border:1.5px solid #4a6fa5;min-width:130px}
+.tabs button.on{background:#2f5597;color:#fff;border-color:#2f5597}
+body.quiz .fc,body.quiz #stats,body.quiz #list{display:none!important}
+.qz{background:#1c2333;border-radius:18px;padding:22px 20px;box-shadow:0 10px 30px rgba(0,0,0,.45);border-top:6px solid #b48ef0}
+.qq{font-size:1.35rem;line-height:2;font-weight:700;color:#cfe0ff;text-align:center;white-space:pre-wrap;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:10px}
+.qopt{background:#232b3d;color:#e6e9ef;border:1.5px solid #34405a;text-align:right;line-height:1.9;padding:10px 14px;white-space:pre-wrap}
+.qopt:hover:not(:disabled){border-color:#6ea8fe}
+.qopt:disabled{cursor:default;opacity:.9}
+.qopt.right{background:#1f4d33;border-color:#3fb36b;color:#fff;opacity:1}
+.qopt.wrong{background:#5a2420;border-color:#e0675a;color:#fff;opacity:1}
+.qnext{text-align:center;margin-top:14px}
+.fb{font-weight:700;margin-bottom:10px}.fb.g{color:#6fdc9a}.fb.r{color:#ff8a7d}
+.kkfoot{direction:rtl;text-align:right;font-size:.8rem;color:#8a94a7;border-top:1px solid #2a3347;max-width:760px;margin:26px auto 14px;padding:6px 14px 0}
 </style></head><body><div class="wrap">
-<h1>علم النحو — پہلا دن (نحو میر)</h1><div class="meta">فلیش کارڈز · تیار کردہ: Muhammad Khalid Khan · کارڈ پر ٹیپ کریں تو جواب پلٹ جائے گا</div>
+<h1>علم النحو — پہلا دن (نحو میر)</h1><div class="meta">فلیش کارڈز · کارڈ پر ٹیپ کریں تو جواب پلٹ جائے گا</div>
 <div class="disc">⚠️ یہ فائل AI کی مدد سے تیار کی گئی ہے، اس میں غلطیاں یا کوتاہیاں ہو سکتی ہیں؛ اصل کتاب اور استاد صاحب کی ریکارڈنگ سے تصدیق کر لیں۔</div>
+<div class="tabs"><button id="tFC" class="on" onclick="setMode(0)">🃏 فلیش کارڈ</button><button id="tQZ" onclick="setMode(1)">📝 کوئز (MCQ)</button></div>
 <div class="bar"><i id="bar"></i></div>
 <div id="main"></div>
-<div class="ctl">
+<div class="ctl fc">
  <button class="alt" onclick="prev()">→ پچھلا</button>
  <button onclick="flip()">پلٹیں</button>
  <button class="alt" onclick="next()">اگلا ←</button>
 </div>
-<div class="ctl">
+<div class="ctl fc">
  <button class="ok" onclick="mark(1)">✓ یاد ہے</button>
  <button class="no" onclick="mark(0)">✗ دوبارہ</button>
 </div>
-<div class="ctl">
+<div class="ctl fc">
  <button class="alt" onclick="shuffle()">ترتیب بدلیں</button>
  <button class="alt" onclick="onlyWrong()">صرف «دوبارہ» والے</button>
  <button class="alt" onclick="reset()">شروع سے</button>
@@ -61,6 +78,7 @@ button.ok{background:#2e7d4f}button.no{background:#a8443a}
 <div class="stats" id="stats"></div>
 <div class="list" id="list"></div>
 </div>
+<div class="kkfoot">تیار کردہ: محمد خالد خان</div>
 <script>
 const ALL=[["نحو میر کس زبان میں ہے اور کب سے پڑھائی جا رہی ہے؟", "فارسی میں؛ درسِ نظامی میں تقریباً 600 سال سے۔"], ["طلبہ کی کمزوری کی بنیادی وجہ؟", "صرف و نحو میں کمزوری؛ اس کے بغیر استعداد نہیں بن سکتی۔"], ["«مختصر» کی تعریف؟", "جس کے الفاظ تھوڑے ہوں اور مطلب بہت زیادہ ہو۔"], ["«اجرا» کا مطلب؟", "جاری کرنا — پڑھے ہوئے قاعدے کو مثالوں پر جاری کرنا۔"], ["نحو میر کے بعد نحو کی بڑی کتابیں؟", "ہدایۃ النحو، کافیہ، شرح جامی، عبد الغفور، متنِ متین۔"], ["سبق یاد کر کے سنانے کا فائدہ؟", "طالب علم پر یاد کرنے کا دباؤ رہتا ہے؛ صرف سن لینے سے کچھ دنوں میں بھول جاتا ہے۔"], ["مبتدی کے لیے نحو میر سے پہلے تین چیزیں؟", "حفظِ مفرداتِ لغت (واحد، تثنیہ، جمع)، معرفتِ اشتقاق (لفظ کس سے بنا)، ضبطِ مہماتِ تصریف (گردانیں)۔"], ["نحو میر کا فائدہ (دیباچے کے مطابق)؟", "عربی ترکیب کی رہنمائی، اعراب و بنا (معرب و مبنی) کی پہچان، اور عبارت پڑھنے کی طاقت۔"], ["«بدان» اور عربی میں اس کا ہم معنی؟", "بدان = تو جان لے؛ عربی میں «اِعْلَمْ»۔"], ["«أرشدك الله تعالى» کا ترجمہ؟", "اللہ تعالیٰ تیری رہنمائی فرمائے۔"], ["فارسی: در / را / بزودی؟", "در = میں، را = کو، بزودی = جلدی۔"], ["«ست» اصل میں کیا ہے؟", "«است» (ہے) — ہمزہ حذف کر کے مخفف کیا گیا۔ نیست = نہیں ہے۔"], ["لفظ کی دو قسمیں (استعمال کے اعتبار سے)؟", "مستعمل (بامعنی، عرب کی زبان میں استعمال ہونے والا) اور مہمل (بے معنی)۔"], ["مہمل کی مثال؟", "«چائے شائے» میں «شائے» — اس کا کوئی معنی نہیں؛ یہ ہماری بحث میں نہیں۔"], ["لفظِ مستعمل کی دو قسمیں؟", "مفرد اور مرکّب۔"], ["مفرد کی تعریف؟", "وہ اکیلا لفظ جو ایک معنی پر دلالت کرے؛ اسے کلمہ کہتے ہیں۔"], ["کلمہ کی تین قسمیں اور مثالیں (نحو میر)؟", "اسم: رَجُلٌ، فعل: ضَرَبَ، حرف: هَلْ۔"], ["«و آن را کلمہ گویند» کا ترجمہ؟", "اور اس کو کلمہ کہتے ہیں۔"], ["«چنانکہ در تصریف معلوم شدہ است»؟", "جیسا کہ علمِ صرف میں معلوم ہو چکا ہے۔"], ["اعراب کے لیے نحو ضروری ہے یا صرف؟", "دونوں: صرف شروع کا اعراب (لفظ کیسے پڑھنا) بتاتی ہے، نحو آخری اعراب۔ مثال: ضَرَبَ زَیْدٌ۔"], ["«ایک معنی پر دلالت» — لغت میں کئی معانی کیوں؟", "دلالت الگ چیز ہے؛ جیسے «زید» کا نام زید ہی کو بتاتا ہے۔ ایک معنی سے مراد اس کی شخصیت (ما بہ التشخص)۔"], ["سوال کب کریں؟", "سبق کے آخر میں؛ 40 منٹ کی کلاس، تقریباً 25 منٹ سبق، پھر سوالات۔"]];
 let order=ALL.map((_,i)=>i),pos=0,known={},wrong={};
@@ -86,7 +104,26 @@ function alertBox(){$('stats').textContent='ابھی کوئی کارڈ «دوب�
 function reset(){order=ALL.map((_,i)=>i);pos=0;known={};wrong={};render();}
 function toggleList(){const l=$('list');if(!l.innerHTML){ALL.forEach((c,i)=>{const d=document.createElement('details');const s=document.createElement('summary');s.textContent=(i+1)+'. '+c[0];const p=document.createElement('p');p.textContent=c[1];d.append(s,p);l.append(d);});}
  l.style.display=l.style.display==='block'?'none':'block';}
-document.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();flip();}else if(e.key==='ArrowLeft')next();else if(e.key==='ArrowRight')prev();});
+
+var QM=0,qo=[],qp=0,qs=0,qw=[];
+function mix(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function setMode(m){QM=m;document.body.classList.toggle('quiz',!!m);$('tFC').classList.toggle('on',!m);$('tQZ').classList.toggle('on',!!m);if(m)qStart();else render();}
+function qStart(list){qo=mix((list||ALL.map((_,i)=>i)).slice());qp=0;qs=0;qw=[];qRender();}
+function pick(n,ex){const seen=new Set([ALL[ex][1]]),out=[];for(const i of mix(ALL.map((_,i)=>i))){if(out.length>=n)break;if(seen.has(ALL[i][1]))continue;seen.add(ALL[i][1]);out.push(i);}return out;}
+function qRender(){const m=$('main');$('bar').style.width=(qp/qo.length*100)+'%';
+ if(qp>=qo.length){const p=Math.round(qs/qo.length*100);
+  const msg=p>=80?'ماشاء اللہ! بہت عمدہ 🌟':p>=50?'اچھا ہے، تھوڑی اور دہرائی کر لیں 👍':'فلیش کارڈ سے دوبارہ پڑھ کر پھر کوشش کریں 📖';
+  m.innerHTML='<div class="done"><div class="txt">نتیجہ: '+qs+' / '+qo.length+' ('+p+'%)</div><p>'+msg+'</p><div class="ctl fc"><button onclick="qStart()">نیا کوئز</button>'+(qw.length?'<button class="no" onclick="qStart(qw)">صرف غلط والے ('+qw.length+')</button>':'')+'<button class="alt" onclick="setMode(0)">فلیش کارڈ پر واپس</button></div></div>';return;}
+ const i=qo[qp],opts=mix([i].concat(pick(3,i)));
+ m.innerHTML='<div class="qz"><div class="lbl">سوال '+(qp+1)+' / '+qo.length+' · درست: '+qs+'</div><div class="qq"></div><div class="qopts"></div><div class="qnext"></div></div>';
+ m.querySelector('.qq').textContent=ALL[i][0];
+ const box=m.querySelector('.qopts');
+ opts.forEach((o,k)=>{const b=document.createElement('button');b.className='qopt';b.textContent=['الف','ب','ج','د'][k]+') '+ALL[o][1];if(o===i)b.dataset.ok='1';b.onclick=()=>qAns(b,o===i,box,i);box.append(b);});}
+function qAns(b,ok,box,i){if(box.dataset.done)return;box.dataset.done='1';
+ box.querySelectorAll('.qopt').forEach(x=>{x.disabled=true;if(x.dataset.ok)x.classList.add('right');});
+ if(ok)qs++;else{b.classList.add('wrong');qw.push(i);}
+ document.querySelector('.qnext').innerHTML='<div class="fb '+(ok?'g':'r')+'">'+(ok?'✓ درست!':'✗ غلط — صحیح جواب سبز رنگ میں ہے')+'</div><button onclick="qp++;qRender()">اگلا سوال ←</button>';}
+document.addEventListener('keydown',e=>{if(QM)return;if(e.key===' '){e.preventDefault();flip();}else if(e.key==='ArrowLeft')next();else if(e.key==='ArrowRight')prev();});
 window.addEventListener('resize',fit);
 render();
 </script></body></html>
