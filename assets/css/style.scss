@@ -11,19 +11,28 @@ body {
   margin: 0;
 }
 
-/* Saara mawad darmiyan mein, dono taraf jagah */
-body > *,
-#container,
-.inner,
-#main_content,
-header,
-section {
-  max-width: 980px;
-  margin-left: auto !important;
-  margin-right: auto !important;
+/* Upar wali patti (View On GitHub) poori chaurai mein, mawad ke upar na aaye */
+#header {
+  max-width: none !important;
+  width: 100% !important;
+  left: 0; right: 0;
+  margin: 0 !important;
 }
-body { padding: 24px 28px 48px; }
-.inner, #main_content { padding-left: 0; padding-right: 0; }
+
+/* Saara mawad darmiyan mein, chaura, aur upar ki patti ke neeche se shuru */
+.wrapper {
+  width: auto !important;
+  max-width: 1040px;
+  margin: 0 auto !important;
+  padding: 80px 28px 48px !important;
+}
+section, #main_content, .inner {
+  width: auto !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+section { margin-top: 0 !important; padding-top: 0 !important; }
 
 /* Upar repo ka naam */
 header h1, header h1 a, #header h1 a {
@@ -91,9 +100,18 @@ blockquote {
 
 hr { border: 0; border-top: 1px solid #2c3342; margin: 28px 0; }
 
+/* Table ke chhote khaane ek hi line mein */
+td:first-child, th:first-child,
+td:nth-last-child(1), td:nth-last-child(2), td:nth-last-child(3),
+th:nth-last-child(1), th:nth-last-child(2), th:nth-last-child(3) {
+  white-space: nowrap;
+}
+td a { white-space: nowrap; }
+
 /* Phone par */
 @media (max-width: 640px) {
-  body { padding: 14px 12px 32px; }
+  .wrapper { padding: 72px 12px 32px !important; }
+  td:nth-last-child(3), th:nth-last-child(3) { white-space: normal; }
   table { font-size: .9rem; }
   th, td { padding: 8px 8px; }
 }
