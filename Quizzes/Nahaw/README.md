@@ -1,0 +1,34 @@
+# Al-Nahw (Nahw Mir) Flashcards
+
+Click **Open quiz** to use it in your browser (no download needed). It works on phone and computer.
+
+**Online page for this list:** https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/
+
+| Day | Quiz | Language | Open online | File |
+|---|---|---|---|---|
+| Day 01 | Nahw Mir taaruf, lafz, mufrad/murakkab, kalima | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day01-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day01-Flashcards.html) |
+| Day 02 | Murakkab, jumla ismiya/filiya, musnad / musnad ilaih | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day02-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day02-Flashcards.html) |
+| Day 03 | Jumla inshaiya, 10 aqsam, musnad / musnad ilaih mashq | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day03-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day03-Flashcards.html) |
+
+## How it works
+
+- **Open quiz** uses **GitHub Pages**, which turns this repo into a small website, so the quiz really runs.
+- **View file** opens the file on GitHub. GitHub only shows the code there, it doesn't run it. To use it offline, click **Download raw file** and open it in your browser.
+
+## Roman Urdu
+
+**Open quiz** par click karein, quiz seedha browser mein khul jayega (download ki zaroorat nahin). Yeh GitHub Pages ki wajah se chalta hai. **View file** GitHub par sirf code dikhata hai; offline istemal ke liye **Download raw file** dabayein aur browser mein kholein.
+
+## Adding a new quiz
+
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day04-Flashcards.html`.
+2. Commit and push. This table and the online page update **automatically** in about a minute.
+
+### Naya quiz kaise daalein
+
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Nahaw-Day04-Flashcards.html`.
+2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
+
+---
+
+[← Daura-e-Funoon index](https://github.com/krmaryum/Daura-e-Funoon)

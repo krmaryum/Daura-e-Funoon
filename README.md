@@ -8,11 +8,13 @@ Is repo mein **Daura-e-Funoon** course ke sabaq ke notes aur **flashcards** hain
 
 Har mazmoon ke flashcards alag folder mein hain. **Open list** par click karein, phir jis din ka quiz chahiye us ke saamne **Open quiz** dabayein. Quiz seedha browser mein khulta hai (download ki zaroorat nahin), phone aur computer dono par.
 
+<!-- QUIZZES:START -->
 | Mazmoon | Din | Open online | Folder |
 |---|---|---|---|
 | Al-Sarf (علم الصرف) | Day 01 – 03 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/) | [Quizzes/Sarf](Quizzes/Sarf) |
 | Al-Nahw — Nahw Mir (علم النحو) | Day 01 – 03 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/) | [Quizzes/Nahaw](Quizzes/Nahaw) |
 | Ilm-ul-Mirath — Siraji (علم میراث) | Day 01 – 03 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/) | [Quizzes/Wirasat](Quizzes/Wirasat) |
+<!-- QUIZZES:END -->
 
 ## Flashcards kaise istemal karein
 
