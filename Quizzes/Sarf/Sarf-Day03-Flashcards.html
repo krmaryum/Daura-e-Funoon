@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="ur" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>علم الصرف — تیسرا دن — فلیش کارڈز</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Naskh Arabic','Jameel Noori Nastaleeq','Segoe UI','Tahoma',serif;
+ background:linear-gradient(160deg,#eef3fb,#fdf7ec);min-height:100vh;color:#1d2433;direction:rtl}
+.wrap{max-width:720px;margin:0 auto;padding:18px}
+h1{text-align:center;color:#1f3a5f;font-size:1.6rem;margin:8px 0 2px}
+.meta{text-align:center;color:#5a6577;margin-bottom:12px}
+.disc{text-align:center;font-size:.8rem;color:#8a4b00;background:#fff4e0;border-radius:10px;padding:6px 10px;margin-bottom:10px}
+.yt{text-align:center;margin-bottom:8px}
+.bar{height:8px;background:#dde5f1;border-radius:6px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:#1f3a5f;width:0;transition:width .3s}
+.scene{perspective:1200px;cursor:pointer;user-select:none}
+.card{position:relative;min-height:300px;transition:transform .55s;transform-style:preserve-3d}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;
+ padding:28px 26px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+ box-shadow:0 10px 30px rgba(31,58,95,.15)}
+.front{background:#fff;border-top:6px solid #1f3a5f}
+.back{background:#fffaf0;border-top:6px solid #c08a2b;transform:rotateY(180deg)}
+.lbl{font-size:.85rem;color:#7a879a;margin-bottom:12px;letter-spacing:.5px}
+.txt{font-size:1.45rem;line-height:2;white-space:pre-wrap}
+.front .txt{font-weight:700;color:#1f3a5f}
+.hint{font-size:.8rem;color:#9aa4b2;margin-top:14px}
+.ctl{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+button{font:inherit;font-size:1rem;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;
+ background:#1f3a5f;color:#fff}
+button.alt{background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f}
+button.ok{background:#2e7d4f}button.no{background:#b5473a}
+.stats{text-align:center;margin-top:12px;color:#5a6577}
+.done{text-align:center;padding:30px;background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(31,58,95,.15)}
+.list{margin-top:22px;background:#fff;border-radius:14px;padding:6px 14px;display:none}
+.list details{border-bottom:1px solid #eee;padding:10px 0}
+.list summary{cursor:pointer;font-weight:700;color:#1f3a5f;line-height:1.9}
+.list p{margin:6px 0 0;line-height:1.9}
+</style></head><body><div class="wrap">
+<h1>علم الصرف — تیسرا دن</h1><div class="meta">فلیش کارڈز · تیار کردہ: Muhammad Khalid Khan · کارڈ پر ٹیپ کریں تو جواب پلٹ جائے گا</div><div class="yt">YouTube: <a href="https://youtu.be/3333wbJ5K38?si=7S5VLkBiOgf8stmE">https://youtu.be/3333wbJ5K38</a></div>
+<div class="disc">⚠️ یہ فائل AI کی مدد سے تیار کی گئی ہے، اس میں غلطیاں یا کوتاہیاں ہو سکتی ہیں؛ اصل کتاب اور استاد صاحب کی ریکارڈنگ سے تصدیق کر لیں۔</div>
+<div class="bar"><i id="bar"></i></div>
+<div id="main"></div>
+<div class="ctl">
+ <button class="alt" onclick="prev()">→ پچھلا</button>
+ <button onclick="flip()">پلٹیں</button>
+ <button class="alt" onclick="next()">اگلا ←</button>
+</div>
+<div class="ctl">
+ <button class="ok" onclick="mark(1)">✓ یاد ہے</button>
+ <button class="no" onclick="mark(0)">✗ دوبارہ</button>
+</div>
+<div class="ctl">
+ <button class="alt" onclick="shuffle()">ترتیب بدلیں</button>
+ <button class="alt" onclick="onlyWrong()">صرف «دوبارہ» والے</button>
+ <button class="alt" onclick="reset()">شروع سے</button>
+ <button class="alt" onclick="toggleList()">سب کارڈ فہرست میں</button>
+</div>
+<div class="stats" id="stats"></div>
+<div class="list" id="list"></div>
+</div>
+<script>
+const ALL=[["«جملہ اقسامِ اسم و فعل از ہفت قسم بیرون نیست» کا ترجمہ؟", "اسم اور فعل کی ساری اقسام سات قسموں سے باہر نہیں ہیں۔"], ["فارسی: جملہ / ہفت / بیرون / نیست؟", "جملہ = ساری، تمام؛ ہفت = سات؛ بیرون = باہر؛ نیست = نہیں ہے۔"], ["ہفت اقسام کے نام؟", "صحیح، مہموز، مضاعف، مثال، اجوف، ناقص، لفیف۔"], ["ہفت اقسام کا شعر؟", "صحیح است و مثال است و مضاعف / لفیف و ناقص و مہموز و اجوف۔"], ["یہ شعر کیسے یاد ہونا چاہیے؟", "قل ھو اللہ کی طرح — نیند سے اٹھا کر پوچھیں تو فوراً پڑھ دیں؛ روز ایک دوسرے کو سنائیں۔"], ["کیا یہ سات قسمیں صرف فعل میں ہیں؟", "نہیں، اسم میں بھی اور فعل میں بھی؛ اسی لیے کتاب ہر قسم کی دو مثالیں دیتی ہے۔"], ["حرفِ اصلی کی پہچان (ابتدائی طالب علم کے لیے)؟", "جو ف، ع، ل کے مقابلے میں آئے وہ اصلی؛ جو نہ آئے وہ زائد۔"], ["صحیح کی تعریف؟", "جس کے ف، ع، ل کے مقابلے میں حرفِ علت، ہمزہ اور تضعیف — تینوں نہ ہوں۔"], ["صحیح کی مثالیں اور وزن؟", "ضَرْبٌ (اسم، فَعْلٌ) اور ضَرَبَ (فعل، فَعَلَ)۔"], ["تضعیف کسے کہتے ہیں؟", "ایک ہی حرف کا دو دفعہ آنا — دو حرف ایک جنس کے، جیسے مَدّ میں دو دال۔"], ["مضاعف کسے کہتے ہیں؟", "جس میں ایک جیسے دو حرف (ایک جنس کے) آ جائیں — جیسے مَدّ۔"], ["حروفِ علت کتنے اور کون سے؟", "تین: و، الف، ی — مجموعہ «وَایْ»۔"], ["«عِلّت» کا معنی؟", "بیماری۔"], ["انہیں حروفِ علت کیوں کہتے ہیں؟", "۱) کمزور حروف ہیں، ان میں تبدیلیاں ہوتی ہیں؛ ۲) «وائے وائے» عرب کے بیمار کی زبان پر آتا ہے (اردو والا «ہائے ہائے» کہتا ہے)۔"], ["الف اور ہمزہ میں فرق؟", "الف ہمیشہ ساکن، نرمی سے ادا (بَاب، مَا، لَا)؛ حرکت والا یا جھٹکے سے ادا ہونے والا ساکن ہمزہ ہے۔"], ["اسم کی ایک علامت؟", "تنوین (دو پیش) — اسم پر آتی ہے، فعل پر کبھی نہیں۔"], ["فارسی: «آن است» / «این»؟", "آن = وہ، این = یہ؛ آن است = وہ ہے۔"], ["«چوں» کے دو معنی؟", "جیسے؛ اور کبھی «جب» — چوں جمع کنی = جب تو جمع کرے۔"], ["«حرفِ علت سہ اند» کا ترجمہ؟", "حروفِ علت تین ہیں۔"], ["مہموز کی تعریف؟", "جس کا ایک حرفِ اصلی ہمزہ ہو (بُوَد = ہو)۔"], ["مہموز کی تین قسمیں؟", "مہموز الفاء، مہموز العین، مہموز اللام — ہمزہ ف، ع یا ل کی جگہ۔"], ["مہموز الفاء کی مثال؟", "أَمْرٌ (اسم) و أَمَرَ (فعل) — فَعْلٌ و فَعَلَ۔"], ["مہموز العین کی مثال؟", "سَأْلٌ (اسم) و سَأَلَ (فعل)۔"], ["مہموز اللام کی مثال؟", "قَرْءٌ (اسم) و قَرَأَ (فعل)۔"], ["«قسمست»، «آنست» کیسے پڑھیں؟", "است کا ہمزہ گرا دیا؛ ماقبل حرف پر زبر پڑھیں: قِسْمَسْت، آنَسْت۔"], ["«یک حرفِ اصلیِ اُو» میں «اُو» کا معنی؟", "اس — یعنی اس کا ایک حرفِ اصلی۔"], ["ضَرَبَ پڑھتے وقت کیا احتیاط؟", "با کی زبر نہ کھینچیں، ورنہ ضَرَبَا بن جائے گا؛ جہاں صرف زبر زیر پیش ہو ذرا نہ کھینچیں۔"], ["گردان میں رفتار کیسے بڑھے؟", "40، 50 دفعہ پڑھیں — پانچ سات منٹ میں رفتار بن جائے گی۔"], ["ماضی مجہول کا پہلا صیغہ اور معنی؟", "ضُرِبَ — اس ایک مرد کو مارا گیا (اس کی پٹائی کی گئی)۔"], ["ماضی مجہول کی پوری گردان؟", "ضُرِبَ، ضُرِبَا، ضُرِبُوْا، ضُرِبَتْ، ضُرِبَتَا، ضُرِبْنَ، ضُرِبْتَ، ضُرِبْتُمَا، ضُرِبْتُمْ، ضُرِبْتِ، ضُرِبْتُمَا، ضُرِبْتُنَّ، ضُرِبْتُ، ضُرِبْنَا۔"], ["یَضْرِبُ کون سا فعل ہے، کیا معنی؟", "فعل مضارع معروف — مارتا ہے یا مارے گا وہ ایک مرد۔"], ["فعل مضارع میں کون سے زمانے؟", "حال اور مستقبل دونوں؛ استعمال کی جگہ ایک ہی معنی مراد، موقع کے مطابق۔"], ["مضارع معروف کی پوری گردان؟", "یَضْرِبُ، یَضْرِبَانِ، یَضْرِبُوْنَ، تَضْرِبُ، تَضْرِبَانِ، یَضْرِبْنَ، تَضْرِبُ، تَضْرِبَانِ، تَضْرِبُوْنَ، تَضْرِبِیْنَ، تَضْرِبَانِ، تَضْرِبْنَ، أَضْرِبُ، نَضْرِبُ۔"], ["مضارع مجہول کا پہلا صیغہ اور معنی؟", "یُضْرَبُ — اس ایک مرد کی پٹائی کی جاتی ہے یا کی جائے گی۔"], ["مضارع مجہول کی پوری گردان؟", "یُضْرَبُ، یُضْرَبَانِ، یُضْرَبُوْنَ، تُضْرَبُ، تُضْرَبَانِ، یُضْرَبْنَ، تُضْرَبُ، تُضْرَبَانِ، تُضْرَبُوْنَ، تُضْرَبِیْنَ، تُضْرَبَانِ، تُضْرَبْنَ، أُضْرَبُ، نُضْرَبُ۔"], ["صیغوں کی ترتیب؟", "پہلے 6 غائب، اگلے 6 حاضر/مخاطب، آخری 2 متکلم؛ ہر 6 میں پہلے 3 مذکر پھر 3 مؤنث (واحد، تثنیہ، جمع)۔"], ["گردان یاد کرنے کا طریقہ؟", "تین صیغے 30–50 دفعہ، پھر اگلے تین، پھر چھ ملا کر 15–30 دفعہ؛ یوں آگے بڑھیں اور سارا ملا لیں۔"], ["متکلم مع الغیر کسے کہتے ہیں؟", "ضَرَبْنَا (ہم نے مارا) — متکلم نے اپنے ساتھ دوسروں کو بھی ملا لیا؛ مَع = ساتھ۔"], ["مِنْ اور إِلَى کو حرف کیوں کہتے ہیں؟", "یہ الف با تا والے حرف نہیں، بامعنی کلمے ہیں؛ نحو و صرف والوں نے ان کا نام حرف رکھا ہے۔"], ["اسباق ہفتے میں کتنے دن؟", "چار دن: پیر، منگل، بدھ، جمعرات۔"]];
+let order=ALL.map((_,i)=>i),pos=0,known={},wrong={};
+const $=id=>document.getElementById(id);
+function render(){
+ const m=$('main');
+ if(pos>=order.length){m.innerHTML='<div class="done"><div class="txt">ماشاء اللہ! یہ دور مکمل ہوا 🎉</div><p>یاد: '+Object.keys(known).length+' · دوبارہ: '+Object.keys(wrong).length+'</p></div>';upd();return;}
+ const c=ALL[order[pos]];
+ m.innerHTML='<div class="scene" onclick="flip()"><div class="card" id="card"><div class="face front"><div class="lbl">سوال '+(pos+1)+' / '+order.length+'</div><div class="txt"></div><div class="hint">جواب دیکھنے کے لیے ٹیپ کریں</div></div><div class="face back"><div class="lbl">جواب</div><div class="txt"></div></div></div></div>';
+ const t=m.querySelectorAll('.txt');t[0].textContent=c[0];t[1].textContent=c[1];
+ fit();upd();
+}
+function fit(){const card=$('card');if(!card)return;let h=300;card.querySelectorAll('.face').forEach(f=>{f.style.position='relative';h=Math.max(h,f.scrollHeight);f.style.position='';});card.style.minHeight=h+'px';}
+function upd(){$('bar').style.width=(Math.min(pos,order.length)/order.length*100)+'%';
+ $('stats').textContent='یاد ہے: '+Object.keys(known).length+' · دوبارہ: '+Object.keys(wrong).length+' · کل: '+ALL.length;}
+function flip(){const c=$('card');if(c)c.classList.toggle('flip');}
+function next(){if(pos<order.length){pos++;render();}}
+function prev(){if(pos>0){pos--;render();}}
+function mark(k){if(pos>=order.length)return;const i=order[pos];if(k){known[i]=1;delete wrong[i];}else{wrong[i]=1;delete known[i];}next();}
+function shuffle(){for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}pos=0;render();}
+function onlyWrong(){const w=Object.keys(wrong).map(Number);if(!w.length){alertBox();return;}order=w;pos=0;render();}
+function alertBox(){$('stats').textContent='ابھی کوئی کارڈ «دوبارہ» میں نہیں ہے۔';}
+function reset(){order=ALL.map((_,i)=>i);pos=0;known={};wrong={};render();}
+function toggleList(){const l=$('list');if(!l.innerHTML){ALL.forEach((c,i)=>{const d=document.createElement('details');const s=document.createElement('summary');s.textContent=(i+1)+'. '+c[0];const p=document.createElement('p');p.textContent=c[1];d.append(s,p);l.append(d);});}
+ l.style.display=l.style.display==='block'?'none':'block';}
+document.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();flip();}else if(e.key==='ArrowLeft')next();else if(e.key==='ArrowRight')prev();});
+window.addEventListener('resize',fit);
+render();
+</script></body></html>

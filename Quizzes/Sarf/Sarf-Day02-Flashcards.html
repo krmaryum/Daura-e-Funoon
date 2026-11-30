@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="ur" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>علم الصرف — دوسرا دن — فلیش کارڈز</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Naskh Arabic','Jameel Noori Nastaleeq','Segoe UI','Tahoma',serif;
+ background:linear-gradient(160deg,#eef3fb,#fdf7ec);min-height:100vh;color:#1d2433;direction:rtl}
+.wrap{max-width:720px;margin:0 auto;padding:18px}
+h1{text-align:center;color:#1f3a5f;font-size:1.6rem;margin:8px 0 2px}
+.meta{text-align:center;color:#5a6577;margin-bottom:12px}
+.disc{text-align:center;font-size:.8rem;color:#8a4b00;background:#fff4e0;border-radius:10px;padding:6px 10px;margin-bottom:10px}
+.yt{text-align:center;margin-bottom:8px}
+.bar{height:8px;background:#dde5f1;border-radius:6px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:#1f3a5f;width:0;transition:width .3s}
+.scene{perspective:1200px;cursor:pointer;user-select:none}
+.card{position:relative;min-height:300px;transition:transform .55s;transform-style:preserve-3d}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;
+ padding:28px 26px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+ box-shadow:0 10px 30px rgba(31,58,95,.15)}
+.front{background:#fff;border-top:6px solid #1f3a5f}
+.back{background:#fffaf0;border-top:6px solid #c08a2b;transform:rotateY(180deg)}
+.lbl{font-size:.85rem;color:#7a879a;margin-bottom:12px;letter-spacing:.5px}
+.txt{font-size:1.45rem;line-height:2;white-space:pre-wrap}
+.front .txt{font-weight:700;color:#1f3a5f}
+.hint{font-size:.8rem;color:#9aa4b2;margin-top:14px}
+.ctl{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+button{font:inherit;font-size:1rem;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;
+ background:#1f3a5f;color:#fff}
+button.alt{background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f}
+button.ok{background:#2e7d4f}button.no{background:#b5473a}
+.stats{text-align:center;margin-top:12px;color:#5a6577}
+.done{text-align:center;padding:30px;background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(31,58,95,.15)}
+.list{margin-top:22px;background:#fff;border-radius:14px;padding:6px 14px;display:none}
+.list details{border-bottom:1px solid #eee;padding:10px 0}
+.list summary{cursor:pointer;font-weight:700;color:#1f3a5f;line-height:1.9}
+.list p{margin:6px 0 0;line-height:1.9}
+</style></head><body><div class="wrap">
+<h1>علم الصرف — دوسرا دن</h1><div class="meta">فلیش کارڈز · تیار کردہ: Muhammad Khalid Khan · کارڈ پر ٹیپ کریں تو جواب پلٹ جائے گا</div>
+<div class="disc">⚠️ یہ فائل AI کی مدد سے تیار کی گئی ہے، اس میں غلطیاں یا کوتاہیاں ہو سکتی ہیں؛ اصل کتاب اور استاد صاحب کی ریکارڈنگ سے تصدیق کر لیں۔</div>
+<div class="bar"><i id="bar"></i></div>
+<div id="main"></div>
+<div class="ctl">
+ <button class="alt" onclick="prev()">→ پچھلا</button>
+ <button onclick="flip()">پلٹیں</button>
+ <button class="alt" onclick="next()">اگلا ←</button>
+</div>
+<div class="ctl">
+ <button class="ok" onclick="mark(1)">✓ یاد ہے</button>
+ <button class="no" onclick="mark(0)">✗ دوبارہ</button>
+</div>
+<div class="ctl">
+ <button class="alt" onclick="shuffle()">ترتیب بدلیں</button>
+ <button class="alt" onclick="onlyWrong()">صرف «دوبارہ» والے</button>
+ <button class="alt" onclick="reset()">شروع سے</button>
+ <button class="alt" onclick="toggleList()">سب کارڈ فہرست میں</button>
+</div>
+<div class="stats" id="stats"></div>
+<div class="list" id="list"></div>
+</div>
+<script>
+const ALL=[["صرف کیوں بنیاد ہے؟ (بخاری کی مثال)", "گردانیں یاد ہیں تو بخاری پڑھ سکتے ہیں؛ یاد نہیں تو بخاری کا صرف ترجمہ دیکھ سکتے ہیں۔"], ["ہماری صرف کی کتاب میں کتنے باب ہیں؟", "80 باب، تقریباً سوا سو صفحات۔"], ["صرف کی کتاب کو کس مثال سے سمجھایا؟", "نورانی قاعدہ پڑھا ہوا بچہ اور قاری صاحب کا مقابلہ — یہ صرف یاد ہو تو کوئی مقابلہ نہیں کر سکے گا۔"], ["حرفِ اصلی کسے کہتے ہیں؟", "جو ف، ع یا ل کے مقابلے میں ہو — یہ لفظ کا مادہ (مٹیریل) ہے۔"], ["حرفِ زائد کسے کہتے ہیں؟", "جو ف، ع، ل کے مقابلے میں نہ ہو۔"], ["أَكْرَمَ کا وزن اور اس میں زائد حرف؟", "أَفْعَلَ — شروع کا ہمزہ زائد؛ ک، ر، م اصلی۔"], ["الف اور ہمزہ میں فرق؟", "الف ہمیشہ ساکن، نرمی سے ادا (بَاب)؛ جس پر حرکت ہو وہ ہمزہ ہے، اور ساکن ہمزہ جھٹکے سے ادا ہوتا ہے (بَأْس)۔"], ["ثلاثی، رباعی، خماسی میں حروفِ اصلی کتنے؟", "ثلاثی 3 (ف ع ل)، رباعی 4 (ف ع دو لام)، خماسی 5 (ف ع تین لام)۔"], ["دَحْرَجَ کا وزن؟", "فَعْلَلَ — د=ف، ح=ع، ر=لامِ اوّل، ج=لامِ ثانی۔"], ["جَحْمَرِشٌ کا وزن؟", "فَعْلَلِلٌ — سارے حروف اصلی (خماسی مجرد)۔"], ["مجرد اور مزید فیہ میں فرق؟", "مجرد = صرف حروفِ اصلی (زائد سے خالی)؛ مزید فیہ = اصلی کے ساتھ زائد حرف بھی۔"], ["ثلاثی مجرد اور مزید فیہ کی مثال؟", "مجرد: ضَرَبَ (فَعَلَ)؛ مزید فیہ: أَكْرَمَ (أَفْعَلَ)۔"], ["رباعی مجرد اور مزید فیہ کی مثال؟", "مجرد: دَحْرَجَ (فَعْلَلَ)؛ مزید فیہ: تَدَحْرَجَ (تَفَعْلَلَ) — تاء زائد۔"], ["خماسی مجرد اور مزید فیہ کی مثال؟", "مجرد: جَحْمَرِشٌ (فَعْلَلِلٌ)؛ مزید فیہ: خَنْدَرِيْسٌ (فَعْلَلِيْلٌ) — یاء زائد۔"], ["ثلاثی/رباعی/خماسی کا فیصلہ کس سے ہوتا ہے؟", "حروفِ اصلی کی گنتی سے، کل حروف سے نہیں۔"], ["کیا فعل خماسی ہو سکتا ہے؟", "نہیں؛ خماسی کی مثال ہمیشہ اسم کی ہوگی۔"], ["فارسی: بر / در / از / است؟", "بر = پر، در = میں، از = سے، است = ہے۔"], ["فارسی: آن / او / نیز / چون؟", "آن = وہ، او = اس، نیز = بھی، چون = جیسے/جب۔"], ["«چیزے» میں آخر کی بڑی یاء کا معنی؟", "«ایک» — کتابے = ایک کتاب، چیزے = کوئی ایک چیز۔"], ["«صرفِ کبیر» کسے کہتے ہیں؟", "بڑی گردان جس میں (ماضی کے) سارے 14 صیغے آئیں۔"], ["ماضی معلوم کے 14 صیغوں کی تقسیم؟", "6 غائب (3 مذکر + 3 مؤنث)، 6 مخاطب (3 مذکر + 3 مؤنث)، 2 متکلم۔"], ["متکلم، مخاطب، غائب؟", "متکلم = بات کرنے والا؛ مخاطب/حاضر = جس سے بات ہو؛ غائب = جو موجود نہ ہو۔"], ["عربی میں تثنیہ کی خصوصیت؟", "دو افراد کے لیے الگ صیغہ ہے؛ اردو میں صرف واحد اور جمع ہیں۔"], ["ضَرَبُوْا / ضَرَبْنَ کا ترجمہ؟", "ضَرَبُوْا = ان سب مردوں نے مارا؛ ضَرَبْنَ = ان سب عورتوں نے مارا۔"], ["ضَرَبْتُمَا کا ترجمہ؟", "تم دو مردوں نے مارا / تم دو عورتوں نے مارا (دونوں کا ایک صیغہ)۔"], ["ضَرَبْتُ اور ضَرَبْنَا؟", "ضَرَبْتُ = میں نے مارا؛ ضَرَبْنَا = ہم نے مارا (مذکر و مؤنث دونوں کے لیے)۔"], ["ماضی معلوم کی پوری گردان؟", "ضَرَبَ، ضَرَبَا، ضَرَبُوْا، ضَرَبَتْ، ضَرَبَتَا، ضَرَبْنَ، ضَرَبْتَ، ضَرَبْتُمَا، ضَرَبْتُمْ، ضَرَبْتِ، ضَرَبْتُمَا، ضَرَبْتُنَّ، ضَرَبْتُ، ضَرَبْنَا۔"]];
+let order=ALL.map((_,i)=>i),pos=0,known={},wrong={};
+const $=id=>document.getElementById(id);
+function render(){
+ const m=$('main');
+ if(pos>=order.length){m.innerHTML='<div class="done"><div class="txt">ماشاء اللہ! یہ دور مکمل ہوا 🎉</div><p>یاد: '+Object.keys(known).length+' · دوبارہ: '+Object.keys(wrong).length+'</p></div>';upd();return;}
+ const c=ALL[order[pos]];
+ m.innerHTML='<div class="scene" onclick="flip()"><div class="card" id="card"><div class="face front"><div class="lbl">سوال '+(pos+1)+' / '+order.length+'</div><div class="txt"></div><div class="hint">جواب دیکھنے کے لیے ٹیپ کریں</div></div><div class="face back"><div class="lbl">جواب</div><div class="txt"></div></div></div></div>';
+ const t=m.querySelectorAll('.txt');t[0].textContent=c[0];t[1].textContent=c[1];
+ fit();upd();
+}
+function fit(){const card=$('card');if(!card)return;let h=300;card.querySelectorAll('.face').forEach(f=>{f.style.position='relative';h=Math.max(h,f.scrollHeight);f.style.position='';});card.style.minHeight=h+'px';}
+function upd(){$('bar').style.width=(Math.min(pos,order.length)/order.length*100)+'%';
+ $('stats').textContent='یاد ہے: '+Object.keys(known).length+' · دوبارہ: '+Object.keys(wrong).length+' · کل: '+ALL.length;}
+function flip(){const c=$('card');if(c)c.classList.toggle('flip');}
+function next(){if(pos<order.length){pos++;render();}}
+function prev(){if(pos>0){pos--;render();}}
+function mark(k){if(pos>=order.length)return;const i=order[pos];if(k){known[i]=1;delete wrong[i];}else{wrong[i]=1;delete known[i];}next();}
+function shuffle(){for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}pos=0;render();}
+function onlyWrong(){const w=Object.keys(wrong).map(Number);if(!w.length){alertBox();return;}order=w;pos=0;render();}
+function alertBox(){$('stats').textContent='ابھی کوئی کارڈ «دوبارہ» میں نہیں ہے۔';}
+function reset(){order=ALL.map((_,i)=>i);pos=0;known={};wrong={};render();}
+function toggleList(){const l=$('list');if(!l.innerHTML){ALL.forEach((c,i)=>{const d=document.createElement('details');const s=document.createElement('summary');s.textContent=(i+1)+'. '+c[0];const p=document.createElement('p');p.textContent=c[1];d.append(s,p);l.append(d);});}
+ l.style.display=l.style.display==='block'?'none':'block';}
+document.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();flip();}else if(e.key==='ArrowLeft')next();else if(e.key==='ArrowRight')prev();});
+window.addEventListener('resize',fit);
+render();
+</script></body></html>

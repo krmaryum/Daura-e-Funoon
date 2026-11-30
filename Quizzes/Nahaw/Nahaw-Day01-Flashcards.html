@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="ur" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>علم النحو — پہلا دن (نحو میر) — فلیش کارڈز</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Naskh Arabic','Jameel Noori Nastaleeq','Segoe UI','Tahoma',serif;
+ background:linear-gradient(160deg,#eef3fb,#fdf7ec);min-height:100vh;color:#1d2433;direction:rtl}
+.wrap{max-width:720px;margin:0 auto;padding:18px}
+h1{text-align:center;color:#1f3a5f;font-size:1.6rem;margin:8px 0 2px}
+.meta{text-align:center;color:#5a6577;margin-bottom:12px}
+.disc{text-align:center;font-size:.8rem;color:#8a4b00;background:#fff4e0;border-radius:10px;padding:6px 10px;margin-bottom:10px}
+.yt{text-align:center;margin-bottom:8px}
+.bar{height:8px;background:#dde5f1;border-radius:6px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:#1f3a5f;width:0;transition:width .3s}
+.scene{perspective:1200px;cursor:pointer;user-select:none}
+.card{position:relative;min-height:300px;transition:transform .55s;transform-style:preserve-3d}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;
+ padding:28px 26px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+ box-shadow:0 10px 30px rgba(31,58,95,.15)}
+.front{background:#fff;border-top:6px solid #1f3a5f}
+.back{background:#fffaf0;border-top:6px solid #c08a2b;transform:rotateY(180deg)}
+.lbl{font-size:.85rem;color:#7a879a;margin-bottom:12px;letter-spacing:.5px}
+.txt{font-size:1.45rem;line-height:2;white-space:pre-wrap}
+.front .txt{font-weight:700;color:#1f3a5f}
+.hint{font-size:.8rem;color:#9aa4b2;margin-top:14px}
+.ctl{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+button{font:inherit;font-size:1rem;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;
+ background:#1f3a5f;color:#fff}
+button.alt{background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f}
+button.ok{background:#2e7d4f}button.no{background:#b5473a}
+.stats{text-align:center;margin-top:12px;color:#5a6577}
+.done{text-align:center;padding:30px;background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(31,58,95,.15)}
+.list{margin-top:22px;background:#fff;border-radius:14px;padding:6px 14px;display:none}
+.list details{border-bottom:1px solid #eee;padding:10px 0}
+.list summary{cursor:pointer;font-weight:700;color:#1f3a5f;line-height:1.9}
+.list p{margin:6px 0 0;line-height:1.9}
+</style></head><body><div class="wrap">
+<h1>علم النحو — پہلا دن (نحو میر)</h1><div class="meta">فلیش کارڈز · تیار کردہ: Muhammad Khalid Khan · کارڈ پر ٹیپ کریں تو جواب پلٹ جائے گا</div>
+<div class="disc">⚠️ یہ فائل AI کی مدد سے تیار کی گئی ہے، اس میں غلطیاں یا کوتاہیاں ہو سکتی ہیں؛ اصل کتاب اور استاد صاحب کی ریکارڈنگ سے تصدیق کر لیں۔</div>
+<div class="bar"><i id="bar"></i></div>
+<div id="main"></div>
+<div class="ctl">
+ <button class="alt" onclick="prev()">→ پچھلا</button>
+ <button onclick="flip()">پلٹیں</button>
+ <button class="alt" onclick="next()">اگلا ←</button>
+</div>
+<div class="ctl">
+ <button class="ok" onclick="mark(1)">✓ یاد ہے</button>
+ <button class="no" onclick="mark(0)">✗ دوبارہ</button>
+</div>
+<div class="ctl">
+ <button class="alt" onclick="shuffle()">ترتیب بدلیں</button>
+ <button class="alt" onclick="onlyWrong()">صرف «دوبارہ» والے</button>
+ <button class="alt" onclick="reset()">شروع سے</button>
+ <button class="alt" onclick="toggleList()">سب کارڈ فہرست میں</button>
+</div>
+<div class="stats" id="stats"></div>
+<div class="list" id="list"></div>
+</div>
+<script>
+const ALL=[["نحو میر کس زبان میں ہے اور کب سے پڑھائی جا رہی ہے؟", "فارسی میں؛ درسِ نظامی میں تقریباً 600 سال سے۔"], ["طلبہ کی کمزوری کی بنیادی وجہ؟", "صرف و نحو میں کمزوری؛ اس کے بغیر استعداد نہیں بن سکتی۔"], ["«مختصر» کی تعریف؟", "جس کے الفاظ تھوڑے ہوں اور مطلب بہت زیادہ ہو۔"], ["«اجرا» کا مطلب؟", "جاری کرنا — پڑھے ہوئے قاعدے کو مثالوں پر جاری کرنا۔"], ["نحو میر کے بعد نحو کی بڑی کتابیں؟", "ہدایۃ النحو، کافیہ، شرح جامی، عبد الغفور، متنِ متین۔"], ["سبق یاد کر کے سنانے کا فائدہ؟", "طالب علم پر یاد کرنے کا دباؤ رہتا ہے؛ صرف سن لینے سے کچھ دنوں میں بھول جاتا ہے۔"], ["مبتدی کے لیے نحو میر سے پہلے تین چیزیں؟", "حفظِ مفرداتِ لغت (واحد، تثنیہ، جمع)، معرفتِ اشتقاق (لفظ کس سے بنا)، ضبطِ مہماتِ تصریف (گردانیں)۔"], ["نحو میر کا فائدہ (دیباچے کے مطابق)؟", "عربی ترکیب کی رہنمائی، اعراب و بنا (معرب و مبنی) کی پہچان، اور عبارت پڑھنے کی طاقت۔"], ["«بدان» اور عربی میں اس کا ہم معنی؟", "بدان = تو جان لے؛ عربی میں «اِعْلَمْ»۔"], ["«أرشدك الله تعالى» کا ترجمہ؟", "اللہ تعالیٰ تیری رہنمائی فرمائے۔"], ["فارسی: در / را / بزودی؟", "در = میں، را = کو، بزودی = جلدی۔"], ["«ست» اصل میں کیا ہے؟", "«است» (ہے) — ہمزہ حذف کر کے مخفف کیا گیا۔ نیست = نہیں ہے۔"], ["لفظ کی دو قسمیں (استعمال کے اعتبار سے)؟", "مستعمل (بامعنی، عرب کی زبان میں استعمال ہونے والا) اور مہمل (بے معنی)۔"], ["مہمل کی مثال؟", "«چائے شائے» میں «شائے» — اس کا کوئی معنی نہیں؛ یہ ہماری بحث میں نہیں۔"], ["لفظِ مستعمل کی دو قسمیں؟", "مفرد اور مرکّب۔"], ["مفرد کی تعریف؟", "وہ اکیلا لفظ جو ایک معنی پر دلالت کرے؛ اسے کلمہ کہتے ہیں۔"], ["کلمہ کی تین قسمیں اور مثالیں (نحو میر)؟", "اسم: رَجُلٌ، فعل: ضَرَبَ، حرف: هَلْ۔"], ["«و آن را کلمہ گویند» کا ترجمہ؟", "اور اس کو کلمہ کہتے ہیں۔"], ["«چنانکہ در تصریف معلوم شدہ است»؟", "جیسا کہ علمِ صرف میں معلوم ہو چکا ہے۔"], ["اعراب کے لیے نحو ضروری ہے یا صرف؟", "دونوں: صرف شروع کا اعراب (لفظ کیسے پڑھنا) بتاتی ہے، نحو آخری اعراب۔ مثال: ضَرَبَ زَیْدٌ۔"], ["«ایک معنی پر دلالت» — لغت میں کئی معانی کیوں؟", "دلالت الگ چیز ہے؛ جیسے «زید» کا نام زید ہی کو بتاتا ہے۔ ایک معنی سے مراد اس کی شخصیت (ما بہ التشخص)۔"], ["سوال کب کریں؟", "سبق کے آخر میں؛ 40 منٹ کی کلاس، تقریباً 25 منٹ سبق، پھر سوالات۔"]];
+let order=ALL.map((_,i)=>i),pos=0,known={},wrong={};
+const $=id=>document.getElementById(id);
+function render(){
+ const m=$('main');
+ if(pos>=order.length){m.innerHTML='<div class="done"><div class="txt">ماشاء اللہ! یہ دور مکمل ہوا 🎉</div><p>یاد: '+Object.keys(known).length+' · دوبارہ: '+Object.keys(wrong).length+'</p></div>';upd();return;}
+ const c=ALL[order[pos]];
+ m.innerHTML='<div class="scene" onclick="flip()"><div class="card" id="card"><div class="face front"><div class="lbl">سوال '+(pos+1)+' / '+order.length+'</div><div class="txt"></div><div class="hint">جواب دیکھنے کے لیے ٹیپ کریں</div></div><div class="face back"><div class="lbl">جواب</div><div class="txt"></div></div></div></div>';
+ const t=m.querySelectorAll('.txt');t[0].textContent=c[0];t[1].textContent=c[1];
+ fit();upd();
+}
+function fit(){const card=$('card');if(!card)return;let h=300;card.querySelectorAll('.face').forEach(f=>{f.style.position='relative';h=Math.max(h,f.scrollHeight);f.style.position='';});card.style.minHeight=h+'px';}
+function upd(){$('bar').style.width=(Math.min(pos,order.length)/order.length*100)+'%';
+ $('stats').textContent='یاد ہے: '+Object.keys(known).length+' · دوبارہ: '+Object.keys(wrong).length+' · کل: '+ALL.length;}
+function flip(){const c=$('card');if(c)c.classList.toggle('flip');}
+function next(){if(pos<order.length){pos++;render();}}
+function prev(){if(pos>0){pos--;render();}}
+function mark(k){if(pos>=order.length)return;const i=order[pos];if(k){known[i]=1;delete wrong[i];}else{wrong[i]=1;delete known[i];}next();}
+function shuffle(){for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}pos=0;render();}
+function onlyWrong(){const w=Object.keys(wrong).map(Number);if(!w.length){alertBox();return;}order=w;pos=0;render();}
+function alertBox(){$('stats').textContent='ابھی کوئی کارڈ «دوبارہ» میں نہیں ہے۔';}
+function reset(){order=ALL.map((_,i)=>i);pos=0;known={};wrong={};render();}
+function toggleList(){const l=$('list');if(!l.innerHTML){ALL.forEach((c,i)=>{const d=document.createElement('details');const s=document.createElement('summary');s.textContent=(i+1)+'. '+c[0];const p=document.createElement('p');p.textContent=c[1];d.append(s,p);l.append(d);});}
+ l.style.display=l.style.display==='block'?'none':'block';}
+document.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();flip();}else if(e.key==='ArrowLeft')next();else if(e.key==='ArrowRight')prev();});
+window.addEventListener('resize',fit);
+render();
+</script></body></html>
