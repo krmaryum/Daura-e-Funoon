@@ -1,5 +1,11 @@
 # Ilm-ul-Mirath (Siraji) Flashcards
 
+| تعارف | |
+|---|---|
+| **استاذِ سراجی** | مولانا محمد زہیر روحانی بازی حفظہ اللہ |
+| **مدرسہ** | جامعہ محمد موسیٰ روحانی بازی |
+| **WhatsApp** | [‎+92-321-844-1681‎](https://wa.me/923218441681) |
+
 Click **Open quiz** to use it in your browser (no download needed). It works on phone and computer.
 
 **Online page for this list:** https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/
@@ -9,6 +15,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 01 | Taarif, mauzu, tarka, arkan-e-mirath | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day01-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day01-Flashcards.html) |
 | Day 02 | La nurath, tarke ke char huqooq | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day02-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day02-Flashcards.html) |
 | Day 03 | Dain-e-sehat / marz, wasiyyat ke ahkam | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day03-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day03-Flashcards.html) |
+| Day 04 | Warison ki 10 aqsam, Zawil Furooz, Asaba Nasabi/Sababi, Radd, Zawil Arham | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day04-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day04-Flashcards.html) |
 
 ## How it works
 
@@ -21,12 +28,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day04-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day05-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Wirasat-Day04-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Wirasat-Day05-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---

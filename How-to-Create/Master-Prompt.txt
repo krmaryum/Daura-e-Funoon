@@ -17,6 +17,7 @@ I am a student of the Daura-e-Funoon course (Sarf, Nahw, Ilm-ul-Mirath / Siraji)
    Teachers by subject (add to the header of that subject's files):
    | Subject | Teacher | Madrasa | WhatsApp |
    | Sarf (صرف) | مولانا محمد زہیر روحانی بازی حفظہ اللہ | جامعہ محمد موسیٰ روحانی بازی | +92-321-844-1681 |
+   | Siraji / Mirath (سراجی) | مولانا محمد زہیر روحانی بازی حفظہ اللہ | جامعہ محمد موسیٰ روحانی بازی | +92-321-844-1681 |
    | Nahw (نحو) | مولانا محمد یعقوب حفظہ اللہ | جامعہ محمد موسیٰ روحانی بازی | +92-321-844-1681 |
 
 3. FORMATS
