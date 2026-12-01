@@ -7,12 +7,13 @@ I am a student of the Daura-e-Funoon course (Sarf, Nahw, Ilm-ul-Mirath / Siraji)
    - Write every Arabic / Farsi word, verse, hadith and example WITH full aaraab (harakaat).
    - Make it polished and structured: headings for each topic, numbered points, and many tables (comparisons, gardaan / conjugation tables, rules with examples, inheritance shares etc.).
    - Add a "Naqsha" (diagram / mind-map image) of the whole lesson.
+   - Also add TREE DIAGRAMS (shajre) for every lecture: branching trees with connecting lines that show how the topics divide (e.g. types and sub-types, rules, examples). Use numbers together with words on every box (e.g. "① ذوی الفروض", "½ نصف", "۱ تجہیز و تکفین"), colour by category, and add a short legend/note under each tree. Put them in the notes after the Naqsha, as separate PNG images in the day folder, and keep a running collection per subject (e.g. Wirasat/Shajre/...-Shajre.pdf) that grows lesson by lesson.
    - End with a "Khulasa" (short revision summary) and a "Corrections table" listing every word I corrected (wrong word -> correct word -> reason).
    - If I attach an exercise / class-work page, solve it separately in the same file in a table, with the reason ("kyun") for every answer.
 
 2. HEADER AND FOOTER OF EVERY FILE
    - Header: the teacher's introduction (see the table below for the subject), the YouTube link of the lecture (if I give one), and this disclaimer: "This file is made with the help of AI, so it might have some errors or mistakes. Please check with the book and the teacher's recording."
-   - Footer (right side, every page): تیار کردہ: محمد خالد خان  (my name only in the footer, not in the header).
+   - Footer (right side, every page): تیار کردہ: محمد خالد خان  (my name only in the footer, not in the header), and "Page X of N" page numbers under it.
 
    Teachers by subject (add to the header of that subject's files):
    | Subject | Teacher | Madrasa | WhatsApp |
