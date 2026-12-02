@@ -16,6 +16,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 02 | Harf asli/zaid, mujarrad/mazid fih, Mazi Maroof gardan | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day02-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day02-Flashcards.html) |
 | Day 03 | Haft aqsam, Sahih, Mahmuz, Mudaaf, nayi gardanen | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day03-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day03-Flashcards.html) |
 | Day 04 | Mudaaf, Misal, Ajwaf, Naqis, izafat/sifat ki zer, Ism Fail / Ism Mafool | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day04-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day04-Flashcards.html) |
+| Day 05 | Lafeef mafrooq/maqroon, ism jamid aur masdar, ishtiqaq, fe'l-e-jahd (lam ka amal), Maan ka zabta | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day05-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day05-Flashcards.html) |
 
 ## How it works
 
@@ -28,12 +29,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day05-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day06-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day05-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day06-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---
