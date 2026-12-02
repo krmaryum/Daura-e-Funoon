@@ -1,0 +1,30 @@
+# Nisf-ul-Ilm (نصف العلم) — Meeraas Aasan · App Plan
+
+> Status: **Background mode** — course pehle mukammal hoga. Har Meeraas sabaq ke baad yeh files update hongi.
+> Numbers: English (1, 2, 1/4).
+
+## Marahil (Phases)
+
+| # | Marhala | Kab | Status |
+|---|---|---|---|
+| 1 | Har sabaq ke **qawaid** (rules) aur **masail** jama karna | Course ke dauran | Jari (Day 1-5 done) |
+| 2 | Course mukammal hone par **maujooda apps se muqabla** | Course ke baad | Baqi |
+| 3 | **Hisaab engine** (Hanafi / Siraji): hajb, furooz, asaba, asl-e-masla, awl, radd, tasheeh | Course ke baad | Baqi |
+| 4 | **Test:** Ustad sahib ke hal kiye hue masail app se hal karwa kar milana — 100% match zaroori | Engine ke baad | Baqi |
+| 5 | Ustad sahib / mufti sahib se jaanch, phir release (pehle web app, phir Android) | Test ke baad | Baqi |
+
+## Files
+
+| File | Kya hai |
+|---|---|
+| `Qawaid-Register.md` | Har qaida: kis din parha, aur engine mein kaise lagega |
+| `Masail-Bank.md` | Ustad sahib ke masail; jab class mein hal hon to "Ustad ka hal" column bharna — yahi app ka **test** banega |
+| `Apps-Muqabla.md` | Maujooda apps ka jaiza (pehli talaash: 1 Dec 2026) |
+
+## App ke 4 hisse
+1. **Seekho** — din-ba-din notes, shajre, Behtar Edition
+2. **Mashq** — flashcards, quiz, masail
+3. **Hisaab** — waris chuno → qadam ba qadam hal (kyun mahjoob, kitna hissa)
+4. **Shajra** — khandan ka naqsha bana kar waris chunna
+
+> App taleemi madad hogi, **fatwa nahi** — har jagah yeh likha hoga.
