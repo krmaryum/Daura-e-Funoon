@@ -117,6 +117,7 @@ Home ──► Calculate ──► Deceased (male/female) + estate ──► Pic
 | **Large text** | At least 16–18 px, so elders can read easily |
 | **Thumb reach** | Main buttons at the bottom, big and clear |
 | **One screen, one job** | Don't cram everything onto one screen |
+| **4 languages** | A language switch at the top: Urdu · Roman Urdu · English · Arabic. Urdu and Arabic are RTL, the other two LTR, so every screen must be designed for **both directions** from day one |
 
 **🛠️ Do it:** Draw the "Pick heirs" and "Result" screens on paper, take a photo, and send it to me. I'll turn it into a proper design.
 
@@ -270,6 +271,7 @@ masail.forEach(m => {
 | Result | Table: heir · share · saham · amount · **reason** |
 | Visuals | Pie chart; blocked heirs shown in grey |
 | Learn / Practice | Day 1, 2, 3… notes and flashcards (already made ✓) |
+| Languages | `data/lang/ur.json`, `ur-rom.json`, `en.json`, `ar.json`; screens show **keys**, never hard-coded text; switch `dir="rtl"` / `"ltr"` with the language |
 | PWA | `manifest.json` + `service-worker.js`, so it installs on phones and works offline |
 
 > 💡 **Mentor's tip:** Test every screen on a **real phone**, not just the computer. Urdu font, button size and RTL problems only show up there.

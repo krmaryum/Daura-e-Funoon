@@ -2,8 +2,8 @@
 
 > *"Tallamul faraid fa innaha nisful ilm"* — Learn the fara'id, for it is half of knowledge.
 
-**English:** An Urdu app for learning and calculating Islamic inheritance (Meeraas), following **Al-Siraji** (Hanafi), built alongside the Daura-e-Funoon course.
-**Roman Urdu:** Islami wirasat (Meeraas) seekhne aur hisaab lagane ki Urdu app, **Siraji** (Hanafi) ki tarteeb par — Daura-e-Funoon course ke saath saath tayyar ho rahi hai.
+**English:** A 4-language (Urdu, Roman Urdu, English, Arabic) app for learning and calculating Islamic inheritance (Meeraas), following **Al-Siraji** (Hanafi), built alongside the Daura-e-Funoon course.
+**Roman Urdu:** Islami wirasat (Meeraas) seekhne aur hisaab lagane ki 4 zabanon (Urdu, Roman Urdu, English, Arabic) wali app, **Siraji** (Hanafi) ki tarteeb par — Daura-e-Funoon course ke saath saath tayyar ho rahi hai.
 
 ## Status
 
@@ -14,6 +14,14 @@
 | 3 | Hisaab engine (hajb, furooz, asaba, awl, radd, tasheeh) | ⏳ |
 | 4 | Test: Ustad sahib ke masail — 100% match | ⏳ |
 | 5 | Ulama ki jaanch → release (web app, phir Android) | ⏳ |
+
+## Languages / Zabanein (4)
+
+| Urdu (اردو) | Roman Urdu | English | Arabic (العربية) |
+|---|---|---|---|
+| RTL | LTR | LTR | RTL |
+
+One language switch for the whole app; the engine returns keys, so every result and every **reason** appears in all 4 languages. Term list: [Istilahat-4-Zabanein.md](Istilahat-4-Zabanein.md)
 
 ## App ke 4 hisse
 
@@ -32,6 +40,7 @@
 | [Qawaid-Register.md](Qawaid-Register.md) | All rules for the engine, with sources | Engine ke saare qawaid, maakhaz ke saath |
 | [Masail-Bank.md](Masail-Bank.md) | Test problems + teacher's answers | Test ke masail + Ustad sahib ka hal |
 | [Apps-Muqabla.md](Apps-Muqabla.md) | Survey of existing apps | Maujooda apps ka jaiza |
+| [Istilahat-4-Zabanein.md](Istilahat-4-Zabanein.md) | Term list in 4 languages | Istilahat 4 zabanon mein |
 | [GUIDE-English.md](GUIDE-English.md) | Step-by-step build guide (English) | App banane ki guide (English) |
 | [GUIDE-Roman-Urdu.md](GUIDE-Roman-Urdu.md) | Step-by-step build guide (Roman Urdu) | App banane ki guide (Roman Urdu) |
 

@@ -117,6 +117,7 @@ Home ──► Hisaab ──► Mayyit (mard/aurat) + tarka ──► Waris chun
 | **Bada font** | Kam az kam 16–18 px, taake buzurg bhi aasani se parh sakein |
 | **Angoothe ki pahunch** | Ahem buttons neeche, bade aur wazeh |
 | **Ek screen, ek kaam** | Ek hi screen par sab kuch na thoonsein |
+| **4 zabanein** | Upar language button: Urdu · Roman Urdu · English · Arabic. Urdu aur Arabic RTL, baqi do LTR — is liye har screen pehle din se **dono dishaon** ke liye design ho |
 
 **🛠️ Kar ke dekho:** Kaagaz par "Waris chuno" aur "Natija" ki do screens banayein, photo khench kar mujhe bhejein. Main use design mein badal dunga.
 
@@ -270,6 +271,7 @@ masail.forEach(m => {
 | Natija | Table: waris · hissa · saham · raqam · **wajah** |
 | Basri | Pie chart; mahjoob waris grey rang mein |
 | Seekho / Mashq | Day 1, 2, 3… ke notes aur flashcards (pehle se tayyar ✓) |
+| Zabanein | `data/lang/ur.json`, `ur-rom.json`, `en.json`, `ar.json`; screen par sirf **keys**, seedha likha text nahi; zaban ke saath `dir="rtl"` / `"ltr"` badlein |
 | PWA | `manifest.json` + `service-worker.js`, taake phone par install ho aur offline chale |
 
 > 💡 **Mentor ka mashwara:** Har screen **asli phone** par check karein, sirf computer par nahi. Urdu font, button ka size aur RTL ki ghaltiyan phone par hi nazar aati hain.

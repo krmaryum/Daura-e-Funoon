@@ -21,6 +21,21 @@
 | `Masail-Bank.md` | Ustad sahib ke masail; jab class mein hal hon to "Ustad ka hal" column bharna — yahi app ka **test** banega |
 | `Apps-Muqabla.md` | Maujooda apps ka jaiza (pehli talaash: 1 Dec 2026) |
 
+## Zabanein (4) — faisla: 1 Dec 2026
+
+| # | Zaban | Code | Disha |
+|---|---|---|---|
+| 1 | Urdu (اردو) | `ur` | RTL |
+| 2 | Roman Urdu | `ur-rom` | LTR |
+| 3 | English | `en` | LTR |
+| 4 | Arabic (العربية) | `ar` | RTL |
+
+- Upar language button; har zaban ki alag file: `data/lang/ur.json`, `ur-rom.json`, `en.json`, `ar.json`
+- Engine sirf **keys** wapas dega (`zauj`, `has_children`); har zaban apne lafz dikhayegi
+- Fiqhi istilahat har zaban mein Arabic asal ke saath, jaise *Asaba (عصبة)*
+- Numbers har zaban mein English (1/4, 2/3)
+- Istilahat ki list: `Istilahat-4-Zabanein.md`; release se pehle Arabic ki aalim se jaanch
+
 ## App ke 4 hisse
 1. **Seekho** — din-ba-din notes, shajre, Behtar Edition
 2. **Mashq** — flashcards, quiz, masail
