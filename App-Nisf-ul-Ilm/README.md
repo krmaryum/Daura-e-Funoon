@@ -1,0 +1,48 @@
+# 📱 Nisf-ul-Ilm (نصف العلم) — Meeraas Aasan
+
+> *"Tallamul faraid fa innaha nisful ilm"* — Learn the fara'id, for it is half of knowledge.
+
+**English:** An Urdu app for learning and calculating Islamic inheritance (Meeraas), following **Al-Siraji** (Hanafi), built alongside the Daura-e-Funoon course.
+**Roman Urdu:** Islami wirasat (Meeraas) seekhne aur hisaab lagane ki Urdu app, **Siraji** (Hanafi) ki tarteeb par — Daura-e-Funoon course ke saath saath tayyar ho rahi hai.
+
+## Status
+
+| Phase | Kya | Status |
+|---|---|---|
+| 1 | Qawaid aur masail jama karna (har Meeraas sabaq ke saath) | 🔄 Jari — Day 1-5 done |
+| 2 | Maujooda apps se muqabla | ⏳ Course ke baad |
+| 3 | Hisaab engine (hajb, furooz, asaba, awl, radd, tasheeh) | ⏳ |
+| 4 | Test: Ustad sahib ke masail — 100% match | ⏳ |
+| 5 | Ulama ki jaanch → release (web app, phir Android) | ⏳ |
+
+## App ke 4 hisse
+
+| # | Hissa | Kaam |
+|---|---|---|
+| 1 | **Seekho** (Learn) | Din-ba-din notes, shajre, Ustad sahib ki PDF |
+| 2 | **Mashq** (Practice) | Flashcards, quiz, masail |
+| 3 | **Hisaab** (Calculate) | Waris chuno → qadam ba qadam hal, har hisse ki **wajah** ke saath |
+| 4 | **Shajra** (Family tree) | Khandan ka naqsha bana kar waris chunna |
+
+## Files
+
+| File | Description (English) | Tafseel (Roman Urdu) |
+|---|---|---|
+| [PLAN.md](PLAN.md) | Project plan and phases | Plan aur marahil |
+| [Qawaid-Register.md](Qawaid-Register.md) | All rules for the engine, with sources | Engine ke saare qawaid, maakhaz ke saath |
+| [Masail-Bank.md](Masail-Bank.md) | Test problems + teacher's answers | Test ke masail + Ustad sahib ka hal |
+| [Apps-Muqabla.md](Apps-Muqabla.md) | Survey of existing apps | Maujooda apps ka jaiza |
+| [GUIDE-English.md](GUIDE-English.md) | Step-by-step build guide (English) | App banane ki guide (English) |
+| [GUIDE-Roman-Urdu.md](GUIDE-Roman-Urdu.md) | Step-by-step build guide (Roman Urdu) | App banane ki guide (Roman Urdu) |
+
+## Planned tech
+
+**PWA** (HTML, CSS, JavaScript) → hosted free on GitHub Pages → later wrapped for Android (Capacitor / TWA). Shares stored as **fractions**, not decimals. Engine (`engine.js`) kept separate from screens.
+
+## How to update / Kaise update karein
+
+After each Meeraas lesson, say: **«app file bhi update karo»** — the Qawaid Register and Masail Bank are updated together with the day's notes.
+
+> ⚠️ **Disclaimer:** This is an educational aid, **not a fatwa**. Consult a mufti before any actual division of an estate. / Yeh taleemi madad hai, **fatwa nahi**. Amli taqseem se pehle mufti sahib se rujoo karein.
+
+Prepared by / Tayyar karda: محمد خالد خان (Muhammad Khalid Khan)
