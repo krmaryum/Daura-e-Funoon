@@ -7,7 +7,7 @@
 
 | # | Marhala | Kab | Status |
 |---|---|---|---|
-| 1 | Har sabaq ke **qawaid** (rules) aur **masail** jama karna | Course ke dauran | Jari (Day 1-5 done) |
+| 1 | Har sabaq ke **qawaid** (rules) aur **masail** jama karna | Course ke dauran | Jari (Day 1-6 done) |
 | 2 | Course mukammal hone par **maujooda apps se muqabla** | Course ke baad | Baqi |
 | 3 | **Hisaab engine** (Hanafi / Siraji): hajb, furooz, asaba, asl-e-masla, awl, radd, tasheeh | Course ke baad | Baqi |
 | 4 | **Test:** Ustad sahib ke hal kiye hue masail app se hal karwa kar milana — 100% match zaroori | Engine ke baad | Baqi |

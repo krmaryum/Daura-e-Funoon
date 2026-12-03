@@ -31,13 +31,24 @@
 | Sulus | 1/3 |
 | Suddus | 1/6 |
 
-## 4. Mawani (mahroom — waris list se nikal do, kisi par asar nahi)
-| # | Mani | Kis ke liye |
-|---|---|---|
-| 1 | Qatl-e-moris | Sab |
-| 2 | Ikhtilaf-e-deen (murtad kisi ka waris nahi; kuffar aapas mein ek millat) | Muslim/kafir |
-| 3 | Ghulami | Sab |
-| 4 | Ikhtilaf-e-daar | Sirf kuffar (dushman mulk) |
+## 4. Mawani (mahroom — waris list se nikal do, kisi par asar nahi = ka'adam)
+| # | Mani | Kis ke liye | Engine |
+|---|---|---|---|
+| 1 | Raqq (ghulami) — wafir ya naqis (mudabbar bhi) | Sab | `isSlave` → remove |
+| 2 | Qatl-e-moris — sirf woh qatl jis mein qisas ya kaffara ho | Sab | `killedDeceased` + `qatlType` (table 4a) |
+| 3 | Ikhtilaf-e-deenain (murtad kisi ka waris nahi; kuffar aapas mein ek millat) | Muslim/kafir | `religion` compare |
+| 4 | Ikhtilaf-e-darain — haqiqatan (harbi-zimmi; 2 harbi alag mulk) ya hukman (musta'min-zimmi) | Sirf kuffar | `dar` compare (sirf jab dono kafir) |
+
+### 4a. Qatl ki 5 qismein (D6) — kab mahroom?
+| # | Qism | Misal | Qisas | Diyat | Kaffara | Mahroom? |
+|---|---|---|---|---|---|---|
+| 1 | Amd | Aala-e-qatl (talwar, goli, khanjar, loha) | ✓ | ✗ | ✗ | **✓** |
+| 2 | Shibh-e-amd | Lathi, gala dabana, dubona | ✗ | ✓ | ✓ | **✓** |
+| 3 | Khata | Hiran samajh kar teer | ✗ | ✓ | ✓ | **✓** |
+| 4 | Shibh-e-khata | Neend mein karwat | ✗ | ✓ | ✓ | **✓** |
+| 5 | Bis-sabab | Raaste mein kunwan / pathar | ✗ | ✓ | ✗ | **✗** |
+
+Rule: `mahroom = qisas || kaffara` → types 1-4. Kaffara: ghulam azad ya 60 musalsal roze (it'am nahi).
 
 ## 5. Hajb (mahjoob — dusron par asar ho sakta hai)
 | # | Qaida | Misal |
@@ -47,6 +58,8 @@
 | 2 | Qareeb → door mahjoob | Baap → dada |
 | 3 | Kabhi mahjoob nahi: abawan, ibnan, zaujan | |
 | 4 | Mahjoob ka asar: akhyafi bhai behan (baap se mahjoob) bhi maa ko 1/3 → 1/6 | |
+| 5 | Qareeb → door: sab jaddaat "maaen" hain — maa ke hote har jadda (dadi bhi) mahjoob (D6) | Maa → dadi |
+| 6 | Mahroom ka'adam (koi asar nahi); mahjoob asar daal sakta hai | Qatil beta + pota → pota waris |
 
 ## 6. Ahwal (U)
 | Waris | Ahwal |
@@ -70,6 +83,10 @@
 | Jadd-e-saheeh | Rishte mein aurat nahi |
 | Jadda-e-saheeha | Rishte mein jadd-e-fasid nahi |
 | Auraton ki hadd | Ek jins ki auraton ko furooz mein max 2/3 |
+| Jadda-e-fasida | Rishte mein jadd-e-fasid aa jaye — nana ki maa, dadi ke walid ki maa (D6) |
+| Hisson ka rishta | 1/8 ×2 = 1/4 ×2 = 1/2 · 1/6 ×2 = 1/3 ×2 = 2/3 (asl-e-masla ke liye mufeed) (D6) |
+| Asaba nasabi (misalein) | Baap, dada, beta, pota, chacha, chacha ka beta (D6) |
+| Hamesha hissa | Abawan, ibnan, zaujan — kabhi mahjoob nahi (D6) |
 
 ## 8. ⏳ Abhi aana hai
 Asl-e-masla, awl, radd ka tareeqa, tasheeh, takhrij, munasikha, zawil arham ki tarteeb, hamal / mafqood / ghareeq waghera.

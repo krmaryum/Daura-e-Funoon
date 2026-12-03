@@ -40,3 +40,5 @@
 | T-1 | Tashbib | 3 fariq (PDF ka aakhri naqsha) | | | |
 
 Total: 34 masail. Aage ke sabaq ke masail yahin add honge.
+
+> Day 6 (2 Dec 2026): koi naya hal kiya hua masla nahi — Ustad sahib ne kaha mahjoob ke asar ki misalein aage aayengi.

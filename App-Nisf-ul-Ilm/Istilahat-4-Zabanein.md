@@ -62,4 +62,33 @@
 | `blocked_by_son` | بیٹے کی موجودگی میں محجوب | Bete ki maujoodgi mein mahjoob | Blocked by the son | محجوب بالابن |
 | `blocked_by_father` | باپ کی موجودگی میں محجوب | Baap ki maujoodgi mein mahjoob | Blocked by the father | محجوب بالأب |
 
+## Mawani aur Qatl (D6)
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `riqq` | غلامی (رِق) | Ghulami (Riqq) | Slavery | الرِّقّ |
+| `mudabbar` | مُدَبَّر | Mudabbar | Slave freed upon master's death | المُدَبَّر |
+| `qatl_amd` | قتلِ عمد | Qatl-e-amd | Intentional killing | القتل العمد |
+| `qatl_shibh_amd` | شبہِ عمد | Shibh-e-amd | Quasi-intentional killing | شبه العمد |
+| `qatl_khata` | قتلِ خطا | Qatl-e-khata | Accidental killing | القتل الخطأ |
+| `qatl_shibh_khata` | شبہِ خطا | Shibh-e-khata | Akin to accidental | ما جرى مجرى الخطأ |
+| `qatl_bis_sabab` | قتل بالسبب | Qatl bis-sabab | Killing by causation | القتل بالتسبب |
+| `qisas` | قصاص | Qisas | Retaliation | القصاص |
+| `diyat` | دیت | Diyat | Blood money | الدية |
+| `kaffara` | کفارہ | Kaffara | Expiation | الكفارة |
+| `ikhtilaf_deen` | اختلافِ دین | Ikhtilaf-e-deen | Difference of religion | اختلاف الدين |
+| `ikhtilaf_dar` | اختلافِ دار | Ikhtilaf-e-daar | Difference of domicile | اختلاف الدار |
+| `zimmi` | ذمی | Zimmi | Non-Muslim citizen | الذمي |
+| `harbi` | حربی | Harbi | Enemy-state national | الحربي |
+| `mustamin` | مستأمن | Musta'min | Protected visitor | المستأمن |
+
+## Wajah (D6)
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `excluded_killer` | مورث کا قاتل — محروم | Moris ka qatil — mahroom | Excluded: killed the deceased | محروم لقتل المورث |
+| `excluded_religion` | دین مختلف — محروم | Deen mukhtalif — mahroom | Excluded: different religion | محروم لاختلاف الدين |
+| `excluded_slave` | غلام — محروم | Ghulam — mahroom | Excluded: slave | محروم للرق |
+| `blocked_by_mother` | ماں کی موجودگی میں محجوب | Maa ki maujoodgi mein mahjoob | Blocked by the mother | محجوبة بالأم |
+
 > Yeh list har Meeraas sabaq ke saath barhti rahegi.
