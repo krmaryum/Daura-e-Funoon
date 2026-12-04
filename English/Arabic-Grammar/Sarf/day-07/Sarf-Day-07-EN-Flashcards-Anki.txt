@@ -1,0 +1,52 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Definition of amr (student's answer)?	A command to do something.
+Definition of nahy?	Forbidding something.
+Teacher's instruction on the 12 things?	Memorise them in order — mazi, mudari', ism fa'il, ism maf'ul, jahd, nafi, amr, nahy, ism zaman, ism makan, ism alah, ism tafdil.
+What kind of translation of the Persian text is wanted?	A literal one — piece by piece.
+Literal translation of «az way sukhan kunand»?	The one spoken about (the absent).
+«Mazi bar du qism ast» — the two kinds?	Mazi ma'ruf and mazi majhul.
+Translate «mazi-e ma'lum ra chahardah sighah ast»?	Mazi ma'ruf has 14 forms (chahardah = 14).
+«Shash azan gha'ib ra buwad»?	Six of them are for the absent (shash = 6, azan = of them).
+«Wa du azan hikayat-e nafs-e mutakallim ra buwad»?	And two of them are for speaking about the speaker himself.
+Meanings of hikayat and nafs?	Hikayat = speech; nafs = self.
+Where does the translation of «hikayat-e nafs-e mutakallim ra» start?	From the end — for speaking about the speaker's self.
+Division of the six absent forms?	Sih (3) masculine and sih (3) feminine — each singular, dual, plural.
+Division of the six addressed forms?	Three masculine, three feminine.
+The two speaker forms?	Yake: singular speaker; duwum: speaker with others.
+Translate «khwah mudhakkar buwad an mutakallim khwah mu'annath»?	Whether that speaker is male or female (khwah = whether).
+Meaning of mutakallim ma'a al-ghayr?	Ma'a = with, ghayr = someone else — the speaker joins another with himself.
+ضَرَبْتُ vs ضَرَبْنَا?	ضَرَبْتُ: I hit (only himself); ضَرَبْنَا: we hit (others joined with him).
+Who uses ضَرَبْنَا?	Dual and plural, masculine and feminine — one form for all.
+Persian numbers: yake, sih, shash, duwazdah, chahardah?	1, 3, 6, 12, 14.
+Translate «aknun ma'ani-e duwazdah aqsam bazaban-e Parsi bayan mi-kunim»?	Now we explain the meanings of the twelve kinds in the Persian language.
+«بِعَوْنِ اللّٰهِ تَعَالٰى وَتَوْفِيْقِهٖ»?	With the help of Allah Most High and His enabling ('awn = help).
+Translate «رَبِّ يَسِّرْ»?	My Lord, make it easy.
+Why does the teacher go slowly through the Persian?	So students learn Persian — in Urdu this 4–5 day material would take 1–2 days.
+Why is there no khumasi verb?	Verbs have long conjugations; with five letters the words would be very long and hard to pronounce.
+How is a lesson memorised?	Revise it briefly every day.
+How should the seven kinds be recited?	Not one by one — recite the verse at once, like Qul huwallah, even when woken from sleep.
+Cure for weak text-reading?	Memorise the conjugations like Qul huwallah — from the start every day.
+Name of today's first new conjugation?	Sarf kabir — fi'l nafi ma'ruf mu'akkad bi-lan nasibah.
+What does لَمْ do in meaning?	Creates negation and restricts the mudari' to the past.
+What does لَنْ do in meaning?	Creates negation and restricts the mudari' to the future.
+Translate لَنْ يَضْرِبَ?	He (one man) will never hit — the present meaning is not possible.
+What does لَنْ do in wording?	Nasb (fathah) in 5 forms (1, 4, 7, 13, 14); drops the i'rab nun from 7 forms; no change in the 2 feminine plural forms.
+What is the nun of i'rab?	The final nun of 7 mudari' forms, dropped by lam / lan.
+Why the alif at the end of لَنْ يَضْرِبُوْا?	After the plural waw Arabic writes an alif (as in ضَرَبُوْا); not if a nun follows.
+Ma'ruf conjugation with lan?	لَنْ يَضْرِبَ، لَنْ يَضْرِبَا، لَنْ يَضْرِبُوْا، لَنْ تَضْرِبَ، لَنْ تَضْرِبَا، لَنْ يَضْرِبْنَ، لَنْ تَضْرِبَ، لَنْ تَضْرِبَا، لَنْ تَضْرِبُوْا، لَنْ تَضْرِبِيْ، لَنْ تَضْرِبَا، لَنْ تَضْرِبْنَ، لَنْ أَضْرِبَ، لَنْ نَضْرِبَ
+First majhul form with lan?	لَنْ يُضْرَبَ — he will never be hit.
+Meaning of amr hadir «be-lam»?	Without lam — no lam at the start; the next conjugations are with lam.
+How many forms does amr hadir have, and why?	6 — only the addressed; a command is given to the person in front of you.
+Amr hadir ma'ruf conjugation?	اِضْرِبْ، اِضْرِبَا، اِضْرِبُوْا، اِضْرِبِيْ، اِضْرِبَا، اِضْرِبْنَ
+Translate اِضْرِبْ عَمْرًا?	Hit 'Amr! (one man addressed)
+Amr hadir majhul (with lam) conjugation?	لِتُضْرَبْ، لِتُضْرَبَا، لِتُضْرَبُوْا، لِتُضْرَبِيْ، لِتُضْرَبَا، لِتُضْرَبْنَ
+Translate لِتُضْرَبْ?	You (one man) should be hit.
+Three pronunciations of «sukhan» in the dictionary?	Sukhun (dammah on both), sukhan (dammah, fathah), sakhun (fathah, dammah).
+Most eloquent pronunciation of «sukhan»?	Sakhun — fathah on the first, dammah on the second; the teacher learned it this way from his father.
+What to write for attendance?	Only one WhatsApp number — no name or roll number.
+If you don't get the link?	Click an old link — the same link is used every day.
+The late father's saying about religious work?	The more hidden religious work is, the more blessing Allah puts in it.
+Next lesson?	Monday.
