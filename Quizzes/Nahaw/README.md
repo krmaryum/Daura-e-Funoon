@@ -18,6 +18,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 04 | Jumla inshaiya ki 10 aqsam ki tareef, fawaid, ghalat-ul-aam | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day04-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day04-Flashcards.html) |
 | Day 05 | Murakkab ghair mufeed: izafi, binai, mana sarf; ahada ashara mabni; ithna ashara; jumlon ki mashq | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day05-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day05-Flashcards.html) |
 | Day 06 | Murakkab mana-e-sarf, ghair mufeed hamesha juz-e-jumla, jumla 2 kalime, mutala ki 4 cheezein, ism ki 11 aur fe'l ki 8 alamat, harf, mashq | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day06-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day06-Flashcards.html) |
+| Day 07 | Murab/mabni ki ta'reef, amil, i'rab, mahall-e-i'rab, 6 mabni 2 murab, mutamakkin, mashq 24 alfaz, tasghir, Farsi ibarat | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day07-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day07-Flashcards.html) |
 
 ## How it works
 
@@ -30,12 +31,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day07-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day08-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Nahaw-Day07-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Nahaw-Day08-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---
