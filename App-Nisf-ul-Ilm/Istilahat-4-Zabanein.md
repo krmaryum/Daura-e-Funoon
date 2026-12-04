@@ -91,4 +91,26 @@
 | `excluded_slave` | غلام — محروم | Ghulam — mahroom | Excluded: slave | محروم للرق |
 | `blocked_by_mother` | ماں کی موجودگی میں محجوب | Maa ki maujoodgi mein mahjoob | Blocked by the mother | محجوبة بالأم |
 
+## Istilahat (D7)
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `asaba_bi_nafsihi` | عصبہ بنفسہ | Asaba binafsihi | Residuary in his own right | العصبة بنفسه |
+| `furoo` | فروع (اولاد) | Furoo (aulad) | Descendants | الفروع |
+| `usool` | اصول | Usool | Ascendants | الأصول |
+| `aulad` | اولاد | Aulad | Children (direct or via males) | الولد |
+| `masla` | مسئلہ | Masla | Problem (base number) | المسألة |
+| `sudus_wa_asaba` | سدس و عصبہ | Suddus wa asaba | One-sixth plus residue | السدس والتعصيب |
+
+## Wajah (D7)
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `has_male_children` | میت کی مذکر اولاد موجود ہے | Mayyit ki muzakkar aulad maujood hai | The deceased has a male child | لوجود الفرع الوارث المذكر |
+| `only_female_children` | میت کی صرف مؤنث اولاد ہے | Mayyit ki sirf muannas aulad hai | The deceased has only female children | لوجود الفرع الوارث المؤنث فقط |
+| `residue_to_asaba` | ذوی الفروض کے بعد باقی عصبہ کو | Zawil furooz ke baad baqi asaba ko | Remainder goes to the residuary | الباقي للعصبة |
+| `asaba_with_brother` | بھائی کی وجہ سے عصبہ (بالغیر) | Bhai ki wajah se asaba (bil-ghair) | Residuary because of her brother | عصبة بالغير بأخيها |
+| `male_double_female` | مرد کو دو عورتوں کے برابر | Mard ko do auraton ke barabar | A male gets twice a female's share | للذكر مثل حظ الأنثيين |
+| `scaled_for_division` | تقسیم کے لیے پورے مسئلے کو ضرب | Taqseem ke liye poore masle ko zarb | Whole problem multiplied so shares divide | التصحيح |
+
 > Yeh list har Meeraas sabaq ke saath barhti rahegi.
