@@ -1,0 +1,43 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Definition of murakkab man' sarf?	Two nouns made one, the second not containing a particle — بَعْلَبَكُّ، حَضْرَمَوْتُ.
+Ruling on murakkab man' sarf?	First part mabni on fathah (most scholars), second mu'rab ghayr munsarif.
+Why is the first part mabni on fathah?	It is in the middle — i'rab doesn't run in the middle, only at the end.
+Second part ghayr munsarif — meaning?	No kasrah or tanwin on it; the other i'rab follows the 'amil.
+Origin of بَعْلَبَكُّ?	Ba'l, an idol's name, and Bakk, a king's name — joined as a city in Syria.
+What is حَضْرَمَوْتُ?	A city — probably in Yemen; murakkab man' sarf.
+Bina'i vs man' sarf?	In bina'i the second noun contains a particle; in man' sarf it doesn't.
+Sign of jarr in مَرَرْتُ بِبَعْلَبَكَّ?	Fathah — no kasrah on a ghayr munsarif.
+Place of murakkab ghayr mufid in a sentence?	Always part of a sentence, never a whole sentence.
+غُلَامُ زَيْدٍ in غُلَامُ زَيْدٍ قَائِمٌ?	Murakkab idafi — mubtada'.
+أَحَدَ عَشَرَ in وَعِنْدِيْ أَحَدَ عَشَرَ دِرْهَمًا?	Murakkab bina'i — mumayyaz; with دِرْهَمًا delayed mubtada'; عِنْدِيْ fronted khabar.
+بَعْلَبَكُّ in وَجَاءَ بَعْلَبَكُّ?	Murakkab man' sarf — fa'il (musnad ilayh).
+Minimum words in a sentence?	Two — explicit or implied.
+Examples of explicit and implied?	Explicit: ضَرَبَ زَيْدٌ، زَيْدٌ قَائِمٌ · implied: اِضْرِبْ (أَنْتَ hidden).
+Four essentials of study?	Noun/verb/particle, mu'rab/mabni, 'amil/ma'mul, the words' mutual relation.
+Why is the words' relation necessary?	So musnad and musnad ilayh are known and the sentence's meaning is understood with certainty.
+How many signs of the noun?	11.
+First five signs of the noun?	al-, a preposition, tanwin, musnad ilayh, mudaf.
+Remaining six signs of the noun?	Diminutive, mansub, dual, plural, mawsuf, a voweled ta' at the end.
+What is tasghir for?	To express contempt or greatness (smallness or bigness).
+قُرَيْش is the diminutive of?	Qirsh — a big fish that eats all others; Quraysh dominated all tribes.
+Sign of mansub?	A doubled ya' of relation at the end — بَغْدَادِيٌّ, Pakistani, Lahori.
+Origin of Baghdad?	Bagh-dad — garden of justice (Nushirwan); the alif dropped from frequent use.
+How many signs of the verb?	8.
+The 8 signs of the verb?	قَدْ، sin, سَوْفَ، jussive particle, attached nominative pronoun, silent ta', amr, nahy.
+Voweled ta' vs silent ta'?	Voweled ta' (ضَارِبَةٌ) a noun sign; silent ta' (ضَرَبَتْ) a verb sign.
+Sign of the particle?	No sign of noun or verb — مِنْ، إِلٰى.
+What is dual in ضَرَبَا?	The alif pronoun (doer) is dual; the verb itself is singular.
+Why isn't mudaf ilayh a noun-only sign?	A verb can be mudaf ilayh — يَوْمَ يَنْفَعُ الصَّادِقِيْنَ.
+Why isn't musnad a noun-only sign?	A verb is also musnad; so only musnad ilayh is a sign.
+Where does translation start?	From the mudaf ilayh — رَسُوْلُ اللّٰهِ: the Messenger of Allah (Urdu: Allah ka Rasul).
+Case of «Allah» in بَيْتُ اللّٰهِ?	Majrur — mudaf ilayh is always majrur; «Allahu» is wrong.
+Kind and ruling of خَمْسَةَ عَشَرَ?	Murakkab bina'i; both parts mabni on fathah.
+Translate سَاكِنُ الْبَيْتِ?	The dweller of the house — sakin is an active participle.
+Kind of مَعْدِيْكَرِبُ?	Murakkab man' sarf; the first part mabni on sukun.
+How to read عَمْرٍو in أَخُوْ عَمْرٍو?	'Amr — the final waw is written, not pronounced; it distinguishes it from 'Umar.
+Meaning of «darwesh» (teacher)?	dur = pearl, wesh = picking — one who picks the pearls of knowledge.
+Translate مَاءُ الْبِئْرِ and مِلَّةُ الْإِسْلَامِ?	The water of the well; the creed of Islam.
+Next lesson?	Practice on a Quduri text; the rest of the Persian translation.

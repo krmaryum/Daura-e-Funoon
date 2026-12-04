@@ -1,0 +1,47 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Definition of jumlah insha'iyyah?	A sentence whose speaker cannot be called truthful or lying.
+How many kinds does Nahw Meer mention?	Ten: amr, nahy, istifham, tamanni, tarajji, 'uqud, nida', 'ard, qasam, ta'ajjub.
+Are there only ten kinds of insha'?	No, more — the verbs of praise and blame too; the author brings ten here.
+Definition of amr?	An insha'iyyah sentence demanding that an action be done.
+Examples of amr?	اِضْرِبْ (hit!), اِفْعَلْ (do!), اِذْهَبْ (go!), قُلْ (say!) — any imperative form.
+Definition of nahy?	Demanding that an action not be done — one is stopped from it.
+Example and translation of nahy?	لَا تَضْرِبْ — don't hit!; لَا تَفْعَلْ — don't do!
+Definition of istifham?	A question about a past, present or future event, with a particle of question.
+Translate هَلْ ضَرَبَ زَيْدٌ?	Did Zaid hit? (a past event)
+Translate أَزَيْدٌ قَائِمٌ?	Is Zaid standing?
+Translate أَتَضْرِبُ زَيْدًا?	Do / will you hit Zaid?
+Definition and example of tamanni?	A wish is understood — لَيْتَ زَيْدًا حَاضِرٌ (if only Zaid were present).
+Definition and example of tarajji?	A hope is known — لَعَلَّ عَمْرًا غَائِبٌ (perhaps 'Amr is absent).
+Definition of 'uqud?	Said to bring a transaction (e.g. sale) into being.
+Example of 'uqud?	The seller says while selling بِعْتُ (I sold); the buyer while buying اِشْتَرَيْتُ (I bought).
+Definition and example of nida'?	Draws someone's attention, with a particle of calling at the start — يَا زَيْدُ.
+Definition of 'ard?	Urging someone to do something.
+Example and translation of 'ard?	أَلَا تَنْزِلُ بِنَا فَتُصِيْبَ خَيْرًا — won't you stay with us and find good?
+Definition and example of qasam?	An oath is sworn — وَاللّٰهِ (by Allah).
+Definition and example of ta'ajjub?	Wonder is expressed — مَا أَحْسَنَهُ وَأَحْسِنْ بِهِ (how beautiful he is!).
+Purpose of having students read aloud?	So mistakes get corrected and memorising becomes easy.
+Teacher's reading corrections for 'uqud and بِعْتُ?	Read 'uqud with a pause; بِعْتُ is with 'ayn.
+Point 1: when are بِعْتُ / اِشْتَرَيْتُ insha'?	When said at the very time of selling and buying.
+Point 1: when do they become khabar?	When said some time after the deal.
+Mumkin and mumtani'?	Mumkin = what can happen; mumtani' = what cannot.
+Point 2: where is tamanni used?	For both the possible and the impossible.
+Example of tamanni in the impossible?	لَيْتَ الشَّبَابَ يَعُوْدُ — if only youth would return (as an old man says).
+Point 2: where is tarajji used?	Only for the possible — not for the impossible.
+Is لَعَلَّ الشَّبَابَ يَعُوْدُ correct?	No — youth returning is impossible, and لَعَلَّ is only for the possible.
+أَلَا for warning vs for 'ard?	Warning intends sternness; in 'ard one is urged gently, with love.
+Meaning of اَلْغَلَطُ الْمَشْهُوْرُ أَفْصَحُ مِنَ الصَّحِيْحِ غَيْرِ الْمَشْهُوْرِ?	A well-known mistaken word is more eloquent than an unknown correct one.
+How to know the correct vowels of «thulathi»?	It is related to thalathah, so it takes its vowels — thalathiyy; but the common pronunciation is fine.
+Correct pronunciation and meaning of «harf»?	harf — silent ra'; meaning side / edge.
+«Tarjamah» is from which bab?	tarjama yutarjimu tarjamatan — bab fa'lalah.
+When is a verbal mistake objectionable?	When the meaning changes, the form changes entirely, or it is gross (e.g. raf' / nasb for jarr).
+Purpose of studying nahw?	Guarding the mind from verbal error in the speech of the Arabs.
+Minimum content of kalam?	Isnad — at least two words (musnad and musnad ilayh).
+The real weakness behind a one-word mistake?	Not looking in the dictionary — al-Munjid, al-Qamus, al-Misbah.
+Qualities of a good teacher per the teacher?	Wisdom, knowing people and occasions, good manner of speech, caring for others' self-respect.
+Persian: ra, sh, bar, an?	ra = to; sh = its; bar = on; an = that.
+Translate «جملۂ انشائیہ آن است کہ قائلش را بہ صدق و کذب صفت نتوان کرد»?	A jumlah insha'iyyah is one whose speaker cannot be described with truth or lying.
+Persian bizan and mazan?	bizan = hit! (amr); mazan = don't hit! (nahy).
+Status the teacher gave to the ijra' of chapter 3?	Its 16 kinds' ijra' is essential — to him it is like fard 'ayn.

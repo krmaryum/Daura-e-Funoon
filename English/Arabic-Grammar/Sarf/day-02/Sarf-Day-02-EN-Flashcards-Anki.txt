@@ -1,0 +1,31 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Why is sarf the foundation? (Bukhari example)	If you know the conjugations you can read Bukhari; if not, you can only look at its translation.
+How many chapters in our sarf book?	80 chapters, about 125 pages.
+Example used to explain the sarf book?	A child who read Nurani Qa'idah competing with a qari — if this sarf is memorised no one can compete.
+What is a root letter (harf asli)?	One facing fa', 'ayn or lam — the word's material.
+What is an extra letter (harf za'id)?	One not facing fa', 'ayn or lam.
+Pattern of أَكْرَمَ and its extra letter?	أَفْعَلَ — the initial hamzah is extra; kaf, ra', mim are root.
+Difference between alif and hamzah?	Alif is always silent and soft (بَاب); a letter with a vowel is hamzah, and a silent hamzah is pronounced with a catch (بَأْس).
+Root letters in thulathi, ruba'i, khumasi?	Thulathi 3 (f-'-l), ruba'i 4 (f-'-two lams), khumasi 5 (f-'-three lams).
+Pattern of دَحْرَجَ?	فَعْلَلَ — dal=fa', ha=ayn, ra'=first lam, jim=second lam.
+Pattern of جَحْمَرِشٌ?	فَعْلَلِلٌ — all letters root (khumasi mujarrad).
+Mujarrad vs mazid fih?	Mujarrad = root letters only; mazid fih = root plus extra letters.
+Thulathi mujarrad and mazid example?	Mujarrad ضَرَبَ (فَعَلَ); mazid أَكْرَمَ (أَفْعَلَ).
+Ruba'i mujarrad and mazid example?	Mujarrad دَحْرَجَ (فَعْلَلَ); mazid تَدَحْرَجَ (تَفَعْلَلَ) — ta' extra.
+Khumasi mujarrad and mazid example?	Mujarrad جَحْمَرِشٌ (فَعْلَلِلٌ); mazid خَنْدَرِيْسٌ (فَعْلَلِيْلٌ) — ya' extra.
+What decides thulathi / ruba'i / khumasi?	The count of root letters, not of all letters.
+Can a verb be khumasi?	No; khumasi examples are always nouns.
+Persian: bar / dar / az / ast?	bar = on, dar = in, az = from, ast = is.
+Persian: an / u / niz / chun?	an = that, u = he/it, niz = also, chun = like/when.
+Meaning of the final ya' in «chize»?	«a / one» — kitabe = a book, chize = some one thing.
+What is «sarf kabir»?	The big conjugation with all 14 forms (of the past).
+Division of the 14 forms of mazi ma'ruf?	6 absent (3 masc + 3 fem), 6 addressed (3 masc + 3 fem), 2 speaker.
+Mutakallim, mukhatab, gha'ib?	Speaker; the one addressed (hadir); the absent one.
+Special feature of Arabic dual?	A separate form for two persons; Urdu has only singular and plural.
+Translate ضَرَبُوْا / ضَرَبْنَ?	ضَرَبُوْا = they (men) hit; ضَرَبْنَ = they (women) hit.
+Translate ضَرَبْتُمَا?	You two (men or women) hit — one form for both.
+ضَرَبْتُ and ضَرَبْنَا?	ضَرَبْتُ = I hit; ضَرَبْنَا = we hit (masc and fem).
+Full conjugation of mazi ma'ruf?	ضَرَبَ، ضَرَبَا، ضَرَبُوْا، ضَرَبَتْ، ضَرَبَتَا، ضَرَبْنَ، ضَرَبْتَ، ضَرَبْتُمَا، ضَرَبْتُمْ، ضَرَبْتِ، ضَرَبْتُمَا، ضَرَبْتُنَّ، ضَرَبْتُ، ضَرَبْنَا

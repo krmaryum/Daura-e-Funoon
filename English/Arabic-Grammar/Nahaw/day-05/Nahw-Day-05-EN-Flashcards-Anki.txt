@@ -1,0 +1,44 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Definition of murakkab ghayr mufid?	The speaker says it and falls silent, and the listener gets no (complete) benefit.
+Literal meaning of «ghayr mufid»?	Not giving benefit — ghayr = not.
+Three kinds of murakkab ghayr mufid?	Idafi, bina'i, man' sarf.
+Definition of murakkab idafi?	First part mudaf, second part mudaf ilayh.
+Case of the mudaf ilayh?	Always majrur — like the kasrah under Zaid in غُلَامُ زَيْدٍ.
+Mudaf, mudaf ilayh and translation of غُلَامُ زَيْدٍ?	Ghulam mudaf, Zaid mudaf ilayh — «Zaid's servant».
+Why is غُلَامُ زَيْدٍ ghayr mufid?	We don't know if he is standing, coming or going — no complete benefit.
+Definition of murakkab bina'i?	Two nouns made one, the second containing (the meaning of) a particle.
+Range of murakkab bina'i?	From أَحَدَ عَشَرَ to تِسْعَةَ عَشَرَ — nothing else.
+What was أَحَدَ عَشَرَ originally?	أَحَدٌ وَعَشَرَةٌ — the waw dropped and the two nouns joined (1 + 10 = 11).
+Ruling on both parts of murakkab bina'i?	Both mabni on fathah — except اِثْنَا عَشَرَ, whose first part is mu'rab.
+Meaning of «mabni 'ala al-fath»?	Always read with fathah.
+Why is عَشَرَ mabni in أَحَدَ عَشَرَ?	It contains the waw's meaning; waw is a particle, and particles are mabni.
+Why is أَحَدَ mabni in أَحَدَ عَشَرَ?	With the waw gone, ahad is in the middle; i'rab doesn't run in the middle, only at the end.
+What was اِثْنَا عَشَرَ originally?	اِثْنَانِ وَعَشَرَةٌ — both the nun and the waw dropped.
+Why is اِثْنَا mu'rab in اِثْنَا عَشَرَ?	Losing its nun, it resembles a dual whose nun falls by idafah — in form and meaning.
+Example of a mudaf dual losing its nun?	ضَارِبَانِ ← ضَارِبَا زَيْدٍ; رَجُلَانِ ← رَجُلَا زَيْدٍ.
+Idafah is a feature of what?	The mu'rab noun — so اِثْنَا, resembling a mudaf, is mu'rab.
+Ruling on عَشَرَ in اِثْنَا عَشَرَ?	Mabni on fathah — the waw's meaning is in it.
+When is the full mu'rab / mabni lesson?	In two or three days — its own topic, with ijra'.
+Rule for spotting mudaf / mudaf ilayh?	Two nouns, first without al-, second with al- → mudaf / mudaf ilayh; «of» in translation.
+Where is this rule most useful?	In Dars-e-Nizami texts — tomorrow's exercise is on it.
+Definition of jumlah insha'iyyah?	Its speaker cannot be called truthful or lying.
+Definition of jumlah khabariyyah?	Its speaker can be called truthful or lying — he is giving news.
+What was asked for each exercise sentence?	Khabariyyah or insha'iyyah? Which kind? Its definition — not the translation.
+لَيْتَ زَيْدًا عَالِمٌ — which sentence?	Insha'iyyah — tamanni (wish).
+حَمِدَ بَكْرٌ — which sentence?	Khabariyyah — fi'liyyah (first part a verb).
+أَتَقْتُلُوْنَ — which sentence?	Insha'iyyah — istifham.
+أَبْصِرْ بِهِ — which sentence?	Insha'iyyah — ta'ajjub.
+مَا أَعْجَلَ زَيْدًا — which and why?	Insha'iyyah — ta'ajjub; understood as أَيُّ شَيْءٍ أَعْجَلَ زَيْدًا (what made Zaid hasty?).
+كَبِّرْ — which sentence?	Insha'iyyah — amr.
+مَنْ جَاءَ and مَنْ أَبُوْكَ?	Insha'iyyah — istifham.
+لَعَلَّ السَّاعَةَ قَرِيْبٌ?	Insha'iyyah — tarajji (hope).
+Two particles of question in the examples?	هَلْ and hamzah — هَلْ ضَرَبَ زَيْدٌ، أَزَيْدٌ قَائِمٌ، أَتَضْرِبُ زَيْدًا.
+Definition of 'ard?	The other person is urged to do something.
+When is the tarkib of the verb of wonder taught?	Where chapter 3 ends — two tarkibs are given there.
+Benefit of ijra' (teacher)?	Istihdar — turning things around fixes them well in memory.
+Teacher on definitions?	Memorise the correct definition word for word, else no benefit; and explain in your own words.
+Saying about a student's time?	A studying student's time is more precious than a king's.
+Why not Sharh Mi'at 'Amil now?	Mi'at 'Amil (100 governing words) must first be memorised — it takes time; the aim now is finishing Nahw Meer.

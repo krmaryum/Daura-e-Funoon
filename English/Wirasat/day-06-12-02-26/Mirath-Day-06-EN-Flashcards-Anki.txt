@@ -1,0 +1,50 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Definition of a true grandmother (jaddah sahihah)?	One linked to the deceased with no false grandfather (jadd fasid) in between.
+Mother of the mother's father?	Jaddah fasidah (false grandmother) — the mother's father, a false grandfather, is in between.
+Mother of the father of the father's mother?	Jaddah fasidah — the father of the father's mother is a false grandfather.
+Of 8: thumun, rubu', nisf?	1, 2, 4.
+Of 6: sudus, thuluth, thuluthan?	1, 2, 4.
+How do the fixed shares relate?	Double to get the next one up: 1/8 → 1/4 → 1/2; 1/6 → 1/3 → 2/3.
+Full definition of 'asabah nasabi (agnatic residuary)?	The men linked to the deceased with no woman in between.
+Why is the paternal uncle an agnatic residuary?	Deceased ← father ← grandfather ← grandfather's son: no female in between.
+Which 6 heirs always receive something?	Mother & father, son & daughter, husband & wife.
+What is a mahrum (مَحْرُوْم)?	One with a defect in himself that prevents him from being an heir.
+The 3 barriers for a Muslim?	Killing the murith, different religion, slavery.
+Does killing a stranger exclude one from inheritance?	No — only killing one's own murith (the person he would inherit from).
+Why is the killer excluded?	Suspicion that he killed to get the inheritance sooner.
+Muslim husband with a Jewish/Christian wife?	The marriage is valid, but the religions differ — they do not inherit from each other.
+Why can a slave not inherit?	He has no capacity to own; wealth given to him becomes his master's.
+Different religions among non-Muslims?	Not a barrier — اَلْكُفْرُ مِلَّةٌ وَّاحِدَةٌ (all disbelief is one religion).
+For whom is 'different countries' a barrier?	Only for non-Muslims; Muslims inherit from each other even across countries at war.
+Ruling on the apostate (murtadd)?	Loses the capacity to inherit — from neither a Muslim nor a non-Muslim.
+Meaning of mahjub (مَحْجُوْب)?	From hajb — prevented, held back; excluded because of another heir.
+Basic difference between mahrum and mahjub?	Mahrum: defect in himself. Mahjub: no defect — another heir blocks him.
+Is it wrong to call a mahjub 'mahrum'?	It is said in everyday speech; technically he is mahjub.
+Abawan, ibnan, zawjan?	Parents, son & daughter, spouses — never mahjub.
+Meaning of dhul-wasitah?	The one related through a link — e.g. the grandson (through the son).
+Condition of Rule 1 of hajb?	The wasitah (link) must be able to take the whole estate.
+Why are uterine siblings not blocked by the mother?	The mother never takes the whole estate — the condition is not met.
+Why does the mother block the grandmother?	Nearer blocks farther: all grandmothers are mothers, the grandmother is a more distant mother.
+Effect of a mahrum on other heirs?	None — as if he does not exist; if the son is the killer, the grandson inherits.
+Effect of a mahjub on other heirs?	Possible — reducing a share or excluding someone entirely.
+Siraji: how many barriers to inheritance?	4 — slavery, killing, different religions, different countries.
+Complete and incomplete slavery (riqq wafir / naqis)?	Full slavery / incomplete e.g. mudabbar — both are barriers.
+Who is a mudabbar (مُدَبَّر)?	A slave whose master said: 'you are free after my death' — cannot be revoked.
+Which killing is a barrier?	One that makes qisas or kaffarah obligatory.
+The 5 kinds of killing?	'Amd, shibh-e-'amd, khata, shibh-e-khata, qatl bis-sabab.
+Qatl-e-'amd (intentional)?	With a killing weapon (sword, bullet, dagger; iron always) — qisas, grave sin, excluded.
+Shibh-e-'amd (quasi-intentional)?	Sticks, strangling, drowning — diyah + kaffarah, grave sin, excluded.
+Why no qisas in shibh-e-'amd?	Intent is in the heart; the weapon is the evidence; qisas falls away with doubt.
+Qatl-e-khata (by mistake)?	Arrow at a 'deer' that was a human — diyah + kaffarah; sin of carelessness; excluded.
+Shibh-e-khata (like a mistake)?	Rolling over in sleep (mother and baby) — diyah + kaffarah; excluded.
+Qatl bis-sabab (by cause)?	Well/stone on a road — diyah only; no kaffarah; not excluded.
+In which kinds is the killer excluded from inheritance?	The first four; not in qatl bis-sabab.
+Kaffarah for killing?	Free a slave (male/female), or 60 continuous fasts; feeding the poor is not allowed.
+Dhimmi, harbi, musta'min?	Dhimmi: non-Muslim in a Muslim country; harbi: of an enemy country; musta'min: came with safe-conduct/visa.
+Different countries in reality?	Harbi & dhimmi; two harbis from two different countries.
+Different countries by ruling?	Musta'min & dhimmi — in one country, yet ruled different (he came temporarily).
+How does a country (dar) differ?	When its army (mana'ah) and king (malik) differ — protection ('ismah) is cut off.
+When does this ruling for non-Muslims apply?	When they bring their case to our qadi (judge).

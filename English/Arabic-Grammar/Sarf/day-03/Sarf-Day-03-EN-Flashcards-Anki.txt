@@ -1,0 +1,44 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Translate «جملہ اقسامِ اسم و فعل از ہفت قسم بیرون نیست»?	All kinds of noun and verb are not outside seven kinds.
+Persian: jumla / haft / birun / nist?	jumla = all; haft = seven; birun = outside; nist = is not.
+Names of the seven kinds?	Sahih, mahmuz, mudaaf, mithal, ajwaf, naqis, lafif.
+The verse of the seven kinds?	صحیح است و مثال است و مضاعف / لفیف و ناقص و مہموز و اجوف
+How should this verse be memorised?	Like Qul huwallah — recite it at once even if woken from sleep; recite it to each other daily.
+Are the seven kinds only in verbs?	No, in nouns and verbs; that is why the book gives two examples of each.
+Recognising a root letter (for beginners)?	What faces fa', 'ayn, lam is root; what doesn't is extra.
+Definition of sahih?	No weak letter, no hamzah and no doubling facing fa', 'ayn, lam.
+Examples and patterns of sahih?	ضَرْبٌ (noun, فَعْلٌ) and ضَرَبَ (verb, فَعَلَ).
+What is tad'if?	The same letter coming twice — two letters of one kind, like the two dals in مَدّ.
+What is mudaaf?	A word with two identical letters (of one kind) — like مَدّ.
+How many weak letters and which?	Three: waw, alif, ya' — «وَايْ».
+Meaning of «'illat»?	Illness.
+Why are they called weak letters?	1) they are weak and undergo changes; 2) a sick Arab says «way way» (an Urdu speaker says «hay hay»).
+Alif vs hamzah?	Alif is always silent and soft (بَاب، مَا، لَا); a voweled one or a silent one with a catch is hamzah.
+A sign of the noun?	Tanwin (double dammah) — on nouns, never on verbs.
+Persian: «an ast» / «in»?	an = that, in = this; an ast = that is.
+Two meanings of «chun»?	Like; and sometimes «when» — chun jam' kuni = when you join.
+Translate «حرفِ علت سہ اند»?	The weak letters are three.
+Definition of mahmuz?	One of whose root letters is a hamzah (buwad = may be).
+Three kinds of mahmuz?	Mahmuz al-fa', al-'ayn, al-lam — hamzah in place of f, ', or l.
+Example of mahmuz al-fa'?	أَمْرٌ (noun) and أَمَرَ (verb) — فَعْلٌ and فَعَلَ.
+Example of mahmuz al-'ayn?	سَأْلٌ (noun) and سَأَلَ (verb).
+Example of mahmuz al-lam?	قَرْءٌ (noun) and قَرَأَ (verb).
+How to read «qismast», «anast»?	The hamzah of ast is dropped; read a fathah on the letter before: qismast, anast.
+Meaning of «u» in «yak harf-e asli-e u»?	«its» — one of its root letters.
+Caution when reading ضَرَبَ?	Don't stretch the fathah of ba', or it becomes ضَرَبَا; don't stretch short vowels.
+How to build speed in conjugation?	Read it 40–50 times — speed comes in 5–7 minutes.
+First form of mazi majhul and meaning?	ضُرِبَ — he (one man) was hit.
+Full conjugation of mazi majhul?	ضُرِبَ، ضُرِبَا، ضُرِبُوْا، ضُرِبَتْ، ضُرِبَتَا، ضُرِبْنَ، ضُرِبْتَ، ضُرِبْتُمَا، ضُرِبْتُمْ، ضُرِبْتِ، ضُرِبْتُمَا، ضُرِبْتُنَّ، ضُرِبْتُ، ضُرِبْنَا
+What is يَضْرِبُ, and its meaning?	Mudari' ma'ruf — he (one man) hits or will hit.
+Which tenses in the mudari'?	Present and future; in use one is meant, by context.
+Full conjugation of mudari' ma'ruf?	يَضْرِبُ، يَضْرِبَانِ، يَضْرِبُوْنَ، تَضْرِبُ، تَضْرِبَانِ، يَضْرِبْنَ، تَضْرِبُ، تَضْرِبَانِ، تَضْرِبُوْنَ، تَضْرِبِيْنَ، تَضْرِبَانِ، تَضْرِبْنَ، أَضْرِبُ، نَضْرِبُ
+First form of mudari' majhul and meaning?	يُضْرَبُ — he (one man) is or will be hit.
+Full conjugation of mudari' majhul?	يُضْرَبُ، يُضْرَبَانِ، يُضْرَبُوْنَ، تُضْرَبُ، تُضْرَبَانِ، يُضْرَبْنَ، تُضْرَبُ، تُضْرَبَانِ، تُضْرَبُوْنَ، تُضْرَبِيْنَ، تُضْرَبَانِ، تُضْرَبْنَ، أُضْرَبُ، نُضْرَبُ
+Order of the forms?	First 6 absent, next 6 addressed, last 2 speaker; in each 6: 3 masc then 3 fem (singular, dual, plural).
+Method of memorising a conjugation?	Three forms 30–50 times, then the next three, then all six 15–30 times; continue and join all.
+What is mutakallim ma'a al-ghayr?	ضَرَبْنَا (we hit) — the speaker includes others with himself; ma'a = with.
+Why are مِنْ and إِلَى called harf?	They aren't alphabet letters but meaningful words; grammarians named them harf.
+Lessons per week?	Four days: Monday, Tuesday, Wednesday, Thursday.

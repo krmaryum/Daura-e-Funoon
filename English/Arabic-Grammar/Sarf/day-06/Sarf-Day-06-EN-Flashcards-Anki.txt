@@ -1,0 +1,42 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+How many things do the Arabs make from each masdar?	12 (duwazdah).
+Which 12?	Mazi, mudari', ism fa'il, ism maf'ul, jahd, nafi, amr, nahy, ism zaman, ism makan, ism alah, ism tafdil.
+Definition of mazi?	Past time — ضَرَبَ.
+Tenses of the mudari'?	Present and future — one is intended when speaking, not both together.
+Ism fa'il?	Name of the doer — ضَارِبٌ (one who hits).
+Ism maf'ul?	The one on whom the action falls — مَضْرُوْبٌ.
+Definition of jahd?	Denial of the past — لَمْ يَضْرِبْ.
+Definition of nafi?	Denial of present and future — لَا يَضْرِبُ (book says future; add present).
+Amr?	Command to do something — اِضْرِبْ.
+Nahy?	Command to refrain — لَا تَضْرِبْ.
+Ism zaman and ism makan?	Time / place of the action — both مَضْرِبٌ; مَسْجِدٌ (place of prostration).
+Ism alah?	The tool of the action — مِضْرَبٌ (stick).
+Ism tafdil?	Excess by comparing two — زَيْدٌ أَضْرَبُ مِنْ عَمْرٍو.
+When mubalaghah?	Excess without comparison — زَيْدٌ ضَرَّابٌ (hits a lot).
+ضَرَّاب is made from?	By intensifying the ism fa'il ضَارِب.
+«A verb is hadath» — meaning?	A verb is an action, and needs a muhdith (doer).
+Who is the muhdith?	The verb's doer (fa'il) — hitting doesn't happen by itself.
+First division of the doer?	Singular, dual, plural.
+Second division?	Speaker, addressed, absent.
+Third division?	Masculine, feminine.
+Singular, dual, plural defined?	One, two, more than two.
+Mutakallim (Persian)?	Sukhan goyanda — the one speaking.
+Mukhatab (Persian)?	Ankih ba way sukhan kunand — the one spoken to.
+Gha'ib (Persian)?	Ankih az way sukhan kunand — the one spoken about.
+Mukhatab vs mukhatib?	Fathah on ta': the listener; kasrah: the speaker.
+Origin of «azin»?	az (from) + in (this).
+Order of the 14 forms?	1–6 absent, 7–12 addressed, 13–14 speaker; in each six, three masc then three fem.
+What is fi'l nafi?	لَا at the start of a mudari'.
+Translate لَا يَضْرِبُ?	He does not hit / will not hit.
+Conjugation of fi'l nafi ma'ruf?	لَا يَضْرِبُ، لَا يَضْرِبَانِ، لَا يَضْرِبُوْنَ، لَا تَضْرِبُ، لَا تَضْرِبَانِ، لَا يَضْرِبْنَ، لَا تَضْرِبُ، لَا تَضْرِبَانِ، لَا تَضْرِبُوْنَ، لَا تَضْرِبِيْنَ، لَا تَضْرِبَانِ، لَا تَضْرِبْنَ، لَا أَضْرِبُ، لَا نَضْرِبُ
+First form of fi'l nafi majhul?	لَا يُضْرَبُ.
+Verbal difference between لَمْ and لَا?	لَمْ gives jazm and drops the nun; لَا has no verbal effect (notes).
+Nafi vs nahy?	Nafi: «not» in the mudari'; nahy: command to refrain (لَا تَضْرِبْ).
+Where do all forms come from?	Really from the masdar — some directly, some in a chain.
+Derivation of the intensive form?	From the masdar, via the ism fa'il.
+Bashad and bashand?	Bashad for singular, bashand for plural.
+Real reason for weak text-reading (teacher)?	Weak sarf — one with weak sarf can't read texts correctly.
+Recipe for memorising conjugations?	80 easy chapters, 3–4 months, with a partner, like Qul huwallah, from the start every day.

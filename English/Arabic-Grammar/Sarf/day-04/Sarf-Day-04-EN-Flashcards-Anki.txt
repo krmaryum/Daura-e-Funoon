@@ -1,0 +1,49 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Definition of khumasi mazid fih?	Something added to its five root letters — خَنْدَرِيْسٌ on the pattern فَعْلَلِيْلٌ.
+The extra letter in خَنْدَرِيْسٌ?	Ya' — the rest face fa', 'ayn or lam, so they are root.
+Method of reading a text (teacher)?	Read a little, translate that piece, then move on.
+Two jobs of the «zer» (kasrah) in Persian / Urdu?	It gives the sense of idafah (possession) and of sifat (description).
+Which zer in «ghulam-e Zaid»?	Idafah — translation: Zaid's servant («of» comes).
+Which zer in «mard-e bahadur»?	Sifat — translation: a brave man (no «of»).
+How to tell idafah from sifat zer?	Look at the translation: if «of / ka-ke-ki» comes, idafah; if not, sifat.
+Meaning of idafah?	Relation — like the servant related to Zaid.
+If a word ends in «i» or «h», what is done for idafah / sifat?	A hamzah is added — harf-e asli-e u, dar muqabala-e 'ayn.
+Translate «panj harf-e asli-e u»?	Its five root letters (asli-e u = idafah; harf-e asli = sifat).
+The verse of the seven kinds?	صحیح است و مثال است و مُضَاعَف / لَفِیف و ناقِص و مَہْمُوْز و اَجْوَف
+Two pronunciation corrections in the verse?	Mudaa'af — fathah on 'ayn; mahmuz — not «Mahmud».
+Instruction for reciting the verse?	With speed, no braking in between; raise a hand and take turns.
+How many weak letters and their set?	Three: waw, alif, ya' — «way».
+First reason for the name «weak letters»?	'Illat = illness; these letters are weak — sometimes dropped, sometimes changed.
+Second reason?	Their set «way» comes on a sick person's tongue (like «hay hay» in Urdu).
+Three conditions of sahih?	Facing fa', 'ayn, lam: no weak letter, no hamzah, no doubling (two letters of one kind).
+Definition of mudaaf?	Two of its root letters are of one kind.
+Kinds of mudaaf?	Two: mudaaf thulathi and mudaaf ruba'i.
+Definition of mudaaf thulathi?	Two letters of one kind facing the 'ayn and lam of a noun or verb.
+Examples of mudaaf thulathi?	مَدٌّ (noun) and مَدَّ (verb) — originally مَدْدٌ and مَدَدَ, on فَعْلٌ and فَعَلَ.
+How did مَدَدَ become مَدَّ?	The first dal's fathah was dropped (made silent), then merged (idgham) into the second dal.
+Definition of mudaaf ruba'i?	Two letters of one kind facing fa' and first lam, and 'ayn and second lam.
+Examples of mudaaf ruba'i?	زَلْزَلَ (verb, فَعْلَلَ) and زِلْزَالٌ (noun, فِعْلَالٌ).
+In زَلْزَلَ, what does each letter face?	First zay = fa', second zay = first lam; first lam (ل) = 'ayn, second lam = second lam.
+Teacher on cramming definitions?	First understand the example and form the definition yourself — no need to cram.
+What is mithal?	A weak letter facing the fa' — وَصْلٌ and وَصَلَ.
+What is ajwaf?	A weak letter facing the 'ayn — قَوْلٌ، قَالَ، بَيْعٌ، بَاعَ.
+What is naqis?	A weak letter facing the lam — غَزْوٌ، غَزَا، رَمْيٌ، رَمٰى.
+Why four examples for ajwaf?	Two ajwaf wawi (قَوْلٌ، قَالَ) and two ajwaf ya'i (بَيْعٌ، بَاعَ).
+Originals of قَالَ and بَاعَ?	قَوَلَ and بَيَعَ — the middle weak letter changed into alif.
+Meaning of «ajwaf wawi»?	Ajwaf with a waw — like «Lahori» = of Lahore.
+Which kinds of naqis are غَزْوٌ and رَمْيٌ?	غَزْوٌ، غَزَا naqis wawi; رَمْيٌ، رَمٰى naqis ya'i.
+An easy sign of a noun (this lesson)?	Tanwin — like the double dammah on بَيْعٌ، غَزْوٌ.
+Condition for fluency in the Persian text?	Listen attentively and repeat it aloud a few times.
+Common mistake reading ضَرَبَ?	Stretching the first fathah — even a little turns it into alif; it should sound like only a fathah.
+Method of memorising conjugations?	Learn one; next day revise the previous a few times with the new — speed keeps growing.
+Real reason for not being able to read texts, per the teacher?	Weak sarf (not nahw); fix sarf and nahw becomes easy.
+Special merit of Sarf Baha'i?	Only 80 conjugations — do them and texts won't be hard.
+Meaning of «sarf kabir»?	Sarf = conjugation; sarf kabir = the big conjugation with all forms.
+Six forms of ism fa'il?	ضَارِبٌ، ضَارِبَانِ، ضَارِبُوْنَ، ضَارِبَةٌ، ضَارِبَتَانِ، ضَارِبَاتٌ
+Sign of the feminine in ضَارِبَةٌ?	The round ta' (ة).
+What is ism maf'ul?	The one on whom the action falls — Zaid hit 'Amr: Zaid ضَارِب, 'Amr مَضْرُوْب.
+Forms of ism maf'ul?	مَضْرُوْبٌ، مَضْرُوْبَانِ، مَضْرُوْبُوْنَ، مَضْرُوْبَةٌ، مَضْرُوْبَتَانِ، مَضْرُوْبَاتٌ، مَضَارِيْبُ، مُضَيْرِيْبٌ، مُضَيْرِيْبَةٌ
+What is مُضَيْرِيْبٌ and its translation?	Diminutive — one (small) man who was hit a little; Persian: andak zada shud.

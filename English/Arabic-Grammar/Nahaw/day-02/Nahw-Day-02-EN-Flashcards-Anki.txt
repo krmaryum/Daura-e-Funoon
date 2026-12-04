@@ -1,0 +1,31 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Definition of murakkab?	A word made of two or more words (at least two, no upper limit).
+Two kinds of murakkab?	Murakkab mufid and murakkab ghayr mufid.
+Definition of murakkab mufid?	When the speaker falls silent, the listener gets some news or request.
+Definition of murakkab ghayr mufid?	When the speaker falls silent, the listener gets neither news nor request — the speech is incomplete.
+Meaning of «mufid»?	Speech that gives benefit.
+Examples of news and request?	News: مُحَمَّدٌ رَسُوْلُ اللّٰهِ; request: اِهْدِنَا (guide us).
+Example of murakkab ghayr mufid?	غُلَامُ زَيْدٍ (Zaid's servant) — what he is doing isn't known.
+Other names of murakkab mufid?	Jumlah and kalam.
+Two kinds of jumlah?	Khabariyyah and insha'iyyah.
+Definition of jumlah khabariyyah?	Its speaker can be called truthful or lying (both possible).
+زَيْدٌ قَائِمٌ — when true or false?	True if Zaid is really standing, false if not.
+The ya' and ta' in «khabariyyah» and «insha'iyyah»?	Of relation: khabariyyah = of news, insha'iyyah = of insha'.
+Two kinds of jumlah khabariyyah?	Ismiyyah and fi'liyyah.
+Definition and example of jumlah ismiyyah?	First part a noun — زَيْدٌ عَالِمٌ (Zaid is knowing).
+Mubtada' and khabar in زَيْدٌ عَالِمٌ?	زَيْدٌ = mubtada' (musnad ilayh); عَالِمٌ = khabar (musnad).
+Definition and example of jumlah fi'liyyah?	First part a verb — ضَرَبَ زَيْدٌ (Zaid hit).
+Verb and doer in ضَرَبَ زَيْدٌ?	ضَرَبَ = verb (musnad); زَيْدٌ = doer (musnad ilayh).
+What is musnad?	The judgement (khabar — what is said about something).
+What is musnad ilayh?	That on which the judgement is made.
+Can a noun be musnad or musnad ilayh?	Both.
+What can a verb be?	Only musnad; never musnad ilayh.
+What can a particle be?	Neither musnad nor musnad ilayh.
+Tarkib of ضَرَبَ زَيْدٌ?	ضَرَبَ musnad fi'l, زَيْدٌ musnad ilayh fa'il; the verb with its doer forms a jumlah fi'liyyah khabariyyah.
+Why is «اِهْدِ», one word, a murakkab?	It is an imperative with the hidden pronoun «أَنْتَ» — one word explicit, one implied.
+Bab and weak letter of «اِهْدِ»?	هَدَى يَهْدِيْ (like ضَرَبَ يَضْرِبُ), naqis ya'i; the weak letter dropped in the imperative.
+Persian: niz / pas / guyand / zad?	niz = also, pas = then, guyand = they say (present), zad = hit (past of zadan).
+Persian: «shunavanda ra» / «qa'ilash»?	shunavanda ra = to the listener; qa'ilash = its speaker (ash = its).

@@ -1,0 +1,44 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Is «اِهْدِنَا» mufid or ghayr mufid?	Mufid — an example of request (guide us); مُحَمَّدٌ رَسُوْلُ اللّٰهِ was news.
+Definition of insha' (big books)?	إِيْجَادُ مَا لَمْ يُوْجَدْ — bringing into being what did not exist.
+Jumlah insha'iyyah by that definition?	A sentence by which something non-existent is brought into being — like اِضْرِبْ (hit!).
+Definition of jumlah insha'iyyah (Nahw Meer — memorise)?	Its speaker cannot be called truthful or lying.
+What was «ijad» originally?	إِوْجَاد (from وَجَدَ); by the mi'ad rule waw became ya'; a masdar — «bringing into being».
+Translate «بدان کہ جملہ انشائیہ آن است کہ قائلش را بہ صدق و کذب صفت نتوان کرد»?	Know that a jumlah insha'iyyah is one whose speaker cannot be described with truth or lying.
+«Kard» comes from?	Kardan (to do) — drop the n → kard (did); kard, kardi, kardid, kardam, kardim.
+Ten kinds of jumlah insha'iyyah?	Amr, nahy, istifham, tamanni, tarajji, 'uqud, nida', 'ard, qasam, ta'ajjub (definitions on Monday).
+Examples of the first five kinds?	اِضْرِبْ، لَا تَضْرِبْ، هَلْ ضَرَبَ زَيْدٌ، لَيْتَ زَيْدًا حَاضِرٌ، لَعَلَّ عَمْرًا غَائِبٌ
+Examples of the last five kinds?	بِعْتُ وَاشْتَرَيْتُ، يَا اَللّٰهُ، أَلَا تَنْزِلُ بِنَا فَتُصِيْبَ خَيْرًا، وَاللّٰهِ لَأَضْرِبَنَّ زَيْدًا، مَا أَحْسَنَهُ وَأَحْسِنْ بِهِ
+First rule for musnad / musnad ilayh?	A verb is always musnad, never musnad ilayh; its doer is musnad ilayh.
+Musnad / musnad ilayh in jumlah ismiyyah?	First noun (mubtada') musnad ilayh; second (khabar) musnad.
+Spotting mubtada'-khabar from the translation?	If «is» comes in the translation, usually mubtada' and khabar.
+اِسْتَغْفَرَ زَيْدٌ — musnad, musnad ilayh, reason?	Musnad: اِسْتَغْفَرَ (verb); musnad ilayh: زَيْدٌ (doer, a noun with tanwin). Zaid sought forgiveness.
+اِجْتَنَبَتْ هِنْدٌ?	Musnad: اِجْتَنَبَتْ (verb); musnad ilayh: هِنْدٌ — Hind abstained.
+اَلشَّمْسُ طَالِعَةٌ?	Musnad ilayh: اَلشَّمْسُ (mubtada'); musnad: طَالِعَةٌ (khabar) — rising is the judgement on the sun.
+اَلصَّلَاةُ حَاضِرَةٌ?	Musnad ilayh: اَلصَّلَاةُ; musnad: حَاضِرَةٌ — the prayer is present.
+اَلْمَاءُ بَارِدٌ?	Musnad ilayh: اَلْمَاءُ; musnad: بَارِدٌ — the water is cold.
+اِنْفَطَرَتِ السَّمَاءُ?	Musnad: اِنْفَطَرَتْ; musnad ilayh: اَلسَّمَاءُ — the sky split.
+اِحْمَرَّتْ هِنْدٌ?	Musnad: اِحْمَرَّتْ; musnad ilayh: هِنْدٌ — Hind turned red.
+اَلصَّوْمُ فَرْضٌ?	Musnad ilayh: اَلصَّوْمُ; musnad: فَرْضٌ — fasting is obligatory.
+اَلْقِيَامَةُ آتِيَةٌ?	Musnad ilayh: اَلْقِيَامَةُ; musnad: آتِيَةٌ — the Resurrection is coming.
+اَلْجَنَّةُ حَقٌّ?	Musnad ilayh: اَلْجَنَّةُ; musnad: حَقٌّ — Paradise is true.
+اِخْضَرَّتِ الْأَرْضُ?	Musnad: اِخْضَرَّتْ; musnad ilayh: اَلْأَرْضُ — the earth turned green.
+صَدَقَ عَمْرٌو?	Musnad: صَدَقَ; musnad ilayh: عَمْرٌو — 'Amr spoke the truth.
+أَذْهَبَ بَكْرٌ?	Musnad: أَذْهَبَ (transitive); musnad ilayh: بَكْرٌ — Bakr took away.
+زَيْدٌ دَاعٍ?	Musnad ilayh: زَيْدٌ (mubtada'); musnad: دَاعٍ (khabar) — Zaid is a caller.
+بَعْثَرَ عَمْرٌو?	Musnad: بَعْثَرَ (ruba'i mujarrad); musnad ilayh: عَمْرٌو — 'Amr roused.
+صَامَ مَحْمُوْدٌ?	Musnad: صَامَ; musnad ilayh: مَحْمُوْدٌ — Mahmud fasted.
+Sin and ta' in bab istif'al?	For seeking — اِسْتَغْفَرَ = sought forgiveness.
+ذَهَبَ vs أَذْهَبَ?	ذَهَبَ = to go (intransitive); أَذْهَبَ = to take away (transitive).
+How to translate ism fa'il (طَالِعَةٌ، حَاضِرَةٌ)?	«one who …» — translate by the word's form, not a ready-made meaning.
+Ta'lil of دَاعٍ?	دَاعِوٌ → waw to ya' دَاعِيٌ → dammah on ya' heavy, dropped → two silent letters, ya' drops → دَاعٍ.
+دَاعٍ looks like kasrah — how is the khabar marfu'?	It is really marfu' (the dammah was there originally and dropped in ta'lil).
+Pattern and bab of بَعْثَرَ?	فَعْلَلَ — two lams, ruba'i mujarrad; meaning to rouse, stir up.
+عَمْرٌو vs عُمَر?	With a final waw: 'Amr (the waw is silent); without: 'Umar. Reading 'Amr ibn al-'As as «'Umar» is a big mistake.
+Tarkib of jumlah fi'liyyah khabariyyah?	… musnad fi'l, … musnad ilayh fa'il; verb and doer form a jumlah fi'liyyah khabariyyah.
+Tarkib of jumlah ismiyyah khabariyyah?	… musnad ilayh mubtada', … musnad khabar; mubtada' and khabar form a jumlah ismiyyah khabariyyah.
+If translation is hard, how to find musnad / musnad ilayh?	اَلتَّرْكِيْبُ تَحْتَ الْمَعْنَى — parsing follows meaning; the translation shows it.
+Sharh Ibn 'Aqil and Ushmuni are commentaries on what?	The Alfiyyah of Ibn Malik — four volumes each.

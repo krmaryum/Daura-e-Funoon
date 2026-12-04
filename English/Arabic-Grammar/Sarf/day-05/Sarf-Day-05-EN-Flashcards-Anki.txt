@@ -1,0 +1,48 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+What is lafif?	A word with two root letters that are weak (waw, alif, ya').
+Two kinds of lafif?	Lafif mafruq and lafif maqrun.
+«Mafruq» from what, and meaning?	From farq — separation; the two weak letters apart, another letter between.
+«Maqrun» from what, and meaning?	From qarn — being joined; the two weak letters side by side.
+Definition of lafif mafruq?	A weak letter facing the fa' and the lam.
+Example and pattern of lafif mafruq?	وَقْيٌ and وَقٰى — on فَعْلٌ and فَعَلَ.
+Weak letters and middle letter in وَقْيٌ?	Waw and ya'; qaf between — so mafruq.
+Definition of lafif maqrun?	A weak letter facing the 'ayn and the lam.
+Example of lafif maqrun?	طَيٌّ and طَوٰى.
+The two weak letters in طَيٌّ?	Two ya's — a doubled letter is really two: one silent, one voweled, then merged.
+Which zer in «lafif-e mafruq»?	Sifat — no «of» in translation.
+Persian zer: telling idafah from sifat?	Translate — if «of / ka-ke-ki» fits, idafah; if not, sifat.
+How is وَقٰى on the pattern فَعَلَ?	Originally وَقَيَ — voweled ya' after a fathah ⇒ changed to alif.
+Lafif maqrun (طَيٌّ) vs mudaaf?	Mudaaf concerns letters other than weak ones; lafif concerns weak letters.
+Two weak letters in fa' and 'ayn position?	No example in the book — either none or very rare; rare things aren't put before beginners.
+Kalimah in simple words?	A meaningful word.
+In the text, link «kalimah» to what?	To noun or verb — fa' and lam are letters, not kalimahs.
+Why the hamzah in «dar muqabala-e»?	For idafah — muqabala ends in «h».
+Why four examples of ajwaf?	Wawi and ya'i, noun and verb of each: قَوْلٌ، قَالَ، بَيْعٌ، بَاعَ.
+Is there mithal ya'i?	Yes — يَسَرَ، يَيْسِرُ; comes later in the conjugations.
+Two kinds of noun?	Ism jamid and masdar.
+What is ishtiqaq?	Making / deriving one word from another.
+Definition of ism jamid?	Nothing is derived from it, and its Persian meaning doesn't end in -dan or -tan — رَجُلٌ، فَرَسٌ.
+Definition of masdar?	Other words are derived from it, and its Persian meaning ends in -dan or -tan — اَلضَّرْبُ، اَلْقَتْلُ.
+Persian of اَلضَّرْبُ and اَلْقَتْلُ?	Zadan (dal-nun) and kushtan (ta-nun).
+Words made from ضَرْبٌ?	ضَرَبَ، يَضْرِبُ، ضَارِبٌ، مَضْرُوْبٌ …
+Sign of the masdar in Urdu?	Ending «-na» — marna, khana, pina, sona.
+Meaning of the ya' in «chize»?	In Persian a final ya' means «one / a» — some one thing.
+Meaning of «azu»?	az = from, u = it — from it.
+In «ma'ni-e farsi-e u», which zer is which?	On ma'ni: sifat; on farsi: idafah — its Persian meaning.
+What is fi'l jahd?	لَمْ placed before a mudari'.
+Meaning of jahd?	Denial of the past.
+What does لَمْ do to the meaning?	Brings negation and turns it into past.
+Translate لَمْ يَضْرِبْ?	He (one man) did not hit.
+In how many forms does لَمْ give jazm?	5 — forms 1, 4, 7, 13, 14.
+From how many forms does لَمْ drop the i'rab nun?	7 — forms 2, 3, 5, 8, 9, 10, 11.
+In which two forms does لَمْ have no visible effect?	6 لَمْ يَضْرِبْنَ and 12 لَمْ تَضْرِبْنَ (feminine plural).
+Conjugation of fi'l jahd ma'ruf?	لَمْ يَضْرِبْ، لَمْ يَضْرِبَا، لَمْ يَضْرِبُوْا، لَمْ تَضْرِبْ، لَمْ تَضْرِبَا، لَمْ يَضْرِبْنَ، لَمْ تَضْرِبْ، لَمْ تَضْرِبَا، لَمْ تَضْرِبُوْا، لَمْ تَضْرِبِيْ، لَمْ تَضْرِبَا، لَمْ تَضْرِبْنَ، لَمْ أَضْرِبْ، لَمْ نَضْرِبْ
+First form of fi'l jahd majhul and translation?	لَمْ يُضْرَبْ — he (one man) was not hit.
+لَمْ يَضْرِبْ vs مَا ضَرَبَ?	Same meaning — the Arabs use both.
+Three separate divisions of noun and verb?	3 (thulathi, ruba'i, khumasi), 6 (mujarrad / mazid fih), 7 (seven kinds).
+The «Maan» rule?	M = mithal (start), A = ajwaf (middle), N = naqis (end).
+Pronouncing مَضَارِيْبُ and مُضَيْرِيْبٌ?	مَضَارِيْبُ without tanwin; مُضَيْرِيْبٌ and مُضَيْرِيْبَةٌ with tanwin.
+Method of reciting conjugations?	From the start daily; seat someone with the book to catch mistakes — otherwise mistakes become fixed.
