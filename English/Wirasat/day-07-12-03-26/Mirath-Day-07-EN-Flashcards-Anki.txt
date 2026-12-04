@@ -1,0 +1,52 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+The four rights over the estate, in order?	Burial, debts, bequest (within one third of the rest), distribution to heirs.
+How far are debts paid?	All of them — even if the whole estate is used up.
+If the heirs consent, how far can a bequest go?	Even the whole estate.
+Who are the dhawil-furud, and how many?	Heirs with shares fixed in the Qur'an and Hadith — 12: 4 men, 8 women.
+The 4 male sharers?	Husband, father, true grandfather, uterine brother.
+The 8 female sharers?	Wife, daughter, son's daughter, full sister, consanguine sister, uterine sister, mother, true grandmother.
+Definition of jadd sahih (true grandfather)?	No woman comes between him and the deceased.
+Definition of jaddah sahihah (true grandmother)?	No false grandfather comes between her and the deceased — a woman may.
+Is the mother's mother a true or false grandmother?	True — linked through a woman (the mother), but no false grandfather in between.
+The mother's father's mother?	False — the mother's father (a false grandfather) is in between.
+The father's mother's father's mother?	False — the father's mother's father (a false grandfather) is in between.
+Which mistake must be avoided about jadd sahih and jaddah sahihah?	Thinking their definitions are the same because both say «sahih».
+Three barriers to inheritance for a Muslim?	Killing the one inherited from, difference of religion, slavery.
+Why doesn't a killer inherit?	Suspicion that he killed for the money — the Shari'ah excluded him completely.
+A son accidentally killed his friend — does he inherit from his father?	Yes — exclusion is only for killing the one inherited from.
+Husband and Jewish or Christian wife — inheritance?	The marriage is valid, but religions differ — no mutual inheritance.
+The fourth barrier for non-Muslims and its condition?	Different countries — not just different countries, but at war (Muftis decide).
+Meaning and definition of mahjub?	Prevented — one heir is blocked from inheritance because of another heir.
+Mahrum vs mahjub?	Mahrum has a fault in himself; mahjub has none — another heir blocks him.
+The two rules of blocking?	While the link exists, the one linked through it is blocked; the nearer blocks the farther.
+The word «mahrum» is commonly used for?	Mahjub too — the real mahrum is rarely mentioned.
+Relations in inheritance are with respect to whom?	The deceased — the deceased's father, the deceased's son.
+Ibn vs walad?	Ibn = son only; walad = son and daughter — in Urdu «aulad».
+The father's three cases?	'Asabah, sudus, sudus and 'asabah.
+If the deceased has no children, the father is?	'Asabah — all that remains after the sharers.
+If the deceased has a male child, the father gets?	Sudus (one sixth) as a sharer; the male child is residuary.
+If the deceased has only female children, the father gets?	Sudus and also residue.
+The father's cases depend on what?	Only on the children of the deceased.
+First and second rank among residuaries?	First descendants (furu'), then ascendants (usul: father, grandfather).
+What does «children» mean in inheritance?	Those linked to the deceased directly or through a male — no woman in between.
+Are a daughter's children counted as children?	No — linked through a daughter; they can never be residuaries.
+How is a problem written?	A long line (or straight line) for the deceased — no dots, so numbers don't mix.
+Deceased: father, son — solution?	From 6: father one sixth = 1, son residue = 5.
+Deceased: father, mother — solution?	From 3: mother one third = 1, father residue = 2 (no children).
+Deceased: father, son, daughter — what does the father get?	Only one sixth — a male child is present.
+Deceased: father, son, daughter — full solution?	6 × 3 = 18: father 3, son 10, daughter 5.
+Why multiply 6 by 3?	The remaining 5 doesn't divide into 3 parts; multiplying the whole problem by one number changes no share.
+Deceased: father, daughter — solution?	From 6: daughter half = 3, father one sixth 1 + residue 2 = 3 — i.e. half each.
+What does a daughter alone get?	Half (daughter's cases come later).
+Who can be residuaries ('asabah)?	Only males — a daughter is not residuary by herself.
+'Asabah bi-nafsihi vs bil-ghayr?	The son is residuary in himself; the daughter becomes residuary with the son.
+What kind of «bi» is in «bil-ghayr»?	Causal — 'asabah bi-sabab al-ghayr: residuary because of another (the brother).
+Rule for dividing between son and daughter?	لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ — a son equals two daughters.
+Estate 6 lakh: father, son, daughter?	Father 1 lakh; the remaining 5 lakh in 3 parts — daughter 1, son 2.
+What does lan add to negation?	A little emphasis — «never».
+How should the cases be memorised?	Like Qul huwallah — revise from the start every day.
+When will homework be given?	Once more cases are done — then solved together.
+Next lesson?	Monday — the grandfather's cases.
