@@ -4,6 +4,8 @@ Is repo mein **Daura-e-Funoon** course ke sabaq ke notes aur **flashcards** hain
 
 **Online page:** https://krmaryum.github.io/Daura-e-Funoon/
 
+🇬🇧 **English edition:** saare notes aur flashcards English mein bhi hain — [English folder](English) · [online page](https://krmaryum.github.io/Daura-e-Funoon/English/)
+
 ## Flashcards (din-war)
 
 Har mazmoon ke flashcards alag folder mein hain. **Open list** par click karein, phir jis din ka quiz chahiye us ke saamne **Open quiz** dabayein. Quiz seedha browser mein khulta hai (download ki zaroorat nahin), phone aur computer dono par.
@@ -11,9 +13,9 @@ Har mazmoon ke flashcards alag folder mein hain. **Open list** par click karein,
 <!-- QUIZZES:START -->
 | Mazmoon | Din | Open online | Folder |
 |---|---|---|---|
-| Al-Sarf (علم الصرف) | Day 01 – 06 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/) | [Quizzes/Sarf](Quizzes/Sarf) |
+| Al-Sarf (علم الصرف) | Day 01 – 07 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/) | [Quizzes/Sarf](Quizzes/Sarf) |
 | Al-Nahw — Nahw Mir (علم النحو) | Day 01 – 06 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/) | [Quizzes/Nahaw](Quizzes/Nahaw) |
-| Ilm-ul-Mirath — Siraji (علم میراث) | Day 01 – 06 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/) | [Quizzes/Wirasat](Quizzes/Wirasat) |
+| Ilm-ul-Mirath — Siraji (علم میراث) | Day 01 – 07 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/) | [Quizzes/Wirasat](Quizzes/Wirasat) |
 <!-- QUIZZES:END -->
 
 ## Flashcards kaise istemal karein
@@ -28,13 +30,14 @@ Har mazmoon ke flashcards alag folder mein hain. **Open list** par click karein,
 ```
 Daura-e-Funoon/
 ├── Arabic-Grammar/
-│   ├── Sarf/          Sarf ke notes (day-01 … day-05) + Shajre
-│   └── Nahaw/         Nahw ke notes (day-01 … day-05) + Shajre
-├── Wirasat/           Ilm-ul-Mirath ke notes, Shajre, Mushtabihat, Ustad sahib ki PDF (Behtar Edition)
+│   ├── Sarf/          Sarf ke notes (day-01 … day-07) + Shajre
+│   └── Nahaw/         Nahw ke notes (day-01 … day-06) + Shajre
+├── Wirasat/           Ilm-ul-Mirath ke notes (day-01 … day-07), Shajre, Mushtabihat, Ustad sahib ki PDF
 ├── Quizzes/
-│   ├── Sarf/          Sarf-Day01 … Day05 flashcards
-│   ├── Nahaw/         Nahaw-Day01 … Day05 flashcards
-│   └── Wirasat/       Wirasat-Day01 … Day05 flashcards
+│   ├── Sarf/          Sarf-Day01 … Day07 flashcards
+│   ├── Nahaw/         Nahaw-Day01 … Day06 flashcards
+│   └── Wirasat/       Wirasat-Day01 … Day07 flashcards
+├── English/           English edition: notes, trees, flashcards (Sarf, Nahw, Mirath) + English/Quizzes
 ├── App-Nisf-ul-Ilm/   Meeraas app ka project (planning)
 └── How-to-Create/     Guides: notes, flashcards aur app kaise banayein
 ```

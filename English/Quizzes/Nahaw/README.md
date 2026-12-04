@@ -1,0 +1,34 @@
+# Al-Nahw (Nahw Mir) Flashcards — English
+
+| Introduction | |
+|---|---|
+| **Teacher (Nahw)** | Maulana Muhammad Ya'qub *hafizahullah* |
+| **Madrasa** | Jamia Muhammad Musa Rohani Bazi |
+| **WhatsApp** | [+92-321-844-1681](https://wa.me/923218441681) |
+
+Click **Open quiz** to use it in your browser (no download needed). It works on phone and computer.
+
+**Online page for this list:** https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/
+
+| Day | Quiz | Language | Open online | File |
+|---|---|---|---|---|
+| Day 01 | Introduction to Nahw Meer; lafz, mufrad and murakkab; kalimah | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day01-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day01-EN-Flashcards.html) |
+| Day 02 | Murakkab mufid and ghayr mufid, jumlah khabariyyah, ismiyyah and fi'liyyah, musnad and musnad ilayh | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day02-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day02-EN-Flashcards.html) |
+| Day 03 | Jumlah insha'iyyah, ten kinds, exercise on musnad and musnad ilayh | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day03-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day03-EN-Flashcards.html) |
+| Day 04 | Definitions of the ten kinds of insha'iyyah, two points, common mistakes | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day04-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day04-EN-Flashcards.html) |
+| Day 05 | Murakkab ghayr mufid: idafi, bina'i, man' sarf; why أَحَدَ عَشَرَ is mabni; اِثْنَا عَشَرَ; sentence exercise | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day05-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day05-EN-Flashcards.html) |
+| Day 06 | Murakkab man' sarf; ghayr mufid always part of a sentence; two-word minimum; four essentials of study; 11 noun signs, 8 verb signs; particle; exercise | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day06-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day06-EN-Flashcards.html) |
+
+## How it works
+
+- **Open quiz** uses **GitHub Pages**, which turns this repo into a small website, so the quiz really runs.
+- **View file** opens the file on GitHub. GitHub only shows the code there, it doesn't run it. To use it offline, click **Download raw file** and open it in your browser.
+
+## Adding a new quiz
+
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day07-EN-Flashcards.html`.
+2. Commit and push. This table and the online page update **automatically** in about a minute.
+
+---
+
+[← English edition index](https://github.com/krmaryum/Daura-e-Funoon/tree/main/English) · [← Daura-e-Funoon index](https://github.com/krmaryum/Daura-e-Funoon)

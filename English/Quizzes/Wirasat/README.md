@@ -1,0 +1,35 @@
+# Ilm-ul-Mirath (Siraji) Flashcards — English
+
+| Introduction | |
+|---|---|
+| **Teacher (Siraji)** | Maulana Muhammad Zuhair Rohani Bazi *hafizahullah* |
+| **Madrasa** | Jamia Muhammad Musa Rohani Bazi |
+| **WhatsApp** | [+92-321-844-1681](https://wa.me/923218441681) |
+
+Click **Open quiz** to use it in your browser (no download needed). It works on phone and computer.
+
+**Online page for this list:** https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/
+
+| Day | Quiz | Language | Open online | File |
+|---|---|---|---|---|
+| Day 01 | Virtue of fara'id, definition, subject, purpose, tarikah, pillars, half of knowledge, disowning, gifts in life | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day01-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day01-EN-Flashcards.html) |
+| Day 02 | Pledge, fard 'ayn/kifayah, half of knowledge, Prophets' estate, barzakh, 4 rights, shroud, fund and pension, debt | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day02-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day02-EN-Flashcards.html) |
+| Day 03 | Burial order, dayn Allah / dayn al-'abd, debt of health / illness, final illness, acknowledgment for an heir, bequest rulings | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day03-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day03-EN-Flashcards.html) |
+| Day 04 | 4 rights review, 10 heirs, 6 shares, 12 sharers, true/false grandfather, siblings, 'asabah, wala', radd, distant kindred | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day04-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day04-EN-Flashcards.html) |
+| Day 05 | Revision, 10 heirs, shares, sharers, jadd/jaddah, radd, distant kindred, muwalat, acknowledged lineage, legatee, treasury, non-heirs | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day05-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day05-EN-Flashcards.html) |
+| Day 06 | Jaddah fasidah, share relations, agnatic residuaries, mahrum (3 barriers), non-Muslim rulings, apostate, mahjub, the 6 never blocked, 2 rules of hajb, Siraji fasl fil-mawani, 5 kinds of killing, kaffarah, different countries | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day06-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day06-EN-Flashcards.html) |
+| Day 07 | Review, jadd sahih vs jaddah sahihah, mahrum/mahjub, father's 3 cases, meaning of children, 4 problems, 'asabah bil-ghayr | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day07-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day07-EN-Flashcards.html) |
+
+## How it works
+
+- **Open quiz** uses **GitHub Pages**, which turns this repo into a small website, so the quiz really runs.
+- **View file** opens the file on GitHub. GitHub only shows the code there, it doesn't run it. To use it offline, click **Download raw file** and open it in your browser.
+
+## Adding a new quiz
+
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day08-EN-Flashcards.html`.
+2. Commit and push. This table and the online page update **automatically** in about a minute.
+
+---
+
+[← English edition index](https://github.com/krmaryum/Daura-e-Funoon/tree/main/English) · [← Daura-e-Funoon index](https://github.com/krmaryum/Daura-e-Funoon)

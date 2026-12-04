@@ -18,6 +18,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 04 | Warison ki 10 aqsam, Zawil Furooz, Asaba Nasabi/Sababi, Radd, Zawil Arham | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day04-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day04-Flashcards.html) |
 | Day 05 | Waris 1-10 ka aada, Zawil Furooz nasabi/sababi, Radd, Zawil Arham, Mola-e-Muwalat, Muqarr lahu bin-nasab alal ghair, Musa lahu bi jami al-mal, Bait-ul-mal, waris nahi bante | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day05-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day05-Flashcards.html) |
 | Day 06 | Jadda fasida, hisson ka rishta, asaba nasabi, mahroom (3 mawani), kuffar ke ahkam, murtad, mahjoob, 6 kabhi mahjoob nahi, hajb ke 2 zabte, Siraji fasl fil mawani, qatl ki 5 qismein, kaffara, ikhtilaf-e-darain | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day06-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day06-Flashcards.html) |
+| Day 07 | I'aada, jadd sahih vs jadda sahiha, mahroom/mahjoob, baap ke 3 ahwal, aulad ki muraad, 4 masa'il, asaba bil-ghair | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day07-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day07-Flashcards.html) |
 
 ## How it works
 
@@ -30,12 +31,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day07-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day08-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Wirasat-Day07-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Wirasat-Day08-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---

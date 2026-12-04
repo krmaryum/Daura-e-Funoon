@@ -18,6 +18,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 04 | Mudaaf, Misal, Ajwaf, Naqis, izafat/sifat ki zer, Ism Fail / Ism Mafool | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day04-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day04-Flashcards.html) |
 | Day 05 | Lafeef mafrooq/maqroon, ism jamid aur masdar, ishtiqaq, fe'l-e-jahd (lam ka amal), Maan ka zabta | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day05-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day05-Flashcards.html) |
 | Day 06 | Masdar se 12 cheezein, jahd/nafi/nahi, mubalagha vs tafzeel, fe'l hadas aur fa'il, 14 seeghe kyun, mukhatab/mukhatib, fe'l-e-nafi gardan | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day06-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day06-Flashcards.html) |
+| Day 07 | Mazi ke 14 seeghon ki taqseem (Farsi ibarat), mutakallim ma'al ghair, lan nasiba, amr-e-hazir be-lam / ba-lam, sukhan ka talaffuz | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day07-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day07-Flashcards.html) |
 
 ## How it works
 
@@ -30,12 +31,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day07-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day08-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day07-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day08-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---

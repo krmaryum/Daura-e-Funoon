@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - "Quizzes/**"
+      - "English/**"
       - "scripts/update_quizzes.py"
   workflow_dispatch:
 
@@ -26,7 +27,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A Quizzes README.md
+          git add -A Quizzes README.md English/README.md English/index.md English/Quizzes
           if git diff --cached --quiet; then
             echo "Kuch nahi badla"
           else
