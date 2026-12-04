@@ -1,0 +1,59 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+The four essentials of study?	Noun/verb/particle · mu'rab/mabni · 'amil/ma'mul · how words relate.
+Definition of mu'rab?	A word whose ending changes when the 'amil changes.
+Example of mu'rab?	jā'anī zaydun, ra'aytu zaydan, marartu bi-zaydin.
+Definition of mabni?	A word whose ending does not change when the 'amil changes.
+Example of mabni?	jā'anī / ra'aytu / marartu bi- hā'ulā'i — all three states the same.
+What is an 'amil (briefly)?	The word that causes raf', nasb or jarr — details later.
+In jā'a zaydun — the 'amil?	jā'a
+In jā'a zaydun — the mu'rab?	zaydun
+In jā'a zaydun — the i'rab?	The damma (raf').
+In jā'a zaydun — the mahall al-i'rab?	The dāl — 'mahall' means place.
+Are mu'rab and haraka the same?	No — the mu'rab is the word; the vowel/i'rab is the sign on its ending.
+How many mabni and mu'rab in all of Arabic?	6 mabni and 2 mu'rab.
+Mabni 1?	The past verb — daraba.
+Mabni 2?	The active 2nd-person imperative — idrib.
+Mabni 3?	The present verb with the feminine-plural nūn or the nūn of emphasis.
+Mabni 4?	All particles.
+Mabni 5?	The 8 kinds of ism ghayr mutamakkin (from Monday, starting with the pronoun).
+Mabni 6?	Ism mutamakkin when not in a construction — zayd alone.
+Mu'rab 1?	The present verb free of the feminine-plural and emphatic nūn.
+Mu'rab 2?	Ism mutamakkin in a construction (an 'amil established) — jā'a zaydun.
+How to memorise the 6 mabni?	Three at a time.
+Which two present-tense forms are mabni?	yadribna (3rd fem. pl.) and tadribna (2nd fem. pl.).
+Where is the reason they are mabni given?	Kafiya, Sharh Jami and Ushmuni — not here.
+'zayd' alone — mu'rab or mabni?	Mabni, on sukūn — there is no 'amil.
+To read 'zaydun' with tanwin?	You must establish an 'amil for it.
+Definition of ism ghayr mutamakkin?	A noun that resembles the mabni al-asl.
+Definition of ism mutamakkin?	A noun that does not resemble the mabni al-asl.
+The mabni al-asl?	3 — past verb, active 2nd-person imperative, all particles.
+Nahw Meer's definition of the particle?	A word with no sign of the noun or the verb.
+How to define things in a brief book?	No proofs — simple words for beginners.
+rasūlu-llāh?	Noun — muḍāf.
+kuwwirat?	Verb — silent tā' at the end.
+sami'tu — sign?	Verb — attached nominative pronoun (not a moving tā', which belongs to nouns).
+sāhirāni?	Noun — dual.
+Isn't daraba a dual verb?	In darabā the pronoun (doer) is dual, not the verb.
+sawfa yakūnu / sa-yakūnu?	Verb — sawfa / sīn before it.
+lā tanfatir?	Verb — prohibition.
+'alā and mā?	Particles — no sign of noun or verb.
+rujaylun?	Noun — diminutive.
+balkhiyyun / makkiyyun?	Noun — nisba (relative yā').
+masājidu?	Noun — plural.
+jā'a rasūlu-llāh — what do we look at?	The first part: jā'a is a verb, so the sentence is verbal.
+Why is as-sirāt al-mustaqīm not muḍāf/muḍāf ilayh?	Both have al- — it is qualified noun + adjective.
+shāhidatun / tawbatun?	Noun — moving tā'.
+qad sami'a?	Verb — qad before it.
+Definition of tasghir?	Expressing smallness or contempt (sometimes greatness).
+Method of tasghir?	fu'ayl — first letter damma, second fatha, silent yā' third: rujayl.
+'hīch jumla kamtar az du kalima nabāshad'?	No sentence has fewer than two words.
+The second word in idrib?	anta — hidden (mustatir).
+'bēshtar rā haddī nīst'?	There is no limit to more.
+'bidū paywandad'?	Is joined to it.
+būd vs buwad / bāshad?	būd is past (was); buwad and bāshad are present (be).
+Why not 'being muḍāf'?	It gives a verbal-noun sense — say 'or it is muḍāf'.
+Translate jā'a rajulun 'ālimun.	A man came who is learned — rajul qualified, 'ālim adjective.
+Next lesson?	Monday — the 8 kinds of ism ghayr mutamakkin, from the pronoun.
