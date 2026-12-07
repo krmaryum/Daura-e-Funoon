@@ -1,0 +1,64 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+How many kinds of ism ghayr mutamakkin?	8 — all mabni.
+The 8 kinds in order?	Pronouns, demonstratives, relatives, verbal nouns, sound nouns, adverbs, allusive nouns, murakkab bina'i.
+First kind?	Mudmarat (pronouns).
+Second kind (next lesson)?	Asma' al-isharah — demonstratives like hādhā.
+Mudmarat is the plural of?	Mudmar.
+Meaning of mudmar?	Something hidden — a pronoun is concealed.
+Definition of the pronoun?	A noun stating the condition of the speaker, the addressee or the absent.
+Mutakallim, mukhatab, gha'ib?	Speaker · the one spoken to · someone not present.
+Examples of pronouns?	anā (I), anta (you), huwa (he).
+First division of the pronoun?	3 — marfu', mansub, majrur.
+Marfu' is the sign of?	The doer (fa'il).
+Mansub is the sign of?	The object (maf'ul).
+Majrur is the sign of?	The muḍāf ilayh.
+Kinds of marfu'?	2 — muttasil and munfasil.
+Kinds of mansub?	2 — muttasil and munfasil.
+Kinds of majrur?	Only 1 — majrur muttasil.
+Total kinds?	5
+Muttasil and munfasil mean?	Attached · detached.
+Definition of marfu' muttasil?	A pronoun that is a doer and is joined to its 'amil.
+Definition of marfu' munfasil?	Comes separate from the verb; is a subject, predicate or doer.
+Definition of mansub muttasil?	A pronoun that is an object and is joined to its 'amil.
+Definition of mansub munfasil?	A pronoun that is an object and is not joined to its 'amil.
+Definition of majrur muttasil?	The muḍāf ilayh of a noun, or a pronoun a preposition enters.
+Example of marfu' muttasil?	ḍarabtu, ḍarabnā, ḍarabta …
+Example of marfu' munfasil?	anā, naḥnu, anta … hunna.
+Example of mansub muttasil?	ḍarabanī, ḍarabanā, ḍarabaka … ḍarabahunna.
+Example of mansub munfasil?	iyyāya, iyyānā, iyyāka … iyyāhunna.
+Example of majrur muttasil?	lī, lanā, laka … lahunna; and ghulāmī.
+Where does Sarf start the conjugation, and why?	From the absent — formation: all forms come from ḍaraba.
+Where does Nahw start, and why?	From the speaker — definiteness: the speaker's pronoun is a'raf al-ma'arif.
+Order after a'raf al-ma'arif?	Speaker, then addressee, then absent.
+Which two forms are left out to get 12?	ḍaraba and ḍarabat.
+The doer of these 12 forms?	The attached nominative pronoun in them — no need to search for the doer.
+Why marfu', why muttasil?	It is the doer, so marfu'; it is joined, so muttasil.
+Where does marfu' munfasil usually come?	At the start — as the subject.
+Qur'anic example of mansub munfasil?	iyyāka na'budu wa iyyāka nasta'īn.
+How many things are in lī?	Two — the lām preposition + the yā', majrur muttasil.
+Analysis of ghulāmī?	ghulām muḍāf + yā' majrur muttasil (muḍāf ilayh).
+Which nūn is in ḍarabanī?	Nūn al-wiqāyah.
+Meaning of wiqāyah?	Protecting.
+Why the nūn al-wiqāyah?	The yā' needs a kasra before it and a verb takes no kasra — the nūn takes the kasra and protects the verb.
+Without the nūn?	ḍarabī — which is wrong.
+Rule of thumb for majrur muttasil?	Any pronoun attached to a noun is majrur muttasil.
+him in qulūbihim?	Majrur muttasil — muḍāf ilayh of a noun.
+hum in lahum?	Majrur muttasil — a preposition enters it.
+How to spot mansub munfasil?	It starts with iyyā-.
+Tomorrow?	Marfu' muttasil bariz and mustatir; demonstratives.
+iftaḥū?	Mabni, mabni al-asl — active imperative.
+lam yaf'al?	Mu'rab — present verb free of both nūns.
+lan yasma'ū?	Mu'rab — present verb free of both nūns.
+iḍribnānni?	Mabni — an imperative form (not a present verb).
+hādhā?	Mabni — demonstrative (all are mabni).
+kitābī alone?	Mabni — ism mutamakkin not in a construction.
+kitābī in hādhā kitābī?	Mu'rab — now in a construction.
+naṣara and sami'a?	Mabni, mabni al-asl — past verbs.
+yajtanibna?	Mabni — present verb with the feminine-plural nūn.
+yā and hā (in ayyuhā)?	Mabni — particles.
+an-nās alone, and in yā ayyuha-n-nāsu?	Alone mabni; in the construction mu'rab.
+What did the teacher say about ayyu?	Sometimes mu'rab, sometimes mabni, four states — he will explain later.
+Why is the analysis of yā ayyuha-n-nās important?	Learn it once and all such constructions in the Qur'an are solved.
