@@ -19,6 +19,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 05 | Murakkab ghayr mufid: idafi, bina'i, man' sarf; why أَحَدَ عَشَرَ is mabni; اِثْنَا عَشَرَ; sentence exercise | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day05-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day05-EN-Flashcards.html) |
 | Day 06 | Murakkab man' sarf; ghayr mufid always part of a sentence; two-word minimum; four essentials of study; 11 noun signs, 8 verb signs; particle; exercise | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day06-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day06-EN-Flashcards.html) |
 | Day 07 | Mu'rab/mabni, 'amil, i'rab, mahall al-i'rab, 6 mabni 2 mu'rab, mutamakkin, 24-word exercise, tasghir, Persian text | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day07-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day07-EN-Flashcards.html) |
+| Day 08 | 8 kinds of ghayr mutamakkin, mudmarat, pronoun definition, 5 kinds, table, Sarf vs Nahw order, nun al-wiqayah, recognition, exercise | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day08-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day08-EN-Flashcards.html) |
 
 ## How it works
 
@@ -27,7 +28,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day08-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day09-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---
