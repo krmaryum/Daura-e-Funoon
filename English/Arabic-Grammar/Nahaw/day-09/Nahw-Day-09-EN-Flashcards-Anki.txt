@@ -1,0 +1,63 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Two kinds of attached nominative pronoun?	Visible (bariz) and hidden (mustatir).
+Define bariz and mustatir.	Bariz: seen · mustatir: concealed.
+Two kinds of hidden?	Obligatorily hidden and optionally hidden.
+Wajib al-istitar?	Its hiding is required — always hidden, never seen.
+Ja'iz al-istitar?	Sometimes hidden, sometimes not.
+Obligatory hiding in the past?	In no form.
+Obligatory hiding in which present forms?	Only 3 — 2nd m. sing., 1st sing., 1st pl.
+The obligatorily hidden pronouns?	anta, anā, naḥnu.
+Pronoun in iḍrib?	anta — obligatorily hidden.
+In li-aḍrib and li-naḍrib?	anā and naḥnu — obligatorily hidden.
+Optionally hidden forms in the verb?	3rd m. sing. (huwa) and 3rd f. sing. (hiya).
+How many hidden pronouns in verbs?	5 — 3 obligatory + 2 optional.
+The descriptive nouns?	Ism fā'il, ism maf'ūl, ism tafḍīl, ṣifah mushabbahah, intensive.
+Pronoun in descriptive nouns?	Attached nominative, optionally hidden — 6: huwa humā hum hiya humā hunna.
+ḍārib / ḍāribān / ḍāribūn?	huwa / humā / hum.
+ḍāribah / ḍāribatān / ḍāribāt?	hiya / humā / hunna.
+ḍawārib and ḍurrab?	hunna.
+ḍuwayrib and ḍuwayribah?	huwa and hiya.
+maḍārīb?	hum and hunna — broken plural shared by masc. and fem.
+Which have no pronoun?	Maṣdar, noun of place/time, noun of instrument.
+Verb of wonder?	Disputed.
+Pronouns of ism tafḍīl etc.?	By analogy with the ism fā'il.
+Visible in how many past forms?	12 — all but ḍaraba and ḍarabat.
+Visible in how many present forms?	9
+The 9 visible present forms?	4 duals (alif) · yaḍribūna, taḍribūna (wāw) · yaḍribna, taḍribna (nūn) · taḍribīna (yā').
+The other 5 present forms?	They have a pronoun, but hidden.
+Jaḥd, nafy, emphatic?	By analogy with the present — built from it.
+Why nominative, attached, visible?	It's the doer · it's joined · it's seen.
+A pronoun before an adjective — which pronoun is in the adjective?	The same one — naḥnu 'ālimūn: naḥnu, not hum.
+Urdu 'ne' and 'ko'?	'ne' usually the doer · 'ko' the direct object.
+Which translation first?	Literal/analytical — idiomatic later.
+anā in anā qā'imun?	Nominative detached.
+Simple drill definition of nominative detached?	Separate from the 'amil, comes first, is the subject.
+ka in ḍarabaka zaydun?	Accusative attached — the doer is Zayd.
+Simple definition of accusative attached?	An object pronoun joined to its 'amil.
+ḍarabūhum?	ū nominative attached · hum accusative attached (not detached).
+Translate ḍarabahā 'amrun.	'Amr struck her.
+ḍarabatāhā?	ā nominative attached · hā accusative attached.
+ḍarabnāka?	nā nominative attached · ka accusative attached — we struck you.
+ḍarabtukum?	tu nominative attached · kum accusative attached.
+hum in hum shāhidūna?	Nominative detached.
+How is the doer found in ḍarabahum bakrun?	'ne' falls on Bakr — the doer is the one the action is attributed to.
+t in ḍarabatkunna hindun?	Feminine marker (a sign) — not a pronoun; kunna accusative attached.
+n in naṣaratnī?	Nūn al-wiqāyah; ī accusative attached.
+Hidden pronoun of ḍaraba in zaydun ḍarabaka?	huwa — optional (never obligatory in the past).
+Ishārāt is the plural of?	Ishārah.
+Definition of a demonstrative?	A noun coined to specify the thing pointed at.
+dhā?	Masc. sing. — this (one man).
+dhāni and dhayni?	Masc. dual — nominative / acc.-gen.
+The 6 fem. sing. demonstratives?	tā, tī, tih, dhih, tihī, dhihī.
+tāni and tayni?	Fem. dual — nominative / acc.-gen.
+ulā'i / ulā?	Both masc. and fem. plural — long / short.
+Point 1?	hā at the start — alerts the listener.
+Point 2?	Kāf of address at the end — shows the addressee's number and gender.
+Analysis of hādhā dirhamun?	Without al- — hādhā subject, dirham predicate.
+Analysis of hādha-r-rajulu ṣāliḥun?	hādhā + ar-rajul (mushār ilayh) together subject; ṣāliḥ predicate — nominal declarative sentence.
+Next lesson?	The relative noun; 4–5 demonstrative analyses.
+Mu'rab (transcript B)?	A word whose last letter keeps changing — wa-llāhu, ittaqu-llāha, ta-llāhi.
+Essential kinds vs kinds by last letter?	Noun, verb, particle · mu'rab, mabni.
