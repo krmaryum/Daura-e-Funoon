@@ -19,6 +19,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 05 | Lafif mafruq/maqrun, ism jamid and masdar, ishtiqaq, fi'l jahd (effect of lam), the «Maan» rule | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day05-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day05-EN-Flashcards.html) |
 | Day 06 | 12 things from the masdar; jahd/nafi/nahy; mubalaghah vs tafdil; verb as hadath and its doer; why 14 forms; mukhatab/mukhatib; fi'l nafi conjugation | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day06-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day06-EN-Flashcards.html) |
 | Day 07 | Division of the 14 forms (Persian text), speaker with others, lan nasibah, amr hadir without/with lam, pronunciation of sukhan | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day07-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day07-EN-Flashcards.html) |
+| Day 08 | Importance of Sarf, memorising method, amr gha'ib active/passive, nahy active/passive, review, questions | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day08-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day08-EN-Flashcards.html) |
 
 ## How it works
 
@@ -27,7 +28,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day08-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day09-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---

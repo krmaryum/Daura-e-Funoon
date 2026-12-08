@@ -19,7 +19,7 @@ Each subject has its own folder. Click **Open list**, then **Open quiz** next to
 <!-- QUIZZES:START -->
 | Subject | Days | Open online | Folder |
 |---|---|---|---|
-| Al-Sarf (Arabic Morphology) | Day 01 – 07 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/) | [English/Quizzes/Sarf](Quizzes/Sarf) |
+| Al-Sarf (Arabic Morphology) | Day 01 – 08 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/) | [English/Quizzes/Sarf](Quizzes/Sarf) |
 | Al-Nahw — Nahw Mir (Arabic Syntax) | Day 01 – 08 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/) | [English/Quizzes/Nahaw](Quizzes/Nahaw) |
 | Ilm-ul-Mirath — Siraji (Islamic Inheritance) | Day 01 – 07 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/) | [English/Quizzes/Wirasat](Quizzes/Wirasat) |
 <!-- QUIZZES:END -->
