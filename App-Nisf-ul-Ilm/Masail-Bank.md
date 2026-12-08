@@ -4,15 +4,15 @@
 
 | ID | Bab | Waris | Ustad ka hal | App ka hal | Match? |
 |---|---|---|---|---|---|
-| B-1 | Baap | Baap, beta | | | |
-| B-2 | Baap | Baap, maa | | | |
-| B-3 | Baap | Baap, beta, beti | | | |
-| B-4 | Baap | Baap, beti | | | |
-| J-1 | Jadd | Jadd-e-saheeh, ab | | | |
-| J-2 | Jadd | Jadd-e-saheeh, beti | | | |
-| J-3 | Jadd | Jadd-e-saheeh, umm | | | |
-| J-4 | Jadd | Jadd-e-saheeh, ab, bint-ul-ibn | | | |
-| J-5 | Jadd | Jadd, ibn-ul-ibn | | | |
+| B-1 | Baap | Baap, beta | ✅ D7 — Masla **6**: Baap suddus **1** · Beta asaba **5** | | |
+| B-2 | Baap | Baap, maa | ✅ D7 — Masla **3**: Maa sulus **1** · Baap asaba **2** (aulad nahi) | | |
+| B-3 | Baap | Baap, beta, beti | ✅ D7 — Masla 6 → tasheeh ×3 = **18**: Baap suddus **3** · Beta **10** · Beti **5** (beti asaba bil-ghair, 2:1) | | |
+| B-4 | Baap | Baap, beti | ✅ D7 — Masla **6**: Beti nisf **3** · Baap suddus 1 + asaba 2 = **3** (yaani aadha aadha) | | |
+| J-1 | Jadd | Jadd-e-saheeh, ab | ✅ D8 — Masla **1**: Jadd **mahroom** (baap wasta) · Baap asaba **1** (sara maal) | | |
+| J-2 | Jadd | Jadd-e-saheeh, beti | ✅ D8 — Masla **6**: Beti nisf **3** · Jadd suddus 1 + asaba 2 = **3** → aasan shakl: masla **2**, 1 : 1 | | |
+| J-3 | Jadd | Jadd-e-saheeh, umm | ✅ D8 — Masla **3**: Maa sulus **1** · Jadd asaba **2** (baap nahi, aulad nahi) | | |
+| J-4 | Jadd | Jadd-e-saheeh, ab, bint-ul-ibn | ✅ D8 — Masla **6**: Jadd **mahroom** · Poti nisf **3** · Baap suddus 1 + asaba 2 = **3** → aasan shakl: masla **2**, 1 : 1 | | |
+| J-5 | Jadd | Jadd, ibn-ul-ibn | ✅ D8 — Masla **6**: Jadd suddus **1** · Pota asaba **5** | | |
 | A-1 | Akhyafi | Akhyafi behan, baap | | | |
 | A-2 | Akhyafi | Akhyafi bhai, beti | | | |
 | A-3 | Akhyafi | Akhyafi behan, akhyafi bhai | | | |
@@ -39,4 +39,31 @@
 | P-9 | Bint-ul-ibn | Bint-ul-ibn, bint, ibn ibn-ul-ibn | | | |
 | T-1 | Tashbib | 3 fariq (PDF ka aakhri naqsha) | | | |
 
-Total: 34 masail. Aage ke sabaq ke masail yahin add honge.
+Total: 34 masail (+5 extra). **9 hal ho chuke (B-1…B-4, J-1…J-5)**. Aage ke sabaq ke masail yahin add honge.
+
+> Day 6 (2 Dec 2026): koi naya hal kiya hua masla nahi — Ustad sahib ne kaha mahjoob ke asar ki misalein aage aayengi.
+
+> **Day 7 (3 Dec 2026):** Ustad sahib ne takhti par **B-1 se B-4** hal kiye (Ustad sahib ki Urdu PDF ke safha 24 ki mashq). Note: B-2 mein transcript ne maa ka hissa "suddus" likha, magar **takhti par sulus** aur masla 3 se — sahih **1/3** hai.
+
+### Extra test (Day 7 — talib-e-ilm ki misaal)
+
+| ID | Waris | Tarka | Ustad ka hal | App ka hal | Match? |
+|---|---|---|---|---|---|
+| B-3a | Baap, beta, beti | 6 lakh | Baap **1 lakh** · baqi 5 lakh ke 3 hisse: beti **1**, beta **2** (5,00,000/3 — beti 1,66,667, beta 3,33,333 approx.) | | |
+| B-3b | Baap, beta, 2 betiyan | — | Notes ki taraf se (Ustad ka hal nahi): Masla 6 → baqi 5 ke **4** hisse → ×4 = **24**: Baap 4 · Beta 10 · har beti 5 | | |
+
+> App ko **paise (Rs)** ke saath bhi jawab dena chahiye — fraction × tarka; rounding ka tareeqa UI mein dikhana.
+
+> **Day 8 (7 Dec 2026):** Ustad sahib ne takhti par **J-1 se J-5** hal kiye (3 takhtiyan). Notes:
+> - J-3 mein transcript (aur sawal jawab) ne maa ka hissa "suddus" kaha, magar **takhti par sulus**, masla 3 se, aur Ustad sahib ne khud "teesra hissa" kaha — sahih **1/3** (B-2 jaisa).
+> - J-2 aur J-4: Ustad sahib ne kaha **sail ko aasan shakl** mein jawab do — "maal ke 2 hisse, aadha aadha". App dono dikhaye: **masla 6 ka hal** + **mukhtasar (gcd se) shakl**.
+> - J-4 mein ek jagah zuban se "dada ko 1" nikla — muraad **baap**; takhti sahih hai.
+
+### Extra test (Day 8 — sawal jawab se)
+
+| ID | Waris | Tarka | Ustad ka hal | App ka hal | Match? |
+|---|---|---|---|---|---|
+| J-6 | Baap, par-poti | — | Ustad ka hukm (hal nahi): baap ko **suddus + asaba** — par-poti beti ki jagah | | |
+| Z-8 | Zauja, ibn, bint | — | Ustad ka hukm: aulad ho to biwi ko **sumun (1/8)** (pehle zuban se "suddus" nikla, phir durust kiya) — poora hal ⏳ | | |
+| T-2 | Kisi waris ka suddus (paise mein) | 50 lakh | Ustad: "pehle hissa maloom karo, phir calculator" — 50,00,000 ÷ 6 = **8,33,333.33** | | |
+

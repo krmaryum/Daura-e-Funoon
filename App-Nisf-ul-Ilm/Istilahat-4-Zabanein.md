@@ -113,4 +113,32 @@
 | `male_double_female` | مرد کو دو عورتوں کے برابر | Mard ko do auraton ke barabar | A male gets twice a female's share | للذكر مثل حظ الأنثيين |
 | `scaled_for_division` | تقسیم کے لیے پورے مسئلے کو ضرب | Taqseem ke liye poore masle ko zarb | Whole problem multiplied so shares divide | التصحيح |
 
+## Istilahat (D8)
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `furooz_muqaddara` | مقررہ حصے | Muqarrara hisse | Fixed shares | الفروض المقدرة |
+| `tazeef` | تضعیف (دگنا کرنا) | Taz'eef (dugna karna) | Doubling | التضعيف |
+| `tanseef` | تنصیف (آدھا کرنا) | Tanseef (aadha karna) | Halving | التنصيف |
+| `ashab_ul_furooz` | اصحاب الفروض | Ashab-ul-furooz | Sharers | أصحاب الفروض |
+| `farz_mutlaq` | فرضِ مطلق (صرف حصہ) | Farz-e-mutlaq (sirf hissa) | Fixed share only | الفرض المطلق |
+| `farz_wa_tasib` | فرض و تعصیب (حصہ + عصبہ) | Farz wa ta'seeb | Share plus residue | الفرض والتعصيب معًا |
+| `tasib_mahz` | تعصیبِ محض (صرف عصبہ) | Ta'seeb-e-mahz | Pure residuary | التعصيب المحض |
+| `jadd_fasid` | جدِ فاسد (نانا) | Jadd-e-fasid (Nana) | False grandfather | الجد الفاسد |
+| `asaba_juz_ab` | باپ کی اولاد (بھائی، بھتیجا) | Baap ki aulad (bhai, bhateeja) | Father's offspring (brothers, nephews) | جزء الأب |
+| `asaba_juz_jadd` | دادا کی اولاد (چچا، چچا زاد) | Dada ki aulad (chacha, chachazad) | Grandfather's offspring (uncles, cousins) | جزء الجد |
+| `ibn_ibn_ibn` | پڑپوتا | Parpota | Son's son's son | ابن ابن الابن |
+| `bint_ibn_ibn` | پڑپوتی | Parpoti | Son's son's daughter | بنت ابن الابن |
+
+## Wajah (D8)
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `blocked_by_father` | باپ کی موجودگی میں محجوب | Baap ki maujoodgi mein mahjoob | Blocked by the father | محجوب بالأب |
+| `wasta_excludes` | واسطہ کے ہوتے ذو الواسطہ محروم | Wasta ke hote zul-wasta mahroom | The intermediary excludes the one through him | من أدلى بواسطة حجبته تلك الواسطة |
+| `no_children` | میت کی کوئی اولاد نہیں | Mayyit ki koi aulad nahi | The deceased has no children | لعدم الفرع الوارث |
+| `nearer_asaba_level` | قریب کے درجے کا عصبہ موجود ہے | Qareeb ke darje ka asaba maujood hai | A residuary of a nearer level exists | لوجود عاصب أقرب جهة |
+| `no_sharers_all_to_asaba` | ذوی الفروض نہیں — سارا مال عصبہ کو | Zawil furooz nahi — sara maal asaba ko | No sharers — all to the residuary | لا ذا فرض فالمال كله للعصبة |
+| `granddaughter_as_daughter` | بیٹی نہ ہو تو پوتی بیٹی کی جگہ | Beti na ho to poti beti ki jagah | With no daughter, the son's daughter takes her place | بنت الابن كالبنت عند عدمها |
+
 > Yeh list har Meeraas sabaq ke saath barhti rahegi.

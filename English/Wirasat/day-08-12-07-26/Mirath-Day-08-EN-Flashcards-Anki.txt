@@ -1,0 +1,62 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Name of the chapter?	bābu ma'rifati-l-furūḍi wa mustaḥiqqīhā — knowing the shares and those entitled to them.
+Original form of mustaḥiqqīhā?	mustaḥiqqīna — the nūn dropped because of iḍāfah.
+Meaning of muqaddarah?	Fixed.
+How many shares are fixed in the Book of Allah?	6 — 1/2, 1/4, 1/8, 2/3, 1/3, 1/6.
+taḍ'īf and tanṣīf?	Doubling · halving.
+What does doubling/halving mean for the shares?	Double the lower = the upper; halve the upper = the lower.
+First chain with 8?	1/8 = 1 · 1/4 = 2 · 1/2 = 4.
+Second chain with 6?	1/6 = 1 · 1/3 = 2 · 2/3 = 4.
+Double an eighth?	A quarter; double a quarter = a half.
+Halve two-thirds?	A third; halve a third = a sixth.
+How many sharers?	12 persons — 4 men, 8 women.
+Meaning of nafar?	A group of 3–10 men; with a number, an individual.
+ithnā 'ashara nafarā?	12 persons — not 12 groups.
+The 4 male sharers?	Father, true grandfather, maternal half-brother, husband.
+The 8 female sharers?	Wife, daughter, son's daughter, full sister, paternal half-sister, maternal half-sister, mother, true grandmother.
+wa in 'alā / wa in safalat?	However high · however low.
+al-ukht li-ab wa umm?	Full sister.
+Book's definition of the true grandmother?	No false grandfather enters her link to the deceased.
+Residuaries, level 1?	Male descendants — son, son's son, great-grandson.
+Level 2?	Father, grandfather, great-grandfather.
+Level 3?	Father's offspring — brother, brother's son, downwards.
+Level 4?	Grandfather's offspring — paternal uncle and his sons.
+Females in this order?	The order is for males only.
+Brother's link — through whom?	The father — no need to look at the mother's link.
+Hardest part of Siraji?	The cases of the 12 persons — memorise them and problems are easy.
+Father: al-farḍ al-muṭlaq when?	With a son or son's son (however low) — 1/6 only.
+Meaning of muṭlaq?	Unrestricted — no residuary added.
+Father: al-farḍ wa-t-ta'ṣīb ma'an when?	With a daughter or son's daughter (however low) — 1/6 + residue.
+Father: at-ta'ṣīb al-maḥḍ when?	No child and no son's child — residuary only.
+Father with a great-granddaughter?	1/6 + residue — she counts as a daughter.
+Ibn vs walad?	Ibn = son only; walad = son or daughter.
+The father's cases depend on?	Only the deceased's children.
+How many cases for the true grandfather?	4 — the father's 3 + blocked.
+When is the grandfather blocked?	When the deceased's father is alive — no need to look at the children.
+Which rule?	While the intermediary exists, the one related through him is excluded.
+No father, no children — grandfather?	Residuary.
+No father, a male child — grandfather?	1/6.
+No father, only female children — grandfather?	1/6 + residuary.
+Are a daughter's children 'children' here?	No — related through the mother.
+Definition of the true grandfather?	No female between the deceased and him.
+The grandfather's maternal grandfather?	False grandfather — a woman (his mother) in between.
+What are grandmothers called?	Jaddāt — also 'distant mothers'.
+Problem: grandfather, father?	Grandfather excluded, father residuary — base 1, all to the father.
+Problem: grandfather, daughter?	Base 6: daughter 1/2 = 3, grandfather 1 + 2 = 3 — simple form base 2: one each.
+Problem: grandfather, mother?	Base 3: mother 1/3 = 1, grandfather residuary 2.
+Mother's share with the grandfather — 1/6 or 1/3?	1/3 — the board shows thuluth; '1/6' slipped out.
+Problem: grandfather, father, son's daughter?	Grandfather excluded; base 6: son's daughter 3, father 1 + 2 = 3 — simple form 2.
+Problem: grandfather, son's son?	Base 6: grandfather 1/6 = 1, son's son residuary 5.
+Why isn't the grandfather residuary with a son's son?	The first level is the descendants — the male descendant is residuary.
+A single daughter's share?	1/2 (cases later).
+No daughter — the son's daughter?	Takes the daughter's place — alone, 1/2.
+How to answer someone who asks?	In the simplest form — half and half = 2 parts.
+Why base 6?	To give 1/6, make 6 parts; for 1/3, make 3.
+Literal meaning of 'aṣabah?	Sinews/nerves — the family's strength, helping each other.
+Wife's share with children?	1/8.
+No sharers?	The whole estate goes to the residuaries.
+A sixth of 5 million?	5 million ÷ 6 — by calculator, once the share is known.
+Commentaries on Siraji?	Many in Urdu — take any, all are easy.
