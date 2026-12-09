@@ -141,4 +141,27 @@
 | `no_sharers_all_to_asaba` | ذوی الفروض نہیں — سارا مال عصبہ کو | Zawil furooz nahi — sara maal asaba ko | No sharers — all to the residuary | لا ذا فرض فالمال كله للعصبة |
 | `granddaughter_as_daughter` | بیٹی نہ ہو تو پوتی بیٹی کی جگہ | Beti na ho to poti beti ki jagah | With no daughter, the son's daughter takes her place | بنت الابن كالبنت عند عدمها |
 
+## Istilahat (D9)
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `usool` | اصول (باپ، جدِ صحیح) | Usool (baap, jadd-e-saheeh) | Male ascendants | الأصول |
+| `furoo` | فروع (اولاد) | Furoo (aulad) | Descendants | الفروع |
+| `radd` | رد | Radd | Return of the remainder | الرَّدّ |
+| `muatiq` | مُعتِق (آزاد کرنے والا) | Mu'tiq (azad karne wala) | Emancipator | المُعتِق |
+| `nasabi_sharer` | نسبی ذوی الفروض | Nasabi zawil furooz | Blood sharers | ذوو الفروض النسبية |
+| `ratio_2_1` | مرد کو دو عورتوں کے برابر | Mard ko do auraton ke barabar | Male gets two females' share | للذكر مثل حظ الأنثيين |
+| `ikhtilaf_darain` | اختلافِ دارین | Ikhtilaf-e-darain | Difference of lands | اختلاف الدارين |
+
+## Wajah (D9)
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `akhyafi_blocked_usool_furoo` | اصول یا فروع کی موجودگی میں محجوب | Usool ya furoo ki maujoodgi mein mahjoob | Blocked by an ascendant or descendant | محجوب بالأصل أو الفرع |
+| `kalala_single_akhyafi` | میت کلالہ — ایک اخیافی کو سدس | Mayyit kalala — ek akhyafi ko suddus | Kalalah — one maternal sibling gets 1/6 | الكلالة — للواحد السدس |
+| `kalala_multi_akhyafi` | میت کلالہ — اخیافی کو ثلث، برابر | Mayyit kalala — akhyafi ko sulus, barabar | Kalalah — maternal siblings share 1/3 equally | الكلالة — للاثنين فصاعداً الثلث بالسوية |
+| `radd_no_asaba` | عصبہ نہیں — باقی نسبی ذوی الفروض پر رد | Asaba nahi — baqi nasabi zawil furooz par radd | No residuary — remainder returned to blood sharers | الرد على ذوي الفروض النسبية |
+| `no_radd_spouse` | میاں بیوی پر رد نہیں | Miyan biwi par radd nahi | No return to spouses | لا يُرَدُّ على الزوجين |
+| `akhyafi_equal` | اخیافی میں مرد عورت برابر | Akhyafi mein mard aurat barabar | Maternal siblings share equally | ذكرهم وأنثاهم سواء |
+
 > Yeh list har Meeraas sabaq ke saath barhti rahegi.

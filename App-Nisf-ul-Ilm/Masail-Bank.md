@@ -1,6 +1,6 @@
 # Masail Bank — App ka test
 
-> Ustad sahib ki PDF (1 Dec 2026) ke masail. "Ustad ka hal" class mein hal hone par bharein. App ka jawab is se **100% milna** chahiye.
+> Ustad sahib ki PDF (1 Dec 2026; **naya nuskha v2, 43 safhe — 8 Dec 2026**) ke masail. "Ustad ka hal" class mein hal hone par bharein. App ka jawab is se **100% milna** chahiye.
 
 | ID | Bab | Waris | Ustad ka hal | App ka hal | Match? |
 |---|---|---|---|---|---|
@@ -13,10 +13,13 @@
 | J-3 | Jadd | Jadd-e-saheeh, umm | ✅ D8 — Masla **3**: Maa sulus **1** · Jadd asaba **2** (baap nahi, aulad nahi) | | |
 | J-4 | Jadd | Jadd-e-saheeh, ab, bint-ul-ibn | ✅ D8 — Masla **6**: Jadd **mahroom** · Poti nisf **3** · Baap suddus 1 + asaba 2 = **3** → aasan shakl: masla **2**, 1 : 1 | | |
 | J-5 | Jadd | Jadd, ibn-ul-ibn | ✅ D8 — Masla **6**: Jadd suddus **1** · Pota asaba **5** | | |
-| A-1 | Akhyafi | Akhyafi behan, baap | | | |
-| A-2 | Akhyafi | Akhyafi bhai, beti | | | |
-| A-3 | Akhyafi | Akhyafi behan, akhyafi bhai | | | |
-| A-4 | Akhyafi | Akhyafi behan, akhyafi bhai, pota | | | |
+| A-1 | Akhyafi | Akhyafi behan, baap | ✅ D9 — Masla **1**: Behan **mahroom** (usool — baap; kalala nahi) · Baap asaba **1** (sara maal) | | |
+| A-2 | Akhyafi | Akhyafi bhai, beti | ✅ D9 — Masla **2**: Bhai **mahroom** (furoo — beti) · Beti nisf 1 + **radd** 1 = **2** → aasan shakl: masla **1**, sara maal beti ko | | |
+| A-3 | Akhyafi | Akhyafi behan, akhyafi bhai | ✅ D9 — Masla **3**: dono ka sulus 1 + **radd** 2 = **3**, **barabar** (1.5 : 1.5) → aasan shakl: masla **2**, 1 : 1 | | |
+| A-4 | Akhyafi | Akhyafi behan, akhyafi bhai, pota | ✅ D9 (takhti par **3** akhyafi behnein + 1 bhai) — Masla **1**: sab akhyafi **mahroom** (furoo — pota) · Pota asaba **1** | | |
+| A-5 | Akhyafi | Akhyafi behan, 2 akhyafi bhai, poti | Masla **2**: akhyafi **mahroom** (furoo — poti) · Poti nisf 1 + **radd** 1 = **2** → aasan: sara maal poti ko | | |
+| A-6 | Akhyafi | 3 akhyafi behnein, 2 akhyafi bhai | Masla **3**: sulus 1 + **radd** 2 = **3** → aasan shakl: masla **5** — behnein **3**, bhai **2** (har ek ko 1, barabar) | | |
+| A-7 | Akhyafi | 2 akhyafi behnein, akhyafi bhai, jadd, ab | Masla **1**: akhyafi **mahroom** (usool) · Jadd **mahroom** (wasta) · Baap asaba **1** | | |
 | Z-1 | Zauj/Zauja | Zauj, bint | | | |
 | Z-2 | Zauj/Zauja | Zauj, akhyafi behan | | | |
 | Z-3 | Zauj/Zauja | Zauj, ibn-ul-ibn | | | |
@@ -24,10 +27,17 @@
 | Z-5 | Zauj/Zauja | Zauja, ibn | | | |
 | Z-6 | Zauj/Zauja | Zauja, bint-ul-ibn | | | |
 | Z-7 | Zauj/Zauja | Zauja, bint | | | |
+| Z-9 | Zauj/Zauja | Zauj, 3 bete | | | |
+| Z-10 | Zauj/Zauja | 3 zaujat, 2 betiyan, jadd, ab | | | |
+| Z-11 | Zauj/Zauja | Zauj, 2 betiyan, jadd, ab | | | |
 | N-1 | Bint | Bint, bint | | | |
 | N-2 | Bint | Zauja, bint | | | |
-| N-3 | Bint | Ibn, bint | | | |
+| N-3 | Bint | Ibn, 3 banat (PDF v2; pehle: ibn, bint) | | | |
 | N-4 | Bint | Bint, ibn | | | |
+| N-5 | Bint | 3 banat, jadd | | | |
+| N-6 | Bint | Zauja, 4 banat | | | |
+| N-7 | Bint | 3 ibn, 3 banat | | | |
+| N-8 | Bint | Zauj, ibn | | | |
 | P-1 | Bint-ul-ibn | Bint-ul-ibn, ibn | | | |
 | P-2 | Bint-ul-ibn | Bint-ul-ibn | | | |
 | P-3 | Bint-ul-ibn | Bint-ul-ibn, bint | | | |
@@ -39,7 +49,7 @@
 | P-9 | Bint-ul-ibn | Bint-ul-ibn, bint, ibn ibn-ul-ibn | | | |
 | T-1 | Tashbib | 3 fariq (PDF ka aakhri naqsha) | | | |
 
-Total: 34 masail (+5 extra). **9 hal ho chuke (B-1…B-4, J-1…J-5)**. Aage ke sabaq ke masail yahin add honge.
+Total: **44 masail** (PDF v2 — A-5…A-7, Z-9…Z-11, N-5…N-8 naye) (+6 extra). **16 hal ho chuke (B-1…B-4, J-1…J-5, A-1…A-7)**. Aage ke sabaq ke masail yahin add honge.
 
 > Day 6 (2 Dec 2026): koi naya hal kiya hua masla nahi — Ustad sahib ne kaha mahjoob ke asar ki misalein aage aayengi.
 
@@ -66,4 +76,19 @@ Total: 34 masail (+5 extra). **9 hal ho chuke (B-1…B-4, J-1…J-5)**. Aage ke 
 | J-6 | Baap, par-poti | — | Ustad ka hukm (hal nahi): baap ko **suddus + asaba** — par-poti beti ki jagah | | |
 | Z-8 | Zauja, ibn, bint | — | Ustad ka hukm: aulad ho to biwi ko **sumun (1/8)** (pehle zuban se "suddus" nikla, phir durust kiya) — poora hal ⏳ | | |
 | T-2 | Kisi waris ka suddus (paise mein) | 50 lakh | Ustad: "pehle hissa maloom karo, phir calculator" — 50,00,000 ÷ 6 = **8,33,333.33** | | |
+
+> **Day 9 (8 Dec 2026):** Ustad sahib ne takhti par **A-1 se A-4** aur **3 mazeed** masail hal kiye (7 takhtiyan). Notes:
+> - **Radd** pehli dafa amal mein: asaba na ho to baqi **nasabi zawil furooz** par unhi ke tanasub se (A-2, A-3, A-5, A-6).
+> - Akhyafi mein **muzakkar = muannas** (2:1 nahi) — A-3, A-6.
+> - Transcript ne kai jagah "suddus/sulus" gadmad kiye; hal takhti ke mutabiq.
+> - PDF v2 ke A-2 mein "**2** akhyafi bhai, beti" hai (takhti par 1 bhai) — hukm wahi: bhai mahroom, sara maal beti ko.
+> - Z-8 ID pehle se extra test (D8) ke liye istemal ho chuka, is liye PDF v2 ke naye zauj masail **Z-9…Z-11** (PDF mein do dafa "8" chhapa hai).
+
+### Extra test (Day 9 — sawal jawab se)
+
+> A-5…A-7 ab Ustad sahib ki PDF v2 (safha 33) mein bhi hain — upar asli list mein muntaqil kar diye.
+
+| ID | Waris | Tarka | Ustad ka hal | App ka hal | Match? |
+|---|---|---|---|---|---|
+| A-8 | 2 akhyafi behnein, 2 akhyafi bhai, nani | — | Ustad ka hukm (poora hal nahi): akhyafi **mahroom nahi** (usool mein muzakkar nahi) → **sulus**. Nani (jadda-e-saheeha) ka hissa ⏳ | | |
 

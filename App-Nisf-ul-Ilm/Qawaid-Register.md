@@ -37,7 +37,7 @@
 | 1 | Raqq (ghulami) — wafir ya naqis (mudabbar bhi) | Sab | `isSlave` → remove |
 | 2 | Qatl-e-moris — sirf woh qatl jis mein qisas ya kaffara ho | Sab | `killedDeceased` + `qatlType` (table 4a) |
 | 3 | Ikhtilaf-e-deenain (murtad kisi ka waris nahi; kuffar aapas mein ek millat) | Muslim/kafir | `religion` compare |
-| 4 | Ikhtilaf-e-darain — haqiqatan (harbi-zimmi; 2 harbi alag mulk) ya hukman (musta'min-zimmi) | Sirf kuffar | `dar` compare (sirf jab dono kafir) |
+| 4 | Ikhtilaf-e-darain — haqiqatan (harbi-zimmi; 2 harbi alag mulk) ya hukman (musta'min-zimmi) | Sirf kuffar | `dar` compare (sirf jab dono kafir) — D9: **aam alag mulk** (jang/dushmani nahi) hon to waris |
 
 ### 4a. Qatl ki 5 qismein (D6) — kab mahroom?
 | # | Qism | Misal | Qisas | Diyat | Kaffara | Mahroom? |
@@ -66,7 +66,7 @@ Rule: `mahroom = qisas || kaffara` → types 1-4. Kaffara: ghulam azad ya 60 mus
 |---|---|
 | Baap ✅ D7, D8 | Aulad nahi: asaba (*at-ta'seeb al-mahz*) · Muzakkar aulad: 1/6 (*al-farz al-mutlaq*) · Sirf muannas aulad: 1/6 + asaba (*al-farz wat-ta'seeb ma'an*) — **sirf mayyit ki aulad par mauqoof** (B-1…B-4 se test). Par-poti = beti ki jagah (D8) |
 | Jadd-e-saheeh ✅ D8 | **4 ahwal:** Baap zinda: **mahjoob** (wasta) — phir aulad dekhne ki zaroorat nahi · Baap nahi + aulad nahi: **asaba** · Baap nahi + muzakkar aulad: **1/6** · Baap nahi + sirf muannas aulad: **1/6 + asaba** (J-1…J-5 se test) |
-| Akhyafi bhai/behan | Usool/furoo hon: mahjoob · 1: 1/6 · 2+: 1/3 barabar (muzakkar = muannas) |
+| Akhyafi bhai/behan ✅ D9 | **3 ahwal:** Usool (sirf **muzakkar**: baap, jadd-e-saheeh) ya furoo (aulad) hon: **mahjoob** · Mayyit **kalala** + akhyafi **1**: **1/6** · kalala + **2+**: **1/3 barabar** (muzakkar = muannas — 2:1 nahi). **Maa, nani, dadi** se mahjoob nahi. Ahwal: apni tadad + usool/furoo par mauqoof (A-1…A-8 se test) |
 | Zauj | Aulad nahi: 1/2 · Aulad: 1/4 |
 | Zauja | Aulad nahi: 1/4 · Aulad: 1/8 (kai biwiyan: wahi hissa barabar) |
 | Bint | 1: 1/2 · 2+: 2/3 · Beta ho: asaba bil-ghair (2:1) |
@@ -77,9 +77,9 @@ Rule: `mahroom = qisas || kaffara` → types 1-4. Kaffara: ghulam azad ya 60 mus
 | Term | Rule |
 |---|---|
 | Aulad | Bila wasta ya muzakkar ke wasta se (beta, beti, pota, poti...) — nawasa/nawasi nahi |
-| Usool | Baap, jadd-e-saheeh |
+| Usool | Baap, jadd-e-saheeh — **ahwal mein sirf muzakkar usool**; maa, dadi, nani shamil nahi (D9) |
 | Furoo | Aulad neeche tak |
-| Kalala | Usool aur furoo zinda nahi |
+| Kalala | Usool (baap, jadd-e-saheeh) aur furoo (aulad) zinda nahi — nawasa/nawasi hon to bhi kalala; **akhyafi sirf kalala mein waris** (D9) |
 | Jadd-e-saheeh | Rishte mein aurat nahi |
 | Jadda-e-saheeha | Rishte mein jadd-e-fasid nahi — **aurat ka wasta ho sakta hai** (nani = saheeha; nana ki maa = fasida) (D7) |
 | Auraton ki hadd | Ek jins ki auraton ko furooz mein max 2/3 |
@@ -96,7 +96,7 @@ Rule: `mahroom = qisas || kaffara` → types 1-4. Kaffara: ghulam azad ya 60 mus
 | Jaddaat | Upar ki sab auratein "door ki maaen" — nani, dadi, parnani … (D8) |
 | Jadd-e-fasid (misal) | Dada ka nana (dada ki maa ka baap) — beech mein aurat (D8) |
 
-## 8. Hisaab ke qadam — jo D7, D8 mein dikhaye gaye (ibtidai)
+## 8. Hisaab ke qadam — jo D7, D8, D9 mein dikhaye gaye (ibtidai)
 | # | Qadam | Engine |
 |---|---|---|
 | 1 | **Asaba ki tarteeb:** pehle furoo (aulad), phir usool (baap, dada) — muzakkar aulad ho to wahi asaba | `asabaOrder = [furoo, usool, ...]` |
@@ -110,6 +110,9 @@ Rule: `mahroom = qisas || kaffara` → types 1-4. Kaffara: ghulam azad ya 60 mus
 | 9 | **Mukhtasar jawab (D8):** sail ko aasan shakl — masla 6 mein 3 : 3 ho to "2 hisse, 1 : 1" | `display = reduceByGcd(shares)` — dono dikhao (asl hal + mukhtasar) |
 | 10 | **Hisson ka rishta (D8, Siraji):** *'ala-t-taz'eef wat-tanseef* — 1/8→1/4→1/2 aur 1/6→1/3→2/3 (8 aur 6 ke adad se) | `fractions` table; asl-e-masla ke liye mufeed |
 | 11 | **Paise mein (D8):** pehle hissa maloom karo, phir tarka ÷ masla × hissa (50 lakh ÷ 6 = 1 suddus) | `amount = tarka * share` (fraction) — rounding UI mein |
+| 12 | **Radd (D9) — amal:** furooz de kar baqi bache, asaba **na** ho (darja 2 nahi; 3–4 mu'tiq aaj nahi) → **5wan darja: nasabi zawil furooz par radd** — **zaujain par nahi**; *hisson ke tanasub se* = barabar the to barabar, kami-beshi thi to usi nisbat se | `if remainder>0 and no asaba: distribute remainder to nasabi sharers ∝ shares` |
+| 13 | **2:1 qaida (D9):** bhai behan ikatthe — beta/beti, pota/poti, haqiqi, allati: **muzakkar = 2 muannas** · **istisna: akhyafi — barabar** | `ratio = 1:1 if akhyafi else 2:1` |
+| 14 | **Sail ko jawab (D9):** radd ke baad aksar "sara maal X ko" ya "N hisse" — masla 3 (1+2) → 5 sar ho to masla **5** | `display = reduceByGcd(sharesPerHead)` |
 
 ## 9. ⏳ Abhi aana hai
-Asl-e-masla ke poore qawaid, awl, radd ka tareeqa, tasheeh ke qawaid, takhrij, munasikha, zawil arham ki tarteeb, maa / jadda / behnon / zauj / zauja / akhyafi ke ahwal (D8 mein sirf hukm suna: biwi aulad ke saath 1/8, maa 1/3), hamal / mafqood / ghareeq waghera.
+Asl-e-masla ke poore qawaid, awl, radd ka tareeqa, tasheeh ke qawaid, takhrij, munasikha, zawil arham ki tarteeb, maa / jadda / behnon / zauj / zauja ke ahwal (akhyafi ✅ D9) (D8 mein sirf hukm suna: biwi aulad ke saath 1/8, maa 1/3), hamal / mafqood / ghareeq waghera.
