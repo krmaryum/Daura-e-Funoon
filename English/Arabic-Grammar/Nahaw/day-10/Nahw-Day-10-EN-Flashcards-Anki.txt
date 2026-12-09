@@ -1,0 +1,58 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Third kind of ghayr mutamakkin?	The relative nouns (asmāʾ mawṣūlah).
+Definition of a relative noun?	One that needs a pronoun in its ṣilah that refers back to the relative noun.
+Mistake in the book's definition?	It says 'refers to the ṣilah' — correct: 'refers to the relative noun' (scribe's error).
+What is the ṣilah?	The sentence after the relative noun — verbal or nominal.
+Why must the ṣilah have a pronoun?	It refers to the relative noun — only then is the sentence complete.
+Why memorise their meanings?	They occur very often in Qurʾān translation.
+alladhī?	Masc. singular — the one man who.
+alladhāni and alladhayni?	Masc. dual — nominative / acc.-gen. — the two men who.
+alladhīna?	Masc. plural — all the men who.
+allatī?	Fem. singular — the one woman who.
+allatāni and allatayni?	Fem. dual — nominative / acc.-gen. — the two women who.
+Fem. plural relatives?	allātī and allawātī — all the women who.
+mā and man?	mā: that which — non-rational · man: the one who — rational.
+mā for rational beings — example?	illā mā malakat aymānukum — mā = slave-women.
+man for non-rational — example?	fa-minhum man yamshī ʿalā baṭnihi — snakes etc.
+ayyun and ayyatun?	The man who (masc.) / the woman who (fem.).
+Two kinds of dhū?	Muʿrab: among the six nouns, 'possessor' · mabnī (of Ṭayyi'): = alladhī.
+jāʾanī dhū ḍarabaka means?	jāʾanī alladhī ḍarabaka — the one who struck you came to me.
+Where is the relative al-?	At the start of an ism fāʿil or ism mafʿūl — = alladhī.
+aḍ-ḍārib and al-maḍrūb?	alladhī ḍaraba (who struck) · alladhī ḍuriba (who was struck).
+How many cases do ayyun/ayyatun have?	4 — one mabnī, three muʿrab.
+'Head of the ṣilah' means?	The first word of the ṣilah — its subject (e.g. huwa).
+When is ayy mabnī?	When it is muḍāf, its muḍāf ilayh is present, and the head of the ṣilah is omitted.
+Example of the mabnī case?	ayyuhum ashaddu ʿalā r-raḥmāni ʿitiyyā — orig. ayyuhum huwa ashaddu.
+First muʿrab case?	Both present — ayyuhum huwa qāʾimun.
+Second muʿrab case?	Both omitted — ayyun qāʾimun.
+Third muʿrab case?	Muḍāf ilayh omitted, head present — ayyun huwa qāʾimun (reverse of the mabnī case).
+Translate ayyuhum huwa qāʾimun.	Whichever of them, he is the one standing.
+Easy test for mabnī ayy?	Muḍāf ilayh present and subject absent — everything else is muʿrab.
+What comes before tarkīb?	Translation — word by word; literal first, idiomatic later.
+Analysis of hādhā ʿabdī?	hādhā demonstrative subject · ʿabd muḍāf · ī gen. attached muḍāf ilayh · together predicate · nominal declarative.
+Translate hādhā ʿabdī.	This is my servant — 'servant' feels nicer than 'slave'.
+Two cases of genitive attached?	After a preposition · as the muḍāf ilayh of a noun.
+nā in hādhā kitābunā?	Genitive attached — muḍāf ilayh of the noun kitāb.
+Analysis of huwa-lladhī khalaqakum?	huwa nom. detached subject · alladhī relative · khalaqa verb + hidden huwa doer (refers to alladhī) + kum acc. attached object = ṣilah · relative + ṣilah = predicate · nominal declarative.
+Literal translation of huwa-lladhī khalaqakum?	He is the One who created you.
+Pronoun inside a verb?	Nominative attached (not detached) — the doer.
+Pronoun after a verb?	Accusative attached — the object.
+Why 'return' the pronoun?	Then the text is complete and the meaning clear — otherwise incomplete.
+Analysis of hādha-r-rajulu khālī?	hādhā demonstrative + ar-rajul mushār ilayh = subject · khāl muḍāf + ī muḍāf ilayh = predicate · nominal declarative.
+Meaning of khālī?	My maternal uncle.
+How detailed should tarkīb be?	Brief — so it doesn't become a burden.
+What was 'chain tarkīb'?	The old method — a full chain for each word (particle, declinable, muʿrab, iʿrāb, governor…) — no longer needed.
+How to use a dictionary?	Find the pattern → fāʾ, ʿayn, lām → the fāʾ letter's section → forms and meanings.
+Root letters of khalaqa?	kh, l, q — look under khāʾ.
+Several meanings — which one?	From the context — you sense it while translating.
+Which book is the exercise from?	Tasheel-un-Nahw — Nahw Meer in Persian + exercises; not a commentary.
+The old syllabus order?	Meer, then Miʾat ʿĀmil with analyses, then Sharḥ Miʾat ʿĀmil — now Tasheel, then Sharḥ Miʾat ʿĀmil.
+When is the test?	End of the month (written, Nahw Meer so far) · whole book after two months.
+Plan for Lesson 11?	No new lesson — full analysis of page 17.
+Omitted ʿāʾid?	The ṣilah's pronoun not written — mā taʿbudūna = mā taʿbudūnahu.
+ayy in ayyukum ḍaraba zaydan?	Interrogative — not relative.
+Two kinds of asmāʾ al-afʿāl?	Imperative sense (ruwayda, bala, ḥayyahal, halumma) · past sense (hayhāta, shattāna) — not yet taught.
+hayhāta and shattāna?	hayhāta = baʿuda · shattāna = iftaraqa.
