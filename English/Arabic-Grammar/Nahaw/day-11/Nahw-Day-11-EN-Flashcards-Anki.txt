@@ -1,0 +1,53 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Fourth kind of mabnī?	Verbal nouns — two kinds: imperative sense and past sense.
+Verbal nouns with imperative sense?	ruwayda, bal-ha, ḥayyahal, halumma.
+ruwayda means?	amhil — give respite.
+bal-ha means?	daʿ — leave.
+ḥayyahal means?	iʾti — come.
+halumma means?	iʾti — come; or uḥḍur — be present.
+Verbal nouns with past sense?	hayhāta (baʿuda — it is far) and shattāna (iftaraqa — they differ).
+Are these the only verbal nouns?	No — more exist; these are given for brevity.
+Fifth kind of mabnī?	Sound nouns — aṣwāt, plural of ṣawt (sound).
+uḥ uḥ?	Sound of coughing.
+uff?	Sound of pain.
+bakh?	Sound of joy.
+nakh?	Sound for making a camel kneel.
+ghāq?	Crow's call — the big crow (ḍhoḍar).
+'Analysis follows meaning' means?	Once you have the meaning, you have the tarkīb — give an analytic translation.
+How is the ʿāʾid translated?	'who (did)'.
+Translate tabāraka-lladhī nazzala-l-furqān.	Blessed is the One who sent down the Criterion.
+In tabāraka-lladhī …, what is relative + ṣilah?	The doer of tabāraka — verbal declarative sentence.
+Doer of nazzala?	Hidden huwa (optionally hidden) — refers to alladhī.
+When is a separating pronoun used?	When the predicate is definite — between subject and predicate (Hidāyat an-Naḥw).
+Analysis of ulāʾika humu-l-mufliḥūn?	ulāʾika subject · hum separating pronoun · al-mufliḥūn predicate — not first/second subject.
+Noun without al- before a relative?	They form muḍāf + muḍāf ilayh — qawla-llatī.
+Translate qad samiʿa-llāhu qawla-llatī tujādiluka.	Indeed Allah has heard the words of the woman who was disputing with you.
+Whose incident is this verse about?	Khawlah bint Thaʿlabah (r.a.).
+In qawla-llatī tujādiluka, relative + ṣilah becomes?	muḍāf ilayh; muḍāf + muḍāf ilayh = object of samiʿa.
+Doer of tujādilu?	hiya — refers to allatī.
+In ʿalimat nafsun mā aḥḍarat, the pronoun of aḥḍarat refers to?	nafs — not the relative.
+The -t of aḥḍarat?	Feminine marker — not the doer; the doer is hiya.
+In iyyāka naʿbudu, iyyāka is?	Acc. detached pronoun, fronted object — not a subject.
+iyyā- at the start of a sentence?	Always an object — the object pronoun not attached to its governor.
+Pronoun in naʿbudu?	naḥnu — 1st person plural, nom. attached (hidden).
+The two clauses of iyyāka naʿbudu wa-iyyāka nastaʿīn?	First maʿṭūf ʿalayh, second maʿṭūf — wa is the conjunction.
+Original of nastaʿīnu?	nastaʿwinu.
+Derivation of nastaʿīnu?	Wāw voweled after a silent letter — vowel moves back; then silent wāw after kasrah becomes yāʾ.
+lā yarjūna in tarkīb?	Just call it 'verb' — lā on a muḍāriʿ; -ū is the doer.
+The lām of liqāʾanā?	Not a preposition — liqāʾ is a maṣdar (laqiya); liqāʾa muḍāf, nā muḍāf ilayh.
+Where is the ʿāʾid in lā aʿbudu mā taʿbudūn?	Omitted — taʿbudūnahu.
+How to spot an omitted ʿāʾid?	The ṣilah comes and no returning pronoun is visible.
+Omitted from what?	Only the wording — the meaning keeps it.
+Original of man yashāʾu?	yashāʾuhu — omitted ʿāʾid.
+Two points from 'wa-biʾrī dhū ḥafartu wa-dhū ṭawaytu'?	dhū = alladhī (Ṭayyi'), and an omitted ʿāʾid (ḥafartuhu, ṭawaytuhu).
+Translate that verse.	The water (spring) is my father's and grandfather's, and my well is the one I dug and lined.
+Firm rule: noun + pronoun + al- noun?	Qualified + qualifier — first qualified, second qualifier.
+Where is that rule very common?	Sharḥ Miʾat ʿĀmil — 'don't let it slip'.
+Example of the rule?	ʿalā niʿamihi-sh-shāmilati wa-ālāʾihi-l-kāmilah — niʿamihi qualified, ash-shāmilah qualifier.
+Analysis of udhkurū niʿmatiya-llatī anʿamtu?	udhkurū verb + -ū doer · niʿmatiya qualified · allatī anʿamtu qualifier · → object · verbal performative sentence.
+Doer of udhkurū?	The -ū pronoun — not 'antum'.
+Why a fatḥah on the yāʾ of niʿmatiya?	Usually kasrah; another vowel signals a special cause (heaviness) — Irshād aṣ-Ṣarf.
+What changed from Lesson 10's suggestion?	Sentence 69: only the separating pronoun — drop 'or second subject'.
