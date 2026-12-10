@@ -21,6 +21,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 07 | I'aada, jadd sahih vs jadda sahiha, mahroom/mahjoob, baap ke 3 ahwal, aulad ki muraad, 4 masa'il, asaba bil-ghair | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day07-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day07-Flashcards.html) |
 | Day 08 | Siraji ka tarjama, tazeef/tanseef, nafar, asabat ki tarteeb, baap ke 3 aur jadd ke 4 ahwal, 5 masail | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day08-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day08-Flashcards.html) |
 | Day 09 | I'aada, akhyafi ke 3 ahwal, usool/furoo, kalala, lil-dhakari mithlu hazzil unthayayn, radd, 7 masail | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day09-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day09-Flashcards.html) |
+| Day 10 | Sanad aur 80% hazri, aada, zauj ke 2 ahwal, zauja ke 2 ahwal, kai biwiyan, aulad, 9 masail (4, 6, 8, 12, 24), bint ke 3 ahwal, sulusan ki hadd, radd, 2:1 | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day10-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day10-Flashcards.html) |
 
 ## How it works
 
@@ -33,12 +34,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day10-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day11-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Wirasat-Day10-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Wirasat-Day11-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---
