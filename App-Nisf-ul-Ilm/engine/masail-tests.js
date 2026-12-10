@@ -1,6 +1,6 @@
 /* Masail-Bank ke test — Ustad sahib ki takhti ka hal (expected) vs engine.
  * expect: har waris ka KUL hissa (fraction "n/d"; mahjoob = "0").
- * status: 'ustad' = takhti se pakka hal · 'tajweez' = notes ki tajweez (Ustad sahib se milana hai) · 'pending' = qaida abhi nahi padha
+ * status: 'ustad' = takhti se pakka hal · 'tajweez' = notes ki tajweez (Ustad sahib se milana hai) · 'pending' = qaida abhi nahi padha · 'bahar' = doosre calculator se tasdeeq
  */
 (function (root) {
   const T = [
@@ -42,6 +42,7 @@
     { id: 'N-5', day: 10, status: 'tajweez', heirs: { bint: 3, jadd: 1 }, expect: { bint: '2/3', jadd: '1/3' }, ustad: '📝 Masla 9: har beti 2 · jadd 3' },
     { id: 'N-6', day: 10, status: 'tajweez', heirs: { zauja: 1, bint: 4 }, expect: { zauja: '1/8', bint: '7/8' }, ustad: '📝 Masla 32: zauja 4 · har beti 7' },
     { id: 'N-7', day: 10, status: 'tajweez', heirs: { ibn: 3, bint: 3 }, expect: { ibn: '2/3', bint: '1/3' }, ustad: '📝 Sar 9: har beta 2 · har beti 1' },
+    { id: 'X-1', day: 10, status: 'bahar', heirs: { zauja: 1, bint: 2, ab: 1, umm: 1 }, expect: { zauja: '1/9', bint: '16/27', ab: '4/27', umm: '4/27' }, ustad: 'Bahar ki tasdeeq — tahirmadani.com: masla 27 (awl) — biwi 3 · betiyan 16 · baap 4 · maa 4 (Minbariyya)' },
     { id: 'N-8', day: 10, status: 'tajweez', heirs: { zauj: 1, ibn: 1 }, expect: { zauj: '1/4', ibn: '3/4' }, ustad: '📝 Masla 4: zauj 1 · beta 3' }
   ];
   if (typeof module !== 'undefined' && module.exports) module.exports = T; else root.MASAIL_TESTS = T;

@@ -66,7 +66,7 @@
   <section class="card" id="testsCard">
     <h2>1. Masail-Bank test</h2>
     <div class="sum" id="sum"></div>
-    <p class="mut">✅ engine = Ustad sahib · ❌ farq · 📝 notes ki tajweez (Ustad sahib se milana hai) · ⏳ qaida abhi nahi padha (engine ka jawab sirf dikhaya)</p>
+    <p class="mut">✅ engine = Ustad sahib · ❌ farq · 📝 notes ki tajweez (Ustad sahib se milana hai) · 🌐 doosre calculator se tasdeeq · ⏳ qaida abhi nahi padha (engine ka jawab sirf dikhaya)</p>
     <table>
       <thead><tr><th>ID</th><th>Waris</th><th>Ustad sahib</th><th>Engine (mukhtasar)</th><th>Natija</th></tr></thead>
       <tbody id="rows"></tbody>
@@ -99,7 +99,7 @@ const nm = (k, lang) => E.HEIRS[k][lang || 'ro'];
 const heirsTxt = h => Object.entries(h).map(([k, n]) => (n > 1 ? n + ' × ' : '') + nm(k)).join(', ');
 
 // 1. Tests
-let ok = 0, bad = 0, taj = 0, pen = 0;
+let ok = 0, bad = 0, taj = 0, pen = 0, bah = 0;
 const rows = document.getElementById('rows');
 for (const t of T) {
   const r = E.solve(t.heirs);
@@ -108,6 +108,7 @@ for (const t of T) {
   let mark;
   if (t.status === 'ustad') { match ? ok++ : bad++; mark = match ? '✅' : '❌'; }
   else if (t.status === 'tajweez') { taj++; mark = (match ? '📝✅' : '📝⚠️'); }
+  else if (t.status === 'bahar') { bah++; mark = (match ? '🌐✅' : '🌐❌'); }
   else { pen++; mark = '⏳'; }
   const eng = 'Masla ' + r.mukhtasar + ': ' + r.groups.map(g => nm(g.key).split(' (')[0] + ' ' + (g.blocked ? 'mahjoob' : g.inMukhtasar)).join(' · ')
             + (r.flags.length ? ' <span class="mut">[' + r.flags.join(', ') + ']</span>' : '');
@@ -118,7 +119,7 @@ for (const t of T) {
 document.getElementById('sum').innerHTML =
   `<span class="pill ok">Ustad ke masail: ${ok} / ${ok + bad} ✅</span>` +
   (bad ? `<span class="pill bad">${bad} ❌</span>` : '') +
-  `<span class="pill w">📝 tajweez: ${taj}</span><span class="pill w">⏳ pending: ${pen}</span>`;
+  `<span class="pill ok">🌐 bahar ki tasdeeq: ${bah}</span><span class="pill w">📝 tajweez: ${taj}</span><span class="pill w">⏳ pending: ${pen}</span>`;
 
 // 2. Calculator — 4 zabanein
 const I = window.MeeraasI18n;
