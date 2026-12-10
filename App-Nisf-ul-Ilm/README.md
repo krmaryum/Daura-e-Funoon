@@ -56,3 +56,5 @@ After each Meeraas lesson, say: **«app file bhi update karo»** — the Qawaid 
 > ⚠️ **Disclaimer:** This is an educational aid, **not a fatwa**. Consult a mufti before any actual division of an estate. / Yeh taleemi madad hai, **fatwa nahi**. Amli taqseem se pehle mufti sahib se rujoo karein.
 
 Prepared by / Tayyar karda: محمد خالد خان (Muhammad Khalid Khan)
+
+Feedback / Raye ya ghalti: **nisfulilm.app [at] gmail [dot] com** (app ke andar «Raye / ghalti batayen» ka button masle ke saath email khol deta hai)

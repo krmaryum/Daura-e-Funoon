@@ -1,6 +1,11 @@
 /* Nisf-ul-Ilm — 4 zabanon ki ibarat (UI, wajah, qadam). ro = Roman Urdu, ur = اردو, en = English, ar = العربية */
 (function (root) {
   const UI = {
+    by:        { ro: 'Tayyar karda: Muhammad Khalid Khan', ur: 'تیار کردہ: محمد خالد خان', en: 'Prepared by: Muhammad Khalid Khan', ar: 'إعداد: محمد خالد خان' },
+    contact:   { ro: 'Raye / ghalti batayen', ur: 'رائے / غلطی بتائیں', en: 'Feedback / report a mistake', ar: 'ملاحظة / الإبلاغ عن خطأ' },
+    contactTo: { ro: 'Email', ur: 'ای میل', en: 'Email', ar: 'البريد' },
+    mailSubj:  { ro: 'Nisf-ul-Ilm — raye / ghalti', ur: 'نصف العلم — رائے / غلطی', en: 'Nisf-ul-Ilm — feedback / mistake', ar: 'نصف العلم — ملاحظة' },
+    mailBody:  { ro: 'Assalamu alaikum,\n\nMeri raye / ghalti:\n\n\n--- Masla ---\n', ur: 'السلام علیکم،\n\nمیری رائے / غلطی:\n\n\n--- مسئلہ ---\n', en: 'Assalamu alaikum,\n\nMy feedback / the mistake:\n\n\n--- Case ---\n', ar: 'السلام عليكم،\n\nملاحظتي:\n\n\n--- المسألة ---\n' },
     title:     { ro: 'Khud hisaab lagayen', ur: 'خود حساب لگائیں', en: 'Calculate yourself', ar: 'احسب بنفسك' },
     printTitle:{ ro: 'Nisf-ul-Ilm — Meeraas ka hisaab', ur: 'نصف العلم — میراث کا حساب', en: 'Nisf-ul-Ilm — Inheritance calculation', ar: 'نصف العلم — حساب الميراث' },
     lang:      { ro: 'Zaban', ur: 'زبان', en: 'Language', ar: 'اللغة' },
