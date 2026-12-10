@@ -133,11 +133,13 @@
     steps.push('Furooz ka majmua: ' + str(furzSum) + ' · asl-e-masla: ' + asl); S('furz_sum', { sum: str(furzSum), asl });
 
     // 5. Awl
+    let awlBase = 0;
     if (cmp(furzSum, ONE) > 0) {
       flags.push('awl');
       const newBase = furzSum.n * (asl / furzSum.d);
       steps.push('⚠️ Awl: hisse masle se barh gaye — ' + asl + ' → ' + newBase + ' (awl ke qawaid abhi nahi padhe)'); S('awl', { from: asl, to: newBase });
-      Object.values(g).forEach(x => { if (!x.blocked) x.furz = div(x.furz, furzSum); });
+      Object.values(g).forEach(x => { if (!x.blocked) { x.furz0 = x.furz; x.furz = div(x.furz, furzSum); } });
+      awlBase = newBase;
       furzSum = ONE;
     }
 
@@ -170,7 +172,9 @@
     const groups = Object.values(g).map(x => ({
       key: x.key, name: HEIRS[x.key], count: x.count, blocked: x.blocked,
       share: total[x.key], perHead: x.blocked ? Z : div(total[x.key], F(x.count)), why: x.why,
-      furz: x.blocked ? Z : x.furz,                                   // muqarrar hissa (farz)
+      furz: x.blocked ? Z : (x.furz0 || x.furz),                      // muqarrar hissa (farz) — asal, awl se pehle
+      furzAwl: x.blocked ? Z : x.furz,                                // awl ke baad (awl na ho to wahi)
+      furzInAsl: x.blocked ? Z : mul(x.furz0 || x.furz, F(asl)),        // asl-e-masla mein farz ke hisse
       extra: x.blocked ? Z : sub(total[x.key], x.furz),               // farz ke baad mazeed
       extraKind: asabaKeys.includes(x.key) ? 'asaba' : (x.why.includes('radd_no_asaba') ? 'radd' : (x.why.includes('spouse_fallback') ? 'baqi' : ''))
     }));
@@ -185,9 +189,9 @@
       x.inTasheeh = x.blocked ? 0 : mul(x.share, F(tasheeh)).n;
       x.perHeadInTasheeh = x.blocked ? 0 : mul(x.perHead, F(tasheeh)).n;
     });
-    return { status: 'ok', groups, aslMasla: asl, mukhtasar, tasheeh, steps, stepKeys, flags, hasChild };
+    return { status: 'ok', groups, aslMasla: asl, awlBase, mukhtasar, tasheeh, steps, stepKeys, flags, hasChild };
   }
 
-  const api = { solve, HEIRS, F, str, cmp, version: '0.1.3 (Day 1-10)' };
+  const api = { solve, HEIRS, F, str, cmp, version: '0.1.4 (Day 1-10)' };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.MeeraasEngine = api;
 })(typeof self !== 'undefined' ? self : this);

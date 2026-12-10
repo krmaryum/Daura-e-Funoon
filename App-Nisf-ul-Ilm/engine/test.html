@@ -155,12 +155,12 @@ function calc() {
   document.getElementById('print').disabled = false;
   const why = g => g.why.map(w => (I.WHY[w] || {})[lang] || w).join(' · ');
   const step = s => { let x = (I.STEP[s.k] || {})[lang] || s.k; for (const [p, v] of Object.entries(s.p)) x = x.replace('{' + p + '}', p === 'heirs' ? v.map(k => nm(k, lang)).join('، ') : '<span class="ltr">' + v + '</span>'); return x; };
-  out.innerHTML = `<h3>${tr('result')} — ${tr('asl')} <span class="ltr">${r.aslMasla}</span> · ${tr('short')} <span class="ltr">${r.mukhtasar}</span> · ${tr('tash')} <span class="ltr">${r.tasheeh}</span></h3>
-  <table><thead><tr><th>${tr('heir')}</th><th>${tr('count')}</th><th>${tr('furz')}</th><th>${tr('extra')}</th><th>${tr('total')}</th><th>${tr('masla')} ${r.mukhtasar}</th><th>${tr('perHead')} (${tr('masla')} ${r.tasheeh})</th>${tarka ? '<th>' + tr('amtTotal') + '</th><th>' + tr('amtEach') + '</th>' : ''}<th>${tr('why')}</th></tr></thead><tbody>` +
+  out.innerHTML = `<h3>${tr('result')} — ${tr('asl')} <span class="ltr">${r.aslMasla}</span>${r.awlBase ? ' → ' + tr('awlHead') + ' <span class="ltr">' + r.awlBase + '</span>' : ''} · ${tr('short')} <span class="ltr">${r.mukhtasar}</span> · ${tr('tash')} <span class="ltr">${r.tasheeh}</span></h3>
+  <table><thead><tr><th>${tr('heir')}</th><th>${tr('count')}</th><th>${tr('furz')}</th><th>${tr('inAsl')} ${r.aslMasla}</th>${r.awlBase ? '<th>' + tr('awlCol') + ' (' + r.awlBase + ')</th>' : ''}<th>${tr('extra')}</th><th>${tr('total')}</th><th>${tr('masla')} ${r.mukhtasar}</th><th>${tr('perHead')} (${tr('masla')} ${r.tasheeh})</th>${tarka ? '<th>' + tr('amtTotal') + '</th><th>' + tr('amtEach') + '</th>' : ''}<th>${tr('why')}</th></tr></thead><tbody>` +
   r.groups.map(g => {
     const fz = g.blocked ? tr('blocked') : (E.cmp(g.furz, E.F(0)) ? '<b>' + fr(g.furz) + '</b>' : '—');
     const ex = g.blocked || !E.cmp(g.extra, E.F(0)) ? '—' : fr(g.extra) + ' <span class="mut">(' + tr(g.extraKind || 'baqi') + ')</span>';
-    return `<tr><td>${nm(g.key, lang)}</td><td>${g.count}</td><td>${fz}</td><td>${ex}</td><td>${g.blocked ? tr('blocked') : fr(g.share)}</td><td>${g.inMukhtasar}</td><td>${g.perHeadInTasheeh}</td>${tarka ? '<td>' + (g.blocked ? '0' : money(g.share)) + '</td><td>' + (g.blocked ? '0' : money(g.perHead)) + '</td>' : ''}<td class="mut">${why(g)}</td></tr>`;
+    return `<tr><td>${nm(g.key, lang)}</td><td>${g.count}</td><td>${fz}</td><td>${g.blocked || !E.cmp(g.furzInAsl, E.F(0)) ? '—' : fr(g.furzInAsl)}</td>${r.awlBase ? '<td>' + (g.blocked ? '—' : fr(g.furzAwl)) + '</td>' : ''}<td>${ex}</td><td>${g.blocked ? tr('blocked') : fr(g.share)}</td><td>${g.inMukhtasar}</td><td>${g.perHeadInTasheeh}</td>${tarka ? '<td>' + (g.blocked ? '0' : money(g.share)) + '</td><td>' + (g.blocked ? '0' : money(g.perHead)) + '</td>' : ''}<td class="mut">${why(g)}</td></tr>`;
   }).join('') +
   `</tbody></table><ol>${r.stepKeys.map(s => '<li>' + step(s) + '</li>').join('')}</ol>` +
   (r.flags.includes('awl') ? '<p class="disc">' + tr('awlNote') + '</p>' : '') +
