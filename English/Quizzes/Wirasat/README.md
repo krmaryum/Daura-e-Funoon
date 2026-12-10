@@ -21,6 +21,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 07 | Review, jadd sahih vs jaddah sahihah, mahrum/mahjub, father's 3 cases, meaning of children, 4 problems, 'asabah bil-ghayr | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day07-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day07-EN-Flashcards.html) |
 | Day 08 | Siraji translation, doubling/halving, nafar, order of residuaries, father's 3 and grandfather's 4 cases, 5 problems | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day08-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day08-EN-Flashcards.html) |
 | Day 09 | Review, akhyafi cases, usul/furu', kalalah, 2:1 rule, radd, 7 problems | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day09-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day09-EN-Flashcards.html) |
+| Day 10 | Certificate and 80% attendance, review, husband's 2 cases, wife's 2 cases, several wives, children, 9 problems (bases 4, 6, 8, 12, 24), daughter's 3 cases, 2/3 limit, radd, 2:1 | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day10-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day10-EN-Flashcards.html) |
 
 ## How it works
 
@@ -29,7 +30,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day10-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day11-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---
