@@ -22,6 +22,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 08 | Ghair mutamakkin ki 8 qismein, mudmarat, zamir ki ta'reef, 5 qismein, naqsha, sarfi/nahwi tarteeb, nun-e-wiqaya, pehchan, mashq | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day08-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day08-Flashcards.html) |
 | Day 09 | Marfu' muttasil bariz/mustatir, wajib/ja'iz al-istitar, asma-e-sifat, 27 jumlon ka ijra, asma-e-isharat, 3 fawaid | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day09-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day09-Flashcards.html) |
 | Day 10 | Asma-e-mausoola, ma/man, dhu ta'iya, al-mausoola, ayy/ayyatun ki 4 halatein, tarkeeb ke usool, lughat, Tasheel-un-Nahw | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day10-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day10-Flashcards.html) |
+| Day 11 | Asma-e-af'al, asma-e-aswat, mashq 67-76 tarkeeb, zameer-e-fasl, aaid mahzoof, mausoof-sifat ka pakka qaida | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day11-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day11-Flashcards.html) |
 
 ## How it works
 
