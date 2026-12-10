@@ -9,7 +9,7 @@
 
 | Phase | Kya | Status |
 |---|---|---|
-| 1 | Qawaid aur masail jama karna (har Meeraas sabaq ke saath) | 🔄 Jari — Day 1-9 done (Masail Bank: 16 hal / 44) |
+| 1 | Qawaid aur masail jama karna (har Meeraas sabaq ke saath) | 🔄 Jari — Day 1-10 done (Masail Bank: 25 hal / 44) |
 | 2 | Maujooda apps se muqabla | ⏳ Course ke baad |
 | 3 | Hisaab engine (hajb, furooz, asaba, awl, radd, tasheeh) | ⏳ |
 | 4 | Test: Ustad sahib ke masail — 100% match | ⏳ |

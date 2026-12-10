@@ -1,0 +1,53 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Attendance needed for the certificate?	80%.
+Two forms of certificate?	Online (instant verification) + original by post.
+Where to check attendance?	Student portal — contact the admin if there's a problem.
+How is attendance marked?	By the system — every minute in the lesson counts.
+The 4 claims on the estate?	Burial, debts, bequest (within 1/3), division among heirs.
+4 ranks of blood residuaries?	Male descendants · ascendants (father, grandfather) · brothers and their male issue · paternal uncles and their male issue.
+Father's 3 cases?	Residuary (no male child) · 1/6 (male child) · 1/6 + residue (only female children).
+Grandfather's 4th case?	Blocked by the father — while the link lives, the one linked through it is excluded.
+Maternal siblings blocked only by a male child?	No — any ascendant or descendant, male or female.
+Husband's 2 cases?	1/2 (wife left no child) · 1/4 (wife left a child).
+Whose children count for the husband?	The deceased wife's — not the husband's (incl. from an earlier marriage).
+Wife's 2 cases?	1/4 (husband left no child) · 1/8 (husband left a child).
+Several wives?	One single 1/4 or 1/8, shared equally — not one each.
+Spouses' shares depend on?	Only the deceased's children.
+Who are 'children' in inheritance?	Direct (son, daughter) or through males (son's son, son's daughter …).
+Husband, daughter — answer?	Base 4: husband 1/4 = 1 · daughter 1/2 = 2 + radd 1 = 3.
+Why not 1/2 for the husband there?	The daughter is the deceased wife's — a child exists, so 1/4.
+Order of radd?	Sharers → blood residuaries → emancipator and his residuaries → rank 5: radd to blood sharers.
+Husband, maternal sister — answer?	Base 6: husband 1/2 = 3 · sister 1/6 = 1 + radd 2 = 3 → half each (base 2).
+Why doesn't the maternal sister reduce the husband to 1/4?	She is the deceased's sister, not a child.
+Husband, son's son — answer?	Base 4: husband 1/4 = 1 · son's son residuary 3.
+Men among the 12 sharers?	Husband, father, grandfather, maternal brother — not the son's son.
+Wife, maternal brother — answer?	Base 12: wife 1/4 = 3 · brother 1/6 = 2 + radd 7 = 9 → short: base 4, 1 : 3.
+Why 12 there?	Must split into 4 (1/4) and 6 (1/6); from 6, 1/4 would be 1.5.
+Wife, son — answer?	Base 8: wife 1/8 = 1 · son residuary 7.
+Wife, son's daughter — answer?	Base 8: wife 1 · son's daughter 1/2 = 4 + radd 3 = 7.
+Why does the son's daughter get 1/2?	With no daughter, she takes the daughter's place.
+Wife, 3 daughters — answer?	Base 24: wife 1/8 = 3 · daughters 2/3 = 16 + radd 5 = 21 → short: base 8, 1 : 7.
+Why 24 for 1/8 + 2/3?	24 splits into 8 (3 each) and 3 (8 each) — 8 has no third.
+Nasabī vs sababī sharers?	Sababī: by marriage (spouses) — no radd · nasabī: by blood — radd applies.
+Husband, 3 sons — answer?	Base 4: husband 1 · sons 3 (1 each).
+3 wives, 2 daughters, grandfather, father — answer?	Base 24: wives 3 · daughters 16 · grandfather blocked · father 1/6 = 4 + residue 1 = 5.
+Daughter's 3 cases?	1/2 · 2/3 · residuary through another.
+When does a daughter get 1/2?	Only one, and the deceased has no son.
+When do daughters get 2/3?	Two or more and no son — equally.
+When is a daughter a residuary?	When the deceased also has a son — one daughter or more.
+Bi-nafsihi vs bil-ghayr?	Son: residuary himself · daughter: residuary because of her brother.
+Why isn't a daughter a residuary by herself?	Residuaries are only male — her brother makes her one.
+Limit for women of one kind?	At most 2/3 as sharers — 2 sisters or 5.
+Lone daughter, no other heir?	1/2 + radd → the whole estate.
+Sons and daughters as residuaries — division?	The male gets two females' share.
+Husband's money kept with the wife?	Belongs to the owner — keeping it doesn't make her owner.
+Daughter's children?	Not 'children' (lineage through the father) — dhawu-l-arḥām, at the end.
+Missing person's estate?	(Teacher, probably) not divided before age 90.
+Husband, 2 daughters, grandfather, father — what's special?	Shares 3 + 8 + 2 = 13 on a base of 12 — ʿawl; rules later.
+Daughter exercise: 3 daughters, grandfather? (suggested)	Base 9: each daughter 2 · grandfather 1/6 + residue = 3.
+Daughter exercise: wife, 4 daughters? (suggested)	Base 32: wife 4 · each daughter 7.
+Daughter exercise: 3 sons, 3 daughters?	Heads 9: each son 2 · each daughter 1.
+Lesson 11 plan?	The 8 daughter problems · Siraji's Arabic text + the PDF's final table.

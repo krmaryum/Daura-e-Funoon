@@ -164,4 +164,29 @@
 | `no_radd_spouse` | میاں بیوی پر رد نہیں | Miyan biwi par radd nahi | No return to spouses | لا يُرَدُّ على الزوجين |
 | `akhyafi_equal` | اخیافی میں مرد عورت برابر | Akhyafi mein mard aurat barabar | Maternal siblings share equally | ذكرهم وأنثاهم سواء |
 
+## Istilahat (D10)
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `rubu` | ربع (چوتھا حصہ) | Rub' (chautha hissa) | One quarter | الرُّبُع |
+| `thumun` | ثمن (آٹھواں حصہ) | Sumun (aathwan hissa) | One eighth | الثُّمُن |
+| `thuluthan` | ثلثان (دو تہائی) | Sulusan (do tihai) | Two thirds | الثُّلُثان |
+| `asaba_bil_ghair` | عصبہ بالغیر (دوسرے کی وجہ سے) | Asaba bil-ghair | Residuary through another | العَصَبة بالغَيْر |
+| `asaba_binafsihi` | عصبہ بنفسہ (خود) | Asaba binafsihi | Residuary in his own right | العَصَبة بنَفْسِه |
+| `sababi_sharer` | سببی ذوی الفروض (نکاح کا رشتہ) | Sababi zawil furooz | Sharers by marriage | ذوو الفروض السببية |
+| `mafqood` | مفقود (گمشدہ) | Mafqood (gumshuda) | Missing person | المَفْقود |
+
+## Wajah (D10)
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `husband_no_child` | بیوی (میت) کی اولاد نہیں — خاوند کو نصف | Biwi (mayyit) ki aulad nahi — khawand ko nisf | Wife left no child — husband gets 1/2 | للزوج النصف عند عدم الولد |
+| `husband_child` | بیوی کی اولاد موجود — خاوند کو ربع | Biwi ki aulad maujood — khawand ko rub' | Wife left a child — husband gets 1/4 | للزوج الربع مع الولد |
+| `wife_no_child` | خاوند (میت) کی اولاد نہیں — بیوی کو ربع | Khawand ki aulad nahi — biwi ko rub' | Husband left no child — wife gets 1/4 | للزوجة الربع عند عدم الولد |
+| `wife_child` | خاوند کی اولاد موجود — بیوی کو ثمن | Khawand ki aulad maujood — biwi ko sumun | Husband left a child — wife gets 1/8 | للزوجة الثمن مع الولد |
+| `wives_share_one` | کئی بیویاں — ایک ہی ربع/ثمن برابر | Kai biwiyan — ek hi rub'/sumun barabar | Several wives share one 1/4 or 1/8 | الزوجات يشتركن في الربع أو الثمن |
+| `daughter_single` | اکیلی بیٹی، بیٹا نہیں — نصف | Akeli beti, beta nahi — nisf | Single daughter, no son — 1/2 | للبنت الواحدة النصف |
+| `daughters_multi` | دو یا زیادہ بیٹیاں، بیٹا نہیں — ثلثان | 2+ betiyan, beta nahi — sulusan | Two or more daughters — 2/3 | للبنتين فصاعداً الثلثان |
+| `daughter_with_son` | بیٹے کے ساتھ — عصبہ بالغیر، 2:1 | Bete ke saath — asaba bil-ghair, 2:1 | With a son — residuary through him, 2:1 | مع الابن عصبة به للذكر مثل حظ الأنثيين |
+
 > Yeh list har Meeraas sabaq ke saath barhti rahegi.

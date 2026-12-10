@@ -20,24 +20,24 @@
 | A-5 | Akhyafi | Akhyafi behan, 2 akhyafi bhai, poti | Masla **2**: akhyafi **mahroom** (furoo — poti) · Poti nisf 1 + **radd** 1 = **2** → aasan: sara maal poti ko | | |
 | A-6 | Akhyafi | 3 akhyafi behnein, 2 akhyafi bhai | Masla **3**: sulus 1 + **radd** 2 = **3** → aasan shakl: masla **5** — behnein **3**, bhai **2** (har ek ko 1, barabar) | | |
 | A-7 | Akhyafi | 2 akhyafi behnein, akhyafi bhai, jadd, ab | Masla **1**: akhyafi **mahroom** (usool) · Jadd **mahroom** (wasta) · Baap asaba **1** | | |
-| Z-1 | Zauj/Zauja | Zauj, bint | | | |
-| Z-2 | Zauj/Zauja | Zauj, akhyafi behan | | | |
-| Z-3 | Zauj/Zauja | Zauj, ibn-ul-ibn | | | |
-| Z-4 | Zauj/Zauja | Zauja, akhyafi bhai | | | |
-| Z-5 | Zauj/Zauja | Zauja, ibn | | | |
-| Z-6 | Zauj/Zauja | Zauja, bint-ul-ibn | | | |
-| Z-7 | Zauj/Zauja | Zauja, bint | | | |
-| Z-9 | Zauj/Zauja | Zauj, 3 bete | | | |
-| Z-10 | Zauj/Zauja | 3 zaujat, 2 betiyan, jadd, ab | | | |
-| Z-11 | Zauj/Zauja | Zauj, 2 betiyan, jadd, ab | | | |
-| N-1 | Bint | Bint, bint | | | |
-| N-2 | Bint | Zauja, bint | | | |
-| N-3 | Bint | Ibn, 3 banat (PDF v2; pehle: ibn, bint) | | | |
-| N-4 | Bint | Bint, ibn | | | |
-| N-5 | Bint | 3 banat, jadd | | | |
-| N-6 | Bint | Zauja, 4 banat | | | |
-| N-7 | Bint | 3 ibn, 3 banat | | | |
-| N-8 | Bint | Zauj, ibn | | | |
+| Z-1 | Zauj/Zauja | Zauj, bint | ✅ D10 — Masla **4**: Zauj rub' **1** · Beti nisf 2 + **radd** 1 = **3** | | |
+| Z-2 | Zauj/Zauja | Zauj, akhyafi behan | ✅ D10 — Masla **6**: Zauj nisf **3** · Akhyafi behan suddus 1 + **radd** 2 = **3** → aasan: masla **2**, 1 : 1 (aadha aadha) | | |
+| Z-3 | Zauj/Zauja | Zauj, ibn-ul-ibn | ✅ D10 — Masla **4**: Zauj rub' **1** · Pota asaba **3** | | |
+| Z-4 | Zauj/Zauja | Zauja, akhyafi bhai | ✅ D10 — Masla **12**: Zauja rub' **3** · Akhyafi bhai suddus 2 + **radd** 7 = **9** → aasan: masla **4**, 1 : 3 (zauja par radd nahi) | | |
+| Z-5 | Zauj/Zauja | Zauja, ibn | ✅ D10 — Masla **8**: Zauja sumun **1** · Beta asaba **7** | | |
+| Z-6 | Zauj/Zauja | Zauja, bint-ul-ibn | ✅ D10 — Masla **8**: Zauja sumun **1** · Poti nisf 4 + **radd** 3 = **7** | | |
+| Z-7 | Zauj/Zauja | Zauja, bint (takhti par **3 betiyan**) | ✅ D10 (3 betiyan) — Masla **24**: Zauja sumun **3** · 3 betiyan sulusan 16 + **radd** 5 = **21** → aasan: masla **8**, 1 : 7 · PDF wala (1 beti): Z-6 jaisa — masla 8: 1 : 7 | | |
+| Z-9 | Zauj/Zauja | Zauj, 3 bete | ✅ D10 — Masla **4**: Zauj rub' **1** · 3 bete asaba **3** (har ek 1) | | |
+| Z-10 | Zauj/Zauja | 3 zaujat, 2 betiyan, jadd, ab | ✅ D10 — Masla **24**: 3 zaujat sumun **3** (har ek 1) · 2 betiyan sulusan **16** · Jadd **mahroom** · Baap suddus 4 + asaba 1 = **5** | | |
+| Z-11 | Zauj/Zauja | Zauj, 2 betiyan, jadd, ab | ⏳ Class mein nahi — **awl** ka masla: 12 → **13**: Zauj 3 · Betiyan 8 · Baap 2 · Jadd mahroom (notes ki tajweez; awl ke qawaid aage) | | |
+| N-1 | Bint | Bint (PDF: «بنت … بنت» — ek hi beti) | 📝 D11 ke liye — tajweez: nisf + radd → **sara maal beti** ko (2 betiyan hon to sulusan + radd → sara maal) | | |
+| N-2 | Bint | Zauja, bint | 📝 tajweez: masla **8**: Zauja 1 · Beti 4 + radd 3 = **7** | | |
+| N-3 | Bint | Ibn, 3 banat (PDF v2; pehle: ibn, bint) | 📝 tajweez: sab asaba, 2:1 → masla **5**: beta **2** · har beti **1** | | |
+| N-4 | Bint | Bint, ibn | 📝 tajweez: masla **3**: beta **2** · beti **1** | | |
+| N-5 | Bint | 3 banat, jadd | 📝 tajweez: masla 6: banat sulusan **4** · jadd suddus 1 + asaba 1 = **2** → 4 : 2 = 2 : 1 → 3 betiyon par → masla **9**: har beti **2**, jadd **3** | | |
+| N-6 | Bint | Zauja, 4 banat | 📝 tajweez: masla 24: zauja 3 · banat 16 + radd 5 = 21 → 1 : 7 → 4 betiyon par → masla **32**: zauja **4**, har beti **7** | | |
+| N-7 | Bint | 3 ibn, 3 banat | 📝 tajweez: sar 6 + 3 = **9**: har beta **2** · har beti **1** | | |
+| N-8 | Bint | Zauj, ibn | 📝 tajweez: masla **4**: zauj **1** · beta **3** (Z-9 jaisa) | | |
 | P-1 | Bint-ul-ibn | Bint-ul-ibn, ibn | | | |
 | P-2 | Bint-ul-ibn | Bint-ul-ibn | | | |
 | P-3 | Bint-ul-ibn | Bint-ul-ibn, bint | | | |
@@ -49,7 +49,7 @@
 | P-9 | Bint-ul-ibn | Bint-ul-ibn, bint, ibn ibn-ul-ibn | | | |
 | T-1 | Tashbib | 3 fariq (PDF ka aakhri naqsha) | | | |
 
-Total: **44 masail** (PDF v2 — A-5…A-7, Z-9…Z-11, N-5…N-8 naye) (+6 extra). **16 hal ho chuke (B-1…B-4, J-1…J-5, A-1…A-7)**. Aage ke sabaq ke masail yahin add honge.
+Total: **44 masail** (PDF v2 — A-5…A-7, Z-9…Z-11, N-5…N-8 naye) (+6 extra). **25 hal ho chuke (B-1…B-4, J-1…J-5, A-1…A-7, Z-1…Z-7, Z-9, Z-10)** · N-1…N-8 ki tajweez (📝) D11 mein Ustad sahib se milani hai. Aage ke sabaq ke masail yahin add honge.
 
 > Day 6 (2 Dec 2026): koi naya hal kiya hua masla nahi — Ustad sahib ne kaha mahjoob ke asar ki misalein aage aayengi.
 
@@ -92,3 +92,19 @@ Total: **44 masail** (PDF v2 — A-5…A-7, Z-9…Z-11, N-5…N-8 naye) (+6 extr
 |---|---|---|---|---|---|
 | A-8 | 2 akhyafi behnein, 2 akhyafi bhai, nani | — | Ustad ka hukm (poora hal nahi): akhyafi **mahroom nahi** (usool mein muzakkar nahi) → **sulus**. Nani (jadda-e-saheeha) ka hissa ⏳ | | |
 
+
+> **Day 10 (9 Dec 2026):** Ustad sahib ne takhti par **Z-1…Z-7, Z-9, Z-10** hal kiye (9 takhtiyan). Notes:
+> - Transcript ne phir "suddus/sulus/sulusan" gadmad kiye (akhyafi ko "sulus", betiyon ko "sulus", baap ko "sulus") — **takhti par** akhyafi **suddus**, 2+ betiyan **sulusan**, baap **suddus**; hal takhti ke mutabiq.
+> - **Z-4 / Z-7:** 12 aur 24 se masla — "aisa adad jis ke 4 bhi tukde hon aur 6 bhi" — qawaid aage; 6 se rub' "dedh" aata hai, 8 se sulus nahi nikalta.
+> - **Z-7:** Ustad sahib ne PDF ki "zauja, bint" ko "**3 betiyan**" kar diya; ek talib-e-ilm ne 24 → **8 (1 : 7)** ki mukhtasar shakl batayi — Ustad sahib: "bilkul kar sakte hain".
+> - **Z-11** (zauj, 2 betiyan, jadd, ab) class mein nahi — **awl** wala masla (12 → 13). App ko awl ka step chahiye.
+> - **N-1…N-8** (bint ki mashq, PDF safha 38–40): Ustad sahib — "ye **7–8 sawalat** aap khud koshish kijiye, kal hum bhi jaldi jaldi kar lenge." Notes ki tajweez 📝 — D11 mein milana.
+> - N-5 aur N-6 mein **tasheeh** (9 aur 32) — tasheeh ke qawaid abhi nahi aaye.
+
+### Extra test (Day 10 — sawal jawab se)
+
+| ID | Waris | Tarka | Ustad ka hal | App ka hal | Match? |
+|---|---|---|---|---|---|
+| Z-12 | Nawasa / nawasi (sirf) | — | Ustad ka hukm: **aulad nahi** — zawil arham; "aur koi na ho to aakhir mein" | | |
+| M-1 | Mafqood (gumshuda) ka maal | — | Ustad (zubani, "mera khayal hai ghaliban"): **90 saal** ki umr tak taqseem nahi — tafseel ⏳ | | |
+| Z-13 | Biwi ke paas rakhwaya hua khawand ka maal | — | "Jis ka maal hai usi ka" — sirf rakhwane se biwi **malik nahi** (tarka khawand ka) | | |

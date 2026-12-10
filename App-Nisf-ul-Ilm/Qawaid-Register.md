@@ -67,9 +67,9 @@ Rule: `mahroom = qisas || kaffara` → types 1-4. Kaffara: ghulam azad ya 60 mus
 | Baap ✅ D7, D8 | Aulad nahi: asaba (*at-ta'seeb al-mahz*) · Muzakkar aulad: 1/6 (*al-farz al-mutlaq*) · Sirf muannas aulad: 1/6 + asaba (*al-farz wat-ta'seeb ma'an*) — **sirf mayyit ki aulad par mauqoof** (B-1…B-4 se test). Par-poti = beti ki jagah (D8) |
 | Jadd-e-saheeh ✅ D8 | **4 ahwal:** Baap zinda: **mahjoob** (wasta) — phir aulad dekhne ki zaroorat nahi · Baap nahi + aulad nahi: **asaba** · Baap nahi + muzakkar aulad: **1/6** · Baap nahi + sirf muannas aulad: **1/6 + asaba** (J-1…J-5 se test) |
 | Akhyafi bhai/behan ✅ D9 | **3 ahwal:** Usool (sirf **muzakkar**: baap, jadd-e-saheeh) ya furoo (aulad) hon: **mahjoob** · Mayyit **kalala** + akhyafi **1**: **1/6** · kalala + **2+**: **1/3 barabar** (muzakkar = muannas — 2:1 nahi). **Maa, nani, dadi** se mahjoob nahi. Ahwal: apni tadad + usool/furoo par mauqoof (A-1…A-8 se test) |
-| Zauj | Aulad nahi: 1/2 · Aulad: 1/4 |
-| Zauja | Aulad nahi: 1/4 · Aulad: 1/8 (kai biwiyan: wahi hissa barabar) |
-| Bint | 1: 1/2 · 2+: 2/3 · Beta ho: asaba bil-ghair (2:1) |
+| Zauj ✅ D10 | Mayyit (biwi) ki aulad nahi: 1/2 · Aulad: 1/4 — **biwi (mayyit) ki aulad** dekho, khawand ki nahi (pehle nikah ki aulad bhi shamil) — Z-1…Z-3, Z-9 se test |
+| Zauja ✅ D10 | Mayyit (khawand) ki aulad nahi: 1/4 · Aulad: 1/8 — **kai biwiyan: ek hi rub'/sumun barabar** (har ek ko alag nahi) — Z-4…Z-7, Z-10 se test |
+| Bint ✅ D10 | 1 (beta nahi): 1/2 · 2+ (beta nahi): 2/3 barabar · Beta ho: **asaba bil-ghair** (2:1) — furooz se nikal kar asaba mein; asaba na ho to 1/2 ya 2/3 ke baad **radd** se sara maal (N-1…N-8 — ghar ka kaam, D11 mein hal) |
 | Bint-ul-ibn | Beta: mahjoob · 1: 1/2 · 2+: 2/3 · 1 beti ke saath: 1/6 takmilatan lis-sulusain · 2 betiyon ke saath: mahjoob · barabar/neeche pota: asaba bil-ghair |
 | Maa, jadda, behnen (haqiqi/allati) | ⏳ |
 
@@ -113,6 +113,13 @@ Rule: `mahroom = qisas || kaffara` → types 1-4. Kaffara: ghulam azad ya 60 mus
 | 12 | **Radd (D9) — amal:** furooz de kar baqi bache, asaba **na** ho (darja 2 nahi; 3–4 mu'tiq aaj nahi) → **5wan darja: nasabi zawil furooz par radd** — **zaujain par nahi**; *hisson ke tanasub se* = barabar the to barabar, kami-beshi thi to usi nisbat se | `if remainder>0 and no asaba: distribute remainder to nasabi sharers ∝ shares` |
 | 13 | **2:1 qaida (D9):** bhai behan ikatthe — beta/beti, pota/poti, haqiqi, allati: **muzakkar = 2 muannas** · **istisna: akhyafi — barabar** | `ratio = 1:1 if akhyafi else 2:1` |
 | 14 | **Sail ko jawab (D9):** radd ke baad aksar "sara maal X ko" ya "N hisse" — masla 3 (1+2) → 5 sar ho to masla **5** | `display = reduceByGcd(sharesPerHead)` |
+| 15 | **Aulad kis ki? (D10):** zauj/zauja ke hisse mein **sirf mayyit ki aulad** — zauj ke liye biwi (mayyit) ki, zauja ke liye khawand (mayyit) ki; aulad = beta, beti, pota, poti … (muzakkar wasta) | `hasChild = deceased.descendants(nonFemaleLink).length > 0` |
+| 16 | **Kai biwiyan (D10):** 1/4 ya 1/8 **ek hi** — sab mein barabar | `wives.share = (hasChild ? 1/8 : 1/4) / wives.count` |
+| 17 | **Asl-e-masla (D10, ibtidai):** aisa adad jis se **har hissa** nikle — 1/4 + 1/6 → **12**; 1/8 + 2/3 → **24**; 1/8 + 2/3 + 1/6 → **24**; sirf 1/4 → 4; sirf 1/8 → 8 · "6 se 1/4 nahi nikalta (1.5)", "8 se 1/3 nahi" — qawaid aage | `base = lcm(denominators)` ✅ (12, 24 test) |
+| 18 | **Mukhtasar jawab (D10):** 12 → zauja 3 : akhyafi 9 = **1 : 3 → 4** · 24 → zauja 3 : banat 21 = **1 : 7 → 8** (talib-e-ilm ki tajweez, Ustad sahib ne qubool ki) | `reduceByGcd` ✅ |
+| 19 | **Ek qism ki auraton ki hadd (D10):** furooz ke taur par max **2/3** — 2 ho ya 5 | `femaleGroupShare = min(2/3, …)` |
+| 20 | **Nawasa/nawasi (D10):** aulad nahi — zawil arham (asaba aur radd ke baad) | filter: female link → zawil arham |
+| 21 | **Mafqood (D10, zubani):** "ghaliban **90 saal** ki umr tak" maal taqseem nahi — tafseel aage | ⏳ |
 
 ## 9. ⏳ Abhi aana hai
-Asl-e-masla ke poore qawaid, awl, radd ka tareeqa, tasheeh ke qawaid, takhrij, munasikha, zawil arham ki tarteeb, maa / jadda / behnon / zauj / zauja ke ahwal (akhyafi ✅ D9) (D8 mein sirf hukm suna: biwi aulad ke saath 1/8, maa 1/3), hamal / mafqood / ghareeq waghera.
+Asl-e-masla ke poore qawaid, awl, radd ka tareeqa, tasheeh ke qawaid, takhrij, munasikha, zawil arham ki tarteeb, maa / jadda / behnon ke ahwal (akhyafi ✅ D9, zauj/zauja/bint ✅ D10), awl (Z-11 mein zaroorat) (D8 mein sirf hukm suna: biwi aulad ke saath 1/8, maa 1/3), hamal / mafqood / ghareeq waghera.
