@@ -1,0 +1,189 @@
+/* Nisf-ul-Ilm — Meeraas engine v0.1 (Hanafi / Al-Siraji)
+ * Day 1-10 ke qawaid. Hisse hamesha FRACTION mein (decimal nahi).
+ * Input:  { zauj, zauja, ibn, bint, ibn_ibn, bint_ibn, ab, umm, jadd, akh_umm, ukht_umm } — har waris ki ginti
+ * Output: { status, groups[], aslMasla, mukhtasar, tasheeh, steps[], flags[] }
+ * Abhi nahi (⏳): haqiqi/allati bhai behan, jadda, chacha waghera, awl ke poore qawaid,
+ *   umariyyatain, munasakha, zawil arham, hamal, mafqood.
+ * Tayyar karda: Muhammad Khalid Khan — taleemi madad, fatwa nahi.
+ */
+(function (root) {
+  'use strict';
+
+  // ---------- Fraction ----------
+  function gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { [a, b] = [b, a % b]; } return a || 1; }
+  function lcm(a, b) { return a / gcd(a, b) * b; }
+  function F(n, d) {
+    if (d === undefined) d = 1;
+    if (d < 0) { n = -n; d = -d; }
+    const g = gcd(n, d);
+    return { n: n / g, d: d / g };
+  }
+  const Z = F(0), ONE = F(1);
+  const add = (a, b) => F(a.n * b.d + b.n * a.d, a.d * b.d);
+  const sub = (a, b) => F(a.n * b.d - b.n * a.d, a.d * b.d);
+  const mul = (a, b) => F(a.n * b.n, a.d * b.d);
+  const div = (a, b) => F(a.n * b.d, a.d * b.n);
+  const cmp = (a, b) => a.n * b.d - b.n * a.d;
+  const isZero = a => a.n === 0;
+  const str = a => a.d === 1 ? String(a.n) : a.n + '/' + a.d;
+
+  // ---------- Waris ki fehrist (4 zabanein) ----------
+  const HEIRS = {
+    zauj:     { ur: 'زوج (خاوند)',       ro: 'Zauj (khawand)',       en: 'Husband',              ar: 'الزوج',          sex: 'm', nasabi: false },
+    zauja:    { ur: 'زوجہ (بیوی)',        ro: 'Zauja (biwi)',         en: 'Wife',                 ar: 'الزوجة',         sex: 'f', nasabi: false },
+    ibn:      { ur: 'ابن (بیٹا)',          ro: 'Ibn (beta)',           en: 'Son',                  ar: 'الابن',          sex: 'm', nasabi: true },
+    bint:     { ur: 'بنت (بیٹی)',          ro: 'Bint (beti)',          en: 'Daughter',             ar: 'البنت',          sex: 'f', nasabi: true },
+    ibn_ibn:  { ur: 'ابن الابن (پوتا)',    ro: 'Ibn-ul-ibn (pota)',    en: "Son's son",            ar: 'ابن الابن',      sex: 'm', nasabi: true },
+    bint_ibn: { ur: 'بنت الابن (پوتی)',    ro: 'Bint-ul-ibn (poti)',   en: "Son's daughter",       ar: 'بنت الابن',      sex: 'f', nasabi: true },
+    ab:       { ur: 'اب (باپ)',            ro: 'Ab (baap)',            en: 'Father',               ar: 'الأب',           sex: 'm', nasabi: true },
+    umm:      { ur: 'ام (ماں)',            ro: 'Umm (maa)',            en: 'Mother',               ar: 'الأم',           sex: 'f', nasabi: true },
+    jadd:     { ur: 'جدِ صحیح (دادا)',     ro: 'Jadd-e-saheeh (dada)', en: 'Paternal grandfather', ar: 'الجد الصحيح',    sex: 'm', nasabi: true },
+    akh_umm:  { ur: 'اخیافی بھائی',       ro: 'Akhyafi bhai',         en: 'Maternal brother',     ar: 'الأخ لأم',       sex: 'm', nasabi: true },
+    ukht_umm: { ur: 'اخیافی بہن',         ro: 'Akhyafi behan',        en: 'Maternal sister',      ar: 'الأخت لأم',      sex: 'f', nasabi: true }
+  };
+
+  // ---------- Hisaab ----------
+  function solve(input) {
+    const h = {};
+    for (const k of Object.keys(input)) {
+      if (!HEIRS[k]) return { status: 'unsupported', heir: k, steps: ['⏳ "' + k + '" abhi engine mein nahi (course mein aage aayega)'] };
+      if (input[k] > 0) h[k] = input[k];
+    }
+    const c = k => h[k] || 0;
+    const steps = [], flags = [];
+    const g = {};   // group: { count, furz, asaba(bool), weight(for 2:1), blocked, why[] }
+    const mk = k => (g[k] = g[k] || { key: k, count: c(k), furz: Z, asaba: false, weight: 1, blocked: false, why: [] });
+    Object.keys(h).forEach(mk);
+
+    // Ta'reefat
+    const hasChild = c('ibn') + c('bint') + c('ibn_ibn') + c('bint_ibn') > 0;      // aulad: bila wasta ya muzakkar ke wasta se
+    const hasMaleChild = c('ibn') + c('ibn_ibn') > 0;
+    const hasUsoolMale = c('ab') + c('jadd') > 0;                                   // akhyafi ke liye usool = baap, jadd-e-saheeh
+    const siblings = c('akh_umm') + c('ukht_umm');
+    steps.push('Aulad: ' + (hasChild ? 'maujood' : 'nahi') + (hasMaleChild ? ' (muzakkar bhi)' : ''));
+
+    // 1. Hajb
+    if (c('jadd') && c('ab')) { g.jadd.blocked = true; g.jadd.why.push('jadd_blocked_by_father'); steps.push('Jadd mahjoob — baap (wasta) zinda'); }
+    ['akh_umm', 'ukht_umm'].forEach(k => {
+      if (c(k) && (hasChild || hasUsoolMale)) { g[k].blocked = true; g[k].why.push('akhyafi_blocked_usool_furoo'); }
+    });
+    if (siblings && (hasChild || hasUsoolMale)) steps.push('Akhyafi mahjoob — usool ya furoo maujood (mayyit kalala nahi)');
+    if (c('ibn_ibn') && c('ibn')) { g.ibn_ibn.blocked = true; g.ibn_ibn.why.push('blocked_by_son'); }
+    if (c('bint_ibn') && c('ibn')) { g.bint_ibn.blocked = true; g.bint_ibn.why.push('blocked_by_son'); }
+    if (c('bint_ibn') && !c('ibn') && c('bint') >= 2 && !c('ibn_ibn')) { g.bint_ibn.blocked = true; g.bint_ibn.why.push('poti_blocked_two_daughters'); }
+
+    const live = k => g[k] && !g[k].blocked;
+
+    // 2. Furooz
+    if (live('zauj')) { g.zauj.furz = hasChild ? F(1, 4) : F(1, 2); g.zauj.why.push(hasChild ? 'husband_child' : 'husband_no_child'); }
+    if (live('zauja')) { g.zauja.furz = hasChild ? F(1, 8) : F(1, 4); g.zauja.why.push(hasChild ? 'wife_child' : 'wife_no_child'); if (c('zauja') > 1) g.zauja.why.push('wives_share_one'); }
+
+    if (live('umm')) {
+      if (hasChild || siblings >= 2) { g.umm.furz = F(1, 6); g.umm.why.push('mother_sixth'); }
+      else {
+        g.umm.furz = F(1, 3); g.umm.why.push('mother_third');
+        if ((c('zauj') || c('zauja')) && c('ab')) flags.push('umariyyatain');   // maa ko baqi ka sulus — abhi nahi padha
+      }
+    }
+
+    // Baap / jadd (jo zinda ho)
+    const father = live('ab') ? 'ab' : (live('jadd') ? 'jadd' : null);
+    if (father) {
+      if (hasMaleChild) { g[father].furz = F(1, 6); g[father].why.push('father_sixth_male_child'); }
+      else if (hasChild) { g[father].furz = F(1, 6); g[father].asaba = true; g[father].why.push('father_sixth_plus_residue'); }
+      else { g[father].asaba = true; g[father].why.push('father_residuary'); }
+    }
+
+    // Betiyan
+    if (live('bint')) {
+      if (c('ibn')) { g.bint.asaba = true; g.bint.why.push('daughter_with_son'); }
+      else if (c('bint') === 1) { g.bint.furz = F(1, 2); g.bint.why.push('daughter_single'); }
+      else { g.bint.furz = F(2, 3); g.bint.why.push('daughters_multi'); }
+    }
+    // Potiyan
+    if (live('bint_ibn')) {
+      if (c('ibn_ibn')) { g.bint_ibn.asaba = true; g.bint_ibn.why.push('poti_with_pota'); }   // pota ke saath asaba bil-ghair
+      else if (c('bint') === 1) { g.bint_ibn.furz = F(1, 6); g.bint_ibn.why.push('poti_takmila'); }
+      else if (c('bint') === 0) {
+        if (c('bint_ibn') === 1) { g.bint_ibn.furz = F(1, 2); g.bint_ibn.why.push('poti_in_place_of_daughter'); }
+        else { g.bint_ibn.furz = F(2, 3); g.bint_ibn.why.push('poti_in_place_of_daughter'); }
+      }
+    }
+
+    // Akhyafi (kalala)
+    if (siblings && !(hasChild || hasUsoolMale)) {   // mayyit kalala
+      const share = siblings === 1 ? F(1, 6) : F(1, 3);
+      const why = siblings === 1 ? 'kalala_single_akhyafi' : 'kalala_multi_akhyafi';
+      ['akh_umm', 'ukht_umm'].forEach(k => { if (live(k)) { g[k].furz = mul(share, F(c(k), siblings)); g[k].why.push(why); if (siblings > 1) g[k].why.push('akhyafi_equal'); } });
+    }
+
+    // 3. Asaba (darja 1: furoo, darja 2: usool)
+    let asabaKeys = [];
+    if (live('ibn')) { asabaKeys = ['ibn']; g.ibn.asaba = true; g.ibn.why.push('son_residuary'); if (live('bint')) asabaKeys.push('bint'); }
+    else if (live('ibn_ibn')) { asabaKeys = ['ibn_ibn']; g.ibn_ibn.asaba = true; g.ibn_ibn.why.push('grandson_residuary'); if (live('bint_ibn') && g.bint_ibn.asaba) asabaKeys.push('bint_ibn'); }
+    else if (father && g[father].asaba) asabaKeys = [father];
+    asabaKeys.forEach(k => { g[k].weight = HEIRS[k].sex === 'm' && asabaKeys.length > 1 ? 2 : 1; });
+    if (asabaKeys.length > 1) steps.push('Asaba mein bhai behan — lil-zakari misl hazz al-unsayain (2:1)');
+
+    // 4. Asl-e-masla (furooz ke maqam ka lcm)
+    let furzSum = Z, asl = 1;
+    Object.values(g).forEach(x => { if (!x.blocked && !isZero(x.furz)) { furzSum = add(furzSum, x.furz); if (x.key !== 'akh_umm' && x.key !== 'ukht_umm') asl = lcm(asl, x.furz.d); } });
+    if (siblings && !(hasChild || hasUsoolMale)) asl = lcm(asl, siblings === 1 ? 6 : 3);   // akhyafi ek giroh — sulus/suddus ka maqam
+    steps.push('Furooz ka majmua: ' + str(furzSum) + ' · asl-e-masla: ' + asl);
+
+    // 5. Awl
+    if (cmp(furzSum, ONE) > 0) {
+      flags.push('awl');
+      const newBase = furzSum.n * (asl / furzSum.d);
+      steps.push('⚠️ Awl: hisse masle se barh gaye — ' + asl + ' → ' + newBase + ' (awl ke qawaid abhi nahi padhe)');
+      Object.values(g).forEach(x => { if (!x.blocked) x.furz = div(x.furz, furzSum); });
+      furzSum = ONE;
+    }
+
+    // 6. Baqi: asaba ya radd
+    const total = {};
+    Object.values(g).forEach(x => { total[x.key] = x.blocked ? Z : x.furz; });
+    let rem = sub(ONE, furzSum);
+    if (!isZero(rem)) {
+      if (asabaKeys.length) {
+        const w = asabaKeys.reduce((s, k) => s + g[k].weight * g[k].count, 0);
+        asabaKeys.forEach(k => { total[k] = add(total[k], mul(rem, F(g[k].weight * g[k].count, w))); });
+        steps.push('Baqi ' + str(rem) + ' asaba ko: ' + asabaKeys.map(k => HEIRS[k].ro).join(', '));
+      } else {
+        const nas = Object.values(g).filter(x => !x.blocked && HEIRS[x.key].nasabi && !isZero(x.furz));
+        if (nas.length) {
+          const spouse = Object.values(g).filter(x => !x.blocked && !HEIRS[x.key].nasabi).reduce((s, x) => add(s, x.furz), Z);
+          const nasSum = nas.reduce((s, x) => add(s, x.furz), Z);
+          const pool = sub(ONE, spouse);
+          nas.forEach(x => { total[x.key] = mul(pool, div(x.furz, nasSum)); x.why.push('radd_no_asaba'); });
+          flags.push('radd');
+          steps.push('Asaba nahi — baqi ' + str(rem) + ' nasabi zawil furooz par radd (zaujain par nahi)');
+        } else {
+          const sp = Object.values(g).filter(x => !x.blocked && !HEIRS[x.key].nasabi);
+          if (sp.length) { sp.forEach(x => { total[x.key] = add(total[x.key], mul(rem, div(x.furz, furzSum))); x.why.push('spouse_fallback'); }); flags.push('spouse_fallback'); steps.push('Koi aur waris nahi — baqi zauj/zauja ko (bait-ul-mal ki jagah, aaj kal)'); }
+        }
+      }
+    }
+
+    // 7. Natija: group, fi kas, mukhtasar, tasheeh
+    const groups = Object.values(g).map(x => ({
+      key: x.key, name: HEIRS[x.key], count: x.count, blocked: x.blocked,
+      share: total[x.key], perHead: x.blocked ? Z : div(total[x.key], F(x.count)), why: x.why
+    }));
+    const live2 = groups.filter(x => !x.blocked && !isZero(x.share));
+    const mukhtasar = live2.reduce((b, x) => lcm(b, x.share.d), 1);
+    let tasheeh = 1;
+    live2.forEach(x => {
+      tasheeh = lcm(tasheeh, x.perHead.d);
+    });
+    groups.forEach(x => {
+      x.inMukhtasar = x.blocked ? 0 : mul(x.share, F(mukhtasar)).n;
+      x.inTasheeh = x.blocked ? 0 : mul(x.share, F(tasheeh)).n;
+      x.perHeadInTasheeh = x.blocked ? 0 : mul(x.perHead, F(tasheeh)).n;
+    });
+    return { status: 'ok', groups, aslMasla: asl, mukhtasar, tasheeh, steps, flags, hasChild };
+  }
+
+  const api = { solve, HEIRS, F, str, cmp, version: '0.1 (Day 1-10)' };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.MeeraasEngine = api;
+})(typeof self !== 'undefined' ? self : this);

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nisf-ul-Ilm — Engine Test</title>
+<style>
+  :root { --bg:#f6f7fb; --card:#fff; --ink:#1d2433; --mut:#5a6478; --line:#dde3ee; --ok:#2e7d4f; --bad:#a8443a; --warn:#b5651d; --pri:#2f5597; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, "Segoe UI", "Noto Naskh Arabic", sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:var(--pri); color:#fff; padding:16px 20px; }
+  header h1 { margin:0; font-size:20px; } header p { margin:4px 0 0; opacity:.85; font-size:13px; }
+  main { max-width:1100px; margin:0 auto; padding:16px; display:grid; gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  h2 { margin:0 0 10px; font-size:17px; }
+  .sum { display:flex; gap:12px; flex-wrap:wrap; }
+  .pill { padding:6px 12px; border-radius:20px; font-weight:600; font-size:14px; }
+  .pill.ok { background:#e3f3e9; color:var(--ok); } .pill.bad { background:#f8e4e1; color:var(--bad); } .pill.w { background:#fbeedd; color:var(--warn); }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; }
+  th, td { border-bottom:1px solid var(--line); padding:7px 8px; text-align:left; vertical-align:top; }
+  th { background:#eef2f9; font-weight:600; }
+  tr.fail td { background:#fdf3f1; }
+  .ar { font-family:"Noto Naskh Arabic", serif; }
+  .mut { color:var(--mut); font-size:12px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(190px,1fr)); gap:8px; }
+  .grid label { display:flex; justify-content:space-between; align-items:center; gap:8px; border:1px solid var(--line); border-radius:8px; padding:6px 10px; font-size:13.5px; }
+  .grid input { width:56px; padding:4px; border:1px solid var(--line); border-radius:6px; }
+  button { background:var(--pri); color:#fff; border:0; border-radius:8px; padding:9px 18px; font-size:14px; cursor:pointer; margin-top:10px; }
+  select { padding:6px; border-radius:6px; border:1px solid var(--line); }
+  ol { margin:6px 0 0; padding-left:20px; font-size:13.5px; }
+  .disc { font-size:12px; color:#8a4b00; background:#fff4e0; border-radius:8px; padding:8px 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>📱 Nisf-ul-Ilm — Hisaab Engine Test <span id="ver"></span></h1>
+  <p>Ustad sahib ki takhti ke masail vs engine · Hanafi / Al-Siraji · Day 1–10</p>
+</header>
+<main>
+  <section class="card">
+    <h2>1. Masail-Bank test</h2>
+    <div class="sum" id="sum"></div>
+    <p class="mut">✅ engine = Ustad sahib · ❌ farq · 📝 notes ki tajweez (Ustad sahib se milana hai) · ⏳ qaida abhi nahi padha (engine ka jawab sirf dikhaya)</p>
+    <table>
+      <thead><tr><th>ID</th><th>Waris</th><th>Ustad sahib</th><th>Engine (mukhtasar)</th><th>Natija</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>2. Khud hisaab lagayen</h2>
+    <div class="grid" id="form"></div>
+    <label class="mut">Zaban: <select id="lang"><option value="ro">Roman Urdu</option><option value="ur">اردو</option><option value="en">English</option><option value="ar">العربية</option></select></label>
+    <br><button id="go">Hisaab lagao</button>
+    <div id="out"></div>
+  </section>
+
+  <p class="disc">⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–10 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan</p>
+</main>
+
+<script src="engine.js"></script>
+<script src="masail-tests.js"></script>
+<script>
+const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
+document.getElementById('ver').textContent = 'v' + E.version;
+const nm = (k, lang) => E.HEIRS[k][lang || 'ro'];
+const heirsTxt = h => Object.entries(h).map(([k, n]) => (n > 1 ? n + ' × ' : '') + nm(k)).join(', ');
+
+// 1. Tests
+let ok = 0, bad = 0, taj = 0, pen = 0;
+const rows = document.getElementById('rows');
+for (const t of T) {
+  const r = E.solve(t.heirs);
+  const got = {}; r.groups.forEach(g => got[g.key] = E.str(g.share));
+  const match = Object.keys(t.expect).every(k => got[k] === t.expect[k]);
+  let mark;
+  if (t.status === 'ustad') { match ? ok++ : bad++; mark = match ? '✅' : '❌'; }
+  else if (t.status === 'tajweez') { taj++; mark = (match ? '📝✅' : '📝⚠️'); }
+  else { pen++; mark = '⏳'; }
+  const eng = 'Masla ' + r.mukhtasar + ': ' + r.groups.map(g => nm(g.key).split(' (')[0] + ' ' + (g.blocked ? 'mahjoob' : g.inMukhtasar)).join(' · ')
+            + (r.flags.length ? ' <span class="mut">[' + r.flags.join(', ') + ']</span>' : '');
+  const tr = document.createElement('tr'); if (t.status === 'ustad' && !match) tr.className = 'fail';
+  tr.innerHTML = `<td><b>${t.id}</b><br><span class="mut">D${t.day}</span></td><td>${heirsTxt(t.heirs)}</td><td>${t.ustad}</td><td>${eng}</td><td style="font-size:18px">${mark}</td>`;
+  rows.appendChild(tr);
+}
+document.getElementById('sum').innerHTML =
+  `<span class="pill ok">Ustad ke masail: ${ok} / ${ok + bad} ✅</span>` +
+  (bad ? `<span class="pill bad">${bad} ❌</span>` : '') +
+  `<span class="pill w">📝 tajweez: ${taj}</span><span class="pill w">⏳ pending: ${pen}</span>`;
+
+// 2. Calculator
+const form = document.getElementById('form');
+Object.keys(E.HEIRS).forEach(k => {
+  const max = (k === 'zauj' || k === 'ab' || k === 'umm' || k === 'jadd') ? 1 : (k === 'zauja' ? 4 : 20);
+  form.insertAdjacentHTML('beforeend', `<label><span data-k="${k}">${nm(k)}</span><input type="number" min="0" max="${max}" value="0" id="h_${k}"></label>`);
+});
+document.getElementById('lang').onchange = e => document.querySelectorAll('[data-k]').forEach(s => s.textContent = nm(s.dataset.k, e.target.value));
+document.getElementById('go').onclick = () => {
+  const lang = document.getElementById('lang').value, h = {};
+  Object.keys(E.HEIRS).forEach(k => { const v = +document.getElementById('h_' + k).value; if (v > 0) h[k] = v; });
+  const out = document.getElementById('out');
+  if (!Object.keys(h).length) { out.innerHTML = '<p class="mut">Koi waris chunein.</p>'; return; }
+  if (h.zauj && h.zauja) { out.innerHTML = '<p class="mut">Zauj aur zauja dono ek saath nahi ho sakte.</p>'; return; }
+  const r = E.solve(h);
+  out.innerHTML = `<h3>Natija — asl-e-masla ${r.aslMasla} · mukhtasar ${r.mukhtasar} · tasheeh ${r.tasheeh}</h3>
+  <table><thead><tr><th>Waris</th><th>Ginti</th><th>Kul hissa</th><th>Masla ${r.mukhtasar}</th><th>Fi kas (masla ${r.tasheeh})</th><th>Wajah</th></tr></thead><tbody>` +
+  r.groups.map(g => `<tr><td>${nm(g.key, lang)}</td><td>${g.count}</td><td>${g.blocked ? 'mahjoob' : E.str(g.share)}</td><td>${g.inMukhtasar}</td><td>${g.perHeadInTasheeh}</td><td class="mut">${g.why.join(', ')}</td></tr>`).join('') +
+  `</tbody></table><ol>${r.steps.map(s => '<li>' + s + '</li>').join('')}</ol>` +
+  (r.flags.includes('awl') ? '<p class="disc">Awl wala masla — qawaid abhi class mein nahi aaye.</p>' : '') +
+  (r.flags.includes('umariyyatain') ? '<p class="disc">Umariyyatain (zauj/zauja + baap + maa): maa ko baqi ka sulus milta hai — abhi engine mein nahi.</p>' : '');
+};
+</script>
+</body>
+</html>
