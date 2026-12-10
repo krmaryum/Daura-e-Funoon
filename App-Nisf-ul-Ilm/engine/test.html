@@ -32,6 +32,10 @@
   .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:10px; }
   .row input[type=number] { width:160px; padding:6px; border:1px solid var(--line); border-radius:6px; }
   #printHead { display:none; }
+  #calc.rtl, #foot.rtl { direction:rtl; text-align:right; font-family:'Noto Naskh Arabic','Segoe UI',serif; }
+  #calc.rtl th, #calc.rtl td { text-align:right; }
+  #calc.rtl ol { padding-left:0; padding-right:20px; }
+  .ltr { direction:ltr; unicode-bidi:isolate; display:inline-block; }
   @media print {
     @page { size:A4; margin:14mm; }
     body { background:#fff; }
@@ -63,23 +67,24 @@
     </table>
   </section>
 
-  <section class="card">
-    <h2 class="noprint">2. Khud hisaab lagayen</h2>
-    <div id="printHead"><h1>📱 Nisf-ul-Ilm — Meeraas ka hisaab</h1><p id="printMeta"></p></div>
+  <section class="card" id="calc">
+    <h2 class="noprint">2. <span data-t="title"></span></h2>
+    <div id="printHead"><h1 data-t="printTitle"></h1><p id="printMeta"></p></div>
     <div class="grid" id="form"></div>
     <div class="row">
-      <label class="mut">Zaban: <select id="lang"><option value="ro">Roman Urdu</option><option value="ur">اردو</option><option value="en">English</option><option value="ar">العربية</option></select></label>
-      <label class="mut">Tarka (raqam, ikhtiyari): <input type="number" min="0" step="1" id="tarka" placeholder="maslan 5000000"></label>
+      <label class="mut"><span data-t="lang"></span>: <select id="lang"><option value="ro">Roman Urdu</option><option value="ur">اردو</option><option value="en">English</option><option value="ar">العربية</option></select></label>
+      <label class="mut"><span data-t="tarka"></span>: <input type="number" min="0" step="1" id="tarka"></label>
     </div>
-    <div id="formBtns"><button id="go">Hisaab lagao</button> <button id="reset" class="sec">↺ Naya sawal (Reset)</button> <button id="print" class="sec" disabled>🖨️ Print / PDF</button></div>
+    <div id="formBtns"><button id="go" data-t="go"></button> <button id="reset" class="sec" data-t="reset"></button> <button id="print" class="sec" data-t="print" disabled></button></div>
     <div id="out"></div>
   </section>
 
-  <p class="disc" id="foot">⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–10 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan</p>
+  <p class="disc" id="foot" data-th="disc">⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–10 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan</p>
 </main>
 
 <script src="engine.js"></script>
 <script src="masail-tests.js"></script>
+<script src="i18n.js"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 document.getElementById('ver').textContent = 'v' + E.version;
@@ -108,45 +113,68 @@ document.getElementById('sum').innerHTML =
   (bad ? `<span class="pill bad">${bad} ❌</span>` : '') +
   `<span class="pill w">📝 tajweez: ${taj}</span><span class="pill w">⏳ pending: ${pen}</span>`;
 
-// 2. Calculator
+// 2. Calculator — 4 zabanein
+const I = window.MeeraasI18n;
+const L = () => document.getElementById('lang').value;
+const tr = (k, lang) => (I.UI[k] || {})[lang || L()] || k;
+const fr = f => '<span class="ltr">' + E.str(f) + '</span>';
 const form = document.getElementById('form');
 Object.keys(E.HEIRS).forEach(k => {
   const max = (k === 'zauj' || k === 'ab' || k === 'umm' || k === 'jadd') ? 1 : (k === 'zauja' ? 4 : 20);
-  form.insertAdjacentHTML('beforeend', `<label><span data-k="${k}">${nm(k)}</span><input type="number" min="0" max="${max}" value="0" id="h_${k}"></label>`);
+  form.insertAdjacentHTML('beforeend', `<label><span data-k="${k}"></span><input type="number" min="0" max="${max}" value="0" id="h_${k}"></label>`);
 });
-document.getElementById('lang').onchange = e => document.querySelectorAll('[data-k]').forEach(s => s.textContent = nm(s.dataset.k, e.target.value));
-document.getElementById('go').onclick = () => {
-  const lang = document.getElementById('lang').value, h = {};
+function applyLang() {
+  const lang = L(), rtl = lang === 'ur' || lang === 'ar';
+  document.querySelectorAll('[data-k]').forEach(s => s.textContent = nm(s.dataset.k, lang));
+  document.querySelectorAll('[data-t]').forEach(s => s.textContent = tr(s.dataset.t, lang));
+  document.querySelectorAll('[data-th]').forEach(s => s.innerHTML = tr(s.dataset.th, lang));
+  document.getElementById('tarka').placeholder = tr('tarkaPh', lang);
+  document.getElementById('calc').classList.toggle('rtl', rtl);
+  document.getElementById('foot').classList.toggle('rtl', rtl);
+  if (lastH) calc();
+}
+let lastH = null;
+function calc() {
+  const lang = L(), h = {};
   Object.keys(E.HEIRS).forEach(k => { const v = +document.getElementById('h_' + k).value; if (v > 0) h[k] = v; });
   const out = document.getElementById('out');
-  if (!Object.keys(h).length) { out.innerHTML = '<p class="mut">Koi waris chunein.</p>'; return; }
-  if (h.zauj && h.zauja) { out.innerHTML = '<p class="mut">Zauj aur zauja dono ek saath nahi ho sakte.</p>'; return; }
+  if (!Object.keys(h).length) { out.innerHTML = '<p class="mut">' + tr('pick') + '</p>'; return; }
+  if (h.zauj && h.zauja) { out.innerHTML = '<p class="mut">' + tr('bothSpouse') + '</p>'; return; }
+  lastH = h;
   const r = E.solve(h);
   const tarka = +document.getElementById('tarka').value || 0;
-  const money = f => (tarka * f.n / f.d).toLocaleString('en-US', { maximumFractionDigits: 2 });
-  document.getElementById('printMeta').innerHTML = 'Waris: <b>' + heirsTxt(h) + '</b>' + (tarka ? ' · Tarka: <b>' + tarka.toLocaleString('en-US') + '</b>' : '') +
-    ' · Tareekh: ' + new Date().toLocaleDateString('en-GB') + ' · Engine v' + E.version;
+  const money = f => '<span class="ltr">' + (tarka * f.n / f.d).toLocaleString('en-US', { maximumFractionDigits: 2 }) + '</span>';
+  const heirList = Object.entries(h).map(([k, n]) => (n > 1 ? n + ' × ' : '') + nm(k, lang)).join('، ');
+  document.getElementById('printMeta').innerHTML = tr('heirsLbl') + ': <b>' + heirList + '</b>' +
+    (tarka ? ' · ' + tr('tarkaLbl') + ': <b class="ltr">' + tarka.toLocaleString('en-US') + '</b>' : '') +
+    ' · ' + tr('date') + ': <span class="ltr">' + new Date().toLocaleDateString('en-GB') + '</span> · Engine v' + E.version;
   document.getElementById('print').disabled = false;
-  out.innerHTML = `<h3>Natija — asl-e-masla ${r.aslMasla} · mukhtasar ${r.mukhtasar} · tasheeh ${r.tasheeh}</h3>
-  <table><thead><tr><th>Waris</th><th>Ginti</th><th>Farz (muqarrar hissa)</th><th>+ Radd / Asaba</th><th>Kul hissa</th><th>Masla ${r.mukhtasar}</th><th>Fi kas (masla ${r.tasheeh})</th>${tarka ? '<th>Raqam (kul)</th><th>Raqam (fi kas)</th>' : ''}<th>Wajah</th></tr></thead><tbody>` +
+  const why = g => g.why.map(w => (I.WHY[w] || {})[lang] || w).join(' · ');
+  const step = s => { let x = (I.STEP[s.k] || {})[lang] || s.k; for (const [p, v] of Object.entries(s.p)) x = x.replace('{' + p + '}', p === 'heirs' ? v.map(k => nm(k, lang)).join('، ') : '<span class="ltr">' + v + '</span>'); return x; };
+  out.innerHTML = `<h3>${tr('result')} — ${tr('asl')} <span class="ltr">${r.aslMasla}</span> · ${tr('short')} <span class="ltr">${r.mukhtasar}</span> · ${tr('tash')} <span class="ltr">${r.tasheeh}</span></h3>
+  <table><thead><tr><th>${tr('heir')}</th><th>${tr('count')}</th><th>${tr('furz')}</th><th>${tr('extra')}</th><th>${tr('total')}</th><th>${tr('masla')} ${r.mukhtasar}</th><th>${tr('perHead')} (${tr('masla')} ${r.tasheeh})</th>${tarka ? '<th>' + tr('amtTotal') + '</th><th>' + tr('amtEach') + '</th>' : ''}<th>${tr('why')}</th></tr></thead><tbody>` +
   r.groups.map(g => {
-    const fz = g.blocked ? 'mahjoob' : (E.cmp(g.furz, E.F(0)) ? E.str(g.furz) : '—');
-    const ex = g.blocked || !E.cmp(g.extra, E.F(0)) ? '—' : E.str(g.extra) + ' <span class="mut">(' + g.extraKind + ')</span>';
-    return `<tr><td>${nm(g.key, lang)}</td><td>${g.count}</td><td><b>${fz}</b></td><td>${ex}</td><td>${g.blocked ? 'mahjoob' : E.str(g.share)}</td><td>${g.inMukhtasar}</td><td>${g.perHeadInTasheeh}</td>${tarka ? '<td>' + (g.blocked ? '0' : money(g.share)) + '</td><td>' + (g.blocked ? '0' : money(g.perHead)) + '</td>' : ''}<td class="mut">${g.why.join(', ')}</td></tr>`;
+    const fz = g.blocked ? tr('blocked') : (E.cmp(g.furz, E.F(0)) ? '<b>' + fr(g.furz) + '</b>' : '—');
+    const ex = g.blocked || !E.cmp(g.extra, E.F(0)) ? '—' : fr(g.extra) + ' <span class="mut">(' + tr(g.extraKind || 'baqi') + ')</span>';
+    return `<tr><td>${nm(g.key, lang)}</td><td>${g.count}</td><td>${fz}</td><td>${ex}</td><td>${g.blocked ? tr('blocked') : fr(g.share)}</td><td>${g.inMukhtasar}</td><td>${g.perHeadInTasheeh}</td>${tarka ? '<td>' + (g.blocked ? '0' : money(g.share)) + '</td><td>' + (g.blocked ? '0' : money(g.perHead)) + '</td>' : ''}<td class="mut">${why(g)}</td></tr>`;
   }).join('') +
-  `</tbody></table><ol>${r.steps.map(s => '<li>' + s + '</li>').join('')}</ol>` +
-  (r.flags.includes('awl') ? '<p class="disc">Awl wala masla — qawaid abhi class mein nahi aaye.</p>' : '') +
-  (r.flags.includes('umariyyatain') ? '<p class="disc">Umariyyatain (zauj/zauja + baap + maa): maa ko baqi ka sulus milta hai — abhi engine mein nahi.</p>' : '') +
-  (tarka ? '<p class="mut">Raqam = tarka × hissa (2 decimal tak; amli taqseem mein rounding ka khayal rakhein).</p>' : '');
-};
+  `</tbody></table><ol>${r.stepKeys.map(s => '<li>' + step(s) + '</li>').join('')}</ol>` +
+  (r.flags.includes('awl') ? '<p class="disc">' + tr('awlNote') + '</p>' : '') +
+  (r.flags.includes('umariyyatain') ? '<p class="disc">' + tr('umarNote') + '</p>' : '') +
+  (tarka ? '<p class="mut">' + tr('moneyNote') + '</p>' : '');
+}
+document.getElementById('go').onclick = calc;
+document.getElementById('lang').onchange = applyLang;
 document.getElementById('reset').onclick = () => {
   Object.keys(E.HEIRS).forEach(k => document.getElementById('h_' + k).value = 0);
   document.getElementById('tarka').value = '';
   document.getElementById('out').innerHTML = '';
   document.getElementById('print').disabled = true;
+  lastH = null;
   document.getElementById('h_zauj').focus();
 };
 document.getElementById('print').onclick = () => window.print();
+applyLang();
 </script>
 </body>
 </html>

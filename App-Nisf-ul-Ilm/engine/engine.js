@@ -50,7 +50,8 @@
       if (input[k] > 0) h[k] = input[k];
     }
     const c = k => h[k] || 0;
-    const steps = [], flags = [];
+    const steps = [], flags = [], stepKeys = [];
+    const S = (k, p) => stepKeys.push({ k, p: p || {} });
     const g = {};   // group: { count, furz, asaba(bool), weight(for 2:1), blocked, why[] }
     const mk = k => (g[k] = g[k] || { key: k, count: c(k), furz: Z, asaba: false, weight: 1, blocked: false, why: [] });
     Object.keys(h).forEach(mk);
@@ -60,14 +61,14 @@
     const hasMaleChild = c('ibn') + c('ibn_ibn') > 0;
     const hasUsoolMale = c('ab') + c('jadd') > 0;                                   // akhyafi ke liye usool = baap, jadd-e-saheeh
     const siblings = c('akh_umm') + c('ukht_umm');
-    steps.push('Aulad: ' + (hasChild ? 'maujood' : 'nahi') + (hasMaleChild ? ' (muzakkar bhi)' : ''));
+    steps.push('Aulad: ' + (hasChild ? 'maujood' : 'nahi') + (hasMaleChild ? ' (muzakkar bhi)' : '')); S(hasMaleChild ? 'child_male' : hasChild ? 'child_yes' : 'child_no');
 
     // 1. Hajb
-    if (c('jadd') && c('ab')) { g.jadd.blocked = true; g.jadd.why.push('jadd_blocked_by_father'); steps.push('Jadd mahjoob — baap (wasta) zinda'); }
+    if (c('jadd') && c('ab')) { g.jadd.blocked = true; g.jadd.why.push('jadd_blocked_by_father'); steps.push('Jadd mahjoob — baap (wasta) zinda'); S('jadd_blocked'); }
     ['akh_umm', 'ukht_umm'].forEach(k => {
       if (c(k) && (hasChild || hasUsoolMale)) { g[k].blocked = true; g[k].why.push('akhyafi_blocked_usool_furoo'); }
     });
-    if (siblings && (hasChild || hasUsoolMale)) steps.push('Akhyafi mahjoob — usool ya furoo maujood (mayyit kalala nahi)');
+    if (siblings && (hasChild || hasUsoolMale)) { steps.push('Akhyafi mahjoob — usool ya furoo maujood (mayyit kalala nahi)'); S('akhyafi_blocked'); }
     if (c('ibn_ibn') && c('ibn')) { g.ibn_ibn.blocked = true; g.ibn_ibn.why.push('blocked_by_son'); }
     if (c('bint_ibn') && c('ibn')) { g.bint_ibn.blocked = true; g.bint_ibn.why.push('blocked_by_son'); }
     if (c('bint_ibn') && !c('ibn') && c('bint') >= 2 && !c('ibn_ibn')) { g.bint_ibn.blocked = true; g.bint_ibn.why.push('poti_blocked_two_daughters'); }
@@ -123,19 +124,19 @@
     else if (live('ibn_ibn')) { asabaKeys = ['ibn_ibn']; g.ibn_ibn.asaba = true; g.ibn_ibn.why.push('grandson_residuary'); if (live('bint_ibn') && g.bint_ibn.asaba) asabaKeys.push('bint_ibn'); }
     else if (father && g[father].asaba) asabaKeys = [father];
     asabaKeys.forEach(k => { g[k].weight = HEIRS[k].sex === 'm' && asabaKeys.length > 1 ? 2 : 1; });
-    if (asabaKeys.length > 1) steps.push('Asaba mein bhai behan — lil-zakari misl hazz al-unsayain (2:1)');
+    if (asabaKeys.length > 1) { steps.push('Asaba mein bhai behan — lil-zakari misl hazz al-unsayain (2:1)'); S('ratio_2_1'); }
 
     // 4. Asl-e-masla (furooz ke maqam ka lcm)
     let furzSum = Z, asl = 1;
     Object.values(g).forEach(x => { if (!x.blocked && !isZero(x.furz)) { furzSum = add(furzSum, x.furz); if (x.key !== 'akh_umm' && x.key !== 'ukht_umm') asl = lcm(asl, x.furz.d); } });
     if (siblings && !(hasChild || hasUsoolMale)) asl = lcm(asl, siblings === 1 ? 6 : 3);   // akhyafi ek giroh — sulus/suddus ka maqam
-    steps.push('Furooz ka majmua: ' + str(furzSum) + ' · asl-e-masla: ' + asl);
+    steps.push('Furooz ka majmua: ' + str(furzSum) + ' · asl-e-masla: ' + asl); S('furz_sum', { sum: str(furzSum), asl });
 
     // 5. Awl
     if (cmp(furzSum, ONE) > 0) {
       flags.push('awl');
       const newBase = furzSum.n * (asl / furzSum.d);
-      steps.push('⚠️ Awl: hisse masle se barh gaye — ' + asl + ' → ' + newBase + ' (awl ke qawaid abhi nahi padhe)');
+      steps.push('⚠️ Awl: hisse masle se barh gaye — ' + asl + ' → ' + newBase + ' (awl ke qawaid abhi nahi padhe)'); S('awl', { from: asl, to: newBase });
       Object.values(g).forEach(x => { if (!x.blocked) x.furz = div(x.furz, furzSum); });
       furzSum = ONE;
     }
@@ -148,7 +149,7 @@
       if (asabaKeys.length) {
         const w = asabaKeys.reduce((s, k) => s + g[k].weight * g[k].count, 0);
         asabaKeys.forEach(k => { total[k] = add(total[k], mul(rem, F(g[k].weight * g[k].count, w))); });
-        steps.push('Baqi ' + str(rem) + ' asaba ko: ' + asabaKeys.map(k => HEIRS[k].ro).join(', '));
+        steps.push('Baqi ' + str(rem) + ' asaba ko: ' + asabaKeys.map(k => HEIRS[k].ro).join(', ')); S('residue_asaba', { rem: str(rem), heirs: asabaKeys.slice() });
       } else {
         const nas = Object.values(g).filter(x => !x.blocked && HEIRS[x.key].nasabi && !isZero(x.furz));
         if (nas.length) {
@@ -157,10 +158,10 @@
           const pool = sub(ONE, spouse);
           nas.forEach(x => { total[x.key] = mul(pool, div(x.furz, nasSum)); x.why.push('radd_no_asaba'); });
           flags.push('radd');
-          steps.push('Asaba nahi — baqi ' + str(rem) + ' nasabi zawil furooz par radd (zaujain par nahi)');
+          steps.push('Asaba nahi — baqi ' + str(rem) + ' nasabi zawil furooz par radd (zaujain par nahi)'); S('radd', { rem: str(rem) });
         } else {
           const sp = Object.values(g).filter(x => !x.blocked && !HEIRS[x.key].nasabi);
-          if (sp.length) { sp.forEach(x => { total[x.key] = add(total[x.key], mul(rem, div(x.furz, furzSum))); x.why.push('spouse_fallback'); }); flags.push('spouse_fallback'); steps.push('Koi aur waris nahi — baqi zauj/zauja ko (bait-ul-mal ki jagah, aaj kal)'); }
+          if (sp.length) { sp.forEach(x => { total[x.key] = add(total[x.key], mul(rem, div(x.furz, furzSum))); x.why.push('spouse_fallback'); }); flags.push('spouse_fallback'); steps.push('Koi aur waris nahi — baqi zauj/zauja ko (bait-ul-mal ki jagah, aaj kal)'); S('spouse_fallback'); }
         }
       }
     }
@@ -184,9 +185,9 @@
       x.inTasheeh = x.blocked ? 0 : mul(x.share, F(tasheeh)).n;
       x.perHeadInTasheeh = x.blocked ? 0 : mul(x.perHead, F(tasheeh)).n;
     });
-    return { status: 'ok', groups, aslMasla: asl, mukhtasar, tasheeh, steps, flags, hasChild };
+    return { status: 'ok', groups, aslMasla: asl, mukhtasar, tasheeh, steps, stepKeys, flags, hasChild };
   }
 
-  const api = { solve, HEIRS, F, str, cmp, version: '0.1.2 (Day 1-10)' };
+  const api = { solve, HEIRS, F, str, cmp, version: '0.1.3 (Day 1-10)' };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.MeeraasEngine = api;
 })(typeof self !== 'undefined' ? self : this);

@@ -7,6 +7,7 @@
 |---|---|
 | `engine.js` | Engine — `MeeraasEngine.solve({ zauja: 1, ibn: 1 })` |
 | `masail-tests.js` | Masail-Bank ke masail + Ustad sahib ka hal (expected) |
+| `i18n.js` | 4 zabanon ki ibarat — buttons, table, wajah, qadam |
 | `test.html` | Browser mein kholein: (1) saare test ✅/❌ · (2) khud hisaab lagane ka form (4 zabanein) |
 | `run-tests.js` | Terminal se: `node run-tests.js` |
 

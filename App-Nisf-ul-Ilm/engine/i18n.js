@@ -1,0 +1,90 @@
+/* Nisf-ul-Ilm — 4 zabanon ki ibarat (UI, wajah, qadam). ro = Roman Urdu, ur = اردو, en = English, ar = العربية */
+(function (root) {
+  const UI = {
+    title:     { ro: 'Khud hisaab lagayen', ur: 'خود حساب لگائیں', en: 'Calculate yourself', ar: 'احسب بنفسك' },
+    printTitle:{ ro: 'Nisf-ul-Ilm — Meeraas ka hisaab', ur: 'نصف العلم — میراث کا حساب', en: 'Nisf-ul-Ilm — Inheritance calculation', ar: 'نصف العلم — حساب الميراث' },
+    lang:      { ro: 'Zaban', ur: 'زبان', en: 'Language', ar: 'اللغة' },
+    tarka:     { ro: 'Tarka (raqam, ikhtiyari)', ur: 'ترکہ (رقم، اختیاری)', en: 'Estate amount (optional)', ar: 'التركة (المبلغ، اختياري)' },
+    tarkaPh:   { ro: 'maslan 5000000', ur: 'مثلاً 5000000', en: 'e.g. 5000000', ar: 'مثلاً 5000000' },
+    go:        { ro: 'Hisaab lagao', ur: 'حساب لگاؤ', en: 'Calculate', ar: 'احسب' },
+    reset:     { ro: '↺ Naya sawal (Reset)', ur: '↺ نیا سوال', en: '↺ New question (Reset)', ar: '↺ مسألة جديدة' },
+    print:     { ro: '🖨️ Print / PDF', ur: '🖨️ پرنٹ / PDF', en: '🖨️ Print / PDF', ar: '🖨️ طباعة / PDF' },
+    pick:      { ro: 'Koi waris chunein.', ur: 'کوئی وارث چنیں۔', en: 'Choose at least one heir.', ar: 'اختر وارثاً واحداً على الأقل.' },
+    bothSpouse:{ ro: 'Zauj aur zauja dono ek saath nahi ho sakte.', ur: 'زوج اور زوجہ دونوں ایک ساتھ نہیں ہو سکتے۔', en: 'Husband and wife cannot both be heirs.', ar: 'لا يجتمع الزوج والزوجة.' },
+    result:    { ro: 'Natija', ur: 'نتیجہ', en: 'Result', ar: 'النتيجة' },
+    asl:       { ro: 'asl-e-masla', ur: 'اصلِ مسئلہ', en: 'base', ar: 'أصل المسألة' },
+    short:     { ro: 'mukhtasar', ur: 'مختصر', en: 'reduced', ar: 'المختصر' },
+    tash:      { ro: 'tasheeh', ur: 'تصحیح', en: 'corrected', ar: 'التصحيح' },
+    heir:      { ro: 'Waris', ur: 'وارث', en: 'Heir', ar: 'الوارث' },
+    count:     { ro: 'Ginti', ur: 'تعداد', en: 'Count', ar: 'العدد' },
+    furz:      { ro: 'Farz (muqarrar hissa)', ur: 'فرض (مقررہ حصہ)', en: 'Fixed share', ar: 'الفرض' },
+    extra:     { ro: '+ Radd / Asaba', ur: '+ رد / عصبہ', en: '+ Radd / Residue', ar: '+ الرد / التعصيب' },
+    total:     { ro: 'Kul hissa', ur: 'کل حصہ', en: 'Total share', ar: 'مجموع النصيب' },
+    masla:     { ro: 'Masla', ur: 'مسئلہ', en: 'Base', ar: 'المسألة' },
+    perHead:   { ro: 'Fi kas', ur: 'فی کس', en: 'Each', ar: 'لكل واحد' },
+    amtTotal:  { ro: 'Raqam (kul)', ur: 'رقم (کل)', en: 'Amount (total)', ar: 'المبلغ (الكل)' },
+    amtEach:   { ro: 'Raqam (fi kas)', ur: 'رقم (فی کس)', en: 'Amount (each)', ar: 'المبلغ (لكل واحد)' },
+    why:       { ro: 'Wajah', ur: 'وجہ', en: 'Reason', ar: 'السبب' },
+    blocked:   { ro: 'mahjoob', ur: 'محجوب', en: 'blocked', ar: 'محجوب' },
+    asaba:     { ro: 'asaba', ur: 'عصبہ', en: 'residue', ar: 'تعصيب' },
+    radd:      { ro: 'radd', ur: 'رد', en: 'radd', ar: 'رد' },
+    baqi:      { ro: 'baqi', ur: 'باقی', en: 'remainder', ar: 'الباقي' },
+    heirsLbl:  { ro: 'Waris', ur: 'وارث', en: 'Heirs', ar: 'الورثة' },
+    tarkaLbl:  { ro: 'Tarka', ur: 'ترکہ', en: 'Estate', ar: 'التركة' },
+    date:      { ro: 'Tareekh', ur: 'تاریخ', en: 'Date', ar: 'التاريخ' },
+    moneyNote: { ro: 'Raqam = tarka × hissa (2 decimal tak; amli taqseem mein rounding ka khayal rakhein).', ur: 'رقم = ترکہ × حصہ (دو اعشاریہ تک؛ عملی تقسیم میں راؤنڈنگ کا خیال رکھیں)۔', en: 'Amount = estate × share (to 2 decimals; mind rounding in actual division).', ar: 'المبلغ = التركة × النصيب (إلى منزلتين عشريتين).' },
+    awlNote:   { ro: 'Awl wala masla — qawaid abhi class mein nahi aaye.', ur: 'عول والا مسئلہ — اس کے قوانین ابھی کلاس میں نہیں آئے۔', en: 'This is a case of ʿawl — its rules have not been taught yet.', ar: 'هذه مسألة عول — لم تُدرَّس قواعدها بعد.' },
+    umarNote:  { ro: 'Umariyyatain (zauj/zauja + baap + maa): maa ko baqi ka sulus milta hai — abhi engine mein nahi.', ur: 'عمریتین (زوج/زوجہ + باپ + ماں): ماں کو باقی کا ثلث ملتا ہے — ابھی انجن میں نہیں۔', en: 'ʿUmariyyatān (spouse + father + mother): the mother gets 1/3 of the remainder — not yet in the engine.', ar: 'العمريتان: للأم ثلث الباقي — لم يُضَف بعد.' },
+    disc:      { ro: '⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–10 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan',
+                 ur: '⚠️ یہ تعلیمی مدد ہے، <b>فتویٰ نہیں</b>۔ عملی تقسیم سے پہلے مفتی صاحب سے رجوع کریں۔ انجن ابھی صرف سبق 1–10 کے وارث اور قواعد جانتا ہے۔ — تیار کردہ: محمد خالد خان',
+                 en: '⚠️ This is an educational aid, <b>not a fatwa</b>. Consult a mufti before any actual division. The engine currently knows only the heirs and rules of lessons 1–10. — Prepared by: Muhammad Khalid Khan',
+                 ar: '⚠️ هذه أداة تعليمية <b>وليست فتوى</b>. راجع المفتي قبل أي قسمة فعلية. يعرف المحرّك حالياً ورثة وقواعد الدروس 1–10 فقط. — إعداد: محمد خالد خان' }
+  };
+
+  const WHY = {
+    husband_no_child: { ro: 'Biwi (mayyit) ki aulad nahi — khawand ko nisf', ur: 'بیوی (میت) کی اولاد نہیں — خاوند کو نصف', en: 'Wife left no child — husband gets 1/2', ar: 'لا ولد للزوجة — للزوج النصف' },
+    husband_child: { ro: 'Biwi ki aulad maujood — khawand ko rub\'', ur: 'بیوی کی اولاد موجود — خاوند کو ربع', en: 'Wife left a child — husband gets 1/4', ar: 'للزوجة ولد — للزوج الربع' },
+    wife_no_child: { ro: 'Khawand ki aulad nahi — biwi ko rub\'', ur: 'خاوند کی اولاد نہیں — بیوی کو ربع', en: 'Husband left no child — wife gets 1/4', ar: 'لا ولد للزوج — للزوجة الربع' },
+    wife_child: { ro: 'Khawand ki aulad maujood — biwi ko sumun', ur: 'خاوند کی اولاد موجود — بیوی کو ثمن', en: 'Husband left a child — wife gets 1/8', ar: 'للزوج ولد — للزوجة الثمن' },
+    wives_share_one: { ro: 'Kai biwiyan — ek hi hissa barabar', ur: 'کئی بیویاں — ایک ہی حصہ برابر', en: 'Several wives share one portion equally', ar: 'الزوجات يشتركن في نصيب واحد' },
+    mother_sixth: { ro: 'Aulad ya 2+ bhai behan — maa ko suddus', ur: 'اولاد یا 2+ بہن بھائی — ماں کو سدس', en: 'Child or 2+ siblings — mother gets 1/6', ar: 'مع الولد أو الإخوة — للأم السدس' },
+    mother_third: { ro: 'Aulad aur 2 bhai behan nahi — maa ko sulus', ur: 'اولاد اور بہن بھائی نہیں — ماں کو ثلث', en: 'No child or siblings — mother gets 1/3', ar: 'لا ولد ولا إخوة — للأم الثلث' },
+    father_sixth_male_child: { ro: 'Muzakkar aulad maujood — suddus', ur: 'مذکر اولاد موجود — سدس', en: 'Male child present — 1/6', ar: 'مع الولد الذكر — السدس' },
+    father_sixth_plus_residue: { ro: 'Sirf muannas aulad — suddus + asaba', ur: 'صرف مؤنث اولاد — سدس + عصبہ', en: 'Only female children — 1/6 + residue', ar: 'مع البنات فقط — السدس والتعصيب' },
+    father_residuary: { ro: 'Aulad nahi — asaba', ur: 'اولاد نہیں — عصبہ', en: 'No child — residuary', ar: 'لا ولد — عصبة' },
+    jadd_blocked_by_father: { ro: 'Baap (wasta) zinda — jadd mahjoob', ur: 'باپ (واسطہ) زندہ — جد محجوب', en: 'Father (the link) alive — grandfather blocked', ar: 'الأب حي — الجد محجوب' },
+    daughter_single: { ro: 'Akeli beti, beta nahi — nisf', ur: 'اکیلی بیٹی، بیٹا نہیں — نصف', en: 'Single daughter, no son — 1/2', ar: 'بنت واحدة بلا ابن — النصف' },
+    daughters_multi: { ro: '2+ betiyan, beta nahi — sulusan barabar', ur: 'دو یا زیادہ بیٹیاں، بیٹا نہیں — ثلثان برابر', en: 'Two or more daughters, no son — 2/3 equally', ar: 'بنتان فأكثر بلا ابن — الثلثان' },
+    daughter_with_son: { ro: 'Bete ke saath — asaba bil-ghair (2:1)', ur: 'بیٹے کے ساتھ — عصبہ بالغیر (2:1)', en: 'With a son — residuary through him (2:1)', ar: 'مع الابن — عصبة بالغير' },
+    son_residuary: { ro: 'Beta — asaba binafsihi (darja 1)', ur: 'بیٹا — عصبہ بنفسہ (درجہ 1)', en: 'Son — residuary in his own right', ar: 'الابن — عصبة بنفسه' },
+    grandson_residuary: { ro: 'Pota — asaba (beta nahi)', ur: 'پوتا — عصبہ (بیٹا نہیں)', en: "Son's son — residuary (no son)", ar: 'ابن الابن — عصبة' },
+    blocked_by_son: { ro: 'Beta zinda — mahjoob', ur: 'بیٹا زندہ — محجوب', en: 'Son alive — blocked', ar: 'محجوب بالابن' },
+    poti_in_place_of_daughter: { ro: 'Beti nahi — poti us ki jagah', ur: 'بیٹی نہیں — پوتی اس کی جگہ', en: "No daughter — son's daughter takes her place", ar: 'لا بنت — بنت الابن مكانها' },
+    poti_takmila: { ro: 'Ek beti ke saath — suddus (sulusan ki takmeel)', ur: 'ایک بیٹی کے ساتھ — سدس (تکملۂ ثلثین)', en: 'With one daughter — 1/6 completing 2/3', ar: 'مع البنت — السدس تكملة الثلثين' },
+    poti_blocked_two_daughters: { ro: '2 betiyan — poti mahjoob (pota nahi)', ur: 'دو بیٹیاں — پوتی محجوب (پوتا نہیں)', en: "Two daughters — son's daughter blocked", ar: 'محجوبة بالبنتين' },
+    poti_with_pota: { ro: 'Pote ke saath — asaba bil-ghair (2:1)', ur: 'پوتے کے ساتھ — عصبہ بالغیر (2:1)', en: "With a son's son — residuary through him", ar: 'مع ابن الابن — عصبة بالغير' },
+    akhyafi_blocked_usool_furoo: { ro: 'Usool ya furoo maujood — mahjoob', ur: 'اصول یا فروع موجود — محجوب', en: 'Ascendant or descendant present — blocked', ar: 'محجوب بالأصل أو الفرع' },
+    kalala_single_akhyafi: { ro: 'Mayyit kalala — ek akhyafi ko suddus', ur: 'میت کلالہ — ایک اخیافی کو سدس', en: 'Kalālah — one maternal sibling gets 1/6', ar: 'الكلالة — للواحد السدس' },
+    kalala_multi_akhyafi: { ro: 'Mayyit kalala — akhyafi ko sulus', ur: 'میت کلالہ — اخیافی کو ثلث', en: 'Kalālah — maternal siblings share 1/3', ar: 'الكلالة — للاثنين فصاعداً الثلث' },
+    akhyafi_equal: { ro: 'Mard aurat barabar', ur: 'مرد عورت برابر', en: 'Male and female equal', ar: 'ذكرهم وأنثاهم سواء' },
+    radd_no_asaba: { ro: 'Asaba nahi — radd', ur: 'عصبہ نہیں — رد', en: 'No residuary — radd', ar: 'لا عصبة — الرد' },
+    spouse_fallback: { ro: 'Koi aur waris nahi — baqi zauj/zauja ko', ur: 'کوئی اور وارث نہیں — باقی زوج/زوجہ کو', en: 'No other heir — remainder to spouse', ar: 'لا وارث غيره — الباقي للزوج' }
+  };
+
+  const STEP = {
+    child_no:   { ro: 'Aulad: nahi', ur: 'اولاد: نہیں', en: 'Children: none', ar: 'الولد: لا يوجد' },
+    child_yes:  { ro: 'Aulad: maujood', ur: 'اولاد: موجود', en: 'Children: present', ar: 'الولد: موجود' },
+    child_male: { ro: 'Aulad: maujood (muzakkar bhi)', ur: 'اولاد: موجود (مذکر بھی)', en: 'Children: present (incl. male)', ar: 'الولد: موجود (ومنه ذكر)' },
+    jadd_blocked: { ro: 'Jadd mahjoob — baap (wasta) zinda', ur: 'جد محجوب — باپ (واسطہ) زندہ', en: 'Grandfather blocked — father alive', ar: 'الجد محجوب بالأب' },
+    akhyafi_blocked: { ro: 'Akhyafi mahjoob — usool ya furoo maujood (mayyit kalala nahi)', ur: 'اخیافی محجوب — اصول یا فروع موجود (میت کلالہ نہیں)', en: 'Maternal siblings blocked — not kalālah', ar: 'الإخوة لأم محجوبون — ليست كلالة' },
+    ratio_2_1: { ro: 'Asaba mein bhai behan — mard ko do auraton ke barabar (2:1)', ur: 'عصبات میں بھائی بہن — لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ', en: 'Brothers and sisters as residuaries — male gets two shares (2:1)', ar: 'للذكر مثل حظ الأنثيين' },
+    furz_sum: { ro: 'Furooz ka majmua: {sum} · asl-e-masla: {asl}', ur: 'فروض کا مجموعہ: {sum} · اصلِ مسئلہ: {asl}', en: 'Sum of fixed shares: {sum} · base: {asl}', ar: 'مجموع الفروض: {sum} · أصل المسألة: {asl}' },
+    awl: { ro: '⚠️ Awl: {from} → {to}', ur: '⚠️ عول: {from} ← {to}', en: '⚠️ ʿAwl: {from} → {to}', ar: '⚠️ العول: {from} ← {to}' },
+    residue_asaba: { ro: 'Baqi {rem} asaba ko: {heirs}', ur: 'باقی {rem} عصبہ کو: {heirs}', en: 'Remainder {rem} to residuary: {heirs}', ar: 'الباقي {rem} للعصبة: {heirs}' },
+    radd: { ro: 'Asaba nahi — baqi {rem} nasabi zawil furooz par radd (zaujain par nahi)', ur: 'عصبہ نہیں — باقی {rem} نسبی ذوی الفروض پر رد (زوجین پر نہیں)', en: 'No residuary — remainder {rem} returned to blood sharers (not spouses)', ar: 'لا عصبة — يُرَدّ الباقي {rem} على ذوي الفروض النسبية' },
+    spouse_fallback: { ro: 'Koi aur waris nahi — baqi zauj/zauja ko', ur: 'کوئی اور وارث نہیں — باقی زوج/زوجہ کو', en: 'No other heir — remainder to spouse', ar: 'لا وارث غيره — الباقي للزوج' }
+  };
+
+  const api = { UI, WHY, STEP };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.MeeraasI18n = api;
+})(typeof self !== 'undefined' ? self : this);
