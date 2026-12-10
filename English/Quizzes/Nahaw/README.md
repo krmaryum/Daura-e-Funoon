@@ -22,6 +22,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 08 | 8 kinds of ghayr mutamakkin, mudmarat, pronoun definition, 5 kinds, table, Sarf vs Nahw order, nun al-wiqayah, recognition, exercise | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day08-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day08-EN-Flashcards.html) |
 | Day 09 | Attached nominative visible/hidden, obligatory/optional, descriptive nouns, 27-sentence drill, demonstratives, 3 points | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day09-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day09-EN-Flashcards.html) |
 | Day 10 | Relative nouns, mā/man, dhū of Ṭayyi', relative al-, four cases of ayyun/ayyatun, tarkīb rules, dictionary use, Tasheel-un-Nahw | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day10-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day10-EN-Flashcards.html) |
+| Day 11 | Verbal nouns, sound nouns, tarkib of 67-76, separating pronoun, omitted aid, qualified+qualifier rule, derivation of nastain | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day11-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day11-EN-Flashcards.html) |
 
 ## How it works
 
@@ -30,7 +31,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day11-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day12-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---
