@@ -8,7 +8,7 @@
 | **Teacher (Nahw)** | Maulana Muhammad Ya'qub *hafizahullah* |
 | **Madrasa** | Jamia Muhammad Musa Rohani Bazi |
 | **WhatsApp** | [+92-321-844-1681](https://wa.me/923218441681) |
-| **YouTube (lecture recording)** | [link not received — add it here when available] |
+| **YouTube (lecture recording)** | <https://youtu.be/IKQiMNddsJs?si=gZT_uBH2gN3Iwkte> |
 | **Teacher's writing** | 2 notebook pages (`Ustad-Kapi-Asma-e-Mausoola.png`, `Ustad-Kapi-Ayy-Ayyatun.png`); the book *Tasheel-un-Nahw*, page 17 exercise (`Kitab-Mashq-Tarakeeb-Safha-17.png`) — all in this folder and in section 13 |
 | **Transcript** | one file — after about line 196 the teacher also appears under the label "Speaker 2" |
 | **Urdu original** | `Arabic-Grammar\Nahaw\day-10\Nahw-Daswan-Din.pdf` |

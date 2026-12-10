@@ -1,0 +1,53 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Meaning of the elative (ism tafḍīl)?	Excess — not absolute, but compared with someone.
+Absolute excess vs elative — example?	'Zayd beats a lot' is absolute · 'Zayd beats more than ʿAmr' is elative.
+Masculine elative table?	aḍrabu, aḍrabāni, aḍrabūna, aḍāribu, uḍayribu.
+Translate aḍrabu.	One man who beats more — compared with another.
+aḍāribu and uḍayribu?	aḍāribu also plural · uḍayribu diminutive.
+Feminine elative table?	ḍurbā, ḍurbayāni, ḍurbayātun, ḍurabun, ḍuraybā.
+Translate ḍuraybā.	One woman who beats a little more (diminutive).
+Verb of wonder table?	mā aḍrabahu, aḍrib bihi, ḍaruba, ḍarubat.
+Teacher's translation of mā aḍrabahu?	How well that one man struck!
+What is the verb of wonder for?	To express amazement at something.
+afʿil bihi vs the ifʿāl imperative?	It comes with 'bihi', and context shows it.
+Who wrote Abwab-us-Sarf?	The teacher's late father — one bab a day, by hand in a notebook.
+Why notebook form?	No 'awe' of a book — the student memorises fearlessly and fast.
+Benefit of the large script?	A page a day — the joy of moving fast.
+How many babs?	80 — very easy.
+What is sarf-e-sagheer?	One or two forms from each table — pointing to the whole table.
+Persian text of Bab 1?	Abwāb-e-ṣaḥīḥ-e-thulāthī-e-mujarrad — bidānki thulāthī-e-mujarrad rā shash bāb mashhūr ast — bāb-e-awwal bar wazn-e faʿala yafʿilu chūn aḍ-ḍarb zadan.
+'Shash bāb mashhūr ast' means?	The bare triliteral has six well-known babs.
+faʿala and yafʿilu are patterns of?	faʿala: first past form (ḍaraba) · yafʿilu: first present form (yaḍribu).
+Meaning of 'zadan'?	To strike, to beat — aḍ-ḍarb is the maṣdar.
+Active part of the sarf-e-sagheer?	ḍaraba yaḍribu ḍarban fa-huwa ḍāribun.
+Passive part?	wa-ḍuriba yuḍrabu ḍarban fa-dhāka maḍrūbun.
+The three negations?	lam yaḍrib lam yuḍrab, lā yaḍribu lā yuḍrabu, lan yaḍriba lan yuḍraba.
+al-amru minhu?	iḍrib, li-tuḍrab, li-yaḍrib, li-yuḍrab.
+wa-n-nahyu ʿanhu?	lā taḍrib, lā tuḍrab, lā yaḍrib, lā yuḍrab — all four prohibition tables.
+wa-ẓ-ẓarfu minhu?	maḍribun, wa-l-jamʿu maḍāribu.
+wa-l-ālatu minhu?	miḍrabun, miḍrabatun, miḍrābun, wa-l-jamʿu maḍāribu wa-maḍārību.
+wa-afʿalu t-tafḍīli l-mudhakkaru minhu?	aḍrabu, wa-l-jamʿu aḍāribu.
+wa-l-muʾannathu minhu?	ḍurbā, ḍurbayātun, ḍurabun.
+Three instrument patterns?	miḍrab small (little stick) · miḍrabah medium · miḍrāb large (big club).
+Which forms take no tanwīn?	maḍāribu, maḍārību, aḍrabu, aḍāribu — diptotes.
+What does a diptote not take?	Tanwīn — no double ḍammah, fatḥah or kasrah (details in Nahw).
+Vowels in wa-afʿalu t-tafḍīli l-mudhakkaru?	ḍammah on lām · kasrah on lām · ḍammah on rā.
+Why stress pronunciation in the first table?	Once it sets it is very hard to change.
+Benefit of reciting the Persian text daily?	As each bab ends, the next text comes by itself — to the end without mistakes.
+How to memorise sarf-e-sagheer?	Like Qul huwa-llāh.
+What does 'ḍaraba' point to?	The whole active past (14 forms) — repeat the rest yourself.
+fa-huwa ḍāribun and fa-dhāka maḍrūbun?	Active and passive participle.
+Why is this sarf-e-sagheer 'middle-sized'?	Not one line, not 70–80 forms — all the important forms.
+The teacher's father's words?	It gathers all the necessary forms of the Qurʾān, Ḥadīth and everyday Arabic.
+The MA Arabic student's story?	Thanks to the tables he formed words instantly — got his whole class onto them.
+Advice to teachers and senior students?	Start teaching this now — no preparation; listen from the start daily.
+The Bukhārī example?	Without sarf he'll never open Bukhārī again; with sarf he'll read Arabic books himself for life.
+Pronoun of 'minhu' refers to?	The maṣdar — preferred; or 'min hādhā l-bāb'.
+Why fa-huwa vs fa-dhāka?	The answer comes later in this book (a footnote).
+Name mistake?	Don't re-register — correct it in the student portal.
+Why three roll numbers together?	Three sisters recite on one number — one student can't appear twice.
+What to tell the admin about attendance?	Your class name, student number, and that attendance isn't marked.
+Homework for Lesson 11?	Recite Bab 1's Persian text + sarf-e-sagheer.
