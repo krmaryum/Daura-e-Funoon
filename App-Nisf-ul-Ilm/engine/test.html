@@ -24,6 +24,10 @@
   .mut { color:var(--mut); font-size:12px; }
   .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(190px,1fr)); gap:8px; }
   .grid label { display:flex; justify-content:space-between; align-items:center; gap:8px; border:1px solid var(--line); border-radius:8px; padding:6px 10px; font-size:13.5px; }
+  .grid label.on { background:#e8f0fd; border-color:#2f5597; box-shadow:0 0 0 1px #2f5597 inset; font-weight:600; color:#1f3a6b; }
+  .grid label.on input { border-color:#2f5597; background:#fff; font-weight:700; }
+  tr.blk td { color:#9aa3b2; background:#f7f8fa; }
+  tr.blk td:first-child { text-decoration:line-through; }
   .grid input { width:56px; padding:4px; border:1px solid var(--line); border-radius:6px; }
   button { background:var(--pri); color:#fff; border:0; border-radius:8px; padding:9px 18px; font-size:14px; cursor:pointer; margin-top:10px; }
   select { padding:6px; border-radius:6px; border:1px solid var(--line); }
@@ -160,7 +164,7 @@ function calc() {
   r.groups.map(g => {
     const fz = g.blocked ? tr('blocked') : (E.cmp(g.furz, E.F(0)) ? '<b>' + fr(g.furz) + '</b>' : '—');
     const ex = g.blocked || !E.cmp(g.extra, E.F(0)) ? '—' : fr(g.extra) + ' <span class="mut">(' + tr(g.extraKind || 'baqi') + ')</span>';
-    return `<tr><td>${nm(g.key, lang)}</td><td>${g.count}</td><td>${fz}</td><td>${g.blocked || !E.cmp(g.furzInAsl, E.F(0)) ? '—' : fr(g.furzInAsl)}</td>${r.awlBase ? '<td>' + (g.blocked ? '—' : fr(g.furzAwl)) + '</td>' : ''}<td>${ex}</td><td>${g.blocked ? tr('blocked') : fr(g.share)}</td><td>${g.inMukhtasar}</td><td>${g.perHeadInTasheeh}</td>${tarka ? '<td>' + (g.blocked ? '0' : money(g.share)) + '</td><td>' + (g.blocked ? '0' : money(g.perHead)) + '</td>' : ''}<td class="mut">${why(g)}</td></tr>`;
+    return `<tr${g.blocked ? ' class="blk"' : ''}><td>${nm(g.key, lang)}</td><td>${g.count}</td><td>${fz}</td><td>${g.blocked || !E.cmp(g.furzInAsl, E.F(0)) ? '—' : fr(g.furzInAsl)}</td>${r.awlBase ? '<td>' + (g.blocked ? '—' : fr(g.furzAwl)) + '</td>' : ''}<td>${ex}</td><td>${g.blocked ? tr('blocked') : fr(g.share)}</td><td>${g.inMukhtasar}</td><td>${g.perHeadInTasheeh}</td>${tarka ? '<td>' + (g.blocked ? '0' : money(g.share)) + '</td><td>' + (g.blocked ? '0' : money(g.perHead)) + '</td>' : ''}<td class="mut">${why(g)}</td></tr>`;
   }).join('') +
   `</tbody></table><ol>${r.stepKeys.map(s => '<li>' + step(s) + '</li>').join('')}</ol>` +
   (r.flags.includes('awl') ? '<p class="disc">' + tr('awlNote') + '</p>' : '') +
@@ -179,6 +183,12 @@ document.getElementById('reset').onclick = () => {
 };
 document.getElementById('print').onclick = () => window.print();
 applyLang();
+
+// Jis waris ki ginti 0 se ziyada ho, us ka khana rangeen
+function markOn() { Object.keys(E.HEIRS).forEach(k => { const i = document.getElementById('h_' + k); i.parentElement.classList.toggle('on', +i.value > 0); }); }
+Object.keys(E.HEIRS).forEach(k => document.getElementById('h_' + k).addEventListener('input', markOn));
+document.getElementById('reset').addEventListener('click', markOn);
+markOn();
 
 // Raye / ghalti — email (bots se bachane ke liye tukdon mein)
 const MAIL = ['nisfulilm.app', 'gmail.com'].join('@');
