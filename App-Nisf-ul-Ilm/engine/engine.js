@@ -168,7 +168,10 @@
     // 7. Natija: group, fi kas, mukhtasar, tasheeh
     const groups = Object.values(g).map(x => ({
       key: x.key, name: HEIRS[x.key], count: x.count, blocked: x.blocked,
-      share: total[x.key], perHead: x.blocked ? Z : div(total[x.key], F(x.count)), why: x.why
+      share: total[x.key], perHead: x.blocked ? Z : div(total[x.key], F(x.count)), why: x.why,
+      furz: x.blocked ? Z : x.furz,                                   // muqarrar hissa (farz)
+      extra: x.blocked ? Z : sub(total[x.key], x.furz),               // farz ke baad mazeed
+      extraKind: asabaKeys.includes(x.key) ? 'asaba' : (x.why.includes('radd_no_asaba') ? 'radd' : (x.why.includes('spouse_fallback') ? 'baqi' : ''))
     }));
     const live2 = groups.filter(x => !x.blocked && !isZero(x.share));
     const mukhtasar = live2.reduce((b, x) => lcm(b, x.share.d), 1);
@@ -184,6 +187,6 @@
     return { status: 'ok', groups, aslMasla: asl, mukhtasar, tasheeh, steps, flags, hasChild };
   }
 
-  const api = { solve, HEIRS, F, str, cmp, version: '0.1 (Day 1-10)' };
+  const api = { solve, HEIRS, F, str, cmp, version: '0.1.1 (Day 1-10)' };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.MeeraasEngine = api;
 })(typeof self !== 'undefined' ? self : this);

@@ -103,8 +103,12 @@ document.getElementById('go').onclick = () => {
   if (h.zauj && h.zauja) { out.innerHTML = '<p class="mut">Zauj aur zauja dono ek saath nahi ho sakte.</p>'; return; }
   const r = E.solve(h);
   out.innerHTML = `<h3>Natija — asl-e-masla ${r.aslMasla} · mukhtasar ${r.mukhtasar} · tasheeh ${r.tasheeh}</h3>
-  <table><thead><tr><th>Waris</th><th>Ginti</th><th>Kul hissa</th><th>Masla ${r.mukhtasar}</th><th>Fi kas (masla ${r.tasheeh})</th><th>Wajah</th></tr></thead><tbody>` +
-  r.groups.map(g => `<tr><td>${nm(g.key, lang)}</td><td>${g.count}</td><td>${g.blocked ? 'mahjoob' : E.str(g.share)}</td><td>${g.inMukhtasar}</td><td>${g.perHeadInTasheeh}</td><td class="mut">${g.why.join(', ')}</td></tr>`).join('') +
+  <table><thead><tr><th>Waris</th><th>Ginti</th><th>Farz (muqarrar hissa)</th><th>+ Radd / Asaba</th><th>Kul hissa</th><th>Masla ${r.mukhtasar}</th><th>Fi kas (masla ${r.tasheeh})</th><th>Wajah</th></tr></thead><tbody>` +
+  r.groups.map(g => {
+    const fz = g.blocked ? 'mahjoob' : (E.cmp(g.furz, E.F(0)) ? E.str(g.furz) : '—');
+    const ex = g.blocked || !E.cmp(g.extra, E.F(0)) ? '—' : E.str(g.extra) + ' <span class="mut">(' + g.extraKind + ')</span>';
+    return `<tr><td>${nm(g.key, lang)}</td><td>${g.count}</td><td><b>${fz}</b></td><td>${ex}</td><td>${g.blocked ? 'mahjoob' : E.str(g.share)}</td><td>${g.inMukhtasar}</td><td>${g.perHeadInTasheeh}</td><td class="mut">${g.why.join(', ')}</td></tr>`;
+  }).join('') +
   `</tbody></table><ol>${r.steps.map(s => '<li>' + s + '</li>').join('')}</ol>` +
   (r.flags.includes('awl') ? '<p class="disc">Awl wala masla — qawaid abhi class mein nahi aaye.</p>' : '') +
   (r.flags.includes('umariyyatain') ? '<p class="disc">Umariyyatain (zauj/zauja + baap + maa): maa ko baqi ka sulus milta hai — abhi engine mein nahi.</p>' : '');
