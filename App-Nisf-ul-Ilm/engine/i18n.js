@@ -12,7 +12,7 @@
     lang:      { ro: 'Zaban', ur: 'زبان', en: 'Language', ar: 'اللغة' },
     tarka:     { ro: 'Tarka (raqam, ikhtiyari)', ur: 'ترکہ (رقم، اختیاری)', en: 'Estate amount (optional)', ar: 'التركة (المبلغ، اختياري)' },
     tarkaPh:   { ro: 'maslan 5000000', ur: 'مثلاً 5000000', en: 'e.g. 5000000', ar: 'مثلاً 5000000' },
-    go:        { ro: 'Hisaab lagao', ur: 'حساب لگاؤ', en: 'Calculate', ar: 'احسب' },
+    go:        { ro: 'Hisaab lagayen', ur: 'حساب لگائیں', en: 'Calculate', ar: 'احسب' },
     reset:     { ro: '↺ Naya sawal (Reset)', ur: '↺ نیا سوال', en: '↺ New question (Reset)', ar: '↺ مسألة جديدة' },
     print:     { ro: '🖨️ Print / PDF', ur: '🖨️ پرنٹ / PDF', en: '🖨️ Print / PDF', ar: '🖨️ طباعة / PDF' },
     pick:      { ro: 'Koi waris chunein.', ur: 'کوئی وارث چنیں۔', en: 'Choose at least one heir.', ar: 'اختر وارثاً واحداً على الأقل.' },
