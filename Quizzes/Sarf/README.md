@@ -22,7 +22,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 08 | Sarf ki ahmiyat, yaad karne ka tareeqa, amr-e-ghaib ma'loom/majhool, nahi ma'loom/majhool, i'aada, sawalat | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day08-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day08-Flashcards.html) |
 | Day 09 | Nafi na sunayein, nahi-e-ghaib ma'loom/majhool, ism-e-zarf, ism-e-aala, ghair munsarif, kitabat ki ghalti, miqdar, takrar | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day09-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day09-Flashcards.html) |
 | Day 10 | Ism-e-tafzeel muzakkar/muannas, fe'l-e-ta'ajjub, Abwab-us-Sarf ki kahani, Bab 1 fa'ala yaf'ilu ki Farsi ibarat aur sarf-e-sagheer, ghair munsarif, aala sughra/wusta/kubra | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day10-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day10-Flashcards.html) |
-| Day 11 | Bari bari sunana, «و» aur tanween ki islahat, Bab 2 fa'ala yaf'ulu nasara yansuru sarf-e-sagheer, homework 14 gardanen, nisbat ke waqiat | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day11-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day11-Flashcards.html) |
+| Day 11 | Bari bari sunana, wao aur tanween ki islahat, Bab 2 fa'ala yaf'ulu nasara yansuru sarf-e-sagheer, homework 14 gardanen, sarf ki targheeb, nisbat ke waqiat | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day11-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day11-Flashcards.html) |
 
 ## How it works
 
@@ -35,12 +35,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day11-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day12-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day11-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day12-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---
