@@ -6,6 +6,7 @@
     contactTo: { ro: 'Email', ur: 'ای میل', en: 'Email', ar: 'البريد' },
     mailSubj:  { ro: 'Nisf-ul-Ilm — raye / ghalti', ur: 'نصف العلم — رائے / غلطی', en: 'Nisf-ul-Ilm — feedback / mistake', ar: 'نصف العلم — ملاحظة' },
     mailBody:  { ro: 'Assalamu alaikum,\n\nMeri raye / ghalti:\n\n\n--- Masla ---\n', ur: 'السلام علیکم،\n\nمیری رائے / غلطی:\n\n\n--- مسئلہ ---\n', en: 'Assalamu alaikum,\n\nMy feedback / the mistake:\n\n\n--- Case ---\n', ar: 'السلام عليكم،\n\nملاحظتي:\n\n\n--- المسألة ---\n' },
+    relHint:   { ro: 'ℹ️ Har rishta mayyit (faut honay walay) ke aitbaar se chunein — maslan «beta» yani mayyit ka beta, «poti» yani mayyit ke bete ki beti.', ur: 'ℹ️ ہر رشتہ میت (فوت ہونے والے) کے اعتبار سے چنیں — مثلاً «بیٹا» یعنی میت کا بیٹا، «پوتی» یعنی میت کے بیٹے کی بیٹی۔', en: "ℹ️ Choose every relative as related to the deceased — e.g. 'son' means the deceased's son, 'son's daughter' the deceased's son's daughter.", ar: 'ℹ️ تُعتبر كل قرابة بالنسبة إلى الميت — فـ«الابن» ابن الميت، و«بنت الابن» بنت ابن الميت.' },
     title:     { ro: 'Khud hisaab lagayen', ur: 'خود حساب لگائیں', en: 'Calculate yourself', ar: 'احسب بنفسك' },
     printTitle:{ ro: 'Nisf-ul-Ilm — Meeraas ka hisaab', ur: 'نصف العلم — میراث کا حساب', en: 'Nisf-ul-Ilm — Inheritance calculation', ar: 'نصف العلم — حساب الميراث' },
     lang:      { ro: 'Zaban', ur: 'زبان', en: 'Language', ar: 'اللغة' },
@@ -43,10 +44,10 @@
     moneyNote: { ro: 'Raqam = tarka × hissa (2 decimal tak; amli taqseem mein rounding ka khayal rakhein).', ur: 'رقم = ترکہ × حصہ (دو اعشاریہ تک؛ عملی تقسیم میں راؤنڈنگ کا خیال رکھیں)۔', en: 'Amount = estate × share (to 2 decimals; mind rounding in actual division).', ar: 'المبلغ = التركة × النصيب (إلى منزلتين عشريتين).' },
     awlNote:   { ro: 'Awl wala masla — qawaid abhi class mein nahi aaye.', ur: 'عول والا مسئلہ — اس کے قوانین ابھی کلاس میں نہیں آئے۔', en: 'This is a case of ʿawl — its rules have not been taught yet.', ar: 'هذه مسألة عول — لم تُدرَّس قواعدها بعد.' },
     umarNote:  { ro: 'Umariyyatain (zauj/zauja + baap + maa): maa ko baqi ka sulus milta hai — abhi engine mein nahi.', ur: 'عمریتین (زوج/زوجہ + باپ + ماں): ماں کو باقی کا ثلث ملتا ہے — ابھی انجن میں نہیں۔', en: 'ʿUmariyyatān (spouse + father + mother): the mother gets 1/3 of the remainder — not yet in the engine.', ar: 'العمريتان: للأم ثلث الباقي — لم يُضَف بعد.' },
-    disc:      { ro: '⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–10 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan',
-                 ur: '⚠️ یہ تعلیمی مدد ہے، <b>فتویٰ نہیں</b>۔ عملی تقسیم سے پہلے مفتی صاحب سے رجوع کریں۔ انجن ابھی صرف سبق 1–10 کے وارث اور قواعد جانتا ہے۔ — تیار کردہ: محمد خالد خان',
-                 en: '⚠️ This is an educational aid, <b>not a fatwa</b>. Consult a mufti before any actual division. The engine currently knows only the heirs and rules of lessons 1–10. — Prepared by: Muhammad Khalid Khan',
-                 ar: '⚠️ هذه أداة تعليمية <b>وليست فتوى</b>. راجع المفتي قبل أي قسمة فعلية. يعرف المحرّك حالياً ورثة وقواعد الدروس 1–10 فقط. — إعداد: محمد خالد خان' }
+    disc:      { ro: '⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–11 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan',
+                 ur: '⚠️ یہ تعلیمی مدد ہے، <b>فتویٰ نہیں</b>۔ عملی تقسیم سے پہلے مفتی صاحب سے رجوع کریں۔ انجن ابھی صرف سبق 1–11 کے وارث اور قواعد جانتا ہے۔ — تیار کردہ: محمد خالد خان',
+                 en: '⚠️ This is an educational aid, <b>not a fatwa</b>. Consult a mufti before any actual division. The engine currently knows only the heirs and rules of lessons 1–11. — Prepared by: Muhammad Khalid Khan',
+                 ar: '⚠️ هذه أداة تعليمية <b>وليست فتوى</b>. راجع المفتي قبل أي قسمة فعلية. يعرف المحرّك حالياً ورثة وقواعد الدروس 1–11 فقط. — إعداد: محمد خالد خان' }
   };
 
   const WHY = {
@@ -70,6 +71,9 @@
     poti_in_place_of_daughter: { ro: 'Beti nahi — poti us ki jagah', ur: 'بیٹی نہیں — پوتی اس کی جگہ', en: "No daughter — son's daughter takes her place", ar: 'لا بنت — بنت الابن مكانها' },
     poti_takmila: { ro: 'Ek beti ke saath — suddus (sulusan ki takmeel)', ur: 'ایک بیٹی کے ساتھ — سدس (تکملۂ ثلثین)', en: 'With one daughter — 1/6 completing 2/3', ar: 'مع البنت — السدس تكملة الثلثين' },
     poti_blocked_two_daughters: { ro: '2 betiyan — poti mahjoob (pota nahi)', ur: 'دو بیٹیاں — پوتی محجوب (پوتا نہیں)', en: "Two daughters — son's daughter blocked", ar: 'محجوبة بالبنتين' },
+    poti_with_lower_male: { ro: 'Mahroom ho rahi thi — neeche ke muzakkar (parpota) ne asaba bil-ghair bana diya (2:1)', ur: 'محروم ہو رہی تھی — نیچے کے مذکر (پڑپوتے) نے عصبہ بالغیر بنا دیا (2:1)', en: "Was excluded — a lower male (great-grandson) makes her residuary (2:1)", ar: 'كانت محجوبة — عصّبها الغلام الأسفل منها' },
+    lower_grandson_residuary: { ro: 'Parpota — asaba (beta, pota nahi)', ur: 'پڑپوتا — عصبہ (بیٹا، پوتا نہیں)', en: "Great-grandson — residuary (no son or son's son)", ar: 'ابن ابن الابن — عصبة' },
+    blocked_by_closer_male: { ro: 'Qareeb wala muzakkar (pota) zinda — mahjoob', ur: 'قریب والا مذکر (پوتا) زندہ — محجوب', en: "Nearer male (son's son) alive — blocked", ar: 'محجوب بالأقرب' },
     poti_with_pota: { ro: 'Pote ke saath — asaba bil-ghair (2:1)', ur: 'پوتے کے ساتھ — عصبہ بالغیر (2:1)', en: "With a son's son — residuary through him", ar: 'مع ابن الابن — عصبة بالغير' },
     akhyafi_blocked_usool_furoo: { ro: 'Usool ya furoo maujood — mahjoob', ur: 'اصول یا فروع موجود — محجوب', en: 'Ascendant or descendant present — blocked', ar: 'محجوب بالأصل أو الفرع' },
     kalala_single_akhyafi: { ro: 'Mayyit kalala — ek akhyafi ko suddus', ur: 'میت کلالہ — ایک اخیافی کو سدس', en: 'Kalālah — one maternal sibling gets 1/6', ar: 'الكلالة — للواحد السدس' },

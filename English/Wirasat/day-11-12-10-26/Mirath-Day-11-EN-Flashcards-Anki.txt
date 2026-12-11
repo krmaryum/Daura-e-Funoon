@@ -1,0 +1,50 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Father's cases?	3 — residuary · 1/6 · 1/6 + residue.
+True grandfather's cases?	4 — blocked by father · residuary · 1/6 · 1/6 with residue.
+Maternal siblings' cases?	3 — blocked by ascendants/descendants · 1/6 (one) · 1/3 (more).
+For maternal siblings, 'ascendants' and 'descendants' mean?	Ascendants = males only (father, grandfather) · descendants = all children with no female link.
+Husband's 1/2 or 1/4 — whose children count?	The deceased wife's — not his children by others.
+Several wives — separate 1/4 or 1/8 each?	No — one share divided equally.
+Which 6 heirs are never excluded?	abawān (parents), ibnān (son, daughter), zawjān (spouses).
+Two daughters, nobody else?	Base 3: 2/3 = 2 + radd 1 → '3 radd 2' — 1 each.
+How to write radd on the board?	Write 'radd' after the 3, then 2 — '3 radd 2'.
+Wife, daughter?	Base 8: wife 1 · daughter 4 + radd 3 = 7.
+Son, 3 daughters?	Base 5: son 2 · each daughter 1.
+Daughter, 3 sons?	Base 7: daughter 1 · sons 6 (2 each).
+3 daughters, grandfather?	Base 6: daughters 4 · grandfather 1/6 + residue 1 = 2 (or 3: 2 : 1).
+Wife, 4 daughters?	Base 24: wife 3 · daughters 16 + radd 5 = 21 (1 : 7).
+Why 24 when 1/8 and 2/3 meet?	Smallest number divisible into 8 parts and into 3 parts.
+3 sons, 3 daughters?	Base 9: sons 6 · daughters 3.
+Husband, 3 sons?	Base 4: husband 1 · sons 3.
+When does radd happen?	Left over after sharers and no residuary — to blood sharers, not spouses.
+Which heirs are we solving with now?	Only sharers (12) and residuaries — not distant kindred yet.
+'al-jaddu aṣ-ṣaḥīḥu ka-l-ab …' continues?	illā fī arbaʿi masāʾil — except in four cases (later).
+Why does the grandfather fall away by the father?	The father is the root of the grandfather's kinship to the deceased.
+Sirajiyyah definition of true grandfather?	One in whose link to the deceased no mother enters.
+Mother's children — males vs females?	Equal in division and entitlement (Qurʾān).
+Who excludes the mother's children?	A child, a son's child however low, the father and grandfather — by agreement.
+'wa-huwa yuʿaṣṣibuhunna' means?	The son makes the daughters residuary.
+How many cases for the son's daughter?	6 — three like daughters + three more.
+The son's daughter's 6 cases?	Excluded by son · 1/2 · 2/3 · 1/6 (completion) · excluded by daughters · residuary.
+Are these only for son's daughters?	No — great-granddaughters and lower have the same rules.
+If there is no daughter?	The son's daughter takes her place; failing her, the great-granddaughter.
+Which son excludes the son's daughter?	Any son — even her uncle, not just her father.
+When does she get 1/2?	No son/daughter, no male below, only one son's daughter.
+When 2/3?	Same, two or more son's daughters.
+With one daughter?	1/6 — completing two-thirds (one or many, a single 1/6).
+Completion — the 6 example?	Daughter 1/2 = 3 + son's daughter 1/6 = 1 → 4 = 2/3.
+With two daughters?	Excluded — 2/3 is complete.
+When is she residuary?	No male child above, but a male at her level or below.
+Whom does the lower boy make residuary?	The girl at his level, and above him only those being excluded.
+Effect on a son's daughter already getting 1/6?	None — she keeps her 1/6.
+2 daughters + 3 lower girls + lowest boy?	Daughters 2/3; remaining 1/3 in 5 parts: boy 2, each girl 1.
+Homework: son's daughter, daughter — suggestion?	6: daughter 3 · son's daughter 1 → radd → 4: 3 : 1.
+Homework: son's daughter, 2 daughters, great-grandson?	9: each daughter 3 · great-grandson 2 · son's daughter 1.
+Homework: son's daughter, daughter, great-grandson?	6: daughter 3 · son's daughter 1/6 = 1 · great-grandson 2.
+Wife, sons, daughters — the remaining 7?	Wife 1/8; remaining 7 to children 2:1 — splitting rules later.
+Do a co-wife's children inherit from the deceased wife?	No — step-children; they inherit from their own mother.
+A new version of the Urdu file arrives?	Use it instead of the old one — it has additions.
+When will the madrasa's online Dars-e-Nizami start?	InshaAllah from next Ramadan.

@@ -120,6 +120,16 @@ Rule: `mahroom = qisas || kaffara` → types 1-4. Kaffara: ghulam azad ya 60 mus
 | 19 | **Ek qism ki auraton ki hadd (D10):** furooz ke taur par max **2/3** — 2 ho ya 5 | `femaleGroupShare = min(2/3, …)` |
 | 20 | **Nawasa/nawasi (D10):** aulad nahi — zawil arham (asaba aur radd ke baad) | filter: female link → zawil arham |
 | 21 | **Mafqood (D10, zubani):** "ghaliban **90 saal** ki umr tak" maal taqseem nahi — tafseel aage | ⏳ |
+| 22 | **Rishta mayyit se (D11 — Ustad aur PDF safha 26):** «nisbat jo dekhni hai, woh **marne wale mayyit** ke aitbaar se» — beta, beti, baap, behan sab **mayyit ke** | UI hint `relHint` (4 zabanein) ✅ v0.2 |
+| 23 | **Kabhi mahroom nahi (D11 i'aada):** 6 waris — *abawan* (maa, baap), *ibnan* (beta, beti), *zaujan* (miyan, biwi) | `neverBlocked = [ab, umm, ibn, bint, zauj, zauja]` |
+| 24 | **Poti = beti ki jagah (D11, PDF 40):** beti na ho to poti beti ki jagah; beti aur poti na hon to **parpoti** — neeche tak («lakar-poti») | `level(n)`: sab se ooncha level = "beti" |
+| 25 | **Poti ke 6 ahwal (D11):** (1) **mahjoob bil-ibn** — koi bhi beta (sirf us ka baap nahi; chacha bhi) · (2) akeli — **nisf** · (3) 2+ — **sulusan** · (4) ek beti ke saath — **suddus** *takmilatan lis-sulusain* (ek ho ya zyada, ek hi suddus) · (5) 2 betiyon ke saath — **mahjoob bil-banat** · (6) barabar ya **neeche** koi muzakkar (pota, parpota) — **asaba bil-ghair** | ✅ v0.2: `ibn_ibn_ibn` + `poti_with_lower_male` |
+| 26 | **Neeche wala ladka (D11, haal 6):** apne **barabar** wali ko asaba banata hai, aur **oopar** sirf unhein jo **mahroom** ho rahi thin — jise hissa (suddus) mil raha hai us par **asar nahi** | `if (bint>=2 && lowerMale) bint_ibn.asaba` · `if (bint==1) bint_ibn = 1/6` ✅ |
+| 27 | **Pota/parpota ki tarteeb (D11):** qareeb wala muzakkar door wale ko mahjoob karta hai — beta → pota → parpota | `ibn_ibn_ibn.blocked if ibn || ibn_ibn` ✅ |
+| 28 | **Radd likhne ka tareeqa (D11):** «3 ke aage **radd** likh kar aage **2**» — masla 3 → radd → 2 (2 betiyan) | display: `asl → radd → newBase` |
+| 29 | **24 kab (D11):** sumun aur sulusan ikatthe — «aisa chhota adad jis ke 8 bhi hisse hon aur 3 bhi» → 24 | `lcm(8,3)=24` ✅ |
+| 30 | **Sotele maa-baap / sotele bachche (D11, PDF 21):** aapas mein waris **nahi** — sotan ke bachche apni maa ke waris | heir list mein nahi ✅ |
+| 31 | **Siraji (D11):** «al-jaddu as-saheehu kal-abi illa fi arba'i masa'il» — jadd baap ki tarah, **4 masail** ke siwa (aage); jadd ke ahwal wahi 4 | ⏳ 4 masail |
 
 ## 9. ⏳ Abhi aana hai
-Asl-e-masla ke poore qawaid, awl, radd ka tareeqa, tasheeh ke qawaid, takhrij, munasikha, zawil arham ki tarteeb, maa / jadda / behnon ke ahwal (akhyafi ✅ D9, zauj/zauja/bint ✅ D10), awl (Z-11 mein zaroorat) (D8 mein sirf hukm suna: biwi aulad ke saath 1/8, maa 1/3), hamal / mafqood / ghareeq waghera.
+Asl-e-masla ke poore qawaid, awl, radd ka tareeqa, tasheeh ke qawaid, takhrij, munasikha, zawil arham ki tarteeb, maa / jadda / behnon ke ahwal (akhyafi ✅ D9, zauj/zauja/bint ✅ D10, poti ✅ D11), awl (Z-11 mein zaroorat) (D8 mein sirf hukm suna: biwi aulad ke saath 1/8, maa 1/3), hamal / mafqood / ghareeq waghera.

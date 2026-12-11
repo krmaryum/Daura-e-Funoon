@@ -30,26 +30,26 @@
 | Z-9 | Zauj/Zauja | Zauj, 3 bete | ✅ D10 — Masla **4**: Zauj rub' **1** · 3 bete asaba **3** (har ek 1) | | |
 | Z-10 | Zauj/Zauja | 3 zaujat, 2 betiyan, jadd, ab | ✅ D10 — Masla **24**: 3 zaujat sumun **3** (har ek 1) · 2 betiyan sulusan **16** · Jadd **mahroom** · Baap suddus 4 + asaba 1 = **5** | | |
 | Z-11 | Zauj/Zauja | Zauj, 2 betiyan, jadd, ab | ⏳ Class mein nahi — **awl** ka masla: 12 → **13**: Zauj 3 · Betiyan 8 · Baap 2 · Jadd mahroom (notes ki tajweez; awl ke qawaid aage) | | |
-| N-1 | Bint | Bint (PDF: «بنت … بنت» — ek hi beti) | 📝 D11 ke liye — tajweez: nisf + radd → **sara maal beti** ko (2 betiyan hon to sulusan + radd → sara maal) | | |
-| N-2 | Bint | Zauja, bint | 📝 tajweez: masla **8**: Zauja 1 · Beti 4 + radd 3 = **7** | | |
-| N-3 | Bint | Ibn, 3 banat (PDF v2; pehle: ibn, bint) | 📝 tajweez: sab asaba, 2:1 → masla **5**: beta **2** · har beti **1** | | |
-| N-4 | Bint | Bint, ibn | 📝 tajweez: masla **3**: beta **2** · beti **1** | | |
-| N-5 | Bint | 3 banat, jadd | 📝 tajweez: masla 6: banat sulusan **4** · jadd suddus 1 + asaba 1 = **2** → 4 : 2 = 2 : 1 → 3 betiyon par → masla **9**: har beti **2**, jadd **3** | | |
-| N-6 | Bint | Zauja, 4 banat | 📝 tajweez: masla 24: zauja 3 · banat 16 + radd 5 = 21 → 1 : 7 → 4 betiyon par → masla **32**: zauja **4**, har beti **7** | | |
-| N-7 | Bint | 3 ibn, 3 banat | 📝 tajweez: sar 6 + 3 = **9**: har beta **2** · har beti **1** | | |
-| N-8 | Bint | Zauj, ibn | 📝 tajweez: masla **4**: zauj **1** · beta **3** (Z-9 jaisa) | | |
-| P-1 | Bint-ul-ibn | Bint-ul-ibn, ibn | | | |
-| P-2 | Bint-ul-ibn | Bint-ul-ibn | | | |
-| P-3 | Bint-ul-ibn | Bint-ul-ibn, bint | | | |
-| P-4 | Bint-ul-ibn | Bint-ul-ibn, bint, bint | | | |
-| P-5 | Bint-ul-ibn | Bint-ul-ibn, ibn-ul-ibn | | | |
-| P-6 | Bint-ul-ibn | Bint-ul-ibn, bint, ibn-ul-ibn | | | |
-| P-7 | Bint-ul-ibn | Bint-ul-ibn, bint, bint, ibn-ul-ibn | | | |
-| P-8 | Bint-ul-ibn | Bint-ul-ibn, bint, bint, ibn ibn-ul-ibn | | | |
-| P-9 | Bint-ul-ibn | Bint-ul-ibn, bint, ibn ibn-ul-ibn | | | |
+| N-1 | Bint | **2 betiyan** (class mein) — PDF: «بنت … بنت» | ✅ D11 — Masla **3**: sulusan **2** + radd 1 → **radd se 2**: har beti **1** (takhti) | v0.2: har beti 1/2 | ✅ |
+| N-2 | Bint | Zauja, bint | ✅ D11 — Masla **8**: Zauja sumun **1** · Beti nisf 4 + radd 3 = **7** (takhti) | 1/8 · 7/8 | ✅ |
+| N-3 | Bint | Ibn, 3 banat | ✅ D11 — Masla **5**: beta **2** · 3 betiyan **3** (asaba bil-ghair) (takhti) | 2/5 · 3/5 | ✅ |
+| N-4 | Bint | Bint, ibn — class mein **1 beti, 3 bete** | ✅ D11 (3 bete) — Masla **7**: beti **1** · bete **6** (har ek 2) (takhti) · PDF wala (1 beta): masla 3: 2 : 1 | 1/7 · 6/7 | ✅ |
+| N-5 | Bint | 3 banat, jadd | ✅ D11 — Masla **6**: banat sulusan **4** · jadd suddus 1 + asaba 1 = **2** — «teen se bhi bana sakte hain» (2 : 1) (takhti) | 2/3 · 1/3 | ✅ |
+| N-6 | Bint | Zauja, 4 banat | ✅ D11 — Masla **24**: zauja sumun **3** · banat sulusan 16 + radd 5 = **21** — «1 aur 7 se bhi» (takhti) | 1/8 · 7/8 | ✅ |
+| N-7 | Bint | 3 ibn, 3 banat | ✅ D11 — Masla **9**: bete **6** · betiyan **3** (takhti) | 2/3 · 1/3 | ✅ |
+| N-8 | Bint | Zauj, ibn — class mein **3 bete** | ✅ D11 — Masla **4**: zauj rub' **1** · bete **3** (takhti) | 1/4 · 3/4 | ✅ |
+| P-1 | Bint-ul-ibn | Bint-ul-ibn, ibn | 📝 D12 ke liye — tajweez: poti **mahjoob bil-ibn** · sara maal bete ko | v0.2: 0 · 1 | 📝 |
+| P-2 | Bint-ul-ibn | Bint-ul-ibn | 📝 tajweez: nisf + radd → **sara maal** poti ko | 1 | 📝 |
+| P-3 | Bint-ul-ibn | Bint-ul-ibn, bint | 📝 tajweez: masla 6: beti nisf **3** · poti suddus (takmila) **1** → radd → masla **4**: 3 : 1 | 3/4 · 1/4 | 📝 |
+| P-4 | Bint-ul-ibn | Bint-ul-ibn, bint, bint | 📝 tajweez: betiyan sulusan + radd → sara maal (har beti aadha) · poti **mahjoob bil-banat** | 1 · 0 | 📝 |
+| P-5 | Bint-ul-ibn | Bint-ul-ibn, ibn-ul-ibn | 📝 tajweez: asaba 2:1 → masla **3**: pota **2** · poti **1** | 2/3 · 1/3 | 📝 |
+| P-6 | Bint-ul-ibn | Bint-ul-ibn, bint, ibn-ul-ibn | 📝 tajweez: masla **6**: beti nisf **3** · pota **2** · poti **1** (pote ke saath asaba — suddus nahi) | 1/2 · 1/3 · 1/6 | 📝 |
+| P-7 | Bint-ul-ibn | Bint-ul-ibn, bint, bint, ibn-ul-ibn | 📝 tajweez: masla 3 → tasheeh **9**: har beti **3** · pota **2** · poti **1** | 2/3 · 2/9 · 1/9 | 📝 |
+| P-8 | Bint-ul-ibn | Bint-ul-ibn, bint, bint, ibn ibn-ul-ibn (parpota) | 📝 tajweez: masla **9**: har beti **3** · parpota **2** · poti **1** — mahroom ho rahi thi, parpote ne **asaba** bana diya (haal 6) | 2/3 · 2/9 · 1/9 | 📝 |
+| P-9 | Bint-ul-ibn | Bint-ul-ibn, bint, ibn ibn-ul-ibn (parpota) | 📝 tajweez: masla **6**: beti **3** · poti suddus **1** (asar nahi — hissa mil raha hai) · parpota asaba **2** | 1/2 · 1/6 · 1/3 | 📝 |
 | T-1 | Tashbib | 3 fariq (PDF ka aakhri naqsha) | | | |
 
-Total: **44 masail** (PDF v2 — A-5…A-7, Z-9…Z-11, N-5…N-8 naye) (+6 extra). **25 hal ho chuke (B-1…B-4, J-1…J-5, A-1…A-7, Z-1…Z-7, Z-9, Z-10)** · N-1…N-8 ki tajweez (📝) D11 mein Ustad sahib se milani hai. Aage ke sabaq ke masail yahin add honge.
+Total: **44 masail** (+6 extra). **33 hal ho chuke (B-1…B-4, J-1…J-5, A-1…A-7, Z-1…Z-7, Z-9, Z-10, N-1…N-8)** · P-1…P-9 ki tajweez (📝) — engine v0.2 se; Ustad sahib se milani hai. Aage ke sabaq ke masail yahin add honge.
 
 > Day 6 (2 Dec 2026): koi naya hal kiya hua masla nahi — Ustad sahib ne kaha mahjoob ke asar ki misalein aage aayengi.
 
@@ -108,3 +108,20 @@ Total: **44 masail** (PDF v2 — A-5…A-7, Z-9…Z-11, N-5…N-8 naye) (+6 extr
 | Z-12 | Nawasa / nawasi (sirf) | — | Ustad ka hukm: **aulad nahi** — zawil arham; "aur koi na ho to aakhir mein" | | |
 | M-1 | Mafqood (gumshuda) ka maal | — | Ustad (zubani, "mera khayal hai ghaliban"): **90 saal** ki umr tak taqseem nahi — tafseel ⏳ | | |
 | Z-13 | Biwi ke paas rakhwaya hua khawand ka maal | — | "Jis ka maal hai usi ka" — sirf rakhwane se biwi **malik nahi** (tarka khawand ka) | | |
+
+> **Day 11 (10 Dec 2026):** Ustad sahib ne takhti par **N-1…N-8** hal kiye (8 takhtiyan) — **notes ki D10 tajweez se sab match** ✅. Farq:
+> - **N-1:** class mein **2 betiyan** (masla 3 → radd → 2). **N-4:** class mein **1 beti, 3 bete** (masla 7). **N-8:** class mein **3 bete**.
+> - **N-5:** Ustad sahib ne **6** par chhoda (4 : 2) — «teen se bhi bana sakte hain»; notes ki tasheeh 9 (fi kas) bhi sahi, magar tasheeh ke qawaid aage.
+> - **N-6:** **24** par chhoda (3 : 21) — «1 aur 7 se bhi»; notes ki 32 (fi kas) tasheeh — qawaid aage.
+> - **Radd ka likhne ka tareeqa (N-1):** «3 ke aage **radd** likh kar aage **2** likh dein» (3 رد 2).
+> - Poti ke **6 ahwal** parhe (PDF v2 safha 40–41) → **P-1…P-9** ghar ka kaam (📝 tajweez, engine v0.2 se).
+
+### Extra test (Day 11 — sawal jawab se)
+
+| ID | Waris | Tarka | Ustad ka hal | App ka hal | Match? |
+|---|---|---|---|---|---|
+| P-10 | 2 betiyan, poti, parpoti, lakar-poti + lakar-pota (class ki misaal) | — | ✅ D11 — betiyan sulusan · baqi 1/3 **lakar-pota + 3 potiyan** (poti, parpoti, lakar-poti) mein 2:1 → **5** hisse: lakar-pota 2 · har ek 1 | ⏳ engine mein parpoti/lakar-pota abhi nahi | ⏳ |
+| P-11 | 1 beti, poti, parpoti, lakar-poti + lakar-pota | — | ✅ D11 — beti nisf · poti **suddus** (asar nahi) · baqi 1/3 lakar-pota + parpoti + lakar-poti mein 2:1 | ⏳ | ⏳ |
+| Z-14 | Biwi, bete, betiyan (talibah ka sawal) | — | ✅ D11 — biwi **sumun** · baqi 7 hisse bete/betiyon mein 2:1 — «7 baara mein kaise?» → qawaid (tasheeh) aage | ✅ v0.2 | ✅ |
+| Z-15 | Mayyit biwi — **sotan (souten) ke bachche** | — | ✅ D11 — **sotele** aulad: is biwi ke waris **nahi**; apni maa ke waris | (engine: sirf mayyit ki aulad) | ✅ |
+

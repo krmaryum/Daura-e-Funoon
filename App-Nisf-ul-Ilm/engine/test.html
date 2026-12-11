@@ -54,12 +54,14 @@
   }
   .sig { text-align:right; border-top:1px solid var(--line); padding-top:6px; margin:0; font-size:13px; color:var(--mut); }
   .disc { font-size:12px; color:#8a4b00; background:#fff4e0; border-radius:8px; padding:8px 12px; }
+.hint{background:#eef6ff;border-left:4px solid #3b82f6;padding:8px 12px;border-radius:6px;margin:6px 0 10px;font-size:14px}
+.rtl .hint{border-left:0;border-right:4px solid #3b82f6}
 </style>
 </head>
 <body>
 <header>
   <h1>📱 Nisf-ul-Ilm — Hisaab Engine Test <span id="ver"></span></h1>
-  <p>Ustad sahib ki takhti ke masail vs engine · Hanafi / Al-Siraji · Day 1–10</p>
+  <p>Ustad sahib ki takhti ke masail vs engine · Hanafi / Al-Siraji · Day 1–11</p>
   <p class="by"><b data-t="by"></b> · <a href="#" class="mail" data-t="contact"></a></p>
 </header>
 <main>
@@ -76,6 +78,7 @@
   <section class="card" id="calc">
     <h2 class="noprint">2. <span data-t="title"></span></h2>
     <div id="printHead"><h1 data-t="printTitle"></h1><p><b data-t="by"></b></p><p id="printMeta"></p><p class="mut">✉️ <span class="mailtxt"></span></p></div>
+    <p class="hint" data-t="relHint"></p>
     <div class="grid" id="form"></div>
     <div class="row">
       <label class="mut"><span data-t="lang"></span>: <select id="lang"><option value="ro">Roman Urdu</option><option value="ur">اردو</option><option value="en">English</option><option value="ar">العربية</option></select></label>
@@ -86,7 +89,7 @@
   </section>
 
   <p class="sig" id="sig"><b data-t="by"></b> · <span data-t="contactTo"></span>: <a href="#" class="mail mailtxt" dir="ltr"></a></p>
-  <p class="disc" id="foot" data-th="disc">⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–10 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan</p>
+  <p class="disc" id="foot" data-th="disc">⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–11 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan</p>
 </main>
 
 <script src="engine.js"></script>

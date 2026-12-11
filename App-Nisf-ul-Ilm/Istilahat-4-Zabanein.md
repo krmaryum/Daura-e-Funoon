@@ -189,4 +189,19 @@
 | `daughters_multi` | دو یا زیادہ بیٹیاں، بیٹا نہیں — ثلثان | 2+ betiyan, beta nahi — sulusan | Two or more daughters — 2/3 | للبنتين فصاعداً الثلثان |
 | `daughter_with_son` | بیٹے کے ساتھ — عصبہ بالغیر، 2:1 | Bete ke saath — asaba bil-ghair, 2:1 | With a son — residuary through him, 2:1 | مع الابن عصبة به للذكر مثل حظ الأنثيين |
 
+### Day 11 (10 Dec 2026) — poti ke ahwal
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `bint_ibn` | بنت الابن (پوتی) | Bint-ul-ibn (poti) | Son's daughter | بنت الابن |
+| `ibn_ibn_ibn` | ابن ابن الابن (پڑپوتا) | Ibn ibn-il-ibn (parpota) | Son's son's son | ابن ابن الابن |
+| `mahjoob_bil_ibn` | محجوب بالابن | Mahjoob bil-ibn | Excluded by a son | محجوب بالابن |
+| `mahjoob_bil_banat` | محجوب بالبنات | Mahjoob bil-banat | Excluded by (two) daughters | محجوبة بالبنات |
+| `takmila` | تکملۂ ثلثین | Takmila-tus-sulusain | Completing two-thirds | تكملةً للثلثين |
+| `poti_with_lower_male` | نیچے کے مذکر نے عصبہ بنایا | Neeche ke muzakkar ne asaba banaya | Made residuary by a lower male | عصّبها الغلام الأسفل |
+| `sulya_wusta_sufla` | العلیا، الوسطیٰ، السفلیٰ | Ulya, wusta, sufla | Upper, middle, lower (level) | العُليا، الوُسطى، السُّفلى |
+| `fareeq` | فریق (تشبیب کے نقشے میں) | Fareeq | Group / line (in the tashbīb chart) | الفريق |
+| `sotela` | سوتیلی اولاد | Sotele bachche | Step-children (not heirs) | أولاد الزوج من غيرها |
+| `relHint` | ہر رشتہ میت کے اعتبار سے | Har rishta mayyit ke aitbaar se | Every relation is to the deceased | كل قرابة بالنسبة إلى الميت |
+
 > Yeh list har Meeraas sabaq ke saath barhti rahegi.
