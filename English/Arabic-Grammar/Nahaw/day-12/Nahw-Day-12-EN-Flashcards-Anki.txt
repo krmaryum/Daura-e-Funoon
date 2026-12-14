@@ -1,0 +1,53 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+6th kind of mabnī?	Adverbial nouns (asmāʾ aẓ-ẓurūf) — ẓurūf is the plural of ẓarf.
+Two kinds of ẓarf?	Time (ẓarf zamān) and place (ẓarf makān).
+The 12 adverbs of time?	idh, idhā, matā, kayfa, ayyāna, amsi, mudh, mundhu, qaṭṭu, ʿawḍu, qablu, baʿdu.
+The 4 adverbs of place?	ḥaythu, quddāmu, taḥtu, fawqu.
+How many states do they have?	Three — mabnī in one, muʿrab in two.
+First muʿrab state?	Muḍāf with the muḍāf ilayh stated — jāʾa zaydun qabla ʿamrin.
+When are they mabnī?	Muḍāf ilayh omitted but intended — mabnī on ḍamm: min qablu wa-min baʿdu.
+Origin of 'min qablu wa-min baʿdu'?	min qabli kulli shayʾin wa-min baʿdi kulli shayʾin.
+Meaning of manwī?	Not in the words, but in the speaker's intention.
+Second muʿrab state?	Nasyan mansiyyan — neither in words nor intention: rubba baʿdin kāna khayran min qablin.
+idh is for?	The past — jiʾtuka idh ṭalaʿati sh-shams.
+idhā is for?	The future, with conditional sense — ātīka idhā sh-shamsu ṭāliʿah.
+Two meanings of matā?	Conditional 'when' and interrogative 'when?'.
+Translate matā tadhhab adhhab.	When you go, I'll go.
+matā hādhā l-waʿd — which meaning?	Interrogative — 'when is this promise?'
+kayfa?	Asks the state — kayfa ḥāluka.
+ayyāna?	Asks the time — ayyāna mursāhā.
+amsi?	Yesterday.
+mudh, mundhu?	State the start or the whole of a period.
+qaṭṭu?	Emphasises a negated past — mā raʾaytuhu qaṭṭu: I never saw him.
+ʿawḍu?	Emphasises a negated future — lā aḍribuhu ʿawḍu: I'll never hit him.
+Which book to memorise per field?	Nahw: Nahw Meer · Ṣarf: Irshād aṣ-Ṣarf · Logic: Mirqāt / Īsāghūjī — like al-Fātiḥah.
+Default vowel to move a sukūn?	Kasrah — as-sākinu idhā ḥurrika ḥurrika bil-kasr.
+Irshād aṣ-Ṣarf on other vowels?	Any other vowel is due to some cause.
+Weight of the vowels?	ḍammah heavy · kasrah medium · fatḥah lightest.
+Why fatḥah in niʿmatiya llatī?	Kasrah would be heavy — fatḥah for lightness.
+Why ḍammah on the mīm of humu l-mufliḥūn?	Originally humū — to signal the deleted wāw.
+Why fatḥah in alif-lām-mīm Allāh?	To keep 'Allāh' pronounced full (tafkhīm).
+Why ḍammah in ishtarawu ḍ-ḍalālah?	Kasrah would be heavy on the tongue.
+When does fāʾ come on a conditional answer?	When it is nominal, imperative, prohibition or prayer.
+Translate qad aflaḥa man zakkāhā.	Indeed successful is the one who purified it (the soul).
+hā in zakkāhā?	Acc. attached — object, referring to nafs (feminine by usage).
+Doer of zakkā refers to?	man (the relative) — the purifier is a rational being.
+qad aflaḥa … — which sentence?	Verbal declarative (not inshāʾiyyah).
+What did the teacher say to the one who gave away answers?	Don't — it ruins their ability.
+Translating the returning pronoun?	'who / which … it' — makes the translation lovely.
+Translate inna lladhīna kafarū.	Indeed those who disbelieved.
+lam taʿlamū — origin and why the nūn dropped?	taʿlamūna — jussive lam drops the iʿrāb nūn (7 forms).
+Call lam taʿlamū 'past'?	No — it's jaḥd, a present verb.
+Where is the ʿāʾid in mā lam taʿlamū?	Omitted — taʿlamūnahu; needn't be said in tarkīb, but know it.
+A prepositional phrase first?	Fronted predicate — subject delayed (firm rule).
+Origin of saʾaltum?	saʾaltumū — the rule gives saʾaltum.
+Translate bal-ha zaydan.	(You) leave Zayd — first imperative form.
+Origin of daʿ?	wadaʿa — mithāl wāwī: wāw drops, then the hamzah drops.
+ḥayyahala ṣ-ṣalāh — 'come' sg. or pl.?	Singular 'come' — plural would be a different form.
+hayhāta yawmu l-ʿīd?	The day of ʿĪd became far — hayhāta = baʿuda.
+shattāna bayna zaydin wa-ʿamrin — teacher's note?	shattāna is intransitive — Hazrat said: shattāna zaydun wa-ʿamrun, Zayd and ʿAmr parted.
+Why call a verbal noun both noun and verb?	Noun — it's among asmāʾ al-afʿāl; verb — by meaning.
+What's coming next?	The 16 kinds — broken plurals important; ijrāʾ; Sharḥ Miʾat ʿĀmil.
