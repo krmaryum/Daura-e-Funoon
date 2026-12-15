@@ -130,6 +130,17 @@ Rule: `mahroom = qisas || kaffara` → types 1-4. Kaffara: ghulam azad ya 60 mus
 | 29 | **24 kab (D11):** sumun aur sulusan ikatthe — «aisa chhota adad jis ke 8 bhi hisse hon aur 3 bhi» → 24 | `lcm(8,3)=24` ✅ |
 | 30 | **Sotele maa-baap / sotele bachche (D11, PDF 21):** aapas mein waris **nahi** — sotan ke bachche apni maa ke waris | heir list mein nahi ✅ |
 | 31 | **Siraji (D11):** «al-jaddu as-saheehu kal-abi illa fi arba'i masa'il» — jadd baap ki tarah, **4 masail** ke siwa (aage); jadd ke ahwal wahi 4 | ⏳ 4 masail |
+| 32 | **Radd ka tareeqa (D12):** «radd mein jitne hisse hote hain, masla wapas usi pe aa jata hai» — poti + beti: «**6 radd 4**» (3 : 1) | `radd → newBase = majmua-e-siham` ✅ |
+| 33 | **Zarb (D12):** asaba ke hisse poore na batein to «jitne ki zaroorat ho, **poore masle** ko usi se zarb» — 2 × 3 = 6, 3 × 3 = 9 | `tasheeh = lcm(...)` ✅ |
+| 34 | **Ek waqt mein ek (D12):** waris ya zawil furooz se ya asaba se — **dono ek saath sirf baap** (aur us ki jagah dada, pardada …) | ✅ (sirf `father_sixth_plus_residue`) |
+| 35 | **Poti pote ke saath (D12):** asaba bil-ghair — **suddus nahi** (chahe ek beti ho) | ✅ `poti_with_pota` pehle |
+| 36 | **Tashbib (D12, Siraji):** 3 fareeq — ulya (F1) nisf · wusta (F1) + ulya (F2) suddus takmila · baqi mahroom, magar **ghulam** apni barabar wali aur oopar ki **be-hisse** walion ko asaba banaye | ⏳ parpoti/lakar-poti engine mein nahi |
+| 37 | **Haqiqi behan — 5 ahwal (D12):** (1) **mahjoob** — usool (baap, dada) ya **muzakkar** furoo · (2) **nisf** — usool/furoo (muzakkar **aur** muannas) nahi, haqiqi bhai nahi, ek · (3) **sulusan** — 2+ · (4) **asaba ma'al-ghair** — betiyon/potiyon ke saath · (5) **asaba bil-ghair** — haqiqi bhai ke saath (2:1) | ✅ v0.3: `akh`, `ukht` |
+| 38 | **Hadith (D12):** «اجعلوا الأخوات مع البنات عصبة» — behnon ko betiyon ke saath asaba bana do; **allati** behnein bhi isi mein | ✅ `sister_maal_ghair` (allati ⏳) |
+| 39 | **Asaba bil-ghair vs ma'al-ghair (D12):** bil-ghair = **muzakkar** ki wajah se · ma'al-ghair = **muannas** (beti/poti) ki wajah se | ✅ |
+| 40 | **Asaba ke darjaat (D12 takhti):** 1 beta/pota … · 2 baap/dada … · 3 bhai/bhatija … · 4 chacha/us ki aulad | `asabaKeys` tarteeb ✅ (1–3) |
+| 41 | **Haqiqi behnon ke ahwal** usool, furoo aur haqiqi bhaiyon par **mauqoof** (D12 fa'ida) | ✅ |
+| 42 | **Maa ka suddus (D12 ke saath):** 2+ bhai behan — **har qism** (haqiqi, allati, akhyafi) | ✅ `allSiblings` |
 
 ## 9. ⏳ Abhi aana hai
-Asl-e-masla ke poore qawaid, awl, radd ka tareeqa, tasheeh ke qawaid, takhrij, munasikha, zawil arham ki tarteeb, maa / jadda / behnon ke ahwal (akhyafi ✅ D9, zauj/zauja/bint ✅ D10, poti ✅ D11), awl (Z-11 mein zaroorat) (D8 mein sirf hukm suna: biwi aulad ke saath 1/8, maa 1/3), hamal / mafqood / ghareeq waghera.
+Asl-e-masla ke poore qawaid, awl, radd ka tareeqa, tasheeh ke qawaid, takhrij, munasikha, zawil arham ki tarteeb, maa / jadda / behnon ke ahwal (akhyafi ✅ D9, zauj/zauja/bint ✅ D10, poti ✅ D11, haqiqi behan ✅ D12), awl (Z-11 mein zaroorat) (D8 mein sirf hukm suna: biwi aulad ke saath 1/8, maa 1/3), hamal / mafqood / ghareeq waghera.

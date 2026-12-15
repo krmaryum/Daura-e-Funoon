@@ -1,0 +1,46 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Can we pass on permission for Barakat-e-Makkiyyah?	No — permission to recite only; encourage others (ongoing charity).
+Hardest part of ilm al-mirath?	The cases of the 12 sharers — revise daily.
+Son's daughter, son?	SD excluded · son residuary — everything.
+One son's daughter alone?	Base 2: 1/2 = 1 + radd 1 — everything.
+Son's daughter, daughter?	6: daughter 3 · SD 1 → '6 radd 4' — 3 : 1.
+Radd rule on the board?	The base becomes the total of the shares in radd.
+No radd to whom?	Spouses — radd goes to all other blood sharers.
+Son's daughter, son's son?	Base 3: SD 1 · SS 2.
+Daughter, SD, SS?	2 × 3 = 6: daughter 3 · SD 1 · SS 2.
+2 daughters, SD, SS?	3 × 3 = 9: daughters 6 · SD 1 · SS 2.
+2 daughters, SD, great-grandson?	9: daughters 6 · SD 1 · great-grandson 2 — he made the excluded SD residuary.
+Multiplying method?	Multiply the whole problem by the number of parts needed.
+SD with SS — 1/6 or residuary?	Residuary through another only — no 1/6.
+An heir at one time is?	A sharer or a residuary — one only.
+Who takes share and residue together?	Only the father (and grandfather in his place) — with only female descendants.
+Father's 3 cases?	Male child → 1/6 · only female → 1/6 + residue · no child → residue.
+The tashbib case?	3 son's daughters, 3 great-granddaughters, 3 great-great-granddaughters, each set one below another; all males dead.
+Tashbib — topmost (ulya G1)?	Daughter's place — 1/2.
+Tashbib — the two on the second level?	Wusta G1 + ulya G2 — one 1/6 (completing 2/3).
+Tashbib — the lower ones?	Excluded — unless there is a boy.
+Whom does a boy make residuary?	The one at his level and the share-less ones above; those below fall away.
+Sirajiyyah: when do son's daughters get 1/2 or 2/3?	'inda adam banat as-sulb' — when there are no real daughters.
+'They do not inherit with two real daughters' — unless?	A boy is at their level or below them, making them residuary.
+Meaning of 'ghulam'?	Slave, and also boy.
+Who are akhawat 'ayni?	Full sisters — same father and mother.
+Full sister's 5 cases?	Excluded · 1/2 · 2/3 · residuary with another · residuary through another.
+When is a full sister excluded?	Father/grandfather (male ascendant) or a male descendant (son, son's son).
+'Ascendants' here means?	Males only — not grandmothers.
+When does a full sister get 1/2?	No ascendant, no descendant (male or female), no full brother, one sister.
+Why include female descendants for 1/2?	With a daughter/SD the sister becomes residuary — the case changes.
+When 2/3?	Same conditions, two or more.
+Residuary with another (ma'a l-ghayr)?	With daughters or son's daughters.
+Proof for ma'a l-ghayr?	Hadith: 'Make the sisters residuary with the daughters.'
+Consanguine sisters with daughters?	Also ma'a l-ghayr — lineage runs through the father.
+Residuary through another (bil-ghayr)?	With a full brother — 2:1.
+Bil-ghayr vs ma'a l-ghayr?	Bil-ghayr: because of a male · ma'a l-ghayr: because of a female.
+Full sister's cases depend on?	Ascendants, descendants and full brothers.
+4 classes of residuaries?	1 son/grandson · 2 father/grandfather · 3 brother/nephew · 4 uncle and his sons.
+When is a brother residuary?	No male descendant and no father/grandfather.
+HW: daughter, full sister?	2: daughter 1 · sister 1 (ma'a l-ghayr).
+HW: husband, 2 full sisters?	6 → awl 7: husband 3 · sisters 4.
+HW: daughter, brother, sister?	6: daughter 3 · brother 2 · sister 1.

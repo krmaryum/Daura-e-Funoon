@@ -45,15 +45,28 @@
     { id: 'N-8', day: 11, status: 'ustad', heirs: { zauj: 1, ibn: 3 }, expect: { zauj: '1/4', ibn: '3/4' }, ustad: 'Masla 4: zauj 1 · bete 3' },
     { id: 'X-1', day: 10, status: 'bahar', heirs: { zauja: 1, bint: 2, ab: 1, umm: 1 }, expect: { zauja: '1/9', bint: '16/27', ab: '4/27', umm: '4/27' }, ustad: 'Bahar ki tasdeeq — tahirmadani.com: masla 27 (awl) — biwi 3 · betiyan 16 · baap 4 · maa 4 (Minbariyya)' },
     // ---- Poti / bint-ul-ibn (D11 ghar ka kaam — tajweez) ----
-    { id: 'P-1', day: 11, status: 'tajweez', heirs: { bint_ibn: 1, ibn: 1 }, expect: { bint_ibn: '0', ibn: '1' }, ustad: '📝 Poti mahjoob bil-ibn · sara maal bete ko' },
-    { id: 'P-2', day: 11, status: 'tajweez', heirs: { bint_ibn: 1 }, expect: { bint_ibn: '1' }, ustad: '📝 Nisf + radd → sara maal poti ko' },
-    { id: 'P-3', day: 11, status: 'tajweez', heirs: { bint_ibn: 1, bint: 1 }, expect: { bint: '3/4', bint_ibn: '1/4' }, ustad: '📝 Masla 6: beti 3 · poti 1 (takmila) → radd → 4: 3 : 1' },
+    { id: 'P-1', day: 12, status: 'ustad', heirs: { bint_ibn: 1, ibn: 1 }, expect: { bint_ibn: '0', ibn: '1' }, ustad: 'D12 takhti: poti mahjoob · beta asaba — sara maal' },
+    { id: 'P-2', day: 12, status: 'ustad', heirs: { bint_ibn: 1 }, expect: { bint_ibn: '1' }, ustad: 'D12 takhti: masla 2 — nisf 1 + radd 1 → sara maal' },
+    { id: 'P-3', day: 12, status: 'ustad', heirs: { bint_ibn: 1, bint: 1 }, expect: { bint: '3/4', bint_ibn: '1/4' }, ustad: 'D12 takhti: 6 radd 4 — beti 3 · poti 1' },
     { id: 'P-4', day: 11, status: 'tajweez', heirs: { bint_ibn: 1, bint: 2 }, expect: { bint: '1', bint_ibn: '0' }, ustad: '📝 Betiyan sulusan + radd → sara maal · poti mahjoob' },
-    { id: 'P-5', day: 11, status: 'tajweez', heirs: { bint_ibn: 1, ibn_ibn: 1 }, expect: { ibn_ibn: '2/3', bint_ibn: '1/3' }, ustad: '📝 Masla 3: pota 2 · poti 1 (asaba 2:1)' },
-    { id: 'P-6', day: 11, status: 'tajweez', heirs: { bint_ibn: 1, bint: 1, ibn_ibn: 1 }, expect: { bint: '1/2', ibn_ibn: '1/3', bint_ibn: '1/6' }, ustad: '📝 Masla 6: beti 3 · pota 2 · poti 1' },
-    { id: 'P-7', day: 11, status: 'tajweez', heirs: { bint_ibn: 1, bint: 2, ibn_ibn: 1 }, expect: { bint: '2/3', ibn_ibn: '2/9', bint_ibn: '1/9' }, ustad: '📝 Masla 3 → 9: har beti 3 · pota 2 · poti 1' },
-    { id: 'P-8', day: 11, status: 'tajweez', heirs: { bint_ibn: 1, bint: 2, ibn_ibn_ibn: 1 }, expect: { bint: '2/3', ibn_ibn_ibn: '2/9', bint_ibn: '1/9' }, ustad: '📝 Masla 9: har beti 3 · parpota 2 · poti 1 (parpote ne asaba banaya)' },
-    { id: 'P-9', day: 11, status: 'tajweez', heirs: { bint_ibn: 1, bint: 1, ibn_ibn_ibn: 1 }, expect: { bint: '1/2', bint_ibn: '1/6', ibn_ibn_ibn: '1/3' }, ustad: '📝 Masla 6: beti 3 · poti 1 (suddus — asar nahi) · parpota 2' }
+    { id: 'P-5', day: 12, status: 'ustad', heirs: { bint_ibn: 1, ibn_ibn: 1 }, expect: { ibn_ibn: '2/3', bint_ibn: '1/3' }, ustad: 'D12 takhti: masla 3 — pota 2 · poti 1' },
+    { id: 'P-6', day: 12, status: 'ustad', heirs: { bint_ibn: 1, bint: 1, ibn_ibn: 1 }, expect: { bint: '1/2', ibn_ibn: '1/3', bint_ibn: '1/6' }, ustad: 'D12 takhti: 2 × 3 = 6 — beti 3 · poti 1 · pota 2' },
+    { id: 'P-7', day: 12, status: 'ustad', heirs: { bint_ibn: 1, bint: 2, ibn_ibn: 1 }, expect: { bint: '2/3', ibn_ibn: '2/9', bint_ibn: '1/9' }, ustad: 'D12 takhti: 3 × 3 = 9 — betiyan 6 · poti 1 · pota 2' },
+    { id: 'P-8', day: 12, status: 'ustad', heirs: { bint_ibn: 1, bint: 2, ibn_ibn_ibn: 1 }, expect: { bint: '2/3', ibn_ibn_ibn: '2/9', bint_ibn: '1/9' }, ustad: 'D12 takhti: 9 — betiyan 6 · poti 1 · parpota 2 (poti mahroom thi, parpote ne asaba banaya)' },
+    { id: 'P-9', day: 11, status: 'tajweez', heirs: { bint_ibn: 1, bint: 1, ibn_ibn_ibn: 1 }, expect: { bint: '1/2', bint_ibn: '1/6', ibn_ibn_ibn: '1/3' }, ustad: '📝 Masla 6: beti 3 · poti 1 (suddus — asar nahi) · parpota 2' },
+    // ---- Haqiqi behan (D12 ahwal — misalein agle sabaq mein; tajweez) ----
+    { id: 'H-1', day: 12, status: 'tajweez', heirs: { ukht: 1 }, expect: { ukht: '1' }, ustad: '📝 Nisf + radd → sara maal' },
+    { id: 'H-2', day: 12, status: 'tajweez', heirs: { ukht: 2 }, expect: { ukht: '1' }, ustad: '📝 Sulusan + radd → sara maal' },
+    { id: 'H-3', day: 12, status: 'tajweez', heirs: { bint: 1, ukht: 1 }, expect: { bint: '1/2', ukht: '1/2' }, ustad: "📝 Masla 2: beti 1 · behan 1 (asaba ma'al-ghair)" },
+    { id: 'H-4', day: 12, status: 'tajweez', heirs: { bint: 2, ukht: 1 }, expect: { bint: '2/3', ukht: '1/3' }, ustad: "📝 Masla 3: betiyan 2 · behan 1 (asaba ma'al-ghair)" },
+    { id: 'H-5', day: 12, status: 'tajweez', heirs: { bint_ibn: 1, ukht: 1 }, expect: { bint_ibn: '1/2', ukht: '1/2' }, ustad: "📝 Poti bhi beti ki jagah — behan asaba ma'al-ghair" },
+    { id: 'H-6', day: 12, status: 'tajweez', heirs: { akh: 1, ukht: 1 }, expect: { akh: '2/3', ukht: '1/3' }, ustad: '📝 Masla 3: bhai 2 · behan 1 (asaba bil-ghair)' },
+    { id: 'H-7', day: 12, status: 'tajweez', heirs: { ukht: 1, ibn: 1 }, expect: { ukht: '0', ibn: '1' }, ustad: '📝 Behan mahjoob (muzakkar furoo)' },
+    { id: 'H-8', day: 12, status: 'tajweez', heirs: { ukht: 1, ab: 1 }, expect: { ukht: '0', ab: '1' }, ustad: '📝 Behan mahjoob (baap)' },
+    { id: 'H-9', day: 12, status: 'tajweez', heirs: { zauj: 1, ukht: 1 }, expect: { zauj: '1/2', ukht: '1/2' }, ustad: '📝 Masla 2: zauj 1 · behan 1' },
+    { id: 'H-10', day: 12, status: 'tajweez', heirs: { zauj: 1, ukht: 2 }, expect: { zauj: '3/7', ukht: '4/7' }, ustad: '📝 Masla 6 → awl 7: zauj 3 · behnein 4' },
+    { id: 'H-11', day: 12, status: 'tajweez', heirs: { bint: 1, akh: 1, ukht: 1 }, expect: { bint: '1/2', akh: '1/3', ukht: '1/6' }, ustad: '📝 Masla 2 → 6: beti 3 · bhai 2 · behan 1' },
+    { id: 'H-12', day: 12, status: 'tajweez', heirs: { umm: 1, ukht: 2 }, expect: { umm: '1/5', ukht: '4/5' }, ustad: '📝 Maa suddus (2 behnein) · behnein sulusan → radd 5: 1 : 4' }
   ];
   if (typeof module !== 'undefined' && module.exports) module.exports = T; else root.MASAIL_TESTS = T;
 })(typeof self !== 'undefined' ? self : this);

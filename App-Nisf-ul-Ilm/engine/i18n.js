@@ -44,10 +44,10 @@
     moneyNote: { ro: 'Raqam = tarka × hissa (2 decimal tak; amli taqseem mein rounding ka khayal rakhein).', ur: 'رقم = ترکہ × حصہ (دو اعشاریہ تک؛ عملی تقسیم میں راؤنڈنگ کا خیال رکھیں)۔', en: 'Amount = estate × share (to 2 decimals; mind rounding in actual division).', ar: 'المبلغ = التركة × النصيب (إلى منزلتين عشريتين).' },
     awlNote:   { ro: 'Awl wala masla — qawaid abhi class mein nahi aaye.', ur: 'عول والا مسئلہ — اس کے قوانین ابھی کلاس میں نہیں آئے۔', en: 'This is a case of ʿawl — its rules have not been taught yet.', ar: 'هذه مسألة عول — لم تُدرَّس قواعدها بعد.' },
     umarNote:  { ro: 'Umariyyatain (zauj/zauja + baap + maa): maa ko baqi ka sulus milta hai — abhi engine mein nahi.', ur: 'عمریتین (زوج/زوجہ + باپ + ماں): ماں کو باقی کا ثلث ملتا ہے — ابھی انجن میں نہیں۔', en: 'ʿUmariyyatān (spouse + father + mother): the mother gets 1/3 of the remainder — not yet in the engine.', ar: 'العمريتان: للأم ثلث الباقي — لم يُضَف بعد.' },
-    disc:      { ro: '⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–11 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan',
-                 ur: '⚠️ یہ تعلیمی مدد ہے، <b>فتویٰ نہیں</b>۔ عملی تقسیم سے پہلے مفتی صاحب سے رجوع کریں۔ انجن ابھی صرف سبق 1–11 کے وارث اور قواعد جانتا ہے۔ — تیار کردہ: محمد خالد خان',
-                 en: '⚠️ This is an educational aid, <b>not a fatwa</b>. Consult a mufti before any actual division. The engine currently knows only the heirs and rules of lessons 1–11. — Prepared by: Muhammad Khalid Khan',
-                 ar: '⚠️ هذه أداة تعليمية <b>وليست فتوى</b>. راجع المفتي قبل أي قسمة فعلية. يعرف المحرّك حالياً ورثة وقواعد الدروس 1–11 فقط. — إعداد: محمد خالد خان' }
+    disc:      { ro: '⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–12 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan',
+                 ur: '⚠️ یہ تعلیمی مدد ہے، <b>فتویٰ نہیں</b>۔ عملی تقسیم سے پہلے مفتی صاحب سے رجوع کریں۔ انجن ابھی صرف سبق 1–12 کے وارث اور قواعد جانتا ہے۔ — تیار کردہ: محمد خالد خان',
+                 en: '⚠️ This is an educational aid, <b>not a fatwa</b>. Consult a mufti before any actual division. The engine currently knows only the heirs and rules of lessons 1–12. — Prepared by: Muhammad Khalid Khan',
+                 ar: '⚠️ هذه أداة تعليمية <b>وليست فتوى</b>. راجع المفتي قبل أي قسمة فعلية. يعرف المحرّك حالياً ورثة وقواعد الدروس 1–12 فقط. — إعداد: محمد خالد خان' }
   };
 
   const WHY = {
@@ -75,6 +75,12 @@
     lower_grandson_residuary: { ro: 'Parpota — asaba (beta, pota nahi)', ur: 'پڑپوتا — عصبہ (بیٹا، پوتا نہیں)', en: "Great-grandson — residuary (no son or son's son)", ar: 'ابن ابن الابن — عصبة' },
     blocked_by_closer_male: { ro: 'Qareeb wala muzakkar (pota) zinda — mahjoob', ur: 'قریب والا مذکر (پوتا) زندہ — محجوب', en: "Nearer male (son's son) alive — blocked", ar: 'محجوب بالأقرب' },
     poti_with_pota: { ro: 'Pote ke saath — asaba bil-ghair (2:1)', ur: 'پوتے کے ساتھ — عصبہ بالغیر (2:1)', en: "With a son's son — residuary through him", ar: 'مع ابن الابن — عصبة بالغير' },
+    full_sibling_blocked: { ro: 'Baap/dada ya muzakkar aulad maujood — mahjoob', ur: 'باپ/دادا یا مذکر اولاد موجود — محجوب', en: 'Father/grandfather or male descendant present — blocked', ar: 'محجوب بالأب أو الجد أو الفرع المذكر' },
+    sister_single: { ro: 'Akeli haqiqi behan, usool/furoo/bhai nahi — nisf', ur: 'اکیلی حقیقی بہن، اصول/فروع/بھائی نہیں — نصف', en: 'Single full sister, no ascendant/descendant/brother — 1/2', ar: 'الأخت الشقيقة الواحدة — النصف' },
+    sisters_multi: { ro: '2+ haqiqi behnein — sulusan', ur: '2+ حقیقی بہنیں — ثلثان', en: 'Two or more full sisters — 2/3', ar: 'الأختان فصاعداً — الثلثان' },
+    sister_with_brother: { ro: 'Haqiqi bhai ke saath — asaba bil-ghair (2:1)', ur: 'حقیقی بھائی کے ساتھ — عصبہ بالغیر (2:1)', en: 'With a full brother — residuary through him (2:1)', ar: 'مع الأخ الشقيق — عصبة بالغير' },
+    sister_maal_ghair: { ro: "Betiyon/potiyon ke saath — asaba ma'al-ghair («اجعلوا الأخوات مع البنات عصبة»)", ur: 'بیٹیوں/پوتیوں کے ساتھ — عصبہ مع الغیر («اجعلوا الأخوات مع البنات عصبة»)', en: 'With daughters/son\'s daughters — residuary with another', ar: 'مع البنات — عصبة مع الغير' },
+    brother_residuary: { ro: 'Haqiqi bhai — asaba (darja 3)', ur: 'حقیقی بھائی — عصبہ (تیسرا درجہ)', en: 'Full brother — residuary (3rd class)', ar: 'الأخ الشقيق — عصبة' },
     akhyafi_blocked_usool_furoo: { ro: 'Usool ya furoo maujood — mahjoob', ur: 'اصول یا فروع موجود — محجوب', en: 'Ascendant or descendant present — blocked', ar: 'محجوب بالأصل أو الفرع' },
     kalala_single_akhyafi: { ro: 'Mayyit kalala — ek akhyafi ko suddus', ur: 'میت کلالہ — ایک اخیافی کو سدس', en: 'Kalālah — one maternal sibling gets 1/6', ar: 'الكلالة — للواحد السدس' },
     kalala_multi_akhyafi: { ro: 'Mayyit kalala — akhyafi ko sulus', ur: 'میت کلالہ — اخیافی کو ثلث', en: 'Kalālah — maternal siblings share 1/3', ar: 'الكلالة — للاثنين فصاعداً الثلث' },
@@ -88,6 +94,8 @@
     child_yes:  { ro: 'Aulad: maujood', ur: 'اولاد: موجود', en: 'Children: present', ar: 'الولد: موجود' },
     child_male: { ro: 'Aulad: maujood (muzakkar bhi)', ur: 'اولاد: موجود (مذکر بھی)', en: 'Children: present (incl. male)', ar: 'الولد: موجود (ومنه ذكر)' },
     jadd_blocked: { ro: 'Jadd mahjoob — baap (wasta) zinda', ur: 'جد محجوب — باپ (واسطہ) زندہ', en: 'Grandfather blocked — father alive', ar: 'الجد محجوب بالأب' },
+    full_sibling_blocked: { ro: 'Haqiqi bhai behan mahjoob — baap/dada ya muzakkar aulad maujood', ur: 'حقیقی بھائی بہن محجوب — باپ/دادا یا مذکر اولاد موجود', en: 'Full siblings blocked — father/grandfather or male descendant present', ar: 'الإخوة الأشقاء محجوبون' },
+    sister_maal_ghair: { ro: "Haqiqi behan betiyon/potiyon ke saath — asaba ma'al-ghair", ur: 'حقیقی بہن بیٹیوں/پوتیوں کے ساتھ — عصبہ مع الغیر', en: 'Full sister with daughters — residuary with another', ar: 'الأخت مع البنات عصبة' },
     akhyafi_blocked: { ro: 'Akhyafi mahjoob — usool ya furoo maujood (mayyit kalala nahi)', ur: 'اخیافی محجوب — اصول یا فروع موجود (میت کلالہ نہیں)', en: 'Maternal siblings blocked — not kalālah', ar: 'الإخوة لأم محجوبون — ليست كلالة' },
     ratio_2_1: { ro: 'Asaba mein bhai behan — mard ko do auraton ke barabar (2:1)', ur: 'عصبات میں بھائی بہن — لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ', en: 'Brothers and sisters as residuaries — male gets two shares (2:1)', ar: 'للذكر مثل حظ الأنثيين' },
     furz_sum: { ro: 'Furooz ka majmua: {sum} · asl-e-masla: {asl}', ur: 'فروض کا مجموعہ: {sum} · اصلِ مسئلہ: {asl}', en: 'Sum of fixed shares: {sum} · base: {asl}', ar: 'مجموع الفروض: {sum} · أصل المسألة: {asl}' },

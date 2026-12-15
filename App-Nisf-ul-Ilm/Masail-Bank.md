@@ -38,18 +38,18 @@
 | N-6 | Bint | Zauja, 4 banat | ✅ D11 — Masla **24**: zauja sumun **3** · banat sulusan 16 + radd 5 = **21** — «1 aur 7 se bhi» (takhti) | 1/8 · 7/8 | ✅ |
 | N-7 | Bint | 3 ibn, 3 banat | ✅ D11 — Masla **9**: bete **6** · betiyan **3** (takhti) | 2/3 · 1/3 | ✅ |
 | N-8 | Bint | Zauj, ibn — class mein **3 bete** | ✅ D11 — Masla **4**: zauj rub' **1** · bete **3** (takhti) | 1/4 · 3/4 | ✅ |
-| P-1 | Bint-ul-ibn | Bint-ul-ibn, ibn | 📝 D12 ke liye — tajweez: poti **mahjoob bil-ibn** · sara maal bete ko | v0.2: 0 · 1 | 📝 |
-| P-2 | Bint-ul-ibn | Bint-ul-ibn | 📝 tajweez: nisf + radd → **sara maal** poti ko | 1 | 📝 |
-| P-3 | Bint-ul-ibn | Bint-ul-ibn, bint | 📝 tajweez: masla 6: beti nisf **3** · poti suddus (takmila) **1** → radd → masla **4**: 3 : 1 | 3/4 · 1/4 | 📝 |
+| P-1 | Bint-ul-ibn | Bint-ul-ibn, ibn | ✅ D12 — takhti: poti **mahjoob** · beta asaba **1** — sara maal | v0.2: 0 · 1 | ✅ |
+| P-2 | Bint-ul-ibn | Bint-ul-ibn | ✅ D12 — masla **2**: nisf 1 + radd 1 → sara maal | 1 | ✅ |
+| P-3 | Bint-ul-ibn | Bint-ul-ibn, bint | ✅ D12 — masla 6: beti **3** · poti **1** → «**6 radd 4**» — 3 : 1 | 3/4 · 1/4 | ✅ |
 | P-4 | Bint-ul-ibn | Bint-ul-ibn, bint, bint | 📝 tajweez: betiyan sulusan + radd → sara maal (har beti aadha) · poti **mahjoob bil-banat** | 1 · 0 | 📝 |
-| P-5 | Bint-ul-ibn | Bint-ul-ibn, ibn-ul-ibn | 📝 tajweez: asaba 2:1 → masla **3**: pota **2** · poti **1** | 2/3 · 1/3 | 📝 |
-| P-6 | Bint-ul-ibn | Bint-ul-ibn, bint, ibn-ul-ibn | 📝 tajweez: masla **6**: beti nisf **3** · pota **2** · poti **1** (pote ke saath asaba — suddus nahi) | 1/2 · 1/3 · 1/6 | 📝 |
-| P-7 | Bint-ul-ibn | Bint-ul-ibn, bint, bint, ibn-ul-ibn | 📝 tajweez: masla 3 → tasheeh **9**: har beti **3** · pota **2** · poti **1** | 2/3 · 2/9 · 1/9 | 📝 |
-| P-8 | Bint-ul-ibn | Bint-ul-ibn, bint, bint, ibn ibn-ul-ibn (parpota) | 📝 tajweez: masla **9**: har beti **3** · parpota **2** · poti **1** — mahroom ho rahi thi, parpote ne **asaba** bana diya (haal 6) | 2/3 · 2/9 · 1/9 | 📝 |
+| P-5 | Bint-ul-ibn | Bint-ul-ibn, ibn-ul-ibn | ✅ D12 — masla **3**: poti 1 · pota 2 | 2/3 · 1/3 | ✅ |
+| P-6 | Bint-ul-ibn | Bint-ul-ibn, bint, ibn-ul-ibn | ✅ D12 — masla 2 → «**3 × 2 = 6**»: beti **3** · poti **1** · pota **2** (poti asaba — suddus nahi) | 1/2 · 1/3 · 1/6 | ✅ |
+| P-7 | Bint-ul-ibn | Bint-ul-ibn, bint, bint, ibn-ul-ibn | ✅ D12 — masla 3 → «**3 × 3 = 9**»: betiyan **6** · poti **1** · pota **2** | 2/3 · 2/9 · 1/9 | ✅ |
+| P-8 | Bint-ul-ibn | Bint-ul-ibn, bint, bint, ibn ibn-ul-ibn (parpota) | ✅ D12 — masla **9**: betiyan **6** · poti **1** · parpota **2** (poti mahroom thi — parpote ne asaba banaya) | 2/3 · 2/9 · 1/9 | ✅ |
 | P-9 | Bint-ul-ibn | Bint-ul-ibn, bint, ibn ibn-ul-ibn (parpota) | 📝 tajweez: masla **6**: beti **3** · poti suddus **1** (asar nahi — hissa mil raha hai) · parpota asaba **2** | 1/2 · 1/6 · 1/3 | 📝 |
 | T-1 | Tashbib | 3 fariq (PDF ka aakhri naqsha) | | | |
 
-Total: **44 masail** (+6 extra). **33 hal ho chuke (B-1…B-4, J-1…J-5, A-1…A-7, Z-1…Z-7, Z-9, Z-10, N-1…N-8)** · P-1…P-9 ki tajweez (📝) — engine v0.2 se; Ustad sahib se milani hai. Aage ke sabaq ke masail yahin add honge.
+Total: **44 masail** (+6 extra). **40 hal ho chuke (B-1…B-4, J-1…J-5, A-1…A-7, Z-1…Z-7, Z-9, Z-10, N-1…N-8, P-1…P-3, P-5…P-8)** · P-4, P-9 aur H-1…H-12 ki tajweez (📝) — engine v0.2 se; Ustad sahib se milani hai. Aage ke sabaq ke masail yahin add honge.
 
 > Day 6 (2 Dec 2026): koi naya hal kiya hua masla nahi — Ustad sahib ne kaha mahjoob ke asar ki misalein aage aayengi.
 
@@ -124,4 +124,27 @@ Total: **44 masail** (+6 extra). **33 hal ho chuke (B-1…B-4, J-1…J-5, A-1…
 | P-11 | 1 beti, poti, parpoti, lakar-poti + lakar-pota | — | ✅ D11 — beti nisf · poti **suddus** (asar nahi) · baqi 1/3 lakar-pota + parpoti + lakar-poti mein 2:1 | ⏳ | ⏳ |
 | Z-14 | Biwi, bete, betiyan (talibah ka sawal) | — | ✅ D11 — biwi **sumun** · baqi 7 hisse bete/betiyon mein 2:1 — «7 baara mein kaise?» → qawaid (tasheeh) aage | ✅ v0.2 | ✅ |
 | Z-15 | Mayyit biwi — **sotan (souten) ke bachche** | — | ✅ D11 — **sotele** aulad: is biwi ke waris **nahi**; apni maa ke waris | (engine: sirf mayyit ki aulad) | ✅ |
+
+> **Day 12 (14 Dec 2026):** Ustad sahib ne takhti par **7 poti ke masail** hal kiye — hamari D11 tajweez **P-1, P-2, P-3, P-5, P-6, P-7, P-8 sab match** ✅ (P-4, P-9 class mein nahi hue).
+> - **Radd ka tareeqa:** «**6 radd 4**» — «radd ke andar jitne hisse hote hain, masla wapas usi pe aa jata hai».
+> - **Zarb ka tareeqa:** «jitne ki zaroorat ho, usi se **poore masle ko zarb** de dete hain» — 2 × 3 = 6, 3 × 3 = 9.
+> - **Poti pote ke saath:** sirf **asaba** — suddus **nahi** («waris ek waqt mein ya zawil furooz ya asaba — dono sirf **baap** (aur dada) mein»).
+> - Siraji ka **tashbib** naqsha (3 fareeq) samjhaya. **Haqiqi behnon ke 5 ahwal** parhe — misalein agle sabaq mein → **H-1…H-12** tajweez (engine v0.3).
+
+### Haqiqi behan (Day 12 — tajweez; engine v0.3 se)
+
+| ID | Waris | Tajweez (AI) | App | Match? |
+|---|---|---|---|---|
+| H-1 | Haqiqi behan | Nisf + radd → sara maal | 1 | 📝 |
+| H-2 | 2 haqiqi behnein | Sulusan + radd → sara maal | 1 | 📝 |
+| H-3 | Bint, ukht | Masla 2: beti 1 · behan 1 (**asaba ma'al-ghair**) | 1/2 · 1/2 | 📝 |
+| H-4 | 2 bint, ukht | Masla 3: betiyan 2 · behan 1 | 2/3 · 1/3 | 📝 |
+| H-5 | Poti, ukht | Poti beti ki jagah · behan asaba ma'al-ghair | 1/2 · 1/2 | 📝 |
+| H-6 | Akh, ukht | Masla 3: bhai 2 · behan 1 (**asaba bil-ghair**) | 2/3 · 1/3 | 📝 |
+| H-7 | Ukht, ibn | Behan **mahjoob** (muzakkar furoo) · sara maal bete ko | 0 · 1 | 📝 |
+| H-8 | Ukht, ab | Behan **mahjoob** (baap) | 0 · 1 | 📝 |
+| H-9 | Zauj, ukht | Masla 2: zauj 1 · behan 1 | 1/2 · 1/2 | 📝 |
+| H-10 | Zauj, 2 ukht | Masla 6 → **awl 7**: zauj 3 · behnein 4 | 3/7 · 4/7 | 📝 |
+| H-11 | Bint, akh, ukht | Masla 2 → 6: beti 3 · bhai 2 · behan 1 | 1/2 · 1/3 · 1/6 | 📝 |
+| H-12 | Umm, 2 ukht | Maa suddus · behnein sulusan → radd **5**: 1 : 4 | 1/5 · 4/5 | 📝 |
 

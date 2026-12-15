@@ -204,4 +204,18 @@
 | `sotela` | سوتیلی اولاد | Sotele bachche | Step-children (not heirs) | أولاد الزوج من غيرها |
 | `relHint` | ہر رشتہ میت کے اعتبار سے | Har rishta mayyit ke aitbaar se | Every relation is to the deceased | كل قرابة بالنسبة إلى الميت |
 
+### Day 12 (14 Dec 2026) — haqiqi behan
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `akh` | حقیقی بھائی | Haqiqi bhai | Full brother | الأخ الشقيق |
+| `ukht` | حقیقی بہن (اخت عینی) | Haqiqi behan (ukht-e-aini) | Full sister | الأخت لأب وأم |
+| `asaba_maal_ghair` | عصبہ مع الغیر | Asaba ma'al-ghair | Residuary with another (sister with daughters) | عصبة مع الغير |
+| `asaba_bil_ghair` | عصبہ بالغیر | Asaba bil-ghair | Residuary through another (with brother) | عصبة بالغير |
+| `allati` | علاتی (باپ شریک) | Allati | Consanguine (same father) | لأب |
+| `tashbib` | تشبیب | Tashbib | The tashbīb chart problem | التشبيب |
+| `ghulam` | غلام (لڑکا) | Ghulam | Boy (in Siraji) | غلام |
+| `bi_hizaihinna` | بحذائهن | Bi-hiza'ihinna | At their level | بحذائهن |
+| `takhti_zarb` | ضرب | Zarb | Multiplying the whole masla | الضرب |
+
 > Yeh list har Meeraas sabaq ke saath barhti rahegi.
