@@ -50,7 +50,7 @@
     akh:     { ro: '{h}: {n} ({f}) — mil kar, sab barabar', ur: '{h}: {n} ({f}) — مل کر، سب برابر', en: '{h}: {n} ({f}) together — all equally', ar: '{h}: {n} ({f}) بالتساوي — الذكر كالأنثى' },
     both:    { ro: '{h}: Suddus (1/6) — aur jo bache woh bhi (asaba)', ur: '{h}: سدس (1/6) — اور جو بچے وہ بھی (عصبہ)', en: '{h}: one-sixth (1/6) — plus whatever is left (residue)', ar: '{h}: السدس فرضاً والباقي تعصيباً' },
     asaba:   { ro: '{h}: koi muqarrar hissa nahi — jo bache woh lega (asaba)', ur: '{h}: کوئی مقررہ حصہ نہیں — جو بچے وہ لے گا (عصبہ)', en: '{h}: no fixed share — takes what is left (residuary)', ar: '{h}: لا فرض له — يأخذ الباقي (عصبة)' },
-    bilghair:{ ro: '{h}: bhai ke saath asaba — larke ko 2, larki ko 1', ur: '{h}: بھائی کے ساتھ عصبہ — لڑکے کو 2، لڑکی کو 1', en: '{h}: residuary with her brother — a male gets 2, a female 1', ar: '{h}: عصبة بالغير — للذكر مثل حظ الأنثيين' },
+    bilghair:{ ro: '{h}: larke (bhai ya neeche wale ladke) ke saath asaba bil-ghair — larke ko 2 hisse, larki ko 1 hissa', ur: '{h}: لڑکے (بھائی یا نیچے والے لڑکے) کے ساتھ عصبہ بالغیر — لڑکے کو 2 حصے، لڑکی کو 1 حصہ', en: '{h}: residuary through a male (her brother or a lower boy) — a male gets 2 parts, a female 1 part', ar: '{h}: عصبة بالغير — للذكر مثل حظ الأنثيين' },
     maalghair:{ ro: "{h}: beti/poti ke saath asaba (ma'al-ghair) — jo bache woh legi", ur: '{h}: بیٹی/پوتی کے ساتھ عصبہ (مع الغیر) — جو بچے وہ لے گی', en: '{h}: residuary alongside daughters — takes what is left', ar: '{h}: عصبة مع الغير مع البنات — تأخذ الباقي' },
     base1:   { ro: 'Sirf ek hissa {f} — is ka neeche wala adad {b} → masla {b} se', ur: 'صرف ایک حصہ {f} — اس کا نیچے والا عدد {b} → مسئلہ {b} سے', en: 'Only one share, {f} — its bottom number is {b} → base {b}', ar: 'فرض واحد {f} — مقامه {b} → أصل المسألة {b}' },
     baseN:   { ro: 'Hisse {fs} — woh sab se chhota adad jis mein yeh sab poore aayen: {b} → masla {b} se', ur: 'حصے {fs} — وہ سب سے چھوٹا عدد جس میں یہ سب پورے آئیں: {b} → مسئلہ {b} سے', en: 'Shares {fs} — the smallest number they all fit into: {b} → base {b}', ar: 'الفروض {fs} — أصغر عدد تخرج منه كلها: {b} → أصل المسألة {b}' },
@@ -58,18 +58,22 @@
     inBase:  { ro: 'Masla {b} mein: {x}', ur: 'مسئلہ {b} میں: {x}', en: 'Out of {b}: {x}', ar: 'من {b}: {x}' },
     residue: { ro: 'Baqi {r} → {h}', ur: 'باقی {r} → {h}', en: 'Left over {r} → {h}', ar: 'الباقي {r} → {h}' },
     awl:     { ro: 'Hisse jama karein: {s} — yeh masla {b} se zyada hai! → awl: ab masla {s} se (har ek ka hissa thoda kam ho gaya)', ur: 'حصے جمع کریں: {s} — یہ مسئلہ {b} سے زیادہ ہے! → عول: اب مسئلہ {s} سے (ہر ایک کا حصہ تھوڑا کم ہو گیا)', en: 'Add the shares: {s} — more than {b}! → ʿawl: the base becomes {s} (everyone gets a little less)', ar: 'مجموع السهام {s} أكثر من {b} → عول: تعول المسألة إلى {s}' },
-    radd:    { ro: 'Hisse jama: {s}, masla {b} — {l} bach gaya aur koi asaba nahi → radd: masla wapas {s} par (radd mein jitne hisse, masla wohi)', ur: 'حصے جمع: {s}، مسئلہ {b} — {l} بچ گیا اور کوئی عصبہ نہیں → رد: مسئلہ واپس {s} پر (رد میں جتنے حصے، مسئلہ وہی)', en: 'Shares total {s} of {b} — {l} left and no residuary → radd: the base returns to {s} (the total of the shares)', ar: 'مجموع السهام {s} من {b} — بقي {l} ولا عصبة → الرد: ترد المسألة إلى {s}' },
+    radd:    { ro: 'Hisse jama: {s}, masla {b} — {l} baqi bache aur koi asaba nahi → radd: masla wapas {s} par (radd mein jitne hisse, masla wohi)', ur: 'حصے جمع: {s}، مسئلہ {b} — {l} باقی بچے اور کوئی عصبہ نہیں → رد: مسئلہ واپس {s} پر (رد میں جتنے حصے، مسئلہ وہی)', en: 'Shares total {s} of {b} — {l} left and no residuary → radd: the base returns to {s} (the total of the shares)', ar: 'مجموع السهام {s} من {b} — بقي {l} ولا عصبة → الرد: ترد المسألة إلى {s}' },
     raddSp:  { ro: 'Miyan/biwi par radd nahi hota. Is soorat (radd + miyan/biwi) ka poora tareeqa aage aayega — yahan sirf aakhri natija diya hai.', ur: 'میاں/بیوی پر رد نہیں ہوتا۔ اس صورت (رد + میاں/بیوی) کا پورا طریقہ آگے آئے گا — یہاں صرف آخری نتیجہ دیا ہے۔', en: 'There is no radd to a spouse. The full method for radd with a spouse comes later in the course — only the final result is shown here.', ar: 'لا يرد على الزوجين. طريقة الرد مع أحد الزوجين تأتي لاحقاً — هنا النتيجة فقط.' },
     spOnly:  { ro: 'Aur koi waris nahi — baqi bhi {h} ko (aaj kal ka fatwa, bait-ul-mal ki jagah)', ur: 'اور کوئی وارث نہیں — باقی بھی {h} کو (آج کل کا فتویٰ، بیت المال کی جگہ)', en: 'No other heir — the rest also goes to {h} (today\'s fatwa, instead of the treasury)', ar: 'لا وارث غيره — يرد الباقي على {h} (على الفتوى اليوم)' },
-    zarb:    { ro: '{who} ko {v} mila, lekin {w} hisse chahiye — poora nahi bat\'ta → poore masle ko {k} se zarb: {eq}', ur: '{who} کو {v} ملا، لیکن {w} حصے چاہییں — پورا نہیں بٹتا → پورے مسئلے کو {k} سے ضرب: {eq}', en: '{who} got {v}, but {w} parts are needed — it does not divide → multiply the whole problem by {k}: {eq}', ar: '{who} لهم {v} ورؤوسهم {w} — لا ينقسم → نضرب المسألة كلها في {k}: {eq}' },
+    zarb:    { ro: '{who} ko {v} mila, lekin {w} chahiye — poora nahi bat\'ta → poore masle ko {k} se zarb: {eq}', ur: '{who} کو {v} ملا، لیکن {w} چاہییں — پورا نہیں بٹتا → پورے مسئلے کو {k} سے ضرب: {eq}', en: '{who} got {v}, but {w} are needed — it does not divide → multiply the whole problem by {k}: {eq}', ar: '{who} لهم {v} ورؤوسهم {w} — لا ينقسم → نضرب المسألة كلها في {k}: {eq}' },
     final:   { ro: 'Aakhri masla {F}: {x}', ur: 'آخری مسئلہ {F}: {x}', en: 'Final base {F}: {x}', ar: 'التصحيح من {F}: {x}' },
     each:    { ro: 'Har ek ko: {x}', ur: 'ہر ایک کو: {x}', en: 'Each person: {x}', ar: 'لكل واحد: {x}' },
     check:   { ro: 'Jama check: {eq}', ur: 'جمع چیک: {eq}', en: 'Check the total: {eq}', ar: 'التحقق: {eq}' },
     money:   { ro: 'Raqam: {x}', ur: 'رقم: {x}', en: 'Amounts: {x}', ar: 'المبالغ: {x}' },
+    eachOf:  { ro: '{F} mein se {n}', ur: '{F} میں سے {n}', en: '{n} out of {F}', ar: '{n} من {F}' },
     people:  { ro: '{n} afraad', ur: '{n} افراد', en: '{n} people', ar: '{n}' }
   };
 
   const ltr = s => '<span class="ltr">' + s + '</span>';
+  const UW = { ro: ['hissa', 'hisse'], ur: ['حصہ', 'حصے'], en: ['part', 'parts'], ar: ['سهم', 'أسهم'] };
+  const uw = (n, lang) => UW[lang][Number(n) === 1 ? 0 : 1];
+  const U = (n, lang) => ltr(n) + ' ' + uw(n, lang);                     // adad + «hissa/hisse»
   const fill = (t, p) => t.replace(/\{(\w+)\}/g, (_, k) => p[k] !== undefined ? p[k] : '');
 
   function build(r, heirs, lang, tarka, WHY) {
@@ -215,34 +219,34 @@
       }
     });
     if (asabaOnly) {
-      const wTxt = AS.map(g => nm(g, true) + ' ' + ltr(wt(g) * g.count)).join(' + ') + ' = ' + ltr(Wsum);
+      const wTxt = AS.map(g => nm(g, true) + ' ' + U(wt(g) * g.count, lang)).join(' + ') + ' = ' + U(Wsum, lang);
       P('baseAs', { w: wTxt, b: ltr(B0) });
     } else {
       const fr = [...new Set(furzCols.map(g => isAK(g) ? akFrac : E.str(g.furz)))];
       if (fr.length === 1) P('base1', { f: ltr(fr[0]), b: ltr(B0) });
       else P('baseN', { fs: fr.map(ltr).join(sep), b: ltr(B0) });
-      const ib = furzCols.filter(g => !isAK(g)).map(g => nm(g, true) + ': ' + ltr(fin(g)));
-      if (AK.length) ib.push(AK.map(g => nm(g, true)).join(' + ') + ': ' + ltr(akV));
+      const ib = furzCols.filter(g => !isAK(g)).map(g => nm(g, true) + ': ' + U(fin(g), lang));
+      if (AK.length) ib.push(AK.map(g => nm(g, true)).join(' + ') + ': ' + U(akV, lang));
       P('inBase', { b: ltr(B0), x: ib.join(sep) });
       if (awl) P('awl', { s: ltr(r.awlBase), b: ltr(B0) });
       else if (AS.length || cols.some(g => g.kind === 'both')) {
         const who = cols.filter(g => g.kind === 'asaba' || g.kind === 'both').map(g => nm(g)).join(' + ');
-        P('residue', { r: ltr(B0 + ' − ' + sumF + ' = ' + remB), h: who });
-      } else if (raddPlain) P('radd', { s: ltr(sumF), b: ltr(B0), l: ltr(B0 - sumF) });
+        P('residue', { r: ltr(B0 + ' − ' + sumF + ' = ' + remB) + ' ' + uw(remB, lang), h: who });
+      } else if (raddPlain) P('radd', { s: ltr(sumF), b: ltr(B0), l: U(B0 - sumF, lang) });
       else if (raddSpouse) P('raddSp', {});
       else if (cols.some(g => g.kind === 'fallback')) P('spOnly', { h: nm(cols.find(g => g.kind === 'fallback')) });
     }
     if (showZarb) {
       const who = culprits.map(u => u.cols.map(g => nm(g)).join(' + ')).join(sep);
       const u0 = culprits[0];
-      const wTxt = u0.asaba && hasM && hasF ? cols.filter(g => g.kind === 'asaba').map(g => nm(g, true) + ' ' + ltr(wt(g) * g.count)).join(' + ') + ' = ' + ltr(Wsum) : ltr(u0.heads);
-      P('zarb', { who, v: ltr(u0.v), w: wTxt, k: ltr(k), eq: ltr(C + ' × ' + k + ' = ' + F) });
+      const wTxt = u0.asaba && hasM && hasF ? cols.filter(g => g.kind === 'asaba').map(g => nm(g, true) + ' ' + U(wt(g) * g.count, lang)).join(' + ') + ' = ' + U(Wsum, lang) : U(u0.heads, lang);
+      P('zarb', { who, v: U(u0.v, lang), w: wTxt, k: ltr(k), eq: ltr(C + ' × ' + k + ' = ' + F) + ' ' + uw(F, lang) });
     }
     const live = cols.filter(g => g.kind !== 'blocked');
-    P('final', { F: ltr(F), x: live.map(g => nm(g, true) + ': ' + ltr(finalVal(g))).join(sep) });
+    P('final', { F: ltr(F), x: live.map(g => nm(g, true) + ': ' + U(finalVal(g), lang)).join(sep) });
     const multi = live.filter(g => g.count > 1);
-    if (multi.length) P('each', { x: multi.map(g => shortName(g.key, lang) + ' ' + ltr(finalVal(g) / g.count + '/' + F)).join(sep) });
-    P('check', { eq: ltr(live.map(g => finalVal(g)).join(' + ') + ' = ' + F + ' ✓') });
+    if (multi.length) P('each', { x: multi.map(g => shortName(g.key, lang) + ' ' + ltr(finalVal(g) / g.count + '/' + F) + ' (' + fill(S.eachOf[lang], { F: ltr(F), n: U(finalVal(g) / g.count, lang) }) + ')').join(sep) });
+    P('check', { eq: ltr(live.map(g => finalVal(g)).join(' + ') + ' = ' + F) + ' ' + uw(F, lang) + ' ✓' });
     if (tarka) {
       const amt = g => (tarka * finalVal(g) / F).toLocaleString('en-US', { maximumFractionDigits: 2 });
       P('money', { x: live.map(g => nm(g, true) + ' ' + ltr(amt(g)) + (g.count > 1 ? ' (' + ltr((tarka * finalVal(g) / F / g.count).toLocaleString('en-US', { maximumFractionDigits: 2 }) + ' × ' + g.count) + ')' : '')).join(sep) });
