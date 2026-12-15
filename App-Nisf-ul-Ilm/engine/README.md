@@ -21,7 +21,7 @@
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
 ## v0.4 — Takhti (rough work) · 14 Dec 2026
-- Jawab ke saath **takhti**: upar masla («6 رد 4», «6 عول 7», «3 × 3 = 9»), waris ke naam, haal (nisf, sudus, asaba bil-ghair…), pehli lakeer asl ke hisse, doosri lakeer zarb ke baad — bilkul board ki tarah
+- Jawab ke saath **takhti**: upar masla («6 رد 4», «6 عول 7», «3 × 3 = 9»), waris ke naam, haal **lafz aur adad dono** — «Sumun (1/8)», «Suddus (1/6) + Asaba», «Asaba bil-ghair (2:1)», pehli lakeer asl ke hisse, doosri lakeer zarb ke baad — bilkul board ki tarah
 - **Aasaan qadam** (8–12): waris → mahjoob aur kyun → har ek ka hissa → masla kitne se aur kyun → baqi / awl / radd → zarb kyun → aakhri masla → har ek ko → jama check → raqam
 - Buttons: **🖼️ Takhti tasveer (PNG)** (WhatsApp ke liye) · **🖨️ Sirf takhti print / PDF** · purana tafseeli jadwal ab "click se kholein" mein
 - Akhyafi bhai behan takhti par **ek khana** (sulus/sudus mil kar) · asaba mein larki pehle, larka baad (takhti ki tarah)

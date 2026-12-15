@@ -138,14 +138,15 @@
     const finalVal = g => mode === 'engine' ? g.inTasheeh : finalOf(g);
 
     // 4. Haal ka label
+    const num = f => ' (\u2066' + f + '\u2069)';                        // lafz ke saath adad: Sumun (1/8)
     const haal = g => {
       if (g.kind === 'blocked') return W.blocked[lang];
-      if (isAK(g)) return FN[akFrac][lang] + (AK.length > 1 || g.count > 1 ? W.together[lang] : '') + (g.kind === 'radd' ? W.plusRadd[lang] : '');
-      const fn = (FN[E.str(g.furz)] || {})[lang] || E.str(g.furz);
+      if (isAK(g)) return FN[akFrac][lang] + num(akFrac) + (AK.length > 1 || g.count > 1 ? W.together[lang] : '') + (g.kind === 'radd' ? W.plusRadd[lang] : '');
+      const fn = ((FN[E.str(g.furz)] || {})[lang] || '') + num(E.str(g.furz));
       if (g.kind === 'both') return fn + W.plusAsaba[lang];
       if (g.kind === 'radd') return fn + W.plusRadd[lang];
       if (g.kind === 'fallback') return fn + W.plusBaqi[lang];
-      if (g.kind === 'asaba') return E.HEIRS[g.key].sex === 'f' ? (hasM ? W.bilghair[lang] : (g.key === 'ukht' ? W.maalghair[lang] : W.asaba[lang])) : W.asaba[lang];
+      if (g.kind === 'asaba') return (E.HEIRS[g.key].sex === 'f' ? (hasM ? W.bilghair[lang] : (g.key === 'ukht' ? W.maalghair[lang] : W.asaba[lang])) : W.asaba[lang]) + (hasM && hasF ? num('2:1') : '');
       return fn;
     };
 
@@ -157,18 +158,18 @@
     const heads = [head1];
     if (showZarb) heads.push(C + ' × ' + k + ' = ' + F);
     if (mode === 'engine' && F !== B0) heads.push('→ ' + F);
+    const rtl = RTL(lang);
     const names = cols.map(g => nm(g, true)), haals = cols.map(haal);
     const maxLen = Math.max(...names.map(s => s.length), ...haals.map(s => s.length));
-    const colW = Math.max(110, Math.min(220, maxLen * 9 + 24)), mx = 70;
+    const colW = Math.max(120, Math.min(260, maxLen * (rtl ? 10 : 9) + 28)), mx = 70;
     const Wd = mx * 2 + colW * cols.length;
-    const rtl = RTL(lang);
     const cx = i => rtl ? Wd - mx - (i + 0.5) * colW : mx + (i + 0.5) * colW;
     const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
     const font = "'Noto Naskh Arabic','Segoe UI','Segoe Print',system-ui,sans-serif";
     let y = 20, o = '';
     heads.forEach((h, i) => { y += 38; o += `<text x="${Wd / 2}" y="${y}" font-size="${i ? 26 : 30}" font-weight="700" text-anchor="middle" direction="ltr">${esc(h)}</text>`; });
     y += 44; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="19" font-weight="700" text-anchor="middle">${esc(names[i])}</text>`);
-    y += 32; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="16" text-anchor="middle" fill="${g.kind === 'blocked' ? '#a8443a' : '#2e7d4f'}">${esc(haals[i])}</text>`);
+    y += 32; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="${rtl ? 18 : 16}" text-anchor="middle" fill="${g.kind === 'blocked' ? '#a8443a' : '#2e7d4f'}">${esc(haals[i])}</text>`);
     y += 16; o += `<line x1="${mx - 20}" y1="${y}" x2="${Wd - mx + 20}" y2="${y}" stroke="#1f4fa8" stroke-width="2.5" stroke-linecap="round"/>`;
     const sideX = rtl ? 32 : Wd - 32;
     const numRow = (vals, base) => {
