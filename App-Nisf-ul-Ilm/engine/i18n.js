@@ -34,6 +34,7 @@
     amtTotal:  { ro: 'Raqam (kul)', ur: 'رقم (کل)', en: 'Amount (total)', ar: 'المبلغ (الكل)' },
     amtEach:   { ro: 'Raqam (fi kas)', ur: 'رقم (فی کس)', en: 'Amount (each)', ar: 'المبلغ (لكل واحد)' },
     why:       { ro: 'Wajah', ur: 'وجہ', en: 'Reason', ar: 'السبب' },
+    detail:    { ro: 'tafseeli jadwal aur qadam (kholne ke liye click)', ur: 'تفصیلی جدول اور قدم (کھولنے کے لیے کلک)', en: 'detailed table and steps (click to open)', ar: 'الجدول والخطوات بالتفصيل (انقر للفتح)' },
     blocked:   { ro: 'mahjoob', ur: 'محجوب', en: 'blocked', ar: 'محجوب' },
     asaba:     { ro: 'asaba', ur: 'عصبہ', en: 'residue', ar: 'تعصيب' },
     radd:      { ro: 'radd', ur: 'رد', en: 'radd', ar: 'رد' },

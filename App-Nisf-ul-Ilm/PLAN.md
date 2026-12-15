@@ -9,7 +9,7 @@
 |---|---|---|---|
 | 1 | Har sabaq ke **qawaid** (rules) aur **masail** jama karna | Course ke dauran | Jari (Day 1-12 done) |
 | 2 | Course mukammal hone par **maujooda apps se muqabla** | Course ke baad | Baqi |
-| 3 | **Hisaab engine** (Hanafi / Siraji): hajb, furooz, asaba, asl-e-masla, awl, radd, tasheeh | Course ke saath (9 Dec 2026 se) | 🔄 v0.3 — 40/40 ✅ |
+| 3 | **Hisaab engine** (Hanafi / Siraji): hajb, furooz, asaba, asl-e-masla, awl, radd, tasheeh | Course ke saath (9 Dec 2026 se) | 🔄 v0.4 — 40/40 ✅ · takhti (rough work) + aasaan qadam |
 | 4 | **Test:** Ustad sahib ke hal kiye hue masail app se hal karwa kar milana — 100% match zaroori | Engine ke baad | Baqi |
 | 5 | Ustad sahib / mufti sahib se jaanch, phir release (pehle web app, phir Android) | Test ke baad | Baqi |
 

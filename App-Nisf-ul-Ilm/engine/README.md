@@ -1,4 +1,4 @@
-# Hisaab Engine — v0.3 (Day 1–12)
+# Hisaab Engine — v0.4 (Day 1–12, takhti)
 
 **Roman Urdu:** Meeraas ka hisaab lagane wala engine (Hanafi / Al-Siraji). Hisse **fraction** mein — decimal nahi.
 **English:** The inheritance calculation engine. Shares are kept as exact fractions.
@@ -8,6 +8,7 @@
 | `engine.js` | Engine — `MeeraasEngine.solve({ zauja: 1, ibn: 1 })` |
 | `masail-tests.js` | Masail-Bank ke masail + Ustad sahib ka hal (expected) |
 | `i18n.js` | 4 zabanon ki ibarat — buttons, table, wajah, qadam |
+| `takhti.js` | **v0.4:** ustad sahib ke andaaz ki **takhti (rough work)** — SVG naqsha + **aasaan qadam** (4 zabanein) · `MeeraasTakhti.build(r, heirs, lang, tarka)` |
 | `test.html` | Browser mein kholein: (1) saare test ✅/❌ · (2) khud hisaab lagane ka form (4 zabanein) |
 | `run-tests.js` | Terminal se: `node run-tests.js` |
 
@@ -18,6 +19,13 @@
 - **Asaba:** darja 1 furoo (bete/pote/parpote, behnon ke saath 2:1) · darja 2 usool (baap/jadd) · darja 3 haqiqi bhai (behan ke saath 2:1) · haqiqi behan **asaba ma'al-ghair** betiyon/potiyon ke saath (v0.3)
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
+
+## v0.4 — Takhti (rough work) · 14 Dec 2026
+- Jawab ke saath **takhti**: upar masla («6 رد 4», «6 عول 7», «3 × 3 = 9»), waris ke naam, haal (nisf, sudus, asaba bil-ghair…), pehli lakeer asl ke hisse, doosri lakeer zarb ke baad — bilkul board ki tarah
+- **Aasaan qadam** (8–12): waris → mahjoob aur kyun → har ek ka hissa → masla kitne se aur kyun → baqi / awl / radd → zarb kyun → aakhri masla → har ek ko → jama check → raqam
+- Buttons: **🖼️ Takhti tasveer (PNG)** (WhatsApp ke liye) · **🖨️ Sirf takhti print / PDF** · purana tafseeli jadwal ab "click se kholein" mein
+- Akhyafi bhai behan takhti par **ek khana** (sulus/sudus mil kar) · asaba mein larki pehle, larka baad (takhti ki tarah)
+- **Tasdeeq:** `run-tests.js` har masle ki takhti ko engine se milata hai — **56/56 ✅** (49 ustad ke tareeqe par; 7 mein «radd + miyan/biwi» — tareeqa aage aayega, is liye sirf natija)
 
 ## Test ka natija (14 Dec 2026)
 **Ustad sahib ke 40 masail: 40 ✅** (D12: P-1, P-2, P-3, P-5…P-8 takhti se pakke) · tajweez: P-4, P-9, H-1…H-12 · 1 pending (⏳ Z-11)

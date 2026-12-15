@@ -54,6 +54,13 @@
   }
   .sig { text-align:right; border-top:1px solid var(--line); padding-top:6px; margin:0; font-size:13px; color:var(--mut); }
   .disc { font-size:12px; color:#8a4b00; background:#fff4e0; border-radius:8px; padding:8px 12px; }
+.tk{margin:14px 0}.tk h3{margin:6px 0 8px;font-size:16px;color:#2f5597}
+.tkbox{overflow-x:auto;padding:4px 0}.tkbox svg{max-width:100%;height:auto}
+ol.easy{font-size:15px;line-height:1.9;background:#f8fbf6;border:1px solid #d6e9d4;border-radius:10px;padding:10px 16px 10px 34px}
+.rtl ol.easy{padding:10px 34px 10px 16px}
+ol.easy li::marker{color:#2e7d4f;font-weight:700}
+details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;font-weight:600}
+@media print{ .tk{break-inside:avoid} body.onlyTakhti #detailBox, body.onlyTakhti .disc:not(#foot){display:none !important} details.more{display:block} details.more>summary{display:none} }
 .hint{background:#eef6ff;border-left:4px solid #3b82f6;padding:8px 12px;border-radius:6px;margin:6px 0 10px;font-size:14px}
 .rtl .hint{border-left:0;border-right:4px solid #3b82f6}
 </style>
@@ -61,7 +68,7 @@
 <body>
 <header>
   <h1>📱 Nisf-ul-Ilm — Hisaab Engine Test <span id="ver"></span></h1>
-  <p>Ustad sahib ki takhti ke masail vs engine · Hanafi / Al-Siraji · Day 1–11</p>
+  <p>Ustad sahib ki takhti ke masail vs engine · Hanafi / Al-Siraji · Day 1–12</p>
   <p class="by"><b data-t="by"></b> · <a href="#" class="mail" data-t="contact"></a></p>
 </header>
 <main>
@@ -84,7 +91,7 @@
       <label class="mut"><span data-t="lang"></span>: <select id="lang"><option value="ro">Roman Urdu</option><option value="ur">اردو</option><option value="en">English</option><option value="ar">العربية</option></select></label>
       <label class="mut"><span data-t="tarka"></span>: <input type="number" min="0" step="1" id="tarka"></label>
     </div>
-    <div id="formBtns"><button id="go" data-t="go"></button> <button id="reset" class="sec" data-t="reset"></button> <button id="print" class="sec" data-t="print" disabled></button> <button id="fb" class="sec noprint">✉️ <span data-t="contact"></span></button></div>
+    <div id="formBtns"><button id="go" data-t="go"></button> <button id="reset" class="sec" data-t="reset"></button> <button id="print" class="sec" data-t="print" disabled></button> <button id="printTk" class="sec" disabled></button> <button id="png" class="sec" disabled></button> <button id="fb" class="sec noprint">✉️ <span data-t="contact"></span></button></div>
     <div id="out"></div>
   </section>
 
@@ -95,6 +102,7 @@
 <script src="engine.js"></script>
 <script src="masail-tests.js"></script>
 <script src="i18n.js"></script>
+<script src="takhti.js"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 document.getElementById('ver').textContent = 'v' + E.version;
@@ -139,13 +147,15 @@ function applyLang() {
   document.querySelectorAll('[data-k]').forEach(s => s.textContent = nm(s.dataset.k, lang));
   document.querySelectorAll('[data-t]').forEach(s => s.textContent = tr(s.dataset.t, lang));
   document.querySelectorAll('[data-th]').forEach(s => s.innerHTML = tr(s.dataset.th, lang));
+  document.getElementById('png').textContent = window.MeeraasTakhti.W.png[lang];
+  document.getElementById('printTk').textContent = window.MeeraasTakhti.W.printT[lang];
   document.getElementById('tarka').placeholder = tr('tarkaPh', lang);
   document.getElementById('calc').classList.toggle('rtl', rtl);
   document.getElementById('foot').classList.toggle('rtl', rtl);
   document.getElementById('sig').dir = rtl ? 'rtl' : 'ltr';
   if (lastH) calc();
 }
-let lastH = null;
+let lastH = null, lastSvg = null;
 function calc() {
   const lang = L(), h = {};
   Object.keys(E.HEIRS).forEach(k => { const v = +document.getElementById('h_' + k).value; if (v > 0) h[k] = v; });
@@ -166,14 +176,19 @@ function calc() {
   const uf = f => '<span class="ltr">' + (f.n * D / f.d) + '/' + D + '</span>';
   const why = g => g.why.map(w => (I.WHY[w] || {})[lang] || w).join(' · ');
   const step = s => { let x = (I.STEP[s.k] || {})[lang] || s.k; for (const [p, v] of Object.entries(s.p)) x = x.replace('{' + p + '}', p === 'heirs' ? v.map(k => nm(k, lang)).join('، ') : '<span class="ltr">' + v + '</span>'); return x; };
-  out.innerHTML = `<h3>${tr('result')} — ${tr('asl')} <span class="ltr">${r.aslMasla}</span>${r.awlBase ? ' → ' + tr('awlHead') + ' <span class="ltr">' + r.awlBase + '</span>' : ''} · ${tr('short')} <span class="ltr">${r.mukhtasar}</span> · ${tr('tash')} <span class="ltr">${r.tasheeh}</span></h3>
+  const TK = window.MeeraasTakhti, tk = TK.build(r, h, lang, tarka, I.WHY);
+  const tkHtml = tk.ok ? `<div class="tk"><h3>📝 ${TK.W.takhti[lang]}</h3><div class="tkbox" id="tkbox">${tk.svg}</div>
+    <h3>🪜 ${TK.W.easy[lang]}</h3><ol class="easy">${tk.steps.map(s => '<li>' + s + '</li>').join('')}</ol></div>` : '';
+  lastSvg = tk.ok ? tk.svg : null;
+  document.getElementById('png').disabled = document.getElementById('printTk').disabled = !tk.ok;
+  out.innerHTML = tkHtml + `<details class="more" id="detailBox"${tk.ok ? '' : ' open'}><summary>${tr('result')} — ${tr('detail')}</summary><h3>${tr('result')} — ${tr('asl')} <span class="ltr">${r.aslMasla}</span>${r.awlBase ? ' → ' + tr('awlHead') + ' <span class="ltr">' + r.awlBase + '</span>' : ''} · ${tr('short')} <span class="ltr">${r.mukhtasar}</span> · ${tr('tash')} <span class="ltr">${r.tasheeh}</span></h3>
   <table><thead><tr><th>${tr('heir')}</th><th>${tr('count')}</th><th>${tr('furz')}</th><th>${tr('inAsl')} ${r.aslMasla}</th>${r.awlBase ? '<th>' + tr('awlCol') + ' (' + r.awlBase + ')</th>' : ''}<th>${tr('extra')}</th><th>${tr('total')}</th><th>${tr('masla')} ${r.mukhtasar}</th><th>${tr('perHead')} (${tr('masla')} ${r.tasheeh})</th>${tarka ? '<th>' + tr('amtTotal') + '</th><th>' + tr('amtEach') + '</th>' : ''}<th>${tr('why')}</th></tr></thead><tbody>` +
   r.groups.map(g => {
     const fz = g.blocked ? tr('blocked') : (E.cmp(g.furz, E.F(0)) ? '<b>' + fr(g.furz) + '</b>' : '—');
     const ex = g.blocked || !E.cmp(g.extra, E.F(0)) ? '—' : uf(g.extra) + ' <span class="mut">(' + tr(g.extraKind || 'baqi') + ')</span>';
     return `<tr${g.blocked ? ' class="blk"' : ''}><td>${nm(g.key, lang)}</td><td>${g.count}</td><td>${fz}</td><td>${g.blocked || !E.cmp(g.furzInAsl, E.F(0)) ? '—' : fr(g.furzInAsl)}</td>${r.awlBase ? '<td>' + (g.blocked ? '—' : uf(g.furzAwl)) + '</td>' : ''}<td>${ex}</td><td><b>${g.blocked ? tr('blocked') : uf(g.share)}</b></td><td>${g.inMukhtasar}</td><td>${g.perHeadInTasheeh}</td>${tarka ? '<td>' + (g.blocked ? '0' : money(g.share)) + '</td><td>' + (g.blocked ? '0' : money(g.perHead)) + '</td>' : ''}<td class="mut">${why(g)}</td></tr>`;
   }).join('') +
-  `</tbody></table><ol>${r.stepKeys.map(s => '<li>' + step(s) + '</li>').join('')}</ol>` +
+  `</tbody></table><ol>${r.stepKeys.map(s => '<li>' + step(s) + '</li>').join('')}</ol></details>` +
   (r.flags.includes('awl') ? '<p class="disc">' + tr('awlNote') + '</p>' : '') +
   (r.flags.includes('umariyyatain') ? '<p class="disc">' + tr('umarNote') + '</p>' : '') +
   (tarka ? '<p class="mut">' + tr('moneyNote') + '</p>' : '');
@@ -185,10 +200,25 @@ document.getElementById('reset').onclick = () => {
   document.getElementById('tarka').value = '';
   document.getElementById('out').innerHTML = '';
   document.getElementById('print').disabled = true;
-  lastH = null;
+  document.getElementById('png').disabled = document.getElementById('printTk').disabled = true;
+  lastH = null; lastSvg = null;
   document.getElementById('h_zauj').focus();
 };
-document.getElementById('print').onclick = () => window.print();
+document.getElementById('print').onclick = () => { const d = document.getElementById('detailBox'); if (d) d.open = true; window.print(); };
+// Sirf takhti + aasaan qadam print / PDF
+document.getElementById('printTk').onclick = () => { document.body.classList.add('onlyTakhti'); window.print(); };
+window.addEventListener('afterprint', () => document.body.classList.remove('onlyTakhti'));
+// Takhti ki tasveer (PNG) — SVG se canvas
+document.getElementById('png').onclick = () => {
+  if (!lastSvg) return;
+  const img = new Image(), sc = 2;
+  img.onload = () => {
+    const c = document.createElement('canvas'); c.width = img.width * sc; c.height = img.height * sc;
+    const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.scale(sc, sc); x.drawImage(img, 0, 0);
+    c.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'Takhti-' + new Date().toISOString().slice(0, 10) + '.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }, 'image/png');
+  };
+  img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(lastSvg);
+};
 applyLang();
 
 // Jis waris ki ginti 0 se ziyada ho, us ka khana rangeen

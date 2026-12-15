@@ -9,5 +9,12 @@ for (const t of T) {
   if (t.status === 'ustad') ok ? pass++ : fail++; else if (t.status === 'bahar') { bAll++; if (ok) bOk++; } else other++;
   console.log(mark, t.id.padEnd(5), t.status.padEnd(8), JSON.stringify(got), ok ? '' : ' expected ' + JSON.stringify(t.expect), r.flags && r.flags.length ? '[' + r.flags + ']' : '');
 }
+// Takhti (rough work) ki tasdeeq — har masle mein takhti ke aakhri hisse engine ke jawab ke barabar
+const K = require('./takhti.js'); let tkOk = 0, tkAll = 0, tkEng = 0;
+for (const t of T) { const r = E.solve(t.heirs); if (r.status !== 'ok') continue; tkAll++;
+  const b = K.build(r, t.heirs, 'ro', 0); if (b.mode === 'engine') tkEng++;
+  const good = b.ok && r.groups.every(g => { const c = b.cols.find(x => x.key === g.key); return Math.abs(c.final / b.F - g.share.n / g.share.d) < 1e-9; });
+  if (good) tkOk++; else console.log('❌ takhti', t.id); }
+console.log(`Takhti: ${tkOk} ✅ / ${tkAll}  (ustad ke tareeqe par: ${tkAll - tkEng}, sirf natija: ${tkEng})`);
 console.log(`\nUstad ke masail: ${pass} ✅ / ${pass + fail}  ·  bahar ki tasdeeq: ${bOk} / ${bAll}  ·  tajweez/pending: ${other}`);
 process.exitCode = fail ? 1 : 0;

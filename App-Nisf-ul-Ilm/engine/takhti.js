@@ -1,0 +1,254 @@
+/* Nisf-ul-Ilm — Takhti (ustad sahib ke andaaz ka rough work) + aasaan qadam
+ * build(r, heirs, lang, tarka) → { ok, svg, steps[], F, rows } ;  r = MeeraasEngine.solve(heirs)
+ * Tayyar karda: Muhammad Khalid Khan
+ */
+(function (root) {
+  const E = (typeof module !== 'undefined' && module.exports) ? require('./engine.js') : root.MeeraasEngine;
+  const gcd = (a, b) => b ? gcd(b, a % b) : Math.abs(a);
+  const lcm = (a, b) => a / gcd(a, b) * b;
+  const RTL = l => l === 'ur' || l === 'ar';
+  const isZ = f => !f || f.n === 0;
+  const val = f => f.n / f.d;
+
+  // Takhti / qadam mein aasaan naam (qausain wala hissa)
+  function shortName(k, lang) {
+    const s = E.HEIRS[k][lang];
+    if (lang === 'ar' || lang === 'en') return s;
+    const m = s.match(/\(([^)]+)\)/);
+    if (!m) return s;
+    return lang === 'ro' ? m[1].charAt(0).toUpperCase() + m[1].slice(1) : m[1];
+  }
+
+  const FN = {
+    '1/2': { ro: 'Nisf', ur: 'نصف', en: 'half', ar: 'النصف' },
+    '1/4': { ro: "Rub'", ur: 'ربع', en: 'quarter', ar: 'الربع' },
+    '1/8': { ro: 'Sumun', ur: 'ثمن', en: 'eighth', ar: 'الثمن' },
+    '2/3': { ro: 'Sulusan', ur: 'ثلثان', en: 'two-thirds', ar: 'الثلثان' },
+    '1/3': { ro: 'Sulus', ur: 'ثلث', en: 'third', ar: 'الثلث' },
+    '1/6': { ro: 'Suddus', ur: 'سدس', en: 'sixth', ar: 'السدس' }
+  };
+  const W = {
+    blocked:  { ro: 'Mahjoob', ur: 'محجوب', en: 'excluded', ar: 'محجوب' },
+    asaba:    { ro: 'Asaba', ur: 'عصبہ', en: 'residuary', ar: 'عصبة' },
+    bilghair: { ro: 'Asaba bil-ghair', ur: 'عصبہ بالغیر', en: 'residuary (with brother)', ar: 'عصبة بالغير' },
+    maalghair:{ ro: "Asaba ma'al-ghair", ur: 'عصبہ مع الغیر', en: 'residuary (with daughter)', ar: 'عصبة مع الغير' },
+    plusAsaba:{ ro: ' + Asaba', ur: ' + عصبہ', en: ' + residue', ar: ' + عصبة' },
+    plusRadd: { ro: ' + Radd', ur: ' + رد', en: ' + radd', ar: ' + رد' },
+    plusBaqi: { ro: ' + Baqi', ur: ' + باقی', en: ' + rest', ar: ' + الباقي' },
+    radd:     { ro: 'radd', ur: 'رد', en: 'radd', ar: 'رد' },
+    awl:      { ro: 'awl', ur: 'عول', en: 'ʿawl', ar: 'عول' },
+    takhti:   { ro: 'Takhti (rough work)', ur: 'تختی (رف ورک)', en: 'Board (rough work)', ar: 'السبورة (المسودة)' },
+    easy:     { ro: 'Aasaan qadam — kaise hal hua', ur: 'آسان قدم — کیسے حل ہوا', en: 'Easy steps — how it was solved', ar: 'خطوات سهلة — كيف حُلّت' },
+    png:      { ro: '🖼️ Takhti tasveer (PNG)', ur: '🖼️ تختی تصویر (PNG)', en: '🖼️ Board image (PNG)', ar: '🖼️ صورة السبورة (PNG)' },
+    together: { ro: ' (mil kar)', ur: ' (مل کر)', en: ' (together)', ar: ' (مشتركاً)' },
+    printT:   { ro: '🖨️ Sirf takhti print / PDF', ur: '🖨️ صرف تختی پرنٹ / PDF', en: '🖨️ Print board only / PDF', ar: '🖨️ طباعة السبورة فقط / PDF' }
+  };
+  const S = {
+    heirs:   { ro: 'Waris: {x}', ur: 'وارث: {x}', en: 'Heirs: {x}', ar: 'الورثة: {x}' },
+    blocked: { ro: '{h} ko kuch nahi milega (mahjoob) — {why}', ur: '{h} کو کچھ نہیں ملے گا (محجوب) — {why}', en: '{h} gets nothing (excluded) — {why}', ar: '{h} لا يرث (محجوب) — {why}' },
+    furz:    { ro: '{h} ka hissa: {n} ({f})', ur: '{h} کا حصہ: {n} ({f})', en: "{h}'s share: {n} ({f})", ar: 'نصيب {h}: {n} ({f})' },
+    akh:     { ro: '{h}: {n} ({f}) — mil kar, sab barabar', ur: '{h}: {n} ({f}) — مل کر، سب برابر', en: '{h}: {n} ({f}) together — all equally', ar: '{h}: {n} ({f}) بالتساوي — الذكر كالأنثى' },
+    both:    { ro: '{h}: Suddus (1/6) — aur jo bache woh bhi (asaba)', ur: '{h}: سدس (1/6) — اور جو بچے وہ بھی (عصبہ)', en: '{h}: one-sixth (1/6) — plus whatever is left (residue)', ar: '{h}: السدس فرضاً والباقي تعصيباً' },
+    asaba:   { ro: '{h}: koi muqarrar hissa nahi — jo bache woh lega (asaba)', ur: '{h}: کوئی مقررہ حصہ نہیں — جو بچے وہ لے گا (عصبہ)', en: '{h}: no fixed share — takes what is left (residuary)', ar: '{h}: لا فرض له — يأخذ الباقي (عصبة)' },
+    bilghair:{ ro: '{h}: bhai ke saath asaba — larke ko 2, larki ko 1', ur: '{h}: بھائی کے ساتھ عصبہ — لڑکے کو 2، لڑکی کو 1', en: '{h}: residuary with her brother — a male gets 2, a female 1', ar: '{h}: عصبة بالغير — للذكر مثل حظ الأنثيين' },
+    maalghair:{ ro: "{h}: beti/poti ke saath asaba (ma'al-ghair) — jo bache woh legi", ur: '{h}: بیٹی/پوتی کے ساتھ عصبہ (مع الغیر) — جو بچے وہ لے گی', en: '{h}: residuary alongside daughters — takes what is left', ar: '{h}: عصبة مع الغير مع البنات — تأخذ الباقي' },
+    base1:   { ro: 'Sirf ek hissa {f} — is ka neeche wala adad {b} → masla {b} se', ur: 'صرف ایک حصہ {f} — اس کا نیچے والا عدد {b} → مسئلہ {b} سے', en: 'Only one share, {f} — its bottom number is {b} → base {b}', ar: 'فرض واحد {f} — مقامه {b} → أصل المسألة {b}' },
+    baseN:   { ro: 'Hisse {fs} — woh sab se chhota adad jis mein yeh sab poore aayen: {b} → masla {b} se', ur: 'حصے {fs} — وہ سب سے چھوٹا عدد جس میں یہ سب پورے آئیں: {b} → مسئلہ {b} سے', en: 'Shares {fs} — the smallest number they all fit into: {b} → base {b}', ar: 'الفروض {fs} — أصغر عدد تخرج منه كلها: {b} → أصل المسألة {b}' },
+    baseAs:  { ro: 'Koi muqarrar hissa nahi, sab asaba — {w} → masla {b} se', ur: 'کوئی مقررہ حصہ نہیں، سب عصبہ — {w} → مسئلہ {b} سے', en: 'No fixed shares, all residuaries — {w} → base {b}', ar: 'لا فروض، الكل عصبة — {w} → أصل المسألة {b}' },
+    inBase:  { ro: 'Masla {b} mein: {x}', ur: 'مسئلہ {b} میں: {x}', en: 'Out of {b}: {x}', ar: 'من {b}: {x}' },
+    residue: { ro: 'Baqi {r} → {h}', ur: 'باقی {r} → {h}', en: 'Left over {r} → {h}', ar: 'الباقي {r} → {h}' },
+    awl:     { ro: 'Hisse jama karein: {s} — yeh masla {b} se zyada hai! → awl: ab masla {s} se (har ek ka hissa thoda kam ho gaya)', ur: 'حصے جمع کریں: {s} — یہ مسئلہ {b} سے زیادہ ہے! → عول: اب مسئلہ {s} سے (ہر ایک کا حصہ تھوڑا کم ہو گیا)', en: 'Add the shares: {s} — more than {b}! → ʿawl: the base becomes {s} (everyone gets a little less)', ar: 'مجموع السهام {s} أكثر من {b} → عول: تعول المسألة إلى {s}' },
+    radd:    { ro: 'Hisse jama: {s}, masla {b} — {l} bach gaya aur koi asaba nahi → radd: masla wapas {s} par (radd mein jitne hisse, masla wohi)', ur: 'حصے جمع: {s}، مسئلہ {b} — {l} بچ گیا اور کوئی عصبہ نہیں → رد: مسئلہ واپس {s} پر (رد میں جتنے حصے، مسئلہ وہی)', en: 'Shares total {s} of {b} — {l} left and no residuary → radd: the base returns to {s} (the total of the shares)', ar: 'مجموع السهام {s} من {b} — بقي {l} ولا عصبة → الرد: ترد المسألة إلى {s}' },
+    raddSp:  { ro: 'Miyan/biwi par radd nahi hota. Is soorat (radd + miyan/biwi) ka poora tareeqa aage aayega — yahan sirf aakhri natija diya hai.', ur: 'میاں/بیوی پر رد نہیں ہوتا۔ اس صورت (رد + میاں/بیوی) کا پورا طریقہ آگے آئے گا — یہاں صرف آخری نتیجہ دیا ہے۔', en: 'There is no radd to a spouse. The full method for radd with a spouse comes later in the course — only the final result is shown here.', ar: 'لا يرد على الزوجين. طريقة الرد مع أحد الزوجين تأتي لاحقاً — هنا النتيجة فقط.' },
+    spOnly:  { ro: 'Aur koi waris nahi — baqi bhi {h} ko (aaj kal ka fatwa, bait-ul-mal ki jagah)', ur: 'اور کوئی وارث نہیں — باقی بھی {h} کو (آج کل کا فتویٰ، بیت المال کی جگہ)', en: 'No other heir — the rest also goes to {h} (today\'s fatwa, instead of the treasury)', ar: 'لا وارث غيره — يرد الباقي على {h} (على الفتوى اليوم)' },
+    zarb:    { ro: '{who} ko {v} mila, lekin {w} hisse chahiye — poora nahi bat\'ta → poore masle ko {k} se zarb: {eq}', ur: '{who} کو {v} ملا، لیکن {w} حصے چاہییں — پورا نہیں بٹتا → پورے مسئلے کو {k} سے ضرب: {eq}', en: '{who} got {v}, but {w} parts are needed — it does not divide → multiply the whole problem by {k}: {eq}', ar: '{who} لهم {v} ورؤوسهم {w} — لا ينقسم → نضرب المسألة كلها في {k}: {eq}' },
+    final:   { ro: 'Aakhri masla {F}: {x}', ur: 'آخری مسئلہ {F}: {x}', en: 'Final base {F}: {x}', ar: 'التصحيح من {F}: {x}' },
+    each:    { ro: 'Har ek ko: {x}', ur: 'ہر ایک کو: {x}', en: 'Each person: {x}', ar: 'لكل واحد: {x}' },
+    check:   { ro: 'Jama check: {eq}', ur: 'جمع چیک: {eq}', en: 'Check the total: {eq}', ar: 'التحقق: {eq}' },
+    money:   { ro: 'Raqam: {x}', ur: 'رقم: {x}', en: 'Amounts: {x}', ar: 'المبالغ: {x}' },
+    people:  { ro: '{n} afraad', ur: '{n} افراد', en: '{n} people', ar: '{n}' }
+  };
+
+  const ltr = s => '<span class="ltr">' + s + '</span>';
+  const fill = (t, p) => t.replace(/\{(\w+)\}/g, (_, k) => p[k] !== undefined ? p[k] : '');
+
+  function build(r, heirs, lang, tarka, WHY) {
+    if (!r || r.status !== 'ok') return { ok: false };
+    const sep = RTL(lang) ? '، ' : ', ';
+    const nm = (g, withCount) => (withCount && g.count > 1 ? g.count + ' × ' : '') + shortName(g.key, lang);
+    const spouseLive = r.groups.some(g => !g.blocked && (g.key === 'zauj' || g.key === 'zauja'));
+
+    // 1. Har waris ki qism
+    r.groups.forEach(g => {
+      g.kind = g.blocked ? 'blocked'
+        : g.extraKind === 'asaba' ? (isZ(g.furz) ? 'asaba' : 'both')
+        : g.extraKind === 'radd' ? 'radd'
+        : g.extraKind === 'baqi' ? 'fallback'
+        : isZ(g.share) ? 'blocked' : 'furz';
+    });
+    const AS = r.groups.filter(g => g.kind === 'asaba');
+    const hasM = AS.some(g => E.HEIRS[g.key].sex === 'm'), hasF = AS.some(g => E.HEIRS[g.key].sex === 'f');
+    const wt = g => (hasM && hasF) ? (E.HEIRS[g.key].sex === 'm' ? 2 : 1) : 1;
+    const Wsum = AS.reduce((s, g) => s + wt(g) * g.count, 0);
+    // tarteeb: pehle hissedar, phir asaba (takhti ki tarah), mahjoob apni jagah
+    const isAK = g => (g.key === 'akh_umm' || g.key === 'ukht_umm') && (g.kind === 'furz' || g.kind === 'radd');
+    const order = { furz: 0, radd: 0, fallback: 0, both: 1, blocked: 2, asaba: 3 };
+    const rank = g => order[g.kind] + (isAK(g) ? 0.5 : 0) + (g.kind === 'asaba' && E.HEIRS[g.key].sex === 'm' ? 0.1 : 0);   // asaba mein larki pehle (takhti ki tarah)
+    const cols = r.groups.slice().sort((a, b) => rank(a) - rank(b));
+    const AK = cols.filter(isAK), akHeads = AK.reduce((s, g) => s + g.count, 0);
+    const akFrac = akHeads > 1 ? '1/3' : '1/6';
+
+    const furzCols = cols.filter(g => g.kind !== 'blocked' && g.kind !== 'asaba');
+    const asabaOnly = furzCols.length === 0 && AS.length > 0;
+    const B0 = asabaOnly ? Wsum : r.aslMasla;
+    const fin = g => (isZ(g.furzInAsl) ? 0 : val(g.furzInAsl));
+    const rnd = x => Math.round(x * 1e9) / 1e9;
+    const sumF = rnd(furzCols.reduce((s, g) => s + fin(g), 0));
+    const akV = rnd(AK.reduce((s, g) => s + fin(g), 0));
+    const awl = !!r.awlBase;
+    const raddPlain = r.flags.includes('radd') && !spouseLive;
+    const raddSpouse = r.flags.includes('radd') && spouseLive;
+    const remB = awl || asabaOnly ? 0 : B0 - sumF;
+    let C = awl ? r.awlBase : raddPlain ? sumF : B0;
+
+    // 2. Ikaiyan (units) — har ek ka hissa (v) aur us ke "sar" (heads)
+    const units = [];
+    cols.forEach(g => {
+      if (isAK(g)) return;
+      if (g.kind === 'furz' || g.kind === 'radd') units.push({ cols: [g], v: fin(g), heads: g.count });
+      else if (g.kind === 'both') units.push({ cols: [g], v: fin(g) + remB, heads: g.count, a: fin(g), b: remB });
+      else if (g.kind === 'fallback') units.push({ cols: [g], v: B0, heads: g.count, a: fin(g), b: B0 - sumF });
+    });
+    if (AK.length) units.push({ cols: AK, v: akV, heads: akHeads, ak: true });
+    if (AS.length) units.push({ cols: AS, v: asabaOnly ? Wsum : remB, heads: Wsum, asaba: true });
+    let k = 1;
+    const culprits = [];
+    units.forEach(u => { if (u.v > 0 && Number.isInteger(u.v)) { const need = u.heads / gcd(u.v, u.heads); if (need > 1) culprits.push(u); k = lcm(k, need); } });
+    let F = C * k;
+    const finalOf = g => {
+      if (g.kind === 'blocked') return 0;
+      if (g.kind === 'asaba') { const u = units.find(x => x.asaba); return u.v * k * wt(g) * g.count / Wsum; }
+      if (isAK(g)) return akV * k * g.count / akHeads;
+      const u = units.find(x => x.cols[0] === g); return u.v * k;
+    };
+    // 3. Tasdeeq — takhti engine ke jawab se milay; warna engine ka natija
+    let mode = 'board';
+    if (raddSpouse || !Number.isInteger(C) || !cols.every(g => Math.abs(finalOf(g) / F - (isZ(g.share) ? 0 : val(g.share))) < 1e-9)) mode = 'engine';
+    if (mode === 'engine') { C = B0; F = r.tasheeh; k = 0; }
+    const finalVal = g => mode === 'engine' ? g.inTasheeh : finalOf(g);
+
+    // 4. Haal ka label
+    const haal = g => {
+      if (g.kind === 'blocked') return W.blocked[lang];
+      if (isAK(g)) return FN[akFrac][lang] + (AK.length > 1 || g.count > 1 ? W.together[lang] : '') + (g.kind === 'radd' ? W.plusRadd[lang] : '');
+      const fn = (FN[E.str(g.furz)] || {})[lang] || E.str(g.furz);
+      if (g.kind === 'both') return fn + W.plusAsaba[lang];
+      if (g.kind === 'radd') return fn + W.plusRadd[lang];
+      if (g.kind === 'fallback') return fn + W.plusBaqi[lang];
+      if (g.kind === 'asaba') return E.HEIRS[g.key].sex === 'f' ? (hasM ? W.bilghair[lang] : (g.key === 'ukht' ? W.maalghair[lang] : W.asaba[lang])) : W.asaba[lang];
+      return fn;
+    };
+
+    // 5. Takhti (SVG) — safed board, neela marker
+    const head1 = asabaOnly ? String(B0)
+      : awl ? B0 + ' ⁨' + W.awl[lang] + '⁩ ' + r.awlBase
+      : raddPlain ? B0 + ' ⁨' + W.radd[lang] + '⁩ ' + C : String(B0);
+    const showZarb = mode === 'board' && k > 1;
+    const heads = [head1];
+    if (showZarb) heads.push(C + ' × ' + k + ' = ' + F);
+    if (mode === 'engine' && F !== B0) heads.push('→ ' + F);
+    const names = cols.map(g => nm(g, true)), haals = cols.map(haal);
+    const maxLen = Math.max(...names.map(s => s.length), ...haals.map(s => s.length));
+    const colW = Math.max(110, Math.min(220, maxLen * 9 + 24)), mx = 70;
+    const Wd = mx * 2 + colW * cols.length;
+    const rtl = RTL(lang);
+    const cx = i => rtl ? Wd - mx - (i + 0.5) * colW : mx + (i + 0.5) * colW;
+    const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+    const font = "'Noto Naskh Arabic','Segoe UI','Segoe Print',system-ui,sans-serif";
+    let y = 20, o = '';
+    heads.forEach((h, i) => { y += 38; o += `<text x="${Wd / 2}" y="${y}" font-size="${i ? 26 : 30}" font-weight="700" text-anchor="middle" direction="ltr">${esc(h)}</text>`; });
+    y += 44; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="19" font-weight="700" text-anchor="middle">${esc(names[i])}</text>`);
+    y += 32; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="16" text-anchor="middle" fill="${g.kind === 'blocked' ? '#a8443a' : '#2e7d4f'}">${esc(haals[i])}</text>`);
+    y += 16; o += `<line x1="${mx - 20}" y1="${y}" x2="${Wd - mx + 20}" y2="${y}" stroke="#1f4fa8" stroke-width="2.5" stroke-linecap="round"/>`;
+    const sideX = rtl ? 32 : Wd - 32;
+    const numRow = (vals, base) => {
+      y += 40;
+      vals.forEach(v => { if (v.t !== null) o += `<text x="${v.x}" y="${y}" font-size="26" font-weight="700" text-anchor="middle" direction="ltr">${esc(v.t)}</text>`; });
+      o += `<text x="${sideX}" y="${y}" font-size="17" fill="#5a6478" text-anchor="middle" direction="ltr">(${base})</text>`;
+    };
+    if (!asabaOnly) {
+      const row1 = [];
+      cols.forEach((g, i) => {
+        if (g.kind === 'asaba' || isAK(g)) return;
+        let t = '—';
+        if (g.kind === 'furz' || g.kind === 'radd') t = String(fin(g));
+        if (g.kind === 'both' || g.kind === 'fallback') { const u = units.find(x => x.cols[0] === g); t = u.b ? u.a + '+' + u.b : String(u.a); }
+        row1.push({ x: cx(i), t });
+      });
+      if (AK.length) { const xs = cols.map((g, i) => isAK(g) ? cx(i) : null).filter(x => x !== null); row1.push({ x: (Math.min(...xs) + Math.max(...xs)) / 2, t: String(akV) }); }
+      if (AS.length) { const idx = cols.map((g, i) => g.kind === 'asaba' ? i : -1).filter(i => i >= 0); const xs = idx.map(cx); row1.push({ x: (Math.min(...xs) + Math.max(...xs)) / 2, t: awl ? '—' : String(remB) }); }
+      numRow(row1, awl ? r.awlBase : C);
+    }
+    if (asabaOnly || showZarb || mode === 'engine') {
+      if (!asabaOnly) { y += 14; o += `<line x1="${mx - 20}" y1="${y}" x2="${Wd - mx + 20}" y2="${y}" stroke="#1f4fa8" stroke-width="1.5" stroke-dasharray="6 5"/>`; }
+      numRow(cols.map((g, i) => ({ x: cx(i), t: g.kind === 'blocked' ? '—' : String(finalVal(g)) })), F);
+    }
+    y += 30;
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${Wd}" height="${y}" viewBox="0 0 ${Wd} ${y}" font-family="${font}" fill="#1f4fa8" direction="${rtl ? 'rtl' : 'ltr'}">` +
+      `<rect x="2" y="2" width="${Wd - 4}" height="${y - 4}" rx="14" fill="#fff" stroke="#c9d3e3" stroke-width="2"/>` +
+      `<line x1="${rtl ? Wd - 18 : 18}" y1="14" x2="${rtl ? Wd - 18 : 18}" y2="${y - 14}" stroke="#2e7d4f" stroke-width="3"/>` + o + `</svg>`;
+
+    // 6. Aasaan qadam
+    const st = [], P = (key, p) => st.push(fill(S[key][lang], p));
+    const whyTxt = g => g.why.map(w => ((WHY || {})[w] || {})[lang] || w).join(' · ');
+    P('heirs', { x: r.groups.map(g => nm(g, true)).join(sep) });
+    cols.filter(g => g.kind === 'blocked').forEach(g => P('blocked', { h: nm(g), why: whyTxt(g) }));
+    cols.forEach(g => {
+      const f = E.str(g.furz), fn = (FN[f] || {})[lang] || f;
+      if (isAK(g)) { if (g === AK[0]) P('akh', { h: AK.map(x => nm(x, true)).join(' + '), n: FN[akFrac][lang], f: ltr(akFrac) }); return; }
+      if (g.kind === 'furz' || g.kind === 'radd' || g.kind === 'fallback') P('furz', { h: nm(g, true), n: fn, f: ltr(f) });
+      else if (g.kind === 'both') P('both', { h: nm(g) });
+      else if (g.kind === 'asaba') {
+        const sx = E.HEIRS[g.key].sex;
+        P(sx === 'f' && hasM ? 'bilghair' : (sx === 'f' && g.key === 'ukht' && !hasM ? 'maalghair' : 'asaba'), { h: nm(g, true) });
+      }
+    });
+    if (asabaOnly) {
+      const wTxt = AS.map(g => nm(g, true) + ' ' + ltr(wt(g) * g.count)).join(' + ') + ' = ' + ltr(Wsum);
+      P('baseAs', { w: wTxt, b: ltr(B0) });
+    } else {
+      const fr = [...new Set(furzCols.map(g => isAK(g) ? akFrac : E.str(g.furz)))];
+      if (fr.length === 1) P('base1', { f: ltr(fr[0]), b: ltr(B0) });
+      else P('baseN', { fs: fr.map(ltr).join(sep), b: ltr(B0) });
+      const ib = furzCols.filter(g => !isAK(g)).map(g => nm(g, true) + ': ' + ltr(fin(g)));
+      if (AK.length) ib.push(AK.map(g => nm(g, true)).join(' + ') + ': ' + ltr(akV));
+      P('inBase', { b: ltr(B0), x: ib.join(sep) });
+      if (awl) P('awl', { s: ltr(r.awlBase), b: ltr(B0) });
+      else if (AS.length || cols.some(g => g.kind === 'both')) {
+        const who = cols.filter(g => g.kind === 'asaba' || g.kind === 'both').map(g => nm(g)).join(' + ');
+        P('residue', { r: ltr(B0 + ' − ' + sumF + ' = ' + remB), h: who });
+      } else if (raddPlain) P('radd', { s: ltr(sumF), b: ltr(B0), l: ltr(B0 - sumF) });
+      else if (raddSpouse) P('raddSp', {});
+      else if (cols.some(g => g.kind === 'fallback')) P('spOnly', { h: nm(cols.find(g => g.kind === 'fallback')) });
+    }
+    if (showZarb) {
+      const who = culprits.map(u => u.cols.map(g => nm(g)).join(' + ')).join(sep);
+      const u0 = culprits[0];
+      const wTxt = u0.asaba && hasM && hasF ? cols.filter(g => g.kind === 'asaba').map(g => nm(g, true) + ' ' + ltr(wt(g) * g.count)).join(' + ') + ' = ' + ltr(Wsum) : ltr(u0.heads);
+      P('zarb', { who, v: ltr(u0.v), w: wTxt, k: ltr(k), eq: ltr(C + ' × ' + k + ' = ' + F) });
+    }
+    const live = cols.filter(g => g.kind !== 'blocked');
+    P('final', { F: ltr(F), x: live.map(g => nm(g, true) + ': ' + ltr(finalVal(g))).join(sep) });
+    const multi = live.filter(g => g.count > 1);
+    if (multi.length) P('each', { x: multi.map(g => shortName(g.key, lang) + ' ' + ltr(finalVal(g) / g.count + '/' + F)).join(sep) });
+    P('check', { eq: ltr(live.map(g => finalVal(g)).join(' + ') + ' = ' + F + ' ✓') });
+    if (tarka) {
+      const amt = g => (tarka * finalVal(g) / F).toLocaleString('en-US', { maximumFractionDigits: 2 });
+      P('money', { x: live.map(g => nm(g, true) + ' ' + ltr(amt(g)) + (g.count > 1 ? ' (' + ltr((tarka * finalVal(g) / F / g.count).toLocaleString('en-US', { maximumFractionDigits: 2 }) + ' × ' + g.count) + ')' : '')).join(sep) });
+    }
+    return { ok: true, mode, svg, steps: st, F, C, k, B0, cols: cols.map(g => ({ key: g.key, kind: g.kind, final: finalVal(g) })) };
+  }
+
+  const api = { build, W, shortName };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.MeeraasTakhti = api;
+})(typeof self !== 'undefined' ? self : this);
