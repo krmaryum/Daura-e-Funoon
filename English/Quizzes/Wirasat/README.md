@@ -24,7 +24,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 10 | Certificate and 80% attendance, review, husband's 2 cases, wife's 2 cases, several wives, children, 9 problems (bases 4, 6, 8, 12, 24), daughter's 3 cases, 2/3 limit, radd, 2:1 | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day10-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day10-EN-Flashcards.html) |
 | Day 11 | Review of cases, never-excluded heirs, daughter problems with radd and 24, Sirajiyyah text, son's daughter's 6 cases, the lower boy | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day11-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day11-EN-Flashcards.html) |
 | Day 12 | Seven board problems (6 radd 4, multiply 6/9), one at a time (only the father both), tashbib, Sirajiyyah text, full sister's 5 cases, residuary kinds and classes | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day12-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day12-EN-Flashcards.html) |
-| Day 13 | Why the full sister's conditions, two differences, nine board problems, husband/wife first, more pieces not bigger shares, the paternal sister's 7 cases, benefit, Q&A | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day13-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day13-EN-Flashcards.html) |
+| Day 13 | Why the full sister's conditions, two differences, nine board problems, husband/wife first, more pieces not bigger shares, paternal sister's 7 cases, benefit, Q&A | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day13-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day13-EN-Flashcards.html) |
 
 ## How it works
 
@@ -33,7 +33,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day13-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day14-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---
