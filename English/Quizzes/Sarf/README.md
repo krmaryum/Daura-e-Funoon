@@ -24,7 +24,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 10 | Elative masc./fem., verb of wonder, story of Abwab-us-Sarf, Bab 1 faʿala yafʿilu Persian text and sarf-e-sagheer, diptotes, three instrument patterns | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day10-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day10-EN-Flashcards.html) |
 | Day 11 | Turn-taking recitation, wa and tanwin corrections, Bab 2 faʿala yafʿulu sarf-e-sagheer, homework 14 tables, encouragement, nisbah stories | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day11-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day11-EN-Flashcards.html) |
 | Day 12 | Reciting rules, place-noun rule mafʿil/mafʿal, the verse, exceptions nāqiṣ/mithāl, Bab 3 faʿila yafʿalu, Bab ʿalima, how to memorise Arabic | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day12-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day12-EN-Flashcards.html) |
-| Day 13 | Reciting, repeated intro mistakes, two couplets, Bab 4 fataḥa yaftaḥu (bāb manaʿa), the 6 throat letters, full conjugation, attendance | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day13-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day13-EN-Flashcards.html) |
+| Day 13 | Reciting, repeated intro mistakes, two couplets, Bab 4 fataḥa yaftaḥu (bāb manaʿa), throat letters, full conjugation, attendance | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day13-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day13-EN-Flashcards.html) |
 
 ## How it works
 
@@ -33,7 +33,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day13-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day14-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---
