@@ -54,7 +54,11 @@
   }
   .sig { text-align:right; border-top:1px solid var(--line); padding-top:6px; margin:0; font-size:13px; color:var(--mut); }
   .disc { font-size:12px; color:#8a4b00; background:#fff4e0; border-radius:8px; padding:8px 12px; }
-.tk{margin:14px 0}.tk h3{margin:6px 0 8px;font-size:16px;color:#2f5597}
+.tk{margin:14px 0}
+.jawab{background:#fffdf6;border:1px solid #eadfb8;border-radius:10px;padding:10px 16px;line-height:1.9;font-size:15px}
+.jawab .jhead{text-align:center;font-weight:700;font-size:17px;margin:2px 0 6px}
+.jawab ol{padding-inline-start:26px}.jawab ol li{margin:4px 0}
+@media print{ #copyJ{display:none} }.tk h3{margin:6px 0 8px;font-size:16px;color:#2f5597}
 .tkbox{overflow-x:auto;padding:4px 0}.tkbox svg{max-width:100%;height:auto}
 ol.easy{font-size:15px;line-height:1.9;background:#f8fbf6;border:1px solid #d6e9d4;border-radius:10px;padding:10px 16px 10px 34px}
 .rtl ol.easy{padding:10px 34px 10px 16px}
@@ -68,7 +72,7 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
 <body>
 <header>
   <h1>📱 Nisf-ul-Ilm — Hisaab Engine Test <span id="ver"></span></h1>
-  <p>Ustad sahib ki takhti ke masail vs engine · Hanafi / Al-Siraji · Day 1–12</p>
+  <p>Ustad sahib ki takhti ke masail vs engine · Hanafi / Al-Siraji · Day 1–13</p>
   <p class="by"><b data-t="by"></b> · <a href="#" class="mail" data-t="contact"></a></p>
 </header>
 <main>
@@ -178,8 +182,13 @@ function calc() {
   const step = s => { let x = (I.STEP[s.k] || {})[lang] || s.k; for (const [p, v] of Object.entries(s.p)) x = x.replace('{' + p + '}', p === 'heirs' ? v.map(k => nm(k, lang)).join('، ') : '<span class="ltr">' + v + '</span>'); return x; };
   const TK = window.MeeraasTakhti, tk = TK.build(r, h, lang, tarka, I.WHY);
   const tkHtml = tk.ok ? `<div class="tk"><h3>📝 ${TK.W.takhti[lang]}</h3><div class="tkbox" id="tkbox">${tk.svg}</div>
-    <h3>🪜 ${TK.W.easy[lang]}</h3><ol class="easy">${tk.steps.map(s => '<li>' + s + '</li>').join('')}</ol></div>` : '';
+    <h3>🪜 ${TK.W.easy[lang]}</h3><ol class="easy">${tk.steps.map(s => '<li>' + s + '</li>').join('')}</ol>
+    <h3>📜 ${TK.W.jawab[lang]}</h3><div class="jawab"><p class="jhead">${tk.answer.head}</p><p>${tk.answer.intro}</p>${tk.answer.note ? '<p class="mut">(' + tk.answer.note + ')</p>' : ''}
+    <ol>${tk.answer.points.map(s => '<li>' + s + '</li>').join('')}</ol><p class="mut">${tk.answer.detail}</p><p><b>${tk.answer.close}</b></p>
+    <button class="sec" id="copyJ">${TK.W.copyJ[lang]}</button></div></div>` : '';
   lastSvg = tk.ok ? tk.svg : null;
+  setTimeout(() => { const b = document.getElementById('copyJ'); if (b) b.onclick = () => { const done = () => { b.textContent = TK.W.copied[lang]; setTimeout(() => b.textContent = TK.W.copyJ[lang], 2000); };
+    if (navigator.clipboard) navigator.clipboard.writeText(tk.answer.text).then(done, () => {}); else { const t = document.createElement('textarea'); t.value = tk.answer.text; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); done(); } catch (e) {} t.remove(); } }; }, 0);
   document.getElementById('png').disabled = document.getElementById('printTk').disabled = !tk.ok;
   out.innerHTML = tkHtml + `<details class="more" id="detailBox"${tk.ok ? '' : ' open'}><summary>${tr('result')} — ${tr('detail')}</summary><h3>${tr('result')} — ${tr('asl')} <span class="ltr">${r.aslMasla}</span>${r.awlBase ? ' → ' + tr('awlHead') + ' <span class="ltr">' + r.awlBase + '</span>' : ''} · ${tr('short')} <span class="ltr">${r.mukhtasar}</span> · ${tr('tash')} <span class="ltr">${r.tasheeh}</span></h3>
   <table><thead><tr><th>${tr('heir')}</th><th>${tr('count')}</th><th>${tr('furz')}</th><th>${tr('inAsl')} ${r.aslMasla}</th>${r.awlBase ? '<th>' + tr('awlCol') + ' (' + r.awlBase + ')</th>' : ''}<th>${tr('extra')}</th><th>${tr('total')}</th><th>${tr('masla')} ${r.mukhtasar}</th><th>${tr('perHead')} (${tr('masla')} ${r.tasheeh})</th>${tarka ? '<th>' + tr('amtTotal') + '</th><th>' + tr('amtEach') + '</th>' : ''}<th>${tr('why')}</th></tr></thead><tbody>` +

@@ -1,0 +1,39 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Hardest part of ʿilm al-mīrāth?	The cases — revise daily; then the rest is easy.
+What does 'ascendants' always mean?	Males — mother and grandmothers have no effect.
+Full sister: difference between case 1 and case 2 conditions?	Case 1: 'male' descendant · case 2: any descendant (male or female).
+Why must there be no daughter for the sister's 1/2?	She would become residuary with another.
+Why must there be no full brother for her 1/2?	He would make her residuary through another.
+First difference: through vs with another?	Cause — a man (brother) / a woman (daughter).
+Second difference?	Through another: the brother is himself residuary · with another: the daughter is not — she keeps her share.
+Full sister + daughter?	Base 2: daughter 1 · sister (with another) 1.
+Full sister + son?	Sister excluded · all to the son.
+Full sister + father?	Sister excluded · father residuary — all.
+Wife + 2 full sisters + grandfather?	Base 4: wife 1 · sisters excluded · grandfather 3.
+When does the wife get 1/4?	No children (a son's daughter counts as a child).
+Husband or wife in the question?	Write them first — not compulsory, the usual practice.
+Husband + full sister?	Base 2: 1 · 1.
+Full sister + full brother?	Base 3: sister 1 · brother 2.
+Wife + full sister + full brother?	Base 4: wife 1 · remaining 3 → brother 2, sister 1.
+Husband + 2 full sisters + son's daughter?	4 × 2 = 8: husband 2 · sisters 2 · son's daughter 4.
+What does multiplying increase?	Only the number of pieces — nobody's share (2/8 is still 1/4).
+2 full sisters + 2 full brothers?	Base 6: sisters 2 (1 each) · brothers 4 (2 each).
+Who is a paternal (ʿallātī) sister?	A sister sharing the father only.
+Why does she rank after the full sister?	The full sister is related through both parents; she only through the father.
+Paternal sister's 7 cases?	Excluded by males · 1/2 · 2/3 · with another · 1/6 · excluded by females · through another.
+Excluded by males — when?	An ascendant, a male descendant or a full brother is alive.
+Paternal sister gets 1/2 when?	No ascendant, descendant, full brother/sister or paternal brother — and she is one.
+Paternal sister residuary with another?	With daughters or son's daughters.
+Paternal sister gets 1/6 when?	With one full sister — completing 2/3; one or more paternal sisters.
+Why 1/6?	Women of one kind never exceed 2/3: 1/2 + 1/6 = 2/3.
+Excluded by females — when?	Two+ full sisters take 2/3 (no paternal brother) · or a full sister is residuary with daughters.
+Paternal sister residuary through another?	With a paternal brother — 2:1.
+Benefit: full sister becomes residuary?	Paternal sister and paternal brother are both excluded.
+Daughter + full sister + paternal brother?	Full sister residuary with daughter → paternal brother excluded.
+Why doesn't a full brother make a paternal sister residuary?	He only makes his equal residuary; she ranks below.
+Daughter + paternal sister + paternal brother?	Sister residuary through her brother — 'with another' no longer needed.
+Learned the cases in another order?	Keep your order — just add new points.
+Milk in a dream?	Religious knowledge — vessels for others = spreading it.

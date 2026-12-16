@@ -57,16 +57,35 @@
     // ---- Haqiqi behan (D12 ahwal — misalein agle sabaq mein; tajweez) ----
     { id: 'H-1', day: 12, status: 'tajweez', heirs: { ukht: 1 }, expect: { ukht: '1' }, ustad: '📝 Nisf + radd → sara maal' },
     { id: 'H-2', day: 12, status: 'tajweez', heirs: { ukht: 2 }, expect: { ukht: '1' }, ustad: '📝 Sulusan + radd → sara maal' },
-    { id: 'H-3', day: 12, status: 'tajweez', heirs: { bint: 1, ukht: 1 }, expect: { bint: '1/2', ukht: '1/2' }, ustad: "📝 Masla 2: beti 1 · behan 1 (asaba ma'al-ghair)" },
+    { id: 'H-3', day: 13, status: 'ustad', heirs: { bint: 1, ukht: 1 }, expect: { bint: '1/2', ukht: '1/2' }, ustad: "📋 D13 takhti: masla 2 — beti nisf 1 · behan asaba ma'al-ghair 1" },
     { id: 'H-4', day: 12, status: 'tajweez', heirs: { bint: 2, ukht: 1 }, expect: { bint: '2/3', ukht: '1/3' }, ustad: "📝 Masla 3: betiyan 2 · behan 1 (asaba ma'al-ghair)" },
     { id: 'H-5', day: 12, status: 'tajweez', heirs: { bint_ibn: 1, ukht: 1 }, expect: { bint_ibn: '1/2', ukht: '1/2' }, ustad: "📝 Poti bhi beti ki jagah — behan asaba ma'al-ghair" },
-    { id: 'H-6', day: 12, status: 'tajweez', heirs: { akh: 1, ukht: 1 }, expect: { akh: '2/3', ukht: '1/3' }, ustad: '📝 Masla 3: bhai 2 · behan 1 (asaba bil-ghair)' },
-    { id: 'H-7', day: 12, status: 'tajweez', heirs: { ukht: 1, ibn: 1 }, expect: { ukht: '0', ibn: '1' }, ustad: '📝 Behan mahjoob (muzakkar furoo)' },
-    { id: 'H-8', day: 12, status: 'tajweez', heirs: { ukht: 1, ab: 1 }, expect: { ukht: '0', ab: '1' }, ustad: '📝 Behan mahjoob (baap)' },
-    { id: 'H-9', day: 12, status: 'tajweez', heirs: { zauj: 1, ukht: 1 }, expect: { zauj: '1/2', ukht: '1/2' }, ustad: '📝 Masla 2: zauj 1 · behan 1' },
+    { id: 'H-6', day: 13, status: 'ustad', heirs: { akh: 1, ukht: 1 }, expect: { akh: '2/3', ukht: '1/3' }, ustad: "📋 D13 takhti: masla 3 — behan asaba bil-ghair 1 · bhai asaba 2" },
+    { id: 'H-7', day: 13, status: 'ustad', heirs: { ukht: 1, ibn: 1 }, expect: { ukht: '0', ibn: '1' }, ustad: "📋 D13 takhti: masla 1 — behan mahjoob · beta asaba 1" },
+    { id: 'H-8', day: 13, status: 'ustad', heirs: { ukht: 1, ab: 1 }, expect: { ukht: '0', ab: '1' }, ustad: "📋 D13 takhti: masla 1 — behan mahroom · baap asaba 1" },
+    { id: 'H-9', day: 13, status: 'ustad', heirs: { zauj: 1, ukht: 1 }, expect: { zauj: '1/2', ukht: '1/2' }, ustad: "📋 D13 takhti: masla 2 — zauj nisf 1 · behan nisf 1" },
     { id: 'H-10', day: 12, status: 'tajweez', heirs: { zauj: 1, ukht: 2 }, expect: { zauj: '3/7', ukht: '4/7' }, ustad: '📝 Masla 6 → awl 7: zauj 3 · behnein 4' },
     { id: 'H-11', day: 12, status: 'tajweez', heirs: { bint: 1, akh: 1, ukht: 1 }, expect: { bint: '1/2', akh: '1/3', ukht: '1/6' }, ustad: '📝 Masla 2 → 6: beti 3 · bhai 2 · behan 1' },
-    { id: 'H-12', day: 12, status: 'tajweez', heirs: { umm: 1, ukht: 2 }, expect: { umm: '1/5', ukht: '4/5' }, ustad: '📝 Maa suddus (2 behnein) · behnein sulusan → radd 5: 1 : 4' }
+    { id: 'H-12', day: 12, status: 'tajweez', heirs: { umm: 1, ukht: 2 }, expect: { umm: '1/5', ukht: '4/5' }, ustad: '📝 Maa suddus (2 behnein) · behnein sulusan → radd 5: 1 : 4' },
+    // ── Day 13 — ustad sahib ki takhti (haqiqi behan ke masail) ──
+    { id: 'H-13', day: 13, status: 'ustad', heirs: { zauja: 1, ukht: 2, jadd: 1 }, expect: { zauja: '1/4', ukht: '0', jadd: '3/4' }, ustad: "📋 D13 takhti: masla 4 — zauja rub' 1 · behnein mahjoob (jadd) · jadd asaba 3" },
+    { id: 'H-14', day: 13, status: 'ustad', heirs: { zauja: 1, ukht: 1, akh: 1 }, expect: { zauja: '1/4', ukht: '1/4', akh: '1/2' }, ustad: '📋 D13 takhti: masla 4 — zauja 1 · baqi 3: bhai 2 · behan 1' },
+    { id: 'H-15', day: 13, status: 'ustad', heirs: { zauj: 1, ukht: 2, bint_ibn: 1 }, expect: { zauj: '1/4', ukht: '1/4', bint_ibn: '1/2' }, ustad: "📋 D13 takhti: 4 × 2 = 8 — zauj 2 · behnein (ma'al-ghair) 2 · poti 4" },
+    { id: 'H-16', day: 13, status: 'ustad', heirs: { ukht: 2, akh: 2 }, expect: { ukht: '1/3', akh: '2/3' }, ustad: '📋 D13 takhti: masla 6 — behnein 2 · bhai 4' },
+    // ── Day 13 — allati behan ke 7 ahwal: AI tajweez (misalein agle sabaq mein) ──
+    { id: 'L-1', day: 13, status: 'tajweez', heirs: { ukht_ab: 1 }, expect: { ukht_ab: '1' }, ustad: '📝 Nisf + radd → sara maal' },
+    { id: 'L-2', day: 13, status: 'tajweez', heirs: { ukht_ab: 2 }, expect: { ukht_ab: '1' }, ustad: '📝 Sulusan + radd → sara maal' },
+    { id: 'L-3', day: 13, status: 'tajweez', heirs: { ukht: 1, ukht_ab: 1 }, expect: { ukht: '3/4', ukht_ab: '1/4' }, ustad: '📝 Haqiqi nisf · allati suddus (takmila) → 6 radd 4: 3 : 1' },
+    { id: 'L-4', day: 13, status: 'tajweez', heirs: { ukht: 2, ukht_ab: 1 }, expect: { ukht: '1', ukht_ab: '0' }, ustad: '📝 Allati mahjoob bil-inath (sulusan poora)' },
+    { id: 'L-5', day: 13, status: 'tajweez', heirs: { ukht: 2, ukht_ab: 1, akh_ab: 1 }, expect: { ukht: '2/3', ukht_ab: '1/9', akh_ab: '2/9' }, ustad: '📝 Haqiqi sulusan · baqi allati bhai behan 2:1 → 9' },
+    { id: 'L-6', day: 13, status: 'tajweez', heirs: { bint: 1, ukht: 1, ukht_ab: 1 }, expect: { bint: '1/2', ukht: '1/2', ukht_ab: '0' }, ustad: "📝 Haqiqi behan ma'al-ghair → allati mahjoob bil-inath" },
+    { id: 'L-7', day: 13, status: 'tajweez', heirs: { bint: 1, ukht_ab: 1 }, expect: { bint: '1/2', ukht_ab: '1/2' }, ustad: "📝 Allati behan asaba ma'al-ghair" },
+    { id: 'L-8', day: 13, status: 'tajweez', heirs: { akh: 1, ukht_ab: 1 }, expect: { akh: '1', ukht_ab: '0' }, ustad: '📝 Haqiqi bhai — allati mahjoob bil-zukoor' },
+    { id: 'L-9', day: 13, status: 'tajweez', heirs: { bint: 1, ukht: 1, akh_ab: 1 }, expect: { bint: '1/2', ukht: '1/2', akh_ab: '0' }, ustad: "📝 Haqiqi behan ma'al-ghair → allati bhai bhi mahroom (fa'ida)" },
+    { id: 'L-10', day: 13, status: 'tajweez', heirs: { ukht_ab: 1, akh_ab: 1 }, expect: { ukht_ab: '1/3', akh_ab: '2/3' }, ustad: '📝 Asaba bil-ghair — masla 3: 1 : 2' },
+    { id: 'L-11', day: 13, status: 'tajweez', heirs: { bint: 1, ukht_ab: 1, akh_ab: 1 }, expect: { bint: '1/2', ukht_ab: '1/6', akh_ab: '1/3' }, ustad: '📝 Sawal ka jawab: allati bhai ke saath bil-ghair → 6: 3 · 1 · 2' },
+    { id: 'L-12', day: 13, status: 'tajweez', heirs: { zauj: 1, ukht: 1, ukht_ab: 1 }, expect: { zauj: '3/7', ukht: '3/7', ukht_ab: '1/7' }, ustad: '📝 Nisf + nisf + suddus → 6 awl 7' },
+    { id: 'L-13', day: 13, status: 'tajweez', heirs: { umm: 1, ukht: 1, ukht_ab: 1 }, expect: { umm: '1/5', ukht: '3/5', ukht_ab: '1/5' }, ustad: '📝 Maa suddus (2 behnein) · nisf · suddus → 6 radd 5' }
   ];
   if (typeof module !== 'undefined' && module.exports) module.exports = T; else root.MASAIL_TESTS = T;
 })(typeof self !== 'undefined' ? self : this);

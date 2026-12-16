@@ -1,4 +1,4 @@
-# Hisaab Engine — v0.4 (Day 1–12, takhti)
+# Hisaab Engine — v0.5 (Day 1–13, takhti · allati)
 
 **Roman Urdu:** Meeraas ka hisaab lagane wala engine (Hanafi / Al-Siraji). Hisse **fraction** mein — decimal nahi.
 **English:** The inheritance calculation engine. Shares are kept as exact fractions.
@@ -13,12 +13,25 @@
 | `run-tests.js` | Terminal se: `node run-tests.js` |
 
 ## Abhi kya karta hai
-- **Waris (14):** zauj, zauja, ibn, bint, ibn-ul-ibn, bint-ul-ibn, ibn ibn-il-ibn (parpota, v0.2), ab, umm, jadd-e-saheeh, haqiqi bhai, haqiqi behan (v0.3), akhyafi bhai, akhyafi behan
+- **Waris (16):** zauj, zauja, ibn, bint, ibn-ul-ibn, bint-ul-ibn, ibn ibn-il-ibn (parpota, v0.2), ab, umm, jadd-e-saheeh, haqiqi bhai, haqiqi behan (v0.3), **allati bhai, allati behan (v0.5)**, akhyafi bhai, akhyafi behan
 - **Hajb:** jadd baap se · akhyafi usool (baap/jadd) ya furoo se · pota/poti bete se · parpota bete/pote se · poti 2 betiyon se (barabar ya neeche muzakkar na ho) · haqiqi bhai behan baap/dada ya muzakkar furoo se (v0.3)
 - **Furooz:** zauj 1/2–1/4 · zauja 1/4–1/8 (kai biwiyan ek hi hissa) · baap/jadd 3 ahwal · bint 1/2–2/3 · poti ke 6 ahwal (beti ki jagah, takmila 1/6, neeche wala ladka asaba banaye — v0.2) · haqiqi behan 1/2–2/3 (v0.3) · akhyafi 1/6–1/3 barabar · maa 1/6–1/3 (2+ bhai behan — har qism)
 - **Asaba:** darja 1 furoo (bete/pote/parpote, behnon ke saath 2:1) · darja 2 usool (baap/jadd) · darja 3 haqiqi bhai (behan ke saath 2:1) · haqiqi behan **asaba ma'al-ghair** betiyon/potiyon ke saath (v0.3)
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
+
+## v0.5.1 — Jawab mukammal jumlon mein (fatwa ke andaaz par) · 15 Dec 2026
+- Takhti aur aasaan qadam ke **neeche** naya hissa **📜 Jawab** — darul-ifta ke fatwon ki tarz par: «الجواب حامداً ومصلياً» · pehle **tajheez-o-takfeen, qarz, wasiyyat (1/3 tak)** · phir «baqi kul tarka **F** barabar hisson mein»
+- **Point ba point**, har waris ke liye poora jumla: «Umm (maa) ko 4 hisse milenge — yaani kul tarke ka 4/27 (14.81%). Wajah: … Raqam: …» · mahjoob: «… ko kuch nahi milega (mahjoob). Wajah: …»
+- **Tafseel** (Darul Uloom Deoband ki tarz): «Bint 2 × 8 = 16 · … · Kul 27» · awl/radd ho to us ki wazahat · aakhir mein «Wallahu a'lam bis-sawab» + «taleemi jawab hai, fatwa nahi»
+- **📋 Jawab copy karein** — WhatsApp/email ke liye saada text · print mein bhi shamil · **purane sab hisse (takhti, qadam, jadwal, PNG, PDF) waise hi**
+
+## v0.5 — Allati bhai/behan · 15 Dec 2026
+- **Allati behan ke 7 ahwal** (D13): mahjoob bil-zukoor (usool, muzakkar furoo, haqiqi bhai) · nisf · sulusan · asaba ma'al-ghair · **suddus** ek haqiqi behan ke saath (takmila) · **mahjoob bil-inath** (2+ haqiqi behnein sulusan le lein, ya haqiqi behan asaba ma'al-ghair) · asaba bil-ghair allati bhai ke saath
+- **Allati bhai:** asaba (haqiqi bhai aur haqiqi behan-asaba ke baad) · fa'ida: haqiqi behan asaba ho to allati bhai bhi mahroom
+- Maa ka suddus: allati bhi «bhai behan» mein shamil
+- D13 takhti ke 9 masail: H-3, H-6…H-9 tajweez → **ustad ✅**; naye H-13…H-16 ✅ · allati tajweez **L-1…L-13**
+- **Test:** ustad **49/49 ✅** · takhti **73/73 ✅**
 
 ## v0.4 — Takhti (rough work) · 14 Dec 2026
 - Jawab ke saath **takhti**: upar masla («6 رد 4», «6 عول 7», «3 × 3 = 9»), waris ke naam, haal **lafz aur adad dono** — «Sumun (1/8)», «Suddus (1/6) + Asaba», «Asaba bil-ghair (2:1)», pehli lakeer asl ke hisse, doosri lakeer zarb ke baad — bilkul board ki tarah
@@ -27,8 +40,11 @@
 - Akhyafi bhai behan takhti par **ek khana** (sulus/sudus mil kar) · asaba mein larki pehle, larka baad (takhti ki tarah)
 - **Tasdeeq:** `run-tests.js` har masle ki takhti ko engine se milata hai — **56/56 ✅** (49 ustad ke tareeqe par; 7 mein «radd + miyan/biwi» — tareeqa aage aayega, is liye sirf natija)
 
-## Test ka natija (14 Dec 2026)
-**Ustad sahib ke 40 masail: 40 ✅** (D12: P-1, P-2, P-3, P-5…P-8 takhti se pakke) · tajweez: P-4, P-9, H-1…H-12 · 1 pending (⏳ Z-11)
+## Test ka natija (15 Dec 2026)
+**Ustad sahib ke 49 masail: 49 ✅** (D13: H-3, H-6…H-9, H-13…H-16 takhti se pakke) · tajweez: P-4, P-9, H-1, H-2, H-4, H-5, H-10…H-12, L-1…L-13 · 1 pending (⏳ Z-11) · takhti 73/73
+
+### Pichla (14 Dec 2026)
+**Ustad sahib ke 40 masail: 40 ✅** (D12: P-1, P-2, P-3, P-5…P-8 takhti se pakke)
 
 ### Pichla (10 Dec 2026)
 **Ustad sahib ke 33 masail: 33 ✅** (N-1…N-8 D11 mein takhti se pakke) · 9 tajweez (📝 P-1…P-9 poti) · 1 pending (⏳ Z-11 awl) · bahar ki tasdeeq 1/1 (🌐 X-1)

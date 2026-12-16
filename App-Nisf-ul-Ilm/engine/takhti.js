@@ -41,6 +41,9 @@
     easy:     { ro: 'Aasaan qadam — kaise hal hua', ur: 'آسان قدم — کیسے حل ہوا', en: 'Easy steps — how it was solved', ar: 'خطوات سهلة — كيف حُلّت' },
     png:      { ro: '🖼️ Takhti tasveer (PNG)', ur: '🖼️ تختی تصویر (PNG)', en: '🖼️ Board image (PNG)', ar: '🖼️ صورة السبورة (PNG)' },
     together: { ro: ' (mil kar)', ur: ' (مل کر)', en: ' (together)', ar: ' (مشتركاً)' },
+    jawab:    { ro: 'Jawab — mukammal jumlon mein (fatwa ke andaaz par)', ur: 'جواب — مکمل جملوں میں (فتویٰ کے انداز پر)', en: 'Answer — in full sentences (fatwa style)', ar: 'الجواب — بجمل كاملة (على طريقة الفتوى)' },
+    copyJ:    { ro: '📋 Jawab copy karein', ur: '📋 جواب کاپی کریں', en: '📋 Copy answer', ar: '📋 نسخ الجواب' },
+    copied:   { ro: '✓ Copy ho gaya', ur: '✓ کاپی ہو گیا', en: '✓ Copied', ar: '✓ تم النسخ' },
     printT:   { ro: '🖨️ Sirf takhti print / PDF', ur: '🖨️ صرف تختی پرنٹ / PDF', en: '🖨️ Print board only / PDF', ar: '🖨️ طباعة السبورة فقط / PDF' }
   };
   const S = {
@@ -67,6 +70,15 @@
     check:   { ro: 'Jama check: {eq}', ur: 'جمع چیک: {eq}', en: 'Check the total: {eq}', ar: 'التحقق: {eq}' },
     money:   { ro: 'Raqam: {x}', ur: 'رقم: {x}', en: 'Amounts: {x}', ar: 'المبالغ: {x}' },
     eachOf:  { ro: '{F} mein se {n}', ur: '{F} میں سے {n}', en: '{n} out of {F}', ar: '{n} من {F}' },
+    jIntro:  { ro: 'Soorat-e-mas\'oola mein mayyit ke tarke mein se sab se pehle tajheez-o-takfeen (kafan dafan) ke ikhrajaat, phir qarz ada kiya jaye; phir agar mayyit ne koi jaiz wasiyyat ki ho to use baqi maal ke ek tihai (1/3) tak poora kiya jaye. Is ke baad baqi kul tarka (manqoola aur ghair-manqoola) {F} barabar hisson mein taqseem kiya jaye:', ur: 'صورتِ مسئولہ میں میت کے ترکہ میں سے سب سے پہلے تجہیز و تکفین کے اخراجات، پھر قرض ادا کیا جائے؛ پھر اگر میت نے کوئی جائز وصیت کی ہو تو اسے باقی مال کے ایک تہائی (1/3) تک پورا کیا جائے۔ اس کے بعد باقی کل ترکہ (منقولہ و غیر منقولہ) کو {F} برابر حصوں میں تقسیم کیا جائے:', en: 'In the case asked about, the funeral and burial expenses are paid first from the estate, then any debts; then any valid bequest is carried out from up to one-third of what remains. After that, the whole remaining estate (movable and immovable) is divided into {F} equal shares:', ar: 'في الصورة المسؤول عنها: تُقدَّم من تركة الميت مؤنة التجهيز والتكفين، ثم تُقضى ديونه، ثم تُنفَّذ وصيته الجائزة من ثلث ما بقي؛ ثم تُقسم بقية التركة (المنقولة وغير المنقولة) على {F} سهمًا متساوية:' },
+    jOne:    { ro: '{h} ko {n} {v} — yaani kul tarke ka {f} ({p}%).', ur: '{h} کو {n} {v} — یعنی کل ترکہ کا {f} ({p}%)۔', en: '{h} receives {n} — that is {f} of the whole estate ({p}%).', ar: 'لـ{h} {n} — أي {f} من التركة ({p}%).' },
+    jMany:   { ro: '{h} ko mil kar {n} {v} — har ek ko {e}, yaani kul tarke ka {f} ({p}%).', ur: '{h} کو مل کر {n} {v} — ہر ایک کو {e}، یعنی کل ترکہ کا {f} ({p}%)۔', en: '{h} receive {n} together — {e} each, that is {f} of the whole estate each ({p}%).', ar: 'لـ{h} {n} مجتمعين — لكلٍّ {e}، أي {f} من التركة ({p}%).' },
+    jNone:   { ro: '{h} ko kuch nahi milega (mahjoob).', ur: '{h} کو کچھ نہیں ملے گا (محجوب)۔', en: '{h} receives nothing (excluded).', ar: 'لا شيء لـ{h} (محجوب).' },
+    jWhy:    { ro: 'Wajah: {w}.', ur: 'وجہ: {w}۔', en: 'Reason: {w}.', ar: 'السبب: {w}.' },
+    jAmt:    { ro: 'Raqam: {a}.', ur: 'رقم: {a}۔', en: 'Amount: {a}.', ar: 'المبلغ: {a}.' },
+    jDet:    { ro: 'Tafseel', ur: 'تفصیل', en: 'Details', ar: 'التفصيل' },
+    jTot:    { ro: 'Kul', ur: 'کل', en: 'Total', ar: 'المجموع' },
+    jClose:  { ro: 'Wallahu a\'lam bis-sawab. (Yeh taleemi jawab hai, fatwa nahi — amal se pehle mufti sahib se tasdeeq karein.)', ur: 'واللہ اعلم بالصواب۔ (یہ تعلیمی جواب ہے، فتویٰ نہیں — عمل سے پہلے مفتی صاحب سے تصدیق کریں۔)', en: 'And Allah knows best. (This is an educational answer, not a fatwa — confirm with a mufti before acting.)', ar: 'والله أعلم بالصواب. (جواب تعليمي وليس فتوى — يُراجَع المفتي قبل العمل.)' },
     people:  { ro: '{n} afraad', ur: '{n} افراد', en: '{n} people', ar: '{n}' }
   };
 
@@ -124,7 +136,7 @@
       else if (g.kind === 'fallback') units.push({ cols: [g], v: B0, heads: g.count, a: fin(g), b: B0 - sumF });
     });
     if (AK.length) units.push({ cols: AK, v: akV, heads: akHeads, ak: true });
-    if (AS.length) units.push({ cols: AS, v: asabaOnly ? Wsum : remB, heads: Wsum, asaba: true });
+    if (AS.length) units.push({ cols: cols.filter(g => g.kind === 'asaba'), v: asabaOnly ? Wsum : remB, heads: Wsum, asaba: true });
     let k = 1;
     const culprits = [];
     units.forEach(u => { if (u.v > 0 && Number.isInteger(u.v)) { const need = u.heads / gcd(u.v, u.heads); if (need > 1) culprits.push(u); k = lcm(k, need); } });
@@ -150,7 +162,7 @@
       if (g.kind === 'both') return fn + W.plusAsaba[lang];
       if (g.kind === 'radd') return fn + W.plusRadd[lang];
       if (g.kind === 'fallback') return fn + W.plusBaqi[lang];
-      if (g.kind === 'asaba') return (E.HEIRS[g.key].sex === 'f' ? (hasM ? W.bilghair[lang] : (g.key === 'ukht' ? W.maalghair[lang] : W.asaba[lang])) : W.asaba[lang]) + (hasM && hasF ? num('2:1') : '');
+      if (g.kind === 'asaba') return (E.HEIRS[g.key].sex === 'f' ? (hasM ? W.bilghair[lang] : ((g.key === 'ukht' || g.key === 'ukht_ab') ? W.maalghair[lang] : W.asaba[lang])) : W.asaba[lang]) + (hasM && hasF ? num('2:1') : '');
       return fn;
     };
 
@@ -215,7 +227,7 @@
       else if (g.kind === 'both') P('both', { h: nm(g) });
       else if (g.kind === 'asaba') {
         const sx = E.HEIRS[g.key].sex;
-        P(sx === 'f' && hasM ? 'bilghair' : (sx === 'f' && g.key === 'ukht' && !hasM ? 'maalghair' : 'asaba'), { h: nm(g, true) });
+        P(sx === 'f' && hasM ? 'bilghair' : (sx === 'f' && (g.key === 'ukht' || g.key === 'ukht_ab') && !hasM ? 'maalghair' : 'asaba'), { h: nm(g, true) });
       }
     });
     if (asabaOnly) {
@@ -251,7 +263,33 @@
       const amt = g => (tarka * finalVal(g) / F).toLocaleString('en-US', { maximumFractionDigits: 2 });
       P('money', { x: live.map(g => nm(g, true) + ' ' + ltr(amt(g)) + (g.count > 1 ? ' (' + ltr((tarka * finalVal(g) / F / g.count).toLocaleString('en-US', { maximumFractionDigits: 2 }) + ' × ' + g.count) + ')' : '')).join(sep) });
     }
-    return { ok: true, mode, svg, steps: st, F, C, k, B0, cols: cols.map(g => ({ key: g.key, kind: g.kind, final: finalVal(g) })) };
+    // 7. Jawab — mukammal jumlon mein (fatwa ke andaaz par), point ba point
+    const full = k => E.HEIRS[k][lang];
+    const pct = x => (Math.round(x * 10000) / 100).toString();
+    const verb = n => ({ ro: n === 1 ? 'milega' : 'milenge', ur: n === 1 ? 'ملے گا' : 'ملیں گے', en: '', ar: '' })[lang];
+    const money2 = x => x.toLocaleString('en-US', { maximumFractionDigits: 2 });
+    const jP = [], jT = [];
+    const order2 = r.groups.slice().sort((a, b) => (a.blocked || isZ(a.share) ? 1 : 0) - (b.blocked || isZ(b.share) ? 1 : 0));
+    order2.forEach(g => {
+      const h = (g.count > 1 ? g.count + ' × ' : '') + full(g.key);
+      const w = fill(S.jWhy[lang], { w: whyTxt(g) });
+      if (g.kind === 'blocked' || isZ(g.share)) { jP.push(fill(S.jNone[lang], { h }) + ' ' + w); return; }
+      const tot = finalVal(g), each = tot / g.count;
+      let line = g.count > 1
+        ? fill(S.jMany[lang], { h, n: U(tot, lang), v: verb(tot), e: U(each, lang), f: ltr(each + '/' + F), p: pct(each / F) })
+        : fill(S.jOne[lang], { h, n: U(tot, lang), v: verb(tot), f: ltr(tot + '/' + F), p: pct(tot / F) });
+      line += ' ' + w;
+      if (tarka) line += ' ' + fill(S.jAmt[lang], { a: ltr(money2(tarka * tot / F) + (g.count > 1 ? ' (' + money2(tarka * each / F) + ' × ' + g.count + ')' : '')) });
+      jP.push(line.replace(/\s+/g, ' '));
+      jT.push(full(g.key) + ' ' + ltr(g.count + ' × ' + each + ' = ' + tot));
+    });
+    const answer = { head: 'الجواب حامداً ومصلياً', intro: fill(S.jIntro[lang], { F: ltr(F) }), points: jP,
+      detail: S.jDet[lang] + ': ' + jT.join(' · ') + ' · ' + S.jTot[lang] + ' ' + ltr(F), close: S.jClose[lang] };
+    answer.note = awl ? fill(S.awl[lang], { s: ltr(r.awlBase), b: ltr(B0) }) : raddPlain ? fill(S.radd[lang], { s: ltr(sumF), b: ltr(B0), l: U(B0 - sumF, lang) }) : raddSpouse ? S.raddSp[lang] : '';
+    const strip = x => x.replace(/<[^>]+>/g, '');
+    answer.text = [answer.head, strip(answer.intro), ...(answer.note ? ['(' + strip(answer.note) + ')'] : []), ...answer.points.map((x, i) => (i + 1) + '. ' + strip(x)), strip(answer.detail), answer.close].join('\n');
+
+    return { ok: true, mode, svg, steps: st, answer, F, C, k, B0, cols: cols.map(g => ({ key: g.key, kind: g.kind, final: finalVal(g) })) };
   }
 
   const api = { build, W, shortName };

@@ -218,4 +218,16 @@
 | `bi_hizaihinna` | بحذائهن | Bi-hiza'ihinna | At their level | بحذائهن |
 | `takhti_zarb` | ضرب | Zarb | Multiplying the whole masla | الضرب |
 
+### Day 13 (15 Dec 2026) — allati behan
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `akh_ab` | علاتی بھائی | Allati bhai | Paternal half-brother | الأخ لأب |
+| `ukht_ab` | علاتی بہن (باپ شریک) | Allati behan | Paternal half-sister | الأخت لأب |
+| `ukht_aini` | اختِ عینی / اختانِ عینی | Ukht-e-aini / ukhtan-e-aini | Full sister / two full sisters | أخت شقيقة / أختان |
+| `akhwan_aini` | اخوانِ عینی | Akhwan-e-aini | Full brothers | إخوة أشقاء |
+| `mahjoob_bil_zukoor` | محجوب بالذکور | Mahjoob bil-zukoor | Excluded by males | محجوب بالذكور |
+| `mahjoob_bil_inath` | محجوب بالاناث | Mahjoob bil-inath | Excluded by females | محجوب بالإناث |
+| `takmila` | تکملۂ ثلثین | Takmila lil-sulusain | Completing two-thirds | تكملة للثلثين |
+
 > Yeh list har Meeraas sabaq ke saath barhti rahegi.

@@ -141,6 +141,15 @@ Rule: `mahroom = qisas || kaffara` → types 1-4. Kaffara: ghulam azad ya 60 mus
 | 40 | **Asaba ke darjaat (D12 takhti):** 1 beta/pota … · 2 baap/dada … · 3 bhai/bhatija … · 4 chacha/us ki aulad | `asabaKeys` tarteeb ✅ (1–3) |
 | 41 | **Haqiqi behnon ke ahwal** usool, furoo aur haqiqi bhaiyon par **mauqoof** (D12 fa'ida) | ✅ |
 | 42 | **Maa ka suddus (D12 ke saath):** 2+ bhai behan — **har qism** (haqiqi, allati, akhyafi) | ✅ `allSiblings` |
+| 43 | **Haqiqi behan ki qaidein (D13 i'aada):** haal 1 mein «**muzakkar** furoo» ki qaid, haal 2 mein **nahi** — beti/poti ho to behan asaba ban jaati, beta/pota ho to mahjoob, haqiqi bhai ho to bil-ghair | ✅ |
+| 44 | **Bil-ghair vs ma'al-ghair — doosra farq (D13):** bil-ghair mein woh «ghair» (bhai) **khud bhi asaba** · ma'al-ghair mein woh «ghair» (beti/poti) **asaba nahi** — usay apna hissa milta hai | ✅ |
+| 45 | **Likhne ki tarteeb (D13):** zauj/zauja **sab se pehle** — lazmi nahi, raij yahi | takhti tarteeb ⏳ |
+| 46 | **Zarb ka matlab (D13):** «sirf maal ke **tukde** barhe, kisi ka **hissa** nahi barha» — 4 × 2 = 8 mein zauj 2/8 = rub' hi | ✅ |
+| 47 | **Allati behan — 7 ahwal (D13):** (1) **mahjoob bil-zukoor** — usool, muzakkar furoo ya haqiqi bhai · (2) **nisf** — usool/furoo (muzakkar o muannas), haqiqi bhai behan, allati bhai koi nahi, ek · (3) **sulusan** — 2+ · (4) **asaba ma'al-ghair** — betiyon/potiyon ke saath · (5) **suddus** — ek haqiqi behan ke saath (takmila), allati ek ho ya zyada · (6) **mahjoob bil-inath** — 2+ haqiqi behnon ko sulusan (allati bhai na ho), ya haqiqi behan asaba ma'al-ghair · (7) **asaba bil-ghair** — allati bhai ke saath (2:1) | ✅ v0.5 `ukht_ab` |
+| 48 | **Darja (D13):** haqiqi bhai behan **muqaddam** — rishta maa aur baap **dono** ke waste se; allati sirf **baap** ke waste se | ✅ asaba tarteeb |
+| 49 | **Fa'ida (D13):** haqiqi behan **asaba** ban jaye (bil-ghair ya ma'al-ghair) → allati behan **aur allati bhai dono** mahjoob | ✅ `allati_blocked_sister_asaba` |
+| 50 | **Haqiqi bhai allati behan ko asaba nahi banata (D13 sawal):** «apne **barabar** wale ko asaba banata hai» — allati ka darja neeche | ✅ (allati mahjoob) |
+| 51 | **Beti + allati behan + allati bhai (D13 sawal):** allati bhai ke saath **bil-ghair** — ma'al-ghair ki zaroorat na rahi | ✅ L-11 |
 
 ## 9. ⏳ Abhi aana hai
 Asl-e-masla ke poore qawaid, awl, radd ka tareeqa, tasheeh ke qawaid, takhrij, munasikha, zawil arham ki tarteeb, maa / jadda / behnon ke ahwal (akhyafi ✅ D9, zauj/zauja/bint ✅ D10, poti ✅ D11, haqiqi behan ✅ D12), awl (Z-11 mein zaroorat) (D8 mein sirf hukm suna: biwi aulad ke saath 1/8, maa 1/3), hamal / mafqood / ghareeq waghera.

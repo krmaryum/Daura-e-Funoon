@@ -1,6 +1,6 @@
 /* Nisf-ul-Ilm — Meeraas engine v0.3 (Hanafi / Al-Siraji)
  * Day 1-12 ke qawaid (v0.2: parpota + poti ke 6 ahwal · v0.3: haqiqi bhai/behan, asaba ma'al-ghair). Hisse hamesha FRACTION mein (decimal nahi).
- * Input:  { zauj, zauja, ibn, bint, ibn_ibn, bint_ibn, ibn_ibn_ibn, ab, umm, jadd, akh, ukht, akh_umm, ukht_umm } — har waris ki ginti
+ * Input:  { zauj, zauja, ibn, bint, ibn_ibn, bint_ibn, ibn_ibn_ibn, ab, umm, jadd, akh, ukht, akh_ab, ukht_ab, akh_umm, ukht_umm } — har waris ki ginti
  * Output: { status, groups[], aslMasla, mukhtasar, tasheeh, steps[], flags[] }
  * Abhi nahi (⏳): allati bhai behan, jadda, chacha waghera, awl ke poore qawaid,
  *   umariyyatain, munasakha, zawil arham, hamal, mafqood.
@@ -41,6 +41,8 @@
     jadd:     { ur: 'جدِ صحیح (دادا)',     ro: 'Jadd-e-saheeh (dada)', en: 'Paternal grandfather', ar: 'الجد الصحيح',    sex: 'm', nasabi: true },
     akh:      { ur: 'حقیقی بھائی',         ro: 'Haqiqi bhai',          en: 'Full brother',         ar: 'الأخ الشقيق',    sex: 'm', nasabi: true },
     ukht:     { ur: 'حقیقی بہن',          ro: 'Haqiqi behan',         en: 'Full sister',          ar: 'الأخت الشقيقة',  sex: 'f', nasabi: true },
+    akh_ab:   { ur: 'علاتی بھائی',        ro: 'Allati bhai',          en: 'Paternal half-brother', ar: 'الأخ لأب',      sex: 'm', nasabi: true },
+    ukht_ab:  { ur: 'علاتی بہن',         ro: 'Allati behan',         en: 'Paternal half-sister', ar: 'الأخت لأب',      sex: 'f', nasabi: true },
     akh_umm:  { ur: 'اخیافی بھائی',       ro: 'Akhyafi bhai',         en: 'Maternal brother',     ar: 'الأخ لأم',       sex: 'm', nasabi: true },
     ukht_umm: { ur: 'اخیافی بہن',         ro: 'Akhyafi behan',        en: 'Maternal sister',      ar: 'الأخت لأم',      sex: 'f', nasabi: true }
   };
@@ -64,7 +66,7 @@
     const hasMaleChild = c('ibn') + c('ibn_ibn') + c('ibn_ibn_ibn') > 0;
     const hasUsoolMale = c('ab') + c('jadd') > 0;                                   // akhyafi ke liye usool = baap, jadd-e-saheeh
     const siblings = c('akh_umm') + c('ukht_umm');
-    const allSiblings = siblings + c('akh') + c('ukht');                            // maa ke suddus ke liye — har qism ke bhai behan
+    const allSiblings = siblings + c('akh') + c('ukht') + c('akh_ab') + c('ukht_ab');                            // maa ke suddus ke liye — har qism ke bhai behan
     const hasFemaleChild = c('bint') + c('bint_ibn') > 0;
     steps.push('Aulad: ' + (hasChild ? 'maujood' : 'nahi') + (hasMaleChild ? ' (muzakkar bhi)' : '')); S(hasMaleChild ? 'child_male' : hasChild ? 'child_yes' : 'child_no');
 
@@ -80,6 +82,15 @@
     // Haqiqi bhai/behan (D12 haal 1): usool (baap, dada) ya muzakkar furoo → mahjoob
     ['akh', 'ukht'].forEach(k => { if (c(k) && (hasMaleChild || hasUsoolMale)) { g[k].blocked = true; g[k].why.push('full_sibling_blocked'); } });
     if ((c('akh') || c('ukht')) && (hasMaleChild || hasUsoolMale)) { steps.push('Haqiqi bhai behan mahjoob — baap/dada ya muzakkar aulad maujood'); S('full_sibling_blocked'); }
+    // Allati bhai/behan (D13): haqiqi ke baad — ek waste (baap) ka rishta
+    const fullSisterAsabaMaalGhair = c('ukht') && !hasMaleChild && !hasUsoolMale && !c('akh') && (c('bint') + c('bint_ibn') > 0);
+    ['akh_ab', 'ukht_ab'].forEach(k => {
+      if (!c(k)) return;
+      if (hasMaleChild || hasUsoolMale || c('akh')) { g[k].blocked = true; g[k].why.push('allati_blocked_males'); }        // mahjoob bil-zukoor
+      else if (fullSisterAsabaMaalGhair) { g[k].blocked = true; g[k].why.push('allati_blocked_sister_asaba'); }           // haqiqi behan asaba ma'al-ghair
+    });
+    if (c('ukht_ab') && !g.ukht_ab.blocked && c('ukht') >= 2 && !c('akh_ab')) { g.ukht_ab.blocked = true; g.ukht_ab.why.push('allati_blocked_two_sisters'); }   // sulusan poora — mahjoob bil-inath
+    if (['akh_ab', 'ukht_ab'].some(k => g[k] && g[k].blocked)) { steps.push('Allati bhai/behan mahjoob'); S('allati_blocked'); }
     // Poti: 2+ betiyan → mahjoob, jab tak barabar (pota) ya neeche (parpota) koi muzakkar na ho (D11 haal 5–6)
     if (c('bint_ibn') && !c('ibn') && c('bint') >= 2 && !c('ibn_ibn') && !c('ibn_ibn_ibn')) { g.bint_ibn.blocked = true; g.bint_ibn.why.push('poti_blocked_two_daughters'); }
 
@@ -130,6 +141,15 @@
       else { g.ukht.furz = F(2, 3); g.ukht.why.push('sisters_multi'); }
     }
 
+    // Allati behan (D13, 7 ahwal): bil-ghair (allati bhai) · ma'al-ghair · suddus (ek haqiqi behan ke saath) · nisf · sulusan
+    if (live('ukht_ab')) {
+      if (c('akh_ab')) { g.ukht_ab.asaba = true; g.ukht_ab.why.push('allati_sister_with_brother'); }
+      else if (hasFemaleChild) { g.ukht_ab.asaba = true; g.ukht_ab.why.push('allati_sister_maal_ghair'); }
+      else if (c('ukht') === 1) { g.ukht_ab.furz = F(1, 6); g.ukht_ab.why.push('allati_sister_takmila'); }
+      else if (c('ukht_ab') === 1) { g.ukht_ab.furz = F(1, 2); g.ukht_ab.why.push('allati_sister_single'); }
+      else { g.ukht_ab.furz = F(2, 3); g.ukht_ab.why.push('allati_sisters_multi'); }
+    }
+
     // Akhyafi (kalala)
     if (siblings && !(hasChild || hasUsoolMale)) {   // mayyit kalala
       const share = siblings === 1 ? F(1, 6) : F(1, 3);
@@ -145,6 +165,8 @@
     else if (father && g[father].asaba) asabaKeys = [father];
     else if (live('akh')) { asabaKeys = ['akh']; g.akh.asaba = true; g.akh.why.push('brother_residuary'); if (live('ukht')) asabaKeys.push('ukht'); }   // darja 3
     else if (live('ukht') && g.ukht.asaba) { asabaKeys = ['ukht']; steps.push("Haqiqi behan betiyon/potiyon ke saath — asaba ma'al-ghair"); S('sister_maal_ghair'); }
+    else if (live('akh_ab')) { asabaKeys = ['akh_ab']; g.akh_ab.asaba = true; g.akh_ab.why.push('allati_brother_residuary'); if (live('ukht_ab')) asabaKeys.push('ukht_ab'); }
+    else if (live('ukht_ab') && g.ukht_ab.asaba) { asabaKeys = ['ukht_ab']; steps.push("Allati behan betiyon/potiyon ke saath — asaba ma'al-ghair"); S('allati_maal_ghair'); }
     asabaKeys.forEach(k => { g[k].weight = HEIRS[k].sex === 'm' && asabaKeys.length > 1 ? 2 : 1; });
     if (asabaKeys.length > 1) { steps.push('Asaba mein bhai behan — lil-zakari misl hazz al-unsayain (2:1)'); S('ratio_2_1'); }
 
@@ -214,6 +236,6 @@
     return { status: 'ok', groups, aslMasla: asl, awlBase, mukhtasar, tasheeh, steps, stepKeys, flags, hasChild };
   }
 
-  const api = { solve, HEIRS, F, str, cmp, version: '0.4.0 (Day 1-12, takhti)' };
+  const api = { solve, HEIRS, F, str, cmp, version: '0.5.0 (Day 1-13, takhti)' };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.MeeraasEngine = api;
 })(typeof self !== 'undefined' ? self : this);
