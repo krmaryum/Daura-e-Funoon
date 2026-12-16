@@ -1,0 +1,32 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Correct intro line?	thulāthī-ye mujarrad rā shash abwāb mashhūr ast — no 'az'.
+What gets dropped daily in ṣarf ṣaghīr?	wa-l-muʾannathu minhu — the word 'minhu'.
+How to say 'duwwum'?	ḍammah on dāl, ḍammah and shaddah on wāw.
+How many forms in li-tusmaʿ (passive 2nd-person command)?	6 — 2nd person only (not 8).
+Condition for reciting?	Not one letter more or less — the wāw exactly where it is.
+Who may recite?	Anyone, seniors too — raise your hand first.
+Place-noun couplet?	ẓarf-e yafʿil mafʿil ast illā ze nāqiṣ ay Kamāl / waz ghayr-e yafʿil mafʿal ast illā ze abwāb-e mithāl.
+Seven-categories couplet?	ṣaḥīḥ ast o mithāl ast o muḍāʿaf / lafīf o nāqiṣ o mahmūz o ajwaf.
+How well should the couplets be known?	Like Qul huwa Allāh — at all times.
+Pattern of Bab 4?	faʿala yafʿalu — fatḥah on the ʿayn in past and present.
+Example of Bab 4?	al-fatḥ — to open: fataḥa yaftaḥu fatḥan.
+Doer and done-to of fataḥa?	fātiḥ · maftūḥ.
+Passive past and present of fataḥa?	futiḥa · yuftaḥu.
+Command forms in ṣaghīr?	iftaḥ, li-tuftaḥ, li-yaftaḥ, li-yuftaḥ.
+Prohibition forms in ṣaghīr?	lā taftaḥ, lā tuftaḥ, lā yaftaḥ, lā yuftaḥ.
+Place noun of fataḥa?	maftaḥ, plural mafātiḥ.
+Why maftaḥ with fatḥah?	The present yaftaḥu has fatḥah on its ʿayn → mafʿal.
+Instrument nouns of fataḥa?	miftaḥ, miftaḥah, miftāḥ — plurals mafātiḥ, mafātīḥ.
+Elative of fataḥa?	aftaḥ (pl. afātiḥ) · feminine futḥā, futḥayāt, futaḥ.
+Other name of bāb fataḥa?	bāb manaʿa — manaʿa yamnaʿu; only the name differs.
+Condition of bāb fataḥa (margin note)?	Its ʿayn or lām must be a throat letter.
+The 6 throat letters?	ʾ (hamzah), h, ḥ, kh, ʿ, gh.
+Where is the throat letter in fataḥa and manaʿa?	The lām — ḥ and ʿ.
+What kind of phrase is 'ʿayn-e-kalimah'?	An iḍāfah — 'the ʿayn of the word'.
+Is every throat-letter verb in Bab 4?	No — necessary, not sufficient (dakhala yadkhulu is Bab 2).
+Difference between Bab 3 and Bab 4?	Only the active past — samiʿa (kasrah) / fataḥa (fatḥah).
+How to memorise conjugations?	Revise from the start every day.
+Where to check attendance?	The student portal — if wrong, give the day and your Zoom name.
