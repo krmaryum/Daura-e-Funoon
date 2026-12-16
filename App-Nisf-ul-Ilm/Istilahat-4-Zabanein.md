@@ -230,4 +230,15 @@
 | `mahjoob_bil_inath` | محجوب بالاناث | Mahjoob bil-inath | Excluded by females | محجوب بالإناث |
 | `takmila` | تکملۂ ثلثین | Takmila lil-sulusain | Completing two-thirds | تكملة للثلثين |
 
+### Day 14 (16 Dec 2026) — maa ke ahwal
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `suls_baqi` | ثلثِ باقی بعد فرضِ احد الزوجین | Sulus-e-baqi ba'd farz-e-ahad-iz-zaujain | One-third of the remainder after the spouse's share | ثلث ما يبقى بعد فرض أحد الزوجين |
+| `suls_kul` | ثلث الکل | Sulus-ul-kul | One-third of the whole estate | ثلث الكل |
+| `umariyyatain` | عمریتین | Umariyyatain | The two ʿUmarī cases | العمريتان |
+| `abawain` | ابوین | Abawain | Both parents | الأبوين |
+| `tarafain` | طرفین | Tarafain | Imam Abu Hanifa and Imam Muhammad | الطرفان |
+| `mahroom_istilahi` | محروم (اصطلاحی) | Mahroom (istilahi) | Disqualified (slave, killer, other religion) | محروم |
+
 > Yeh list har Meeraas sabaq ke saath barhti rahegi.

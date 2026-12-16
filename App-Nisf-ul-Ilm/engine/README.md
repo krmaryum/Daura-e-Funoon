@@ -1,4 +1,4 @@
-# Hisaab Engine — v0.5 (Day 1–13, takhti · allati)
+# Hisaab Engine — v0.6 (Day 1–14, takhti · allati · umariyyatain)
 
 **Roman Urdu:** Meeraas ka hisaab lagane wala engine (Hanafi / Al-Siraji). Hisse **fraction** mein — decimal nahi.
 **English:** The inheritance calculation engine. Shares are kept as exact fractions.
@@ -20,6 +20,13 @@
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
+## v0.6 — Maa ke 3 ahwal · umariyyatain · 16 Dec 2026
+- **Umariyyatain ab engine mein** (pehle sirf note tha): zauj/zauja + maa + **baap** → maa ko **baqi ka sulus** — zauj ke saath 1/6, zauja ke saath 1/4 · takhti par «**Sulus-e-baqi (1/6)**»
+- Baap ki jagah **dada** → maa **sulus-ul-kul** (tarafain, alaihil fatwa; Imam Abu Yusuf ka qaul note mein)
+- Tarteeb: pehle aulad, phir **2 bhai behan** (kisi bhi qism ke, mahjoob hon tab bhi), phir baap + zauj/zauja
+- D14 takhti ke 11 masail: **K-1…K-10** ✅ · L-5, L-6, L-9, L-11 tajweez → **ustad ✅** · umariyyatain tajweez **U-1…U-5**
+- **Test:** ustad **63/63 ✅** · takhti **88/88 ✅**
+
 ## v0.5.1 — Jawab mukammal jumlon mein (fatwa ke andaaz par) · 15 Dec 2026
 - Takhti aur aasaan qadam ke **neeche** naya hissa **📜 Jawab** — darul-ifta ke fatwon ki tarz par: «الجواب حامداً ومصلياً» · pehle **tajheez-o-takfeen, qarz, wasiyyat (1/3 tak)** · phir «baqi kul tarka **F** barabar hisson mein»
 - **Point ba point**, har waris ke liye poora jumla: «Umm (maa) ko 4 hisse milenge — yaani kul tarke ka 4/27 (14.81%). Wajah: … Raqam: …» · mahjoob: «… ko kuch nahi milega (mahjoob). Wajah: …»
@@ -40,7 +47,10 @@
 - Akhyafi bhai behan takhti par **ek khana** (sulus/sudus mil kar) · asaba mein larki pehle, larka baad (takhti ki tarah)
 - **Tasdeeq:** `run-tests.js` har masle ki takhti ko engine se milata hai — **56/56 ✅** (49 ustad ke tareeqe par; 7 mein «radd + miyan/biwi» — tareeqa aage aayega, is liye sirf natija)
 
-## Test ka natija (15 Dec 2026)
+## Test ka natija (16 Dec 2026)
+**Ustad sahib ke 63 masail: 63 ✅** (D14: K-1…K-10, L-5, L-6, L-9, L-11) · takhti 88/88
+
+### 15 Dec 2026
 **Ustad sahib ke 49 masail: 49 ✅** (D13: H-3, H-6…H-9, H-13…H-16 takhti se pakke) · tajweez: P-4, P-9, H-1, H-2, H-4, H-5, H-10…H-12, L-1…L-13 · 1 pending (⏳ Z-11) · takhti 73/73
 
 ### Pichla (14 Dec 2026)

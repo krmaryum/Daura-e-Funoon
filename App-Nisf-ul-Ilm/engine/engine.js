@@ -3,7 +3,7 @@
  * Input:  { zauj, zauja, ibn, bint, ibn_ibn, bint_ibn, ibn_ibn_ibn, ab, umm, jadd, akh, ukht, akh_ab, ukht_ab, akh_umm, ukht_umm } — har waris ki ginti
  * Output: { status, groups[], aslMasla, mukhtasar, tasheeh, steps[], flags[] }
  * Abhi nahi (⏳): allati bhai behan, jadda, chacha waghera, awl ke poore qawaid,
- *   umariyyatain, munasakha, zawil arham, hamal, mafqood.
+ *   munasakha, zawil arham, hamal, mafqood.  (umariyyatain D14 se shamil)
  * Tayyar karda: Muhammad Khalid Khan — taleemi madad, fatwa nahi.
  */
 (function (root) {
@@ -103,8 +103,12 @@
     if (live('umm')) {
       if (hasChild || allSiblings >= 2) { g.umm.furz = F(1, 6); g.umm.why.push('mother_sixth'); }
       else {
-        g.umm.furz = F(1, 3); g.umm.why.push('mother_third');
-        if ((c('zauj') || c('zauja')) && c('ab')) flags.push('umariyyatain');   // maa ko baqi ka sulus — abhi nahi padha
+        if ((c('zauj') || c('zauja')) && c('ab')) {
+          // D14: «ثلث ما يبقى بعد فرض أحد الزوجين» — zauj/zauja + maa + BAAP (dada nahi — tarafain, alaihil fatwa)
+          const spouse = c('zauj') ? F(1, 2) : F(1, 4);
+          g.umm.furz = mul(sub(F(1, 1), spouse), F(1, 3)); g.umm.why.push('mother_third_of_rest');
+          flags.push('umariyyatain'); steps.push('Umariyyatain: maa ko zauj/zauja ke hisse ke baad baqi ka sulus'); S('umariyyatain');
+        } else { g.umm.furz = F(1, 3); g.umm.why.push('mother_third'); }   // sulus-ul-kul
       }
     }
 
@@ -236,6 +240,6 @@
     return { status: 'ok', groups, aslMasla: asl, awlBase, mukhtasar, tasheeh, steps, stepKeys, flags, hasChild };
   }
 
-  const api = { solve, HEIRS, F, str, cmp, version: '0.5.0 (Day 1-13, takhti)' };
+  const api = { solve, HEIRS, F, str, cmp, version: '0.6.0 (Day 1-14, takhti, umariyyatain)' };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.MeeraasEngine = api;
 })(typeof self !== 'undefined' ? self : this);

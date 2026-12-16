@@ -9,9 +9,9 @@
 
 | Phase | Kya | Status |
 |---|---|---|
-| 1 | Qawaid aur masail jama karna (har Meeraas sabaq ke saath) | 🔄 Jari — Day 1-13 done (Masail Bank: 49 hal / 73) |
+| 1 | Qawaid aur masail jama karna (har Meeraas sabaq ke saath) | 🔄 Jari — Day 1-14 done (Masail Bank: 63 hal / 88) |
 | 2 | Maujooda apps se muqabla | ⏳ Course ke baad |
-| 3 | Hisaab engine (hajb, furooz, asaba, awl, radd, tasheeh) | 🔄 Shuru — v0.5: Ustad ke 49/49 masail ✅ · poti ke 6 ahwal · haqiqi aur **allati** bhai/behan · **takhti (rough work) + aasaan qadam + PNG/PDF** ([engine/](engine/README.md)) |
+| 3 | Hisaab engine (hajb, furooz, asaba, awl, radd, tasheeh) | 🔄 Shuru — v0.6: Ustad ke 63/63 masail ✅ · poti ke 6 ahwal · haqiqi aur **allati** bhai/behan · **maa ke 3 ahwal (umariyyatain)** · **takhti (rough work) + aasaan qadam + PNG/PDF** ([engine/](engine/README.md)) |
 | 4 | Test: Ustad sahib ke masail — 100% match | ⏳ |
 | 5 | Ulama ki jaanch → release (web app, phir Android) | ⏳ |
 
@@ -41,7 +41,7 @@ One language switch for the whole app; the engine returns keys, so every result 
 | [Masail-Bank.md](Masail-Bank.md) | Test problems + teacher's answers | Test ke masail + Ustad sahib ka hal |
 | [Apps-Muqabla.md](Apps-Muqabla.md) | Survey of existing apps | Maujooda apps ka jaiza |
 | [Istilahat-4-Zabanein.md](Istilahat-4-Zabanein.md) | Term list in 4 languages | Istilahat 4 zabanon mein |
-| [engine/](engine/README.md) | Calculation engine v0.5 + board-style working + tests (`test.html`) | Hisaab engine v0.5 (takhti, allati) + test page |
+| [engine/](engine/README.md) | Calculation engine v0.6 + board-style working + tests (`test.html`) | Hisaab engine v0.6 (takhti, allati, umariyyatain) + test page |
 | [GUIDE-English.md](GUIDE-English.md) | Step-by-step build guide (English) | App banane ki guide (English) |
 | [GUIDE-Roman-Urdu.md](GUIDE-Roman-Urdu.md) | Step-by-step build guide (Roman Urdu) | App banane ki guide (Roman Urdu) |
 

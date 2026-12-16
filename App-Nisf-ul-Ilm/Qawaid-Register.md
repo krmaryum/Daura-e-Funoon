@@ -150,6 +150,14 @@ Rule: `mahroom = qisas || kaffara` → types 1-4. Kaffara: ghulam azad ya 60 mus
 | 49 | **Fa'ida (D13):** haqiqi behan **asaba** ban jaye (bil-ghair ya ma'al-ghair) → allati behan **aur allati bhai dono** mahjoob | ✅ `allati_blocked_sister_asaba` |
 | 50 | **Haqiqi bhai allati behan ko asaba nahi banata (D13 sawal):** «apne **barabar** wale ko asaba banata hai» — allati ka darja neeche | ✅ (allati mahjoob) |
 | 51 | **Beti + allati behan + allati bhai (D13 sawal):** allati bhai ke saath **bil-ghair** — ma'al-ghair ki zaroorat na rahi | ✅ L-11 |
+| 52 | **Zawil furooz aur asaba ki haisiyat (D14 sawal):** 2 haqiqi behnon ko sulusan **zawil furooz** ki haisiyat se; allati behan allati bhai ke saath **doosre darje** (asaba) mein chali gayi — baqi le leti hai | ✅ L-5 |
+| 53 | **Mahjoob vs mahroom (D14):** lughatan ek; **istilahi mahroom** = ghulam, qatil-e-moorith, ikhtilaf-e-deen — sawal hal karte waqt **«mahjoob»** likhein «taake koi ishkal na kare» | ✅ app «Mahjoob» |
+| 54 | **Akhyafi ke qawaneen alag (D14):** 2:1 nahi · maa (waasta) ke hote hue bhi hissa · haqiqi/allati ke sulusan mein shamil nahi — «nasb baap se chalta hai» | ✅ |
+| 55 | **Kasr se bachna (D14):** «ilm-e-meeras mein kasr se bacha jata hai — poora poora hissa mile» — is liye zarb | ✅ takhti |
+| 56 | **Maa ke 3 ahwal (D14):** (1) **suddus** — aulad (beta, beti, pota, poti … neeche tak) ya **kisi bhi qism ke 2 bhai behan** (haqiqi/allati/akhyafi, mazkar/muannas, mila jula) · (2) **sulus-e-baqi ba'd farz-e-ahad-iz-zaujain** — zauj/zauja + **baap** · (3) **sulus-ul-kul** — baqi sab soorton mein | ✅ v0.6 |
+| 57 | **Maa ke ahwal ki tarteeb (D14):** pehle **aulad**, phir **2 bhai behan**, phir **baap + zauj/zauja** — «aqall (suddus) yaqeeni» | ✅ (U-4) |
+| 58 | **Baap ki jagah dada (Siraji):** maa ko **sulus-ul-kul** — Imam Abu Yusuf: sulus-e-baqi · fatwa **tarafain** par | ✅ (U-3) |
+| 59 | **Saqoot (Siraji):** haqiqi aur allati — beta, pota (neeche tak), baap (bil-ittifaq), **dada (Imam Abu Hanifa — alaihil fatwa)** · allati — haqiqi bhai, aur haqiqi behan jab asaba ban jaye | ✅ |
 
 ## 9. ⏳ Abhi aana hai
 Asl-e-masla ke poore qawaid, awl, radd ka tareeqa, tasheeh ke qawaid, takhrij, munasikha, zawil arham ki tarteeb, maa / jadda / behnon ke ahwal (akhyafi ✅ D9, zauj/zauja/bint ✅ D10, poti ✅ D11, haqiqi behan ✅ D12), awl (Z-11 mein zaroorat) (D8 mein sirf hukm suna: biwi aulad ke saath 1/8, maa 1/3), hamal / mafqood / ghareeq waghera.

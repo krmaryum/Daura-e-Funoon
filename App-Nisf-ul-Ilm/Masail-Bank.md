@@ -49,7 +49,7 @@
 | P-9 | Bint-ul-ibn | Bint-ul-ibn, bint, ibn ibn-ul-ibn (parpota) | 📝 tajweez: masla **6**: beti **3** · poti suddus **1** (asar nahi — hissa mil raha hai) · parpota asaba **2** | 1/2 · 1/6 · 1/3 | 📝 |
 | T-1 | Tashbib | 3 fariq (PDF ka aakhri naqsha) | | | |
 
-Total: **44 masail** (+6 extra). **49 hal ho chuke (B-1…B-4, J-1…J-5, A-1…A-7, Z-1…Z-7, Z-9, Z-10, N-1…N-8, P-1…P-3, P-5…P-8, H-3, H-6…H-9, H-13…H-16)** · P-4, P-9, H-1, H-2, H-4, H-5, H-10…H-12 aur L-1…L-13 (allati) ki tajweez (📝) — Ustad sahib se milani hai. Aage ke sabaq ke masail yahin add honge.
+Total: **44 masail** (+6 extra). **63 hal ho chuke (B-1…B-4, J-1…J-5, A-1…A-7, Z-1…Z-7, Z-9, Z-10, N-1…N-8, P-1…P-3, P-5…P-8, H-3, H-6…H-9, H-13…H-16, L-5, L-6, L-9, L-11, K-1…K-10)** · P-4, P-9, H-1, H-2, H-4, H-5, H-10…H-12, baqi L aur U-1…U-5 (umariyyatain) ki tajweez (📝) — Ustad sahib se milani hai. Aage ke sabaq ke masail yahin add honge.
 
 > Day 6 (2 Dec 2026): koi naya hal kiya hua masla nahi — Ustad sahib ne kaha mahjoob ke asar ki misalein aage aayengi.
 
@@ -164,13 +164,40 @@ Total: **44 masail** (+6 extra). **49 hal ho chuke (B-1…B-4, J-1…J-5, A-1…
 | L-2 | 2 allati behnein | Sulusan + radd → sara maal | 1 | 📝 |
 | L-3 | Ukht, ukht_ab | Haqiqi nisf · allati **suddus** (takmila) → 6 radd 4: 3 : 1 | 3/4 · 1/4 | 📝 |
 | L-4 | 2 ukht, ukht_ab | Allati **mahjoob bil-inath** (sulusan poora) | 1 · 0 | 📝 |
-| L-5 | 2 ukht, ukht_ab, akh_ab | Haqiqi sulusan · baqi allati 2:1 → 9: 6 · 1 · 2 | 2/3 · 1/9 · 2/9 | 📝 |
-| L-6 | Bint, ukht, ukht_ab | Haqiqi behan ma'al-ghair → allati mahjoob | 1/2 · 1/2 · 0 | 📝 |
+| L-5 | 2 ukht, ukht_ab, akh_ab | Haqiqi sulusan · baqi allati 2:1 → 9: 6 · 1 · 2 | 2/3 · 1/9 · 2/9 | ✅ D14 |
+| L-6 | Bint, ukht, ukht_ab | Haqiqi behan ma'al-ghair → allati mahjoob | 1/2 · 1/2 · 0 | ✅ D14 |
 | L-7 | Bint, ukht_ab | Allati behan **asaba ma'al-ghair** | 1/2 · 1/2 | 📝 |
 | L-8 | Akh, ukht_ab | Haqiqi bhai → allati **mahjoob bil-zukoor** | 1 · 0 | 📝 |
-| L-9 | Bint, ukht, akh_ab | Haqiqi behan ma'al-ghair → **allati bhai bhi mahroom** (fa'ida) | 1/2 · 1/2 · 0 | 📝 |
+| L-9 | Bint, ukht, akh_ab | Haqiqi behan ma'al-ghair → **allati bhai bhi mahroom** (fa'ida) | 1/2 · 1/2 · 0 | ✅ D14 |
 | L-10 | Ukht_ab, akh_ab | Asaba bil-ghair — masla 3: 1 : 2 | 1/3 · 2/3 | 📝 |
-| L-11 | Bint, ukht_ab, akh_ab | **Sawal ka jawab (D13):** bil-ghair — «ma'al-ghair ki zaroorat na rahi» → 6: 3 · 1 · 2 | 1/2 · 1/6 · 1/3 | 📝 |
+| L-11 | Bint, ukht_ab, akh_ab | **Sawal ka jawab (D13):** bil-ghair — «ma'al-ghair ki zaroorat na rahi» → 6: 3 · 1 · 2 | 1/2 · 1/6 · 1/3 | ✅ D14 |
 | L-12 | Zauj, ukht, ukht_ab | 1/2 + 1/2 + 1/6 → 6 **awl 7** | 3/7 · 3/7 · 1/7 | 📝 |
 | L-13 | Umm, ukht, ukht_ab | Maa suddus (2 behnein) · nisf · suddus → 6 **radd 5** | 1/5 · 3/5 · 1/5 | 📝 |
+
+> **Day 14 (16 Dec 2026):** takhti par **11 masail** (haqiqi + allati behnein) → hamari D13 tajweez **L-5, L-6, L-9, L-11 match** ✅; naye **K-1…K-10** · **Maa ke 3 ahwal** parhe → **umariyyatain** engine mein (v0.6) · tajweez **U-1…U-5**.
+
+### Haqiqi aur allati behnein — Day 14 takhti
+
+| ID | Waris | Ustad sahib ki takhti | App | Match? |
+|---|---|---|---|---|
+| K-1 | Bint, ibn, 2 ukht | Masla 3: beti bil-ghair 1 · beta 2 · behnein mahjoob | 1/3 · 2/3 · 0 | ✅ D14 |
+| K-2 | Ukht_ab, ab, ukht_umm | Masla 1: baap asaba · allati aur akhyafi mahroom | 0 · 1 · 0 | ✅ D14 |
+| K-3 | 2 ukht, ukht_ab, jadd | Masla 1: jadd asaba · sab mahjoob («haqiqi mahjoob to allati bitareeq-e-aula») | 0 · 0 · 1 | ✅ D14 |
+| K-4 | Zauj, 2 ukht_ab, poti | 4 × 2 = 8: zauj 2 · allati (ma'al-ghair) 2 · poti 4 | 1/4 · 1/4 · 1/2 | ✅ D14 |
+| K-5 | Bint, 2 ukht, 2 ukht_ab | Masla 2: beti 1 · haqiqi (ma'al-ghair) 1 · allati mahjoob | 1/2 · 1/2 · 0 | ✅ D14 |
+| K-6 | Ukht, ukht_ab, ukht_umm | **«6 radd 5»**: haqiqi nisf 3 · allati suddus 1 · akhyafi suddus 1 | 3/5 · 1/5 · 1/5 | ✅ D14 |
+| K-7 | Ab, jadd, ibn, ukht, akh_ab | Masla 6: baap suddus 1 · beta 5 · jadd (waasta), behan, allati bhai mahjoob | 1/6 · 0 · 5/6 · 0 · 0 | ✅ D14 |
+| K-8 | Zauja, bint, ukht, akh_ab | Masla 8: zauja 1 · beti 4 · haqiqi ma'al-ghair 3 · allati bhai mahroom | 1/8 · 1/2 · 3/8 · 0 | ✅ D14 |
+| K-9 | Zauj, poti, ukht_ab | Masla 4: zauj 1 · poti 2 · allati ma'al-ghair 1 | 1/4 · 1/2 · 1/4 | ✅ D14 |
+| K-10 | Akh, jadd, bint, 2 ukht_ab | Masla 6: jadd suddus + asaba (2+1) 3 · beti 3 — «aadhi jaidad dada, aadhi beti» | 0 · 1/2 · 1/2 · 0 | ✅ D14 |
+
+### Maa — umariyyatain (Day 14 — tajweez; engine v0.6)
+
+| ID | Waris | Tajweez (AI) | App | Match? |
+|---|---|---|---|---|
+| U-1 | Zauj, umm, ab | Zauj nisf · maa **baqi ka sulus** (1/2 × 1/3 = 1/6) · baap baqi → 6: 3 · 1 · 2 | 1/2 · 1/6 · 1/3 | 📝 |
+| U-2 | Zauja, umm, ab | Zauja rub' · maa baqi ka sulus (3/4 × 1/3 = 1/4) · baap baqi → 4: 1 · 1 · 2 | 1/4 · 1/4 · 1/2 | 📝 |
+| U-3 | Zauj, umm, jadd | Baap ki jagah **dada** → maa **sulus-ul-kul** (tarafain, alaihil fatwa) | 1/2 · 1/3 · 1/6 | 📝 |
+| U-4 | Zauj, umm, ab, 2 akh | **Pehle bhai behan dekho** — 2 bhai (khud mahjoob) → maa **suddus** | 1/2 · 1/6 · 1/3 · 0 | 📝 |
+| U-5 | Umm, akh_ab, ukht_umm | 2 bhai behan **mukhtalif qism** ke → maa suddus · akhyafi suddus · allati bhai baqi | 1/6 · 2/3 · 1/6 | 📝 |
 

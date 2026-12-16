@@ -40,6 +40,7 @@
     takhti:   { ro: 'Takhti (rough work)', ur: 'تختی (رف ورک)', en: 'Board (rough work)', ar: 'السبورة (المسودة)' },
     easy:     { ro: 'Aasaan qadam — kaise hal hua', ur: 'آسان قدم — کیسے حل ہوا', en: 'Easy steps — how it was solved', ar: 'خطوات سهلة — كيف حُلّت' },
     png:      { ro: '🖼️ Takhti tasveer (PNG)', ur: '🖼️ تختی تصویر (PNG)', en: '🖼️ Board image (PNG)', ar: '🖼️ صورة السبورة (PNG)' },
+    thBaqi:   { ro: 'Sulus-e-baqi', ur: 'ثلثِ باقی', en: 'third of the rest', ar: 'ثلث الباقي' },
     together: { ro: ' (mil kar)', ur: ' (مل کر)', en: ' (together)', ar: ' (مشتركاً)' },
     jawab:    { ro: 'Jawab — mukammal jumlon mein (fatwa ke andaaz par)', ur: 'جواب — مکمل جملوں میں (فتویٰ کے انداز پر)', en: 'Answer — in full sentences (fatwa style)', ar: 'الجواب — بجمل كاملة (على طريقة الفتوى)' },
     copyJ:    { ro: '📋 Jawab copy karein', ur: '📋 جواب کاپی کریں', en: '📋 Copy answer', ar: '📋 نسخ الجواب' },
@@ -158,6 +159,7 @@
     const haal = g => {
       if (g.kind === 'blocked') return W.blocked[lang];
       if (isAK(g)) return FN[akFrac][lang] + num(akFrac) + (AK.length > 1 || g.count > 1 ? W.together[lang] : '') + (g.kind === 'radd' ? W.plusRadd[lang] : '');
+      if (g.why.includes('mother_third_of_rest')) return W.thBaqi[lang] + num(E.str(g.furz));
       const fn = ((FN[E.str(g.furz)] || {})[lang] || '') + num(E.str(g.furz));
       if (g.kind === 'both') return fn + W.plusAsaba[lang];
       if (g.kind === 'radd') return fn + W.plusRadd[lang];
@@ -221,7 +223,7 @@
     P('heirs', { x: r.groups.map(g => nm(g, true)).join(sep) });
     cols.filter(g => g.kind === 'blocked').forEach(g => P('blocked', { h: nm(g), why: whyTxt(g) }));
     cols.forEach(g => {
-      const f = E.str(g.furz), fn = (FN[f] || {})[lang] || f;
+      const f = E.str(g.furz), fn = g.why.includes('mother_third_of_rest') ? W.thBaqi[lang] : ((FN[f] || {})[lang] || f);
       if (isAK(g)) { if (g === AK[0]) P('akh', { h: AK.map(x => nm(x, true)).join(' + '), n: FN[akFrac][lang], f: ltr(akFrac) }); return; }
       if (g.kind === 'furz' || g.kind === 'radd' || g.kind === 'fallback') P('furz', { h: nm(g, true), n: fn, f: ltr(f) });
       else if (g.kind === 'both') P('both', { h: nm(g) });
