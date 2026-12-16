@@ -1,0 +1,36 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+What to recite daily?	Every bāb from the start + the kabīr of the latest bāb.
+How well to know the first line and couplets?	Like Qul huwa Allāh — even when woken from sleep.
+Pronounce 'shinīdan'?	Kasrah under the nūn — no shaddah.
+Pronounce 'ba-wazn'?	ba-wazn-e — kasrah under the nūn (iḍāfah).
+What comes before aẓ-ẓarfu minhu?	A wāw — wa-ẓ-ẓarfu minhu.
+Between maḍāribu and maḍārību?	A wāw — maḍāribu wa-maḍārību.
+Tanwīn on manāṣiru?	No — manāṣiru.
+How many forms in li-tuftaḥ?	Six (not eight).
+Other name of bāb ʿalima?	Bāb samiʿa.
+Other name of bāb fataḥa?	Bāb manaʿa.
+Pattern of Bab 5?	faʿila yafʿilu — kasrah on the ʿayn in past and present.
+Example of Bab 5?	ḥasiba yaḥsibu — to think, suppose.
+Doer and done-to of ḥasiba?	ḥāsib · maḥsūb.
+Passive of ḥasiba?	ḥusiba yuḥsabu.
+Command forms of ḥasiba in ṣaghīr?	iḥsib, li-tuḥsab, li-yaḥsib, li-yuḥsab.
+Place noun of ḥasiba and why?	maḥsib — yafʿil gives mafʿil (the couplet).
+Instrument nouns of ḥasiba?	miḥsab, miḥsabah, miḥsāb.
+Elative of ḥasiba?	aḥsab · feminine ḥusbā.
+The command is formed from?	The six second-person present forms.
+First step?	Drop the present prefix (tā).
+When is the connecting hamzah added?	When the next letter has sukūn — Arabic never starts with sukūn.
+When is no hamzah needed?	When the next letter already has a vowel.
+Hamzah with kasrah when?	The ʿayn has fatḥah or kasrah — iḍrib, iftaḥ.
+Hamzah with ḍammah when?	The ʿayn has ḍammah — unṣur.
+Fatḥah on the connecting hamzah?	Never.
+The command's ending?	The final ḍammah becomes sukūn.
+What happens to the case nūn?	It drops — iḍribā, iḍribū, iḍribī, iḍribā.
+Why doesn't the nūn of iḍribna drop?	It's a pronoun, not a case nūn.
+An alif carrying a vowel is really?	A hamzah — it only looks like an alif.
+Example of a word starting with sukūn (another language)?	School — impossible in Arabic.
+What follows the plural wāw in writing?	An alif — ḍarabū; to distinguish it from the conjunction wāw.
+What's tomorrow?	Two tables each — memorise Bab 5's kabīr.
