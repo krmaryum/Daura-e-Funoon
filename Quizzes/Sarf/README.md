@@ -25,7 +25,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 11 | Bari bari sunana, wao aur tanween ki islahat, Bab 2 fa'ala yaf'ulu nasara yansuru sarf-e-sagheer, homework 14 gardanen, sarf ki targheeb, nisbat ke waqiat | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day11-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day11-Flashcards.html) |
 | Day 12 | Sunane ke usool, zarf ka qanoon (maf'il/maf'al), she'r 'zarf-e yaf'il', istisna naqis/mithal, Bab 3 fa'ila yaf'alu sami'a, Bab 'alima, Arabi yaad karne ka tareeqa | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day12-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day12-Flashcards.html) |
 | Day 13 | Gardanein sunna, ibarat ki ghaltiyan (ra shash abwab, minhu, duwwum), do she'r, Bab 4 fataha yaftahu (bab mana'a), huroof-e-halqi, sarf-e-kabeer, haziri | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day13-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day13-Flashcards.html) |
-| Day 14 | Gardanein, talaffuz ki islah (shinidan, ba-wazn-e, manasiru, waw), abwab ke doosre naam, Bab 5 hasiba yahsibu, amr ka qanoon (hamza-e-wasl, zer/pesh, jazm, noon-e-i'rabi), waw-e-jama ke baad alif | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day14-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day14-Flashcards.html) |
+| Day 14 | Gardanein, talaffuz ki islah (shinidan, ba-wazn-e, manasiru), abwab ke doosre naam, Bab 5 hasiba yahsibu, amr ka qanoon (hamza-e-wasl, zer/pesh, jazm, noon-e-i'rabi), waw-e-jama ke baad alif | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day14-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day14-Flashcards.html) |
 
 ## How it works
 
@@ -38,12 +38,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day14-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day15-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day14-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day15-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---
