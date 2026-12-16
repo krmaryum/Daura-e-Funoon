@@ -1,0 +1,41 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+When is 'Muhammad Abdullah' a diptote compound?	When the two are joined as one name.
+How is it read in Arabic?	muḥammad ʿabdullāh — the dāl of Muhammad with sukūn.
+Masculine — definition?	No feminine marker — rajulun.
+Feminine — definition?	Has a feminine marker — imraʾatun.
+How many feminine markers?	Four — pronounced tāʾ, short alif, long alif, implied tāʾ.
+Example of the pronounced tāʾ?	ṭalḥatun.
+Example of the short alif?	ḥublā.
+Example of the long alif?	ḥamrāʾu.
+Example of the implied tāʾ?	arḍun — originally arḍatun.
+Proof of the implied tāʾ?	The diminutive urayḍatun — the diminutive returns a noun to its origin.
+Real feminine?	Has a male animal counterpart — imraʾah (rajul), nāqah (jamal).
+Verbal feminine?	No male counterpart — ẓulmah, quwwah.
+Dual — definition and example?	Denotes two: singular + -āni / -ayni — rajulāni, rajulayni.
+Plural — definition?	Denotes more than two through a change in the singular.
+Visible change — examples?	rajul → rijāl · masjid → masājid.
+Assumed change — meaning?	No change in the letters — it is assumed.
+Example of an assumed change?	fulk — both singular and plural.
+fulk as singular — pattern?	Like qufl — its ḍammah is original.
+fulk as plural — pattern?	Like usd — its ḍammah is assumed.
+Why is usd's ḍammah 'incidental'?	Its singular asad has a fatḥah — we go by the singular.
+Which ḍammah distinguishes them?	The first letter's — not the final one.
+How to name a pronoun in tarkīb?	In full — '-ī, attached genitive pronoun, muḍāf ilayh'.
+A pronoun attached to a noun is?	Attached genitive (majrūr muttaṣil).
+How to say 'Allah' in tarkīb?	'The word Allāh'.
+Why is kalāmu llāh definite?	Annexed to a noun with al- — the word Allāh has al-.
+Translate aṣ-ṣawmu junnah.	Fasting is a shield — indefinite stays indefinite.
+Definite/indefinite are kinds of?	The noun — not the verb.
+ṣamtu l-jāhili sitruhu?	An ignorant man's silence is his veil.
+Pronoun in mustaghfirūn after naḥnu?	naḥnu — the preceding pronoun, not its own (hum).
+Origin of kanaztum?	kanaztumūhu.
+Which past forms hide the subject pronoun?	ḍaraba and ḍarabat — the other 10 show it.
+Subject of yaʿlamu in Allāhu yaʿlamu mā taṣnaʿūn?	huwa — making mā the subject ruins the meaning.
+mā taṣnaʿūn — parsing?	mā relative + ṣilah (pronoun omitted) = mafʿūl bih.
+Another analysis for mā / man?	Indefinite described (mawṣūfah).
+-kum in dhālikum?	Particle of address — not parsed; shows the addressee's number/gender.
+Translate wa-ʿamilu ṣ-ṣāliḥāt?	'and did good deeds' — as the form.
+When will the 16 kinds be finished?	Next four days (Mon–Thu), with ijrāʾ on the Qurʾān.
