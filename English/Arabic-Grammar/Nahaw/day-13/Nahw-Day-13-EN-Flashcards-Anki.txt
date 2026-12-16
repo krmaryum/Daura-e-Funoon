@@ -1,0 +1,45 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+7th kind of mabnī?	Allusive nouns (kināyāt) — plural of kināyah.
+Definition of kināyah?	A word pointing to something definite, but not explicitly.
+Two kinds of kināyah?	Vague number (kam, kadhā) · vague statement (kayta, dhayta).
+Two kinds of kam?	Interrogative and declarative.
+Interrogative kam — example?	kam dirhaman ʿindaka? — How many dirhams do you have?
+Declarative kam — example?	kam mālin anfaqtuhu — I spent a great deal of wealth.
+Tamyīz of interrogative kam?	Accusative (dirhaman).
+Tamyīz of declarative kam?	Genitive (mālin).
+Wrong translation of kam mālin anfaqtuhu?	'How much wealth did I spend?' — that makes it a question; it's a statement.
+Declarative kam separated from its tamyīz?	Tamyīz becomes accusative (Sharḥ Miʾat ʿĀmil).
+Is kam muʿrab or mabnī?	Mabnī on sukūn — even when muḍāf.
+kadhā is used for?	Statements only — ʿindī kadhā rajulan: I have so many men.
+kayta wa-dhayta — example?	samiʿtu kayta wa-dhayta — I heard such and such.
+8th kind of mabnī?	The built compound — aḥada ʿashara.
+Two kinds of noun?	Definite (maʿrifah) and indefinite (nakirah).
+Indefinite — definition and example?	For a non-specific thing — rajulun (some man), farasun (some horse).
+Seven kinds of definite noun?	Pronouns, proper names, demonstratives, relatives, by vocative, by al-, annexed to one of these.
+Which are 'mubhamāt'?	Demonstratives and relatives — they need a referent / ṣilah.
+Definite by vocative — example?	yā rajulu.
+Examples of the 7th kind?	ghulāmuhu, ghulāmu Zaydin, ghulāmu hādhā, ghulāmu lladhī ʿindī, ghulāmu r-rajul.
+Why no annexation to a vocative?	In yā ghulāma Zaydin the boy becomes the vocative; Zayd loses the front position.
+Why not ghulāmu yā Zaydin?	The yā would separate muḍāf and muḍāf ilayh — not allowed.
+Which book explains this in detail?	Kāfiyah.
+Five kinds of name?	Ism maḥḍ, laqab, kunyah, khiṭāb, takhalluṣ.
+Ism maḥḍ?	The name given at birth — Zayd, ʿUmar, Khālid.
+Laqab?	Describes a good or bad quality — Asadullāh, Sayfullāh.
+Kunyah?	Begins with ab, umm, ibn, bint … — Abu l-Qāsim, Umm Kulthūm, Ibn Masʿūd.
+Khiṭāb?	An honorific from a ruler or group — Ḥakīm al-Ummah, Shaykh al-Islām.
+Takhalluṣ?	A poet's short pen name — Saʿdī, Firdawsī.
+Muhammad Abdullah — which compound?	ʿAbdullāh is an iḍāfah; 'Muhammad' is added for blessing.
+kam dirhaman ʿindaka — parsing in short?	kam + dirhaman = mubtadaʾ · ʿindaka mafʿūl fīh of thābitun → khabar · nominal inshāʾ.
+ʿindaka — better parsed as?	Mafʿūl fīh of the implied thābitun.
+kam mālin anfaqtuhu — sentence type?	Verbal, khabar (teacher: kam mālin = object placed first).
+ʿindī kadhā rajulan — parsing?	ʿindī → thābitun → khabar muqaddam · kadhā + rajulan = mubtadaʾ muʾakhkhar · nominal khabar.
+kadhā wa-kadhā in malaktu kadhā wa-kadhā dirhaman?	maʿṭūf ʿalayh + maʿṭūf = mumayyaz; dirhaman tamyīz; together mafʿūl bih.
+When does an active participle act like a verb?	Leaning on mubtadaʾ, mawṣūf, mawṣūl, dhu l-ḥāl, interrogative hamzah or negation.
+idh in jiʾtuka idh ṭalaʿati sh-shams?	Adverb of time (not place) — I came to you when the sun rose.
+āṭīka idhā jāʾa Zayd?	I will come to you when Zayd comes — idhā gives a past verb future meaning.
+amsi, al-yawma, ghadan, baʿda ghadin?	Yesterday · today · tomorrow · the day after.
+ijlis ḥaythu jalasa Zayd?	Sit where Zayd sat.
+Origin of ḍaʿ?	iwḍaʿ → drop wāw (yaʿidu rule) → iḍaʿ → drop hamzah → ḍaʿ.
