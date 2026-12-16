@@ -24,7 +24,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 10 | Asma-e-mausoola, ma/man, dhu ta'iya, al-mausoola, ayy/ayyatun ki 4 halatein, tarkeeb ke usool, lughat, Tasheel-un-Nahw | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day10-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day10-Flashcards.html) |
 | Day 11 | Asma-e-af'al, asma-e-aswat, tarkeeb 67-76, zameer-e-fasl, aaid mahzoof, mausoof sifat ka pakka qaida, nasta'een ki ta'leel | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day11-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day11-Flashcards.html) |
 | Day 12 | Asma-e-zuroof (zaman 12, makan 4), 3 halatein, mata jab/kab, qatt/awd, sakin ko harkat (kasra asl), fa bar jaza, qad aflaha man zakkaha, lam jahd, khabar muqaddam, asma-e-af'al ke tarjume | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day12-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day12-Flashcards.html) |
-| Day 13 | Asma-e-kinayat (kam istifhamiya nasb / khabariya jarr, kaza, kayta wa zayta), murakkab-e-binai, marifa ki 7 qismein, nakira, naam ki 5 qismein, 4 tarkeebein, marifa bin-nida ki taraf izafat kyun nahi, mashq | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day13-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day13-Flashcards.html) |
+| Day 13 | Asma-e-kinayat (kam istifhamiya/khabariya, kaza, kayta wa zayta), murakkab-e-binai, marifa ki 7 qismein, nakira, naam ki 5 qismein, tarkeebein, marifa bin-nida ki taraf izafat kyun nahi, mashq | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day13-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day13-Flashcards.html) |
 
 ## How it works
 
@@ -37,12 +37,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day13-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day14-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Nahaw-Day13-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Nahaw-Day14-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---
