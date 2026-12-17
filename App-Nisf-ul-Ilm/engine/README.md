@@ -20,6 +20,9 @@
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
+## v0.8.2 — Zaban ki pattee · 17 Dec 2026
+- Zaban ka chhota sa dropdown neeche chhupa tha — ab **«Khud hisaab lagayen» ke bilkul oopar peeli pattee**: «🌐 Zaban · زبان · Language · اللغة» + 4 button (Roman Urdu · اردو · English · العربية); chuni hui zaban ka button neela
+
 ## v0.8.1 — Kitab ki mashq ke waris · 17 Dec 2026
 - Dada ka naam **«Ab-ul-ab (dada)» / «اب الاب (دادا)»** (pehle «Jadd-e-saheeh») — ahwal mein «jadd-e-saheeh» wazahat ke taur par baqi
 - Naye khaane: **«Ibn-ul-akh (bhateeja)»** — asaba, bhaiyon ke baad; qareeb asaba ho to mahjoob (⏳ tajweez + note) · **«Bint-ul-ukht (bhanji)»** — zawil arham

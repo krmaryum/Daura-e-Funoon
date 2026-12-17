@@ -72,6 +72,11 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
 .rtl .hint{border-left:0;border-right:4px solid #3b82f6}
 .ahwal .ahwal-box{border:1px solid #d9e2f1;border-radius:10px;margin:8px 0;overflow:hidden;break-inside:avoid}.ahwal .ah-h{background:#eef3fb;padding:6px 12px;font-weight:700;color:#1f3c7a}.ahwal .ah-d{float:inline-end;font-weight:400;font-size:12px;color:#667}.ahwal .ah-t{width:100%;border-collapse:collapse;font-size:14px}.ahwal .ah-t td{padding:5px 10px;border-top:1px solid #eef1f6;vertical-align:top;background:none}.ahwal .ah-t td.n{width:30px;text-align:center;color:#889}.ahwal .ah-t tr.hit td{background:#e9f7ee;color:#14532d}.ahlink{font-size:14px}
 #testsCard summary{cursor:pointer;font-size:16px}
+.langbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:#fff7d6;border:2px solid #f2c94c;border-radius:12px;padding:10px 12px;margin:0 0 14px}
+.langbar .lb-t{font-weight:700;color:#7a5a00;margin-inline-end:6px}
+.langbar button{font-size:15px;padding:7px 14px;border-radius:999px;border:1.5px solid #1f3c7a;background:#fff;color:#1f3c7a;cursor:pointer}
+.langbar button.on{background:#1f3c7a;color:#fff;font-weight:700}
+.langbar button:hover{box-shadow:0 0 0 3px rgba(31,60,122,.15)}
 </style>
 </head>
 <body>
@@ -84,12 +89,16 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
 
 
   <section class="card" id="calc">
+    <div class="langbar noprint" role="group" aria-label="Language">
+      <span class="lb-t">🌐 Zaban · زبان · Language · اللغة</span>
+      <button type="button" data-lang="ro">Roman Urdu</button><button type="button" data-lang="ur">اردو</button><button type="button" data-lang="en">English</button><button type="button" data-lang="ar">العربية</button>
+    </div>
     <h2 class="noprint">🧮 <span data-t="title"></span></h2>
     <div id="printHead"><h1 data-t="printTitle"></h1><p><b data-t="by"></b></p><p id="printMeta"></p><p class="mut">✉️ <span class="mailtxt"></span></p></div>
     <p class="hint" data-t="relHint"></p>
     <div class="grid" id="form"></div>
     <div class="row">
-      <label class="mut"><span data-t="lang"></span>: <select id="lang"><option value="ro">Roman Urdu</option><option value="ur">اردو</option><option value="en">English</option><option value="ar">العربية</option></select></label>
+      <label class="mut" style="display:none"><span data-t="lang"></span>: <select id="lang"><option value="ro">Roman Urdu</option><option value="ur">اردو</option><option value="en">English</option><option value="ar">العربية</option></select></label>
       <label class="mut"><span data-t="tarka"></span>: <input type="number" min="0" step="1" id="tarka"></label>
     </div>
     <div id="formBtns"><button id="go" data-t="go"></button> <button id="reset" class="sec" data-t="reset"></button> <button id="print" class="sec" data-t="print" disabled></button> <button id="printTk" class="sec" disabled></button> <button id="png" class="sec" disabled></button> <button id="fb" class="sec noprint">✉️ <span data-t="contact"></span></button></div>
@@ -234,6 +243,10 @@ function calc() {
 }
 document.getElementById('go').onclick = calc;
 document.getElementById('lang').onchange = applyLang;
+// Zaban ki pattee: button dabane par select badle — wahi purana nizaam chale
+function markLang() { document.querySelectorAll('.langbar button').forEach(b => b.classList.toggle('on', b.dataset.lang === L())); }
+document.querySelectorAll('.langbar button').forEach(b => b.addEventListener('click', () => { const s = document.getElementById('lang'); s.value = b.dataset.lang; s.dispatchEvent(new Event('change')); markLang(); }));
+document.getElementById('lang').addEventListener('change', markLang); markLang();
 document.getElementById('reset').onclick = () => {
   Object.keys(E.HEIRS).forEach(k => document.getElementById('h_' + k).value = 0);
   document.getElementById('tarka').value = '';
