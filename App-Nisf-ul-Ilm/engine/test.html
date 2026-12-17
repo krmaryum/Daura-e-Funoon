@@ -56,6 +56,8 @@
   .disc { font-size:12px; color:#8a4b00; background:#fff4e0; border-radius:8px; padding:8px 12px; }
 .tk{margin:14px 0}
 .jawab{background:#fffdf6;border:1px solid #eadfb8;border-radius:10px;padding:10px 16px;line-height:1.9;font-size:15px}
+.tkdate{font-size:12px;color:#666;margin:4px 0 0}
+.jawab .jdate{text-align:end;font-size:13px;color:#555;margin:0 0 8px}.ltr-i{unicode-bidi:isolate}
 .jawab .jhead{text-align:center;font-weight:700;font-size:17px;margin:2px 0 6px}
 .jawab ol{padding-inline-start:26px}.jawab ol li{margin:4px 0}
 .jawab ul.huq{padding-inline-start:22px;margin:2px 0 6px}.jawab ul.huq li{margin:2px 0}.jawab ul.huq li.last{font-weight:600}
@@ -169,6 +171,17 @@ function applyLang() {
   if (lastH) calc();
 }
 let lastH = null, lastSvg = null;
+// tareekh aur waqt (fatwa ki tarah) — ishvi + hijri (umm-ul-qura, ek din ka farq mumkin)
+function withDate(txt, st) { const i = txt.indexOf('\n'); return i < 0 ? txt + '\n' + st.text : txt.slice(0, i) + '\n' + st.text + txt.slice(i); }
+function stamp(lang) {
+  const d = new Date(), o = { day: 'numeric', month: 'long', year: 'numeric' }, t = { hour: 'numeric', minute: '2-digit', hour12: true };
+  const L = { ro: ['en-GB', 'en-GB-u-ca-islamic-umalqura', 'en-US', 'Tareekh', 'Waqt'], en: ['en-GB', 'en-GB-u-ca-islamic-umalqura', 'en-US', 'Date', 'Time'],
+              ur: ['ur-PK', 'ur-PK-u-ca-islamic-umalqura', 'en-US', 'تاریخ', 'وقت'], ar: ['ar-SA-u-ca-gregory-nu-latn', 'ar-u-ca-islamic-umalqura-nu-latn', 'en-US', 'التاريخ', 'الوقت'] }[lang] || [];
+  let g = '', h = '', w = '';
+  try { g = d.toLocaleDateString(L[0], o); h = d.toLocaleDateString(L[1], o); w = d.toLocaleTimeString(L[2], t); } catch (e) { g = d.toDateString(); w = d.toTimeString().slice(0, 5); }
+  return { html: `<p class="jdate">${L[3]}: <span class="ltr-i">${g}</span>${h ? ' (' + h + ')' : ''} · ${L[4]}: <span class="ltr">${w}</span></p>`,
+           text: `${L[3]}: ${g}${h ? ' (' + h + ')' : ''} · ${L[4]}: ${w}` };
+}
 function calc() {
   const lang = L(), h = {};
   Object.keys(E.HEIRS).forEach(k => { const i = document.getElementById('h_' + k); fixInput(k, i); const v = Math.floor(+i.value || 0); if (v > 0) h[k] = v; });
@@ -179,6 +192,7 @@ function calc() {
   const r = E.solve(h);
   if (r.status !== 'ok') { out.innerHTML = '<p class="mut">' + (r.reason ? tr(r.reason) : (r.steps || []).join(' ')) + '</p>'; return; }
   const tarka = +document.getElementById('tarka').value || 0;
+  const st = stamp(lang);
   const money = f => '<span class="ltr">' + (tarka * f.n / f.d).toLocaleString('en-US', { maximumFractionDigits: 2 }) + '</span>';
   const heirList = Object.entries(h).map(([k, n]) => (n > 1 ? n + ' × ' : '') + nm(k, lang)).join('، ');
   document.getElementById('printMeta').innerHTML = tr('heirsLbl') + ': <b>' + heirList + '</b>' +
@@ -192,14 +206,14 @@ function calc() {
   const why = g => bidi(g.why.map(w => (I.WHY[w] || {})[lang] || w).join(' · '));
   const step = s => { let x = (I.STEP[s.k] || {})[lang] || s.k; for (const [p, v] of Object.entries(s.p)) x = x.replace('{' + p + '}', p === 'heirs' ? v.map(k => nm(k, lang)).join('، ') : '<span class="ltr">' + v + '</span>'); return x; };
   const TK = window.MeeraasTakhti, tk = TK.build(r, h, lang, tarka, I.WHY);
-  const tkHtml = tk.ok ? `<div class="tk"><h3>📝 ${TK.W.takhti[lang]}</h3><div class="tkbox" id="tkbox">${tk.svg}</div>
+  const tkHtml = tk.ok ? `<div class="tk"><h3>📝 ${TK.W.takhti[lang]}</h3><div class="tkbox" id="tkbox">${tk.svg}</div><p class="tkdate">${st.text}</p>
     <h3>🪜 ${TK.W.easy[lang]}</h3><ol class="easy">${tk.steps.map(s => '<li>' + s + '</li>').join('')}</ol>
-    <h3>📜 ${TK.W.jawab[lang]}</h3><div class="jawab"><p class="jhead">${tk.answer.head}</p><p>${tk.answer.lead}</p><ul class="huq">${tk.answer.huq.map((s, i) => '<li' + (i === tk.answer.huq.length - 1 ? ' class="last"' : '') + '>' + s + '</li>').join('')}</ul>${tk.answer.note ? '<p class="mut">(' + tk.answer.note + ')</p>' : ''}
+    <h3>📜 ${TK.W.jawab[lang]}</h3><div class="jawab"><p class="jhead">${tk.answer.head}</p>${st.html}<p>${tk.answer.lead}</p><ul class="huq">${tk.answer.huq.map((s, i) => '<li' + (i === tk.answer.huq.length - 1 ? ' class="last"' : '') + '>' + s + '</li>').join('')}</ul>${tk.answer.note ? '<p class="mut">(' + tk.answer.note + ')</p>' : ''}
     <ol>${tk.answer.points.map(s => '<li>' + ((lang === 'ur' || lang === 'ar') ? s : s.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»\u200E')) + '</li>').join('')}</ol><p class="mut">${tk.answer.detail}</p><p><b>${tk.answer.close}</b></p>
     <button class="sec" id="copyJ">${TK.W.copyJ[lang]}</button></div></div>` : '';
   lastSvg = tk.ok ? tk.svg : null;
   setTimeout(() => { const b = document.getElementById('copyJ'); if (b) b.onclick = () => { const done = () => { b.textContent = TK.W.copied[lang]; setTimeout(() => b.textContent = TK.W.copyJ[lang], 2000); };
-    if (navigator.clipboard) navigator.clipboard.writeText(tk.answer.text).then(done, () => {}); else { const t = document.createElement('textarea'); t.value = tk.answer.text; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); done(); } catch (e) {} t.remove(); } }; }, 0);
+    if (navigator.clipboard) navigator.clipboard.writeText(withDate(tk.answer.text, st)).then(done, () => {}); else { const t = document.createElement('textarea'); t.value = withDate(tk.answer.text, st); document.body.appendChild(t); t.select(); try { document.execCommand('copy'); done(); } catch (e) {} t.remove(); } }; }, 0);
   const AH = window.MeeraasAhwal, ahQ = r.groups.map(g => g.key + ':' + g.count).join(',');
   const ahHtml = AH ? `<details class="more ahwal" id="ahwalBox" open><summary>📘 ${AH.t(AH.W.title, lang)}</summary><p class="mut">${AH.t(AH.W.hint, lang)}</p>${bidi(AH.render(r.groups.map(g => ({ key: g.key, count: g.count, why: g.why, name: nm(g.key, lang) })), lang))}<p class="mut">${AH.t(AH.W.tip, lang)}</p><a class="ahlink noprint" href="ahwal.html?w=${ahQ}&lang=${lang}" target="_blank">🖨️ ${AH.t(AH.W.open, lang)}</a> · <a class="ahlink noprint" href="ahwal.html?lang=${lang}" target="_blank">📚 ${AH.t(AH.W.all, lang)}</a></details>` : '';
   document.getElementById('png').disabled = document.getElementById('printTk').disabled = !tk.ok;

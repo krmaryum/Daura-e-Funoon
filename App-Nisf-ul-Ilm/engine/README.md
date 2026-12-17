@@ -20,6 +20,10 @@
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
+## v0.7.6 — Tareekh aur waqt · 17 Dec 2026
+- Jawab ke oopar (fatwa ki tarah): «Tareekh: 17 December 2026 (8 Rajab 1448 AH) · Waqt: 12:24 AM» — **ishvi + hijri** (umm-ul-qura hisaab; chaand ke mutabiq ek din ka farq mumkin) · 4 zabanein
+- Takhti ke neeche bhi yahi line (print / PDF mein aati hai) · «Jawab copy karein» ke text mein bhi
+
 ## v0.7.5 — Pardada (ab ab-il-ab) · 17 Dec 2026 (kitab ka sawal 5)
 - Naya khaana **«Ab ab-il-ab (pardada)»** — jadd-e-saheeh «وإن علا»: baap aur dada na hon to **bilkul dada ki tarah** (suddus / suddus + baqi / asaba); baap ya dada ho to mahjoob
 - Sawal 5 (poti, nana, pardada) → **6: poti 3 · pardada 1 + 2 = 3 · nana zawil arham** · tests R-3, R-4, R-5 · ahwal safhe par pardada
