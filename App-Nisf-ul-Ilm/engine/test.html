@@ -135,11 +135,11 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
   <p class="disc" id="foot" data-th="disc">⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–15 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan</p>
 </main>
 
-<script src="engine.js"></script>
-<script src="masail-tests.js"></script>
-<script src="i18n.js"></script>
-<script src="takhti.js"></script>
-<script src="ahwal.js"></script>
+<script src="engine.js?v=0.9.1"></script>
+<script src="masail-tests.js?v=0.9.1"></script>
+<script src="i18n.js?v=0.9.1"></script>
+<script src="takhti.js?v=0.9.1"></script>
+<script src="ahwal.js?v=0.9.1"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 document.getElementById('ver').textContent = 'v' + E.version.split(' ')[0];
@@ -173,7 +173,8 @@ document.getElementById('sum').innerHTML =
 // 2. Calculator — 4 zabanein
 const I = window.MeeraasI18n;
 const L = () => document.getElementById('lang').value;
-const tr = (k, lang) => (I.UI[k] || {})[lang || L()] || k;
+const ASA_FB = { asaLbl: 'Asatiza-e-kiram — jin ke asbaq ki roshni mein', asaN1: 'Maulana Dr. Abid Jamshed (hafizahullah)', asaN2: 'Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', asatiza: 'Asatiza-e-kiram, jin ke asbaq ki roshni mein: Maulana Dr. Abid Jamshed (hafizahullah) · Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)' };
+const tr = (k, lang) => { const e = I.UI[k]; return e ? (e[lang || L()] || e.ro) : (ASA_FB[k] || k); };
 const fr = f => '<span class="ltr">' + E.str(f) + '</span>';
 const form = document.getElementById('form');
 Object.keys(E.HEIRS).forEach(k => {
