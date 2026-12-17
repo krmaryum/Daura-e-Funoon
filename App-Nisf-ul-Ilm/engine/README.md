@@ -20,6 +20,11 @@
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
+## v0.8.1 — Kitab ki mashq ke waris · 17 Dec 2026
+- Dada ka naam **«Ab-ul-ab (dada)» / «اب الاب (دادا)»** (pehle «Jadd-e-saheeh») — ahwal mein «jadd-e-saheeh» wazahat ke taur par baqi
+- Naye khaane: **«Ibn-ul-akh (bhateeja)»** — asaba, bhaiyon ke baad; qareeb asaba ho to mahjoob (⏳ tajweez + note) · **«Bint-ul-ukht (bhanji)»** — zawil arham
+- Kitab safha 50–51 ke **16 sawal** ab sab app mein daal sakte hain — hal Masail-Bank mein
+
 ## v0.8 — Ustad sahib ki hidayaat (17 Dec 2026)
 - **Takhti ka naya andaaz:** oopar masla · phir **«میت» wali lakeer** (gol lakeer, «میت / Mayyit» ke saath) · **waris lakeer ke NEECHE** · un ke neeche haal · phir **khari kasr** (oopar chhota 1, lakeer, neeche 2) · sab se neeche hisse
 - **Zarb sada:** board par ab do qataarein nahi — sirf aakhri masla aur aakhri hisse; ek chhoti line: «Asl masla 4 · kasr se bachne ke liye 2 se zarb → 8 (tafseel aasaan qadam mein)»

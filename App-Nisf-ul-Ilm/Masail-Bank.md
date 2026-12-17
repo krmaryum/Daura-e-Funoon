@@ -224,3 +224,25 @@ Total: **44 masail** (+6 extra). **63 hal ho chuke (B-1…B-4, J-1…J-5, A-1…
 | R-3 | Bint-ul-ibn, ab-ul-umm (nana), ab ab-il-ab (pardada) | Kitab ka sawal 5: poti nisf 3 · **pardada** (jadd-e-saheeh, dada ki jagah) suddus + baqi 1 + 2 = 3 · nana zawil arham | 1/2 · 0 · 1/2 | 📝 |
 | R-4 | Ab, pardada, ibn | Baap ke hote hue pardada mahjoob | 1/6 · 0 · 5/6 | 📝 |
 | R-5 | Jadd, pardada, bint | Dada (qareeb) ke hote hue pardada mahjoob | 1/2 · 0 · 1/2 | 📝 |
+
+### Kitab ki mashq (safha 50–51) — 16 sawal · app v0.8.1 ka hal (📝 tajweez — ustad sahib se milana)
+
+| # | Waris | Hal (app) |
+|---|---|---|
+| 1 | Ab, bint, ab-ul-ab | 6: beti 3 · baap farz ma'a ta'seeb 1+2 = 3 · dada mahjoob (mukhtasar 2: 1 · 1) |
+| 2 | Ab-ul-umm, zauj, ab | 2: zauj 1 · baap 1 · nana zawil arham |
+| 3 | Ab-ul-umm, ibn, ab | 6: baap 1 · beta 5 · nana zawil arham |
+| 4 | Ibn-ul-ibn, ab-ul-ab, ab | 6: baap 1 · pota 5 · dada mahjoob |
+| 5 | Bint-ul-ibn, ab-ul-umm, ab ab-il-ab | 6: poti 3 · pardada 1+2 = 3 · nana zawil arham |
+| 6 | Ab, bint, ibn-ul-ibn | 6: baap 1 · beti 3 · pota 2 |
+| 7 | Ab-ul-ab, ibn, bint-ul-ibn | 6: dada 1 · beta 5 · poti mahjoob |
+| 8 | Zauja, ab-ul-ab | 4: zauja 1 · dada 3 |
+| 9 | Ab-ul-ab, akh aini, umm | 3: maa 1 · dada 2 · bhai mahjoob (dada se, alaihil fatwa) |
+| 10 | Ab, bint-ul-ukht, akh allati | sara baap · bhanji zawil arham · allati bhai mahjoob |
+| 11 | 3 bint-ul-ibn, ab-ul-ab, ibn | 6: dada 1 · beta 5 · potiyan mahjoob |
+| 12 | 4 zaujat, ab-ul-ab, bint-ul-ibn | 24 × 4 = 96: biwiyan 12 (har ek 3) · poti 48 · dada 4+5 → 36 (mukhtasar 32: 4 · 16 · 12) |
+| 13 | Ibn-ul-akh, ab-ul-umm, ab | sara baap · bhateeja mahjoob · nana zawil arham |
+| 14 | Umm-ul-umm, ab, ibn | 6: nani 1 · baap 1 · beta 4 |
+| 15 | Ab, umm, 3 zaujat | Umariyyatain: 4 × 3 = 12: biwiyan 3 (har ek 1) · maa 3 · baap 6 |
+| 16 | Ab-ul-umm, ibn ibn-il-ibn, ab | 6: baap 1 · parpota 5 · nana zawil arham |
+

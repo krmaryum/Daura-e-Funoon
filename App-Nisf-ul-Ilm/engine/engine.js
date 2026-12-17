@@ -38,7 +38,7 @@
     ibn_ibn_ibn: { ur: 'ابن ابن الابن (پڑپوتا)', ro: 'Ibn ibn-il-ibn (parpota)', en: "Son's son's son", ar: 'ابن ابن الابن', sex: 'm', nasabi: true },
     ab:       { ur: 'اب (باپ)',            ro: 'Ab (baap)',            en: 'Father',               ar: 'الأب',           sex: 'm', nasabi: true },
     umm:      { ur: 'ام (ماں)',            ro: 'Umm (maa)',            en: 'Mother',               ar: 'الأم',           sex: 'f', nasabi: true },
-    jadd:     { ur: 'جدِ صحیح (دادا)',     ro: 'Jadd-e-saheeh (dada)', en: 'Paternal grandfather', ar: 'الجد الصحيح',    sex: 'm', nasabi: true },
+    jadd:     { ur: 'اب الاب (دادا)',      ro: 'Ab-ul-ab (dada)',      en: 'Paternal grandfather', ar: 'أبو الأب',    sex: 'm', nasabi: true },
     ab_ab_ab: { ur: 'اب اب الاب (پردادا)', ro: 'Ab ab-il-ab (pardada)', en: 'Paternal great-grandfather', ar: 'أبو أبي الأب', sex: 'm', nasabi: true, max: 1 },
     jadda_ab:  { ur: 'ام الاب (دادی)',     ro: 'Umm-ul-ab (dadi)',     en: 'Paternal grandmother', ar: 'أم الأب',        sex: 'f', nasabi: true, max: 1 },
     ab_umm:    { ur: 'اب الام (نانا)',     ro: 'Ab-ul-umm (nana)',     en: 'Maternal grandfather', ar: 'أبو الأم',       sex: 'm', nasabi: true, max: 1, arham: true },
@@ -47,6 +47,8 @@
     ukht:     { ur: 'حقیقی بہن',          ro: 'Haqiqi behan',         en: 'Full sister',          ar: 'الأخت الشقيقة',  sex: 'f', nasabi: true },
     akh_ab:   { ur: 'علاتی بھائی',        ro: 'Allati bhai',          en: 'Paternal half-brother', ar: 'الأخ لأب',      sex: 'm', nasabi: true },
     ukht_ab:  { ur: 'علاتی بہن',         ro: 'Allati behan',         en: 'Paternal half-sister', ar: 'الأخت لأب',      sex: 'f', nasabi: true },
+    ibn_akh:  { ur: 'ابن الاخ (بھتیجا)',   ro: 'Ibn-ul-akh (bhateeja)', en: "Full brother's son",  ar: 'ابن الأخ الشقيق', sex: 'm', nasabi: true },
+    bint_ukht: { ur: 'بنت الاخت (بھانجی)', ro: 'Bint-ul-ukht (bhanji)', en: "Sister's daughter",   ar: 'بنت الأخت',      sex: 'f', nasabi: true, arham: true },
     akh_umm:  { ur: 'اخیافی بھائی',       ro: 'Akhyafi bhai',         en: 'Maternal brother',     ar: 'الأخ لأم',       sex: 'm', nasabi: true },
     ukht_umm: { ur: 'اخیافی بہن',         ro: 'Akhyafi behan',        en: 'Maternal sister',      ar: 'الأخت لأم',      sex: 'f', nasabi: true }
   };
@@ -131,6 +133,9 @@
     if (c('ab_umm')) { g.ab_umm.blocked = true; g.ab_umm.arham = true; g.ab_umm.why.push('nana_zawil_arham'); flags.push('zawil_arham');
       const others = Object.keys(h).filter(k => k !== 'ab_umm' && k !== 'zauj' && k !== 'zauja');
       if (!others.length) flags.push('zawil_arham_pending'); }
+    // Bhanji (bint-ul-ukht) — behan ki aulad: zawil arham (D14 mashq, tajweez)
+    if (c('bint_ukht')) { g.bint_ukht.blocked = true; g.bint_ukht.arham = true; g.bint_ukht.why.push('bhanji_zawil_arham'); flags.push('zawil_arham');
+      if (!Object.keys(h).some(k => !['ab_umm', 'bint_ukht', 'zauj', 'zauja'].includes(k))) flags.push('zawil_arham_pending'); }
 
     const live = k => g[k] && !g[k].blocked;
 
@@ -213,6 +218,12 @@
     else if (live('ukht') && g.ukht.asaba) { asabaKeys = ['ukht']; steps.push("Haqiqi behan betiyon/potiyon ke saath — asaba ma'al-ghair"); S('sister_maal_ghair'); }
     else if (live('akh_ab')) { asabaKeys = ['akh_ab']; g.akh_ab.asaba = true; g.akh_ab.why.push('allati_brother_residuary'); if (live('ukht_ab')) asabaKeys.push('ukht_ab'); }
     else if (live('ukht_ab') && g.ukht_ab.asaba) { asabaKeys = ['ukht_ab']; steps.push("Allati behan betiyon/potiyon ke saath — asaba ma'al-ghair"); S('allati_maal_ghair'); }
+    // Bhateeja (ibn-ul-akh) — asaba, bhaiyon ke baad (⏳ tajweez — asabat ka mukammal bab abhi nahi): koi aur asaba ho to mahjoob
+    if (c('ibn_akh')) {
+      if (!asabaKeys.length && !father && !hasMaleChild) { asabaKeys = ['ibn_akh']; g.ibn_akh.asaba = true; g.ibn_akh.why.push('bhateeja_residuary'); }
+      else { g.ibn_akh.blocked = true; g.ibn_akh.why.push('bhateeja_blocked'); }
+      flags.push('bhateeja_tajweez');
+    }
     asabaKeys.forEach(k => { g[k].weight = HEIRS[k].sex === 'm' && asabaKeys.length > 1 ? 2 : 1; });
     if (asabaKeys.length > 1) { steps.push('Asaba mein bhai behan — lil-zakari misl hazz al-unsayain (2:1)'); S('ratio_2_1'); }
 
@@ -283,6 +294,6 @@
     return { status: 'ok', groups, aslMasla: asl, awlBase, mukhtasar, tasheeh, steps, stepKeys, flags, hasChild };
   }
 
-  const api = { solve, HEIRS, F, str, cmp, maxOf, version: '0.8.0 (Day 1-14, takhti, umariyyatain, jaddat tajweez)' };
+  const api = { solve, HEIRS, F, str, cmp, maxOf, version: '0.8.1 (Day 1-14, takhti, umariyyatain, jaddat tajweez)' };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.MeeraasEngine = api;
 })(typeof self !== 'undefined' ? self : this);

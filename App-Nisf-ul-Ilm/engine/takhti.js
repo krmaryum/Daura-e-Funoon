@@ -176,7 +176,7 @@
     const fracOf = g => { if (g.kind === 'blocked' || g.kind === 'asaba') return null; if (isAK(g)) return akFrac; return E.str(g.furz); };
     const haal = (g, plain) => {
       const num = f => plain ? '' : ' (\u2066' + f + '\u2069)';
-      if (g.kind === 'blocked') return g.why.includes('nana_zawil_arham') ? W.arham[lang] : W.blocked[lang];
+      if (g.kind === 'blocked') return g.why.some(w => w.endsWith('_zawil_arham')) ? W.arham[lang] : W.blocked[lang];
       if (isAK(g)) return FN[akFrac][lang] + num(akFrac) + (AK.length > 1 || g.count > 1 ? W.together[lang] : '') + (g.kind === 'radd' ? W.plusRadd[lang] : '');
       if (g.why.includes('mother_third_of_rest')) return W.thBaqi[lang] + num(E.str(g.furz));
       const fn = ((FN[E.str(g.furz)] || {})[lang] || '') + num(E.str(g.furz));
@@ -251,7 +251,7 @@
     const st = [], P = (key, p) => st.push(fill(S[key][lang], p));
     const whyTxt = g => g.why.map(w => ((WHY || {})[w] || {})[lang] || w).join(' · ');
     P('heirs', { x: r.groups.map(g => nm(g, true)).join(sep) });
-    cols.filter(g => g.kind === 'blocked').forEach(g => P(g.why.includes('nana_zawil_arham') ? 'blockedA' : 'blocked', { h: nm(g), why: whyTxt(g) }));
+    cols.filter(g => g.kind === 'blocked').forEach(g => P(g.why.some(w => w.endsWith('_zawil_arham')) ? 'blockedA' : 'blocked', { h: nm(g), why: whyTxt(g) }));
     cols.forEach(g => {
       const f = E.str(g.furz), fn = g.why.includes('mother_third_of_rest') ? W.thBaqi[lang] : ((FN[f] || {})[lang] || f);
       if (isAK(g)) { if (g === AK[0]) P('akh', { h: AK.map(x => nm(x, true)).join(' + '), n: FN[akFrac][lang], f: ltr(akFrac) }); return; }
@@ -305,7 +305,7 @@
     order2.forEach(g => {
       const h = (g.count > 1 ? g.count + ' × ' : '') + full(g.key);
       const w = fill(S.jWhy[lang], { w: whyTxt(g) });
-      if (g.kind === 'blocked' || isZ(g.share)) { jP.push(fill((g.why.includes('nana_zawil_arham') ? S.jArham : S.jNone)[lang], { h }) + ' ' + w); return; }
+      if (g.kind === 'blocked' || isZ(g.share)) { jP.push(fill((g.why.some(w => w.endsWith('_zawil_arham')) ? S.jArham : S.jNone)[lang], { h }) + ' ' + w); return; }
       const tot = finalVal(g), each = tot / g.count;
       let line = g.count > 1
         ? fill(S.jMany[lang], { h, n: U(tot, lang), v: verb(tot), e: U(each, lang), f: ltr(each + '/' + F), of: ofF })

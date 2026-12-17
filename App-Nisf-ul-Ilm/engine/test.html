@@ -227,6 +227,7 @@ function calc() {
   `</tbody></table><ol>${r.stepKeys.map(s => '<li>' + step(s) + '</li>').join('')}</ol></details>` +
   (r.flags.includes('awl') ? '<p class="disc">' + tr('awlNote') + '</p>' : '') +
   (r.flags.includes('umariyyatain') ? '<p class="disc">' + tr('umarNote') + '</p>' : '') +
+  (r.flags.includes('bhateeja_tajweez') ? '<p class="disc">' + tr('bhateejaNote') + '</p>' : '') +
   (r.flags.includes('zawil_arham_pending') ? '<p class="disc">' + tr('arhamNote') + '</p>' : '') +
   (r.flags.includes('jaddat_tajweez') ? '<p class="disc">' + tr('jaddaNote') + '</p>' : '') +
   (tarka ? '<p class="mut">' + tr('moneyNote') + '</p>' : '');
