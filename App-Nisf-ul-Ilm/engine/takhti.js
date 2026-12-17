@@ -34,6 +34,10 @@
     bilghair: { ro: 'Asaba bil-ghair', ur: 'عصبہ بالغیر', en: 'residuary (with brother)', ar: 'عصبة بالغير' },
     maalghair:{ ro: "Asaba ma'al-ghair", ur: 'عصبہ مع الغیر', en: 'residuary (with daughter)', ar: 'عصبة مع الغير' },
     plusAsaba:{ ro: ' + Asaba', ur: ' + عصبہ', en: ' + residue', ar: ' + عصبة' },
+    farzTaseeb: { ro: "Farz ma'a ta'seeb", ur: 'فرض مع تعصیب', en: 'Share with residue', ar: 'فرض مع تعصيب' },
+    fsAsaba:  { ro: '(suddus + asaba)', ur: '(سدس اور عصبہ)', en: '(1/6 + residue)', ar: '(السدس والتعصيب)' },
+    mayyit:   { ro: 'Mayyit', ur: 'میت', en: 'Deceased', ar: 'الميت' },
+    zarbNote: { ro: 'Asl masla {a} · kasr se bachne ke liye {k} se zarb → {F} (tafseel «aasaan qadam» mein)', ur: 'اصل مسئلہ {a} · کسر سے بچنے کے لیے {k} سے ضرب ← {F} (تفصیل «آسان قدم» میں)', en: 'Base {a} · multiplied by {k} to avoid fractions → {F} (details in the easy steps)', ar: 'أصل المسألة {a} · تُضرب في {k} لتجنب الكسر ← {F}' },
     plusRadd: { ro: ' + Radd', ur: ' + رد', en: ' + radd', ar: ' + رد' },
     plusBaqi: { ro: ' + Baqi', ur: ' + باقی', en: ' + rest', ar: ' + الباقي' },
     radd:     { ro: 'radd', ur: 'رد', en: 'radd', ar: 'رد' },
@@ -169,12 +173,14 @@
 
     // 4. Haal ka label
     const num = f => ' (\u2066' + f + '\u2069)';                        // lafz ke saath adad: Sumun (1/8)
-    const haal = g => {
+    const fracOf = g => { if (g.kind === 'blocked' || g.kind === 'asaba') return null; if (isAK(g)) return akFrac; return E.str(g.furz); };
+    const haal = (g, plain) => {
+      const num = f => plain ? '' : ' (\u2066' + f + '\u2069)';
       if (g.kind === 'blocked') return g.why.includes('nana_zawil_arham') ? W.arham[lang] : W.blocked[lang];
       if (isAK(g)) return FN[akFrac][lang] + num(akFrac) + (AK.length > 1 || g.count > 1 ? W.together[lang] : '') + (g.kind === 'radd' ? W.plusRadd[lang] : '');
       if (g.why.includes('mother_third_of_rest')) return W.thBaqi[lang] + num(E.str(g.furz));
       const fn = ((FN[E.str(g.furz)] || {})[lang] || '') + num(E.str(g.furz));
-      if (g.kind === 'both') return fn + W.plusAsaba[lang];
+      if (g.kind === 'both') return (g.key === 'ab' || g.key === 'jadd' || g.key === 'ab_ab_ab') ? W.farzTaseeb[lang] + (plain ? '' : ' ' + W.fsAsaba[lang]) : fn + W.plusAsaba[lang];
       if (g.kind === 'radd') return fn + W.plusRadd[lang];
       if (g.kind === 'fallback') return fn + W.plusBaqi[lang];
       if (g.kind === 'asaba') return (E.HEIRS[g.key].sex === 'f' ? (hasM ? W.bilghair[lang] : ((g.key === 'ukht' || g.key === 'ukht_ab') ? W.maalghair[lang] : W.asaba[lang])) : W.asaba[lang]) + (hasM && hasF ? num('2:1') : '');
@@ -186,29 +192,42 @@
       : awl ? B0 + ' ⁨' + W.awl[lang] + '⁩ ' + r.awlBase
       : raddPlain ? B0 + ' ⁨' + W.radd[lang] + '⁩ ' + C : String(B0);
     const showZarb = mode === 'board' && k > 1;
-    const heads = [head1];
-    if (showZarb) heads.push(C + ' × ' + k + ' = ' + F);
-    if (mode === 'engine' && F !== B0) heads.push('→ ' + F);
+    const multiStep = showZarb || (mode === 'engine' && F !== B0);
+    // Ustad sahib ki hidayat (17 Dec): zarb wali do qataarein nahi — board par sirf aakhri masla, zarb ka zikr chhoti line mein
+    const heads = [multiStep ? String(F) : head1];
     const rtl = RTL(lang);
-    const names = cols.map(g => nm(g, true)), haals = cols.map(haal);
+    const names = cols.map(g => nm(g, true)), haals = cols.map(g => haal(g, true)), fracs = cols.map(fracOf);
     const maxLen = Math.max(...names.map(s => s.length), ...haals.map(s => s.length));
-    const colW = Math.max(120, Math.min(260, maxLen * (rtl ? 10 : 9) + 28)), mx = 70;
-    const Wd = mx * 2 + colW * cols.length;
+    const colW = Math.max(120, Math.min(260, maxLen * (rtl ? 10 : 9) + 28));
+    const Wd = Math.max(440, 140 + colW * cols.length), mx = (Wd - colW * cols.length) / 2;
     const cx = i => rtl ? Wd - mx - (i + 0.5) * colW : mx + (i + 0.5) * colW;
     const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
     const font = "'Noto Naskh Arabic','Segoe UI','Segoe Print',system-ui,sans-serif";
+    // khari kasr: oopar chhota adad, beech mein lakeer, neeche chhota adad
+    const frac = (x, y0, f, col) => { const [a, b] = String(f).split('/'); if (!b) return `<text x="${x}" y="${y0 + 14}" font-size="18" text-anchor="middle" fill="${col}" direction="ltr">${esc(f)}</text>`;
+      const w = Math.max(a.length, b.length) * 9 + 8;
+      return `<text x="${x}" y="${y0}" font-size="17" font-weight="700" text-anchor="middle" fill="${col}" direction="ltr">${esc(a)}</text>` +
+        `<line x1="${x - w / 2}" y1="${y0 + 6}" x2="${x + w / 2}" y2="${y0 + 6}" stroke="${col}" stroke-width="1.8"/>` +
+        `<text x="${x}" y="${y0 + 24}" font-size="17" font-weight="700" text-anchor="middle" fill="${col}" direction="ltr">${esc(b)}</text>`; };
     let y = 20, o = '';
-    heads.forEach((h, i) => { y += 38; o += `<text x="${Wd / 2}" y="${y}" font-size="${i ? 26 : 30}" font-weight="700" text-anchor="middle" direction="ltr">${esc(h)}</text>`; });
-    y += 44; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="19" font-weight="700" text-anchor="middle">${esc(names[i])}</text>`);
-    y += 32; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="${rtl ? 18 : 16}" text-anchor="middle" fill="${g.kind === 'blocked' ? '#a8443a' : '#2e7d4f'}">${esc(haals[i])}</text>`);
-    y += 16; o += `<line x1="${mx - 20}" y1="${y}" x2="${Wd - mx + 20}" y2="${y}" stroke="#1f4fa8" stroke-width="2.5" stroke-linecap="round"/>`;
-    const sideX = rtl ? 32 : Wd - 32;
+    heads.forEach((h, i) => { y += 38; o += `<text x="${Wd / 2}" y="${y}" font-size="30" font-weight="700" text-anchor="middle" direction="ltr">${esc(h)}</text>`; });
+    if (multiStep && mode === 'board') { y += 24; o += `<text x="${Wd / 2}" y="${y}" font-size="14" fill="#6b7489" text-anchor="middle">${esc(fill(W.zarbNote[lang], { a: head1, k, F }))}</text>`; }
+    // «میت» wali lakeer — waris is ke NEECHE (ustad sahib ka andaaz)
+    y += 26; const L0 = Math.min(mx - 20, 50), L1 = Wd - L0, lab = W.mayyit[lang];
+    const lx = rtl ? L1 : L0;
+    const lw = lab.length * (rtl ? 13 : 11) + 14;
+    o += `<path d="M ${rtl ? L0 : L0 + lw} ${y - 8} Q ${(L0 + L1) / 2} ${y + 14} ${rtl ? L1 - lw : L1} ${y - 8}" fill="none" stroke="#1f4fa8" stroke-width="2.5" stroke-linecap="round"/>`;
+    o += `<text x="${rtl ? L1 - 2 : L0}" y="${y - 2}" font-size="20" font-weight="700" text-anchor="start" fill="#1f4fa8">${esc(lab)}</text>`;
+    y += 40; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="19" font-weight="700" text-anchor="middle">${esc(names[i])}</text>`);
+    y += 28; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="${rtl ? 18 : 16}" text-anchor="middle" fill="${g.kind === 'blocked' ? '#a8443a' : '#2e7d4f'}">${esc(haals[i])}</text>`);
+    if (fracs.some(Boolean)) { y += 24; cols.forEach((g, i) => { if (fracs[i]) o += frac(cx(i), y, fracs[i], '#2e7d4f'); }); y += 26; }
+    const sideX = rtl ? 40 : Wd - 40;
     const numRow = (vals, base) => {
-      y += 40;
-      vals.forEach(v => { if (v.t !== null) o += `<text x="${v.x}" y="${y}" font-size="26" font-weight="700" text-anchor="middle" direction="ltr">${esc(v.t)}</text>`; });
+      y += 44;
+      vals.forEach(v => { if (v.t !== null) o += `<text x="${v.x}" y="${y}" font-size="28" font-weight="700" text-anchor="middle" direction="ltr">${esc(v.t)}</text>`; });
       o += `<text x="${sideX}" y="${y}" font-size="17" fill="#5a6478" text-anchor="middle" direction="ltr">(${base})</text>`;
     };
-    if (!asabaOnly) {
+    if (!asabaOnly && !multiStep) {
       const row1 = [];
       cols.forEach((g, i) => {
         if (g.kind === 'asaba' || isAK(g)) return;
@@ -220,9 +239,7 @@
       if (AK.length) { const xs = cols.map((g, i) => isAK(g) ? cx(i) : null).filter(x => x !== null); row1.push({ x: (Math.min(...xs) + Math.max(...xs)) / 2, t: String(akV) }); }
       if (AS.length) { const idx = cols.map((g, i) => g.kind === 'asaba' ? i : -1).filter(i => i >= 0); const xs = idx.map(cx); row1.push({ x: (Math.min(...xs) + Math.max(...xs)) / 2, t: awl ? '—' : String(remB) }); }
       numRow(row1, awl ? r.awlBase : C);
-    }
-    if (asabaOnly || showZarb || mode === 'engine') {
-      if (!asabaOnly) { y += 14; o += `<line x1="${mx - 20}" y1="${y}" x2="${Wd - mx + 20}" y2="${y}" stroke="#1f4fa8" stroke-width="1.5" stroke-dasharray="6 5"/>`; }
+    } else {
       numRow(cols.map((g, i) => ({ x: cx(i), t: g.kind === 'blocked' ? '—' : String(finalVal(g)) })), F);
     }
     y += 30;

@@ -283,6 +283,6 @@
     return { status: 'ok', groups, aslMasla: asl, awlBase, mukhtasar, tasheeh, steps, stepKeys, flags, hasChild };
   }
 
-  const api = { solve, HEIRS, F, str, cmp, maxOf, version: '0.7.3 (Day 1-14, takhti, umariyyatain, jaddat tajweez)' };
+  const api = { solve, HEIRS, F, str, cmp, maxOf, version: '0.8.0 (Day 1-14, takhti, umariyyatain, jaddat tajweez)' };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.MeeraasEngine = api;
 })(typeof self !== 'undefined' ? self : this);

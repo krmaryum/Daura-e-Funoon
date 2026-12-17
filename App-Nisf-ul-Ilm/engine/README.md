@@ -20,6 +20,11 @@
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
+## v0.8 — Ustad sahib ki hidayaat (17 Dec 2026)
+- **Takhti ka naya andaaz:** oopar masla · phir **«میت» wali lakeer** (gol lakeer, «میت / Mayyit» ke saath) · **waris lakeer ke NEECHE** · un ke neeche haal · phir **khari kasr** (oopar chhota 1, lakeer, neeche 2) · sab se neeche hisse
+- **Zarb sada:** board par ab do qataarein nahi — sirf aakhri masla aur aakhri hisse; ek chhoti line: «Asl masla 4 · kasr se bachne ke liye 2 se zarb → 8 (tafseel aasaan qadam mein)»
+- **Baap / dada / pardada (beti ke saath):** «Suddus + Asaba» ki jagah Siraji ki istilah **«فرض مع تعصیب» (Farz ma'a ta'seeb)** — wajah mein «(suddus aur asaba)» · ahwal mein bhi: farz-e-mutlaq · farz ma'a ta'seeb · ta'seeb-e-mahz
+
 ## v0.7.6 — Tareekh aur waqt · 17 Dec 2026
 - Jawab ke oopar (fatwa ki tarah): «Tareekh: 17 December 2026 (8 Rajab 1448 AH) · Waqt: 12:24 AM» — **ishvi + hijri** (umm-ul-qura hisaab; chaand ke mutabiq ek din ka farq mumkin) · 4 zabanein
 - Takhti ke neeche bhi yahi line (print / PDF mein aati hai) · «Jawab copy karein» ke text mein bhi
