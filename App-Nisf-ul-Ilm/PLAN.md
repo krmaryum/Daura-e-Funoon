@@ -22,6 +22,7 @@
 | 3 | **Mufti sahib ki tasdeeq** | Store se pehle — lazmi | — |
 | 4 | **Google Play** — PWA se TWA (PWABuilder / Bubblewrap) | Tasdeeq ke baad | Ek dafa ki developer fees (account banate waqt check karein) |
 | 5 | Apple App Store / Mac App Store — Mac + Xcode chahiye; sirf web-wrapper aksar reject | Baad mein faisla — tab tak iPhone/Mac par PWA kaafi | Salana developer fees |
+| 6 | **Nayi zabanein** — pehle **Farsi (Dari)** (Afghan Hanafi madaris), phir zaroorat ho to **Hindi** aur **Pashto** · Farsi mein wazeh «فقه حنفی — السراجیة» · har zaban ka tarjuma zaban + fiqh jaanne wale **reviewer** se check · tarjuma na ho to waqti English | Course ke baad (PWA ke saath) | — |
 
 ## Files
 
