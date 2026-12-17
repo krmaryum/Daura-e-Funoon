@@ -21,7 +21,7 @@
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
 ## v0.6.1 — Jawab ka muqaddima points mein · 16 Dec 2026
-- **Naya: «📘 Is sawal ke warison ke ahwal»** (`ahwal.js` + alag safha `ahwal.html`) — har waris ke **saare ahwal** (zauj 2, zauja 2, baap 3, dada 4, maa 3, beti 3, poti 6, haqiqi behan 5, allati behan 7, akhyafi 3, beta/pota/bhai) · jo haal **is sawal mein laagu** hua us par **✅** aur hara rang · neeche link: «Ahwal alag safhe par (print)» aur «Saare warison ke ahwal (Day 1–14)» — talaba ke liye yaad karne ki sheet · Roman Urdu / Urdu / English
+- **Naya: «📘 Is sawal ke warison ke ahwal»** (`ahwal.js` + alag safha `ahwal.html`) — har waris ke **saare ahwal** (zauj 2, zauja 2, baap 3, dada 4, maa 3, beti 3, poti 6, haqiqi behan 5, allati behan 7, akhyafi 3, beta/pota/bhai) · jo haal **is sawal mein laagu** hua us par **✅** aur hara rang · neeche link: «Ahwal alag safhe par (print)» aur «Saare warison ke ahwal (Day 1–14)» — talaba ke liye yaad karne ki sheet · Roman Urdu / Urdu / English / **Arabi** (Siraji ki ibarat ke qareeb)
 - «Soorat-e-mas'oola…» wala lamba paragraph ab **4 bullets** mein: (1) tajheez-o-takfeen → (2) qarz → (3) wasiyyat (1/3 tak) → (4) baqi tarka {F} hisson mein — aakhri bullet bold
 - Jawab se **percentage (%) hata di** — ab sirf hisse aur kasr (maslan «1 hissa — yaani kul tarke ka 1/2»), jaise ustad sahib aur fatawa mein
 - «Jawab copy karein» ke text mein bhi «•» ke saath — WhatsApp par seedha bhej sakte hain · chaaron zabanein

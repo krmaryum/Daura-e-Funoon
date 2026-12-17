@@ -22,7 +22,7 @@
 <header><h1 id="h1"></h1><p id="sub"></p></header>
 <main id="main">
   <div class="bar noprint">
-    <select id="lang"><option value="ro">Roman Urdu</option><option value="ur">اردو</option><option value="en">English</option></select>
+    <select id="lang"><option value="ro">Roman Urdu</option><option value="ur">اردو</option><option value="en">English</option><option value="ar">العربية</option></select>
     <button class="pri" onclick="window.print()">🖨️ Print / PDF</button>
     <a href="test.html">← Hisaab</a>
   </div>
@@ -43,7 +43,7 @@ if (q.get('lang')) langSel.value = A.lg(q.get('lang'));
 // ?w=bint:1,ukht:1 → sirf yeh waris, engine se laagu haal highlight
 const heirs = {}; (q.get('w') || '').split(',').filter(Boolean).forEach(p => { const [k, n] = p.split(':'); heirs[k] = +n || 1; });
 function draw() {
-  const lang = langSel.value, rtl = lang === 'ur';
+  const lang = langSel.value, rtl = lang === 'ur' || lang === 'ar';
   document.getElementById('main').classList.toggle('rtl', rtl); document.documentElement.dir = rtl ? 'rtl' : 'ltr';
   const nm = k => (E && E.HEIRS && E.HEIRS[k]) ? (E.HEIRS[k][lang] || E.HEIRS[k].ro) : k;
   let items, sub;
@@ -55,7 +55,7 @@ function draw() {
     document.getElementById('hint').textContent = A.t(A.W.hint, lang);
   } else {
     items = A.ORDER.map(k => ({ key: k }));
-    sub = 'Siraji · Daura-e-Funoon';
+    sub = lang === 'ar' ? 'السراجي · دورۂ فنون' : 'Siraji · Daura-e-Funoon';
     document.getElementById('h1').textContent = '📚 ' + A.t(A.W.all, lang);
     document.getElementById('hint').textContent = '';
   }
