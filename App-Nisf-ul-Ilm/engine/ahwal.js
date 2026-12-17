@@ -106,7 +106,7 @@
     day: T('Sabaq', 'سبق', 'Lesson', 'الدرس'),
     kab: T('Kab', 'کب', 'When', 'متى'),
     open: T('Ahwal alag safhe par (print)', 'احوال الگ صفحے پر (پرنٹ)', 'Cases on a separate page (print)', 'الأحوال في صفحة مستقلة (طباعة)'),
-    all: T('Saare warison ke ahwal (Day 1–15)', 'تمام وارثوں کے احوال (دن 1–14)', 'All heirs\' cases (Day 1–15)', 'أحوال جميع الورثة (الدروس 1–14)'),
+    all: T('Saare warison ke ahwal (Day 1–15)', 'تمام وارثوں کے احوال (دن 1–15)', 'All heirs\' cases (Day 1–15)', 'أحوال جميع الورثة (الدروس 1–15)'),
     tip: T('«Ahwal jab tak yaad nahi honge, aap sawalat nahi kar sakte — sirf 12 afraad hain, baar baar dohrayen.» — Ustad sahib', '«احوال جب تک یاد نہیں ہوں گے، آپ سوالات نہیں کر سکتے — صرف 12 افراد ہیں، بار بار دہرائیں۔» — استاد صاحب', '"Until the cases are memorised you cannot solve problems — only 12 people, revise again and again." — the teacher', '«ما لم تُحفظ الأحوال لا تستطيعون حل المسائل — إنما هم 12 شخصاً، فكرروها مراراً.» — الأستاذ')
   };
   const t = (o, lang) => (o && (o[lang] || o.ro)) || '';

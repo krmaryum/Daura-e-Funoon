@@ -3,6 +3,9 @@
   const UI = {
     by:        { ro: 'Tayyar karda: Muhammad Khalid Khan', ur: 'تیار کردہ: محمد خالد خان', en: 'Prepared by: Muhammad Khalid Khan', ar: 'إعداد: محمد خالد خان' },
     asatiza:   { ro: 'Asatiza-e-kiram, jin ke asbaq ki roshni mein: Maulana Dr. Abid Jamshed (hafizahullah) · Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', ur: 'اساتذۂ کرام، جن کے اسباق کی روشنی میں: مولانا ڈاکٹر عابد جمشید حفظہ اللہ · مولانا محمد زہیر روحانی بازی حفظہ اللہ', en: 'Based on the lessons of: Maulana Dr. Abid Jamshed (hafizahullah) · Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', ar: 'في ضوء دروس: الشيخ الدكتور عابد جمشيد حفظه الله · الشيخ محمد زهير روحاني بازي حفظه الله' },
+    asaLbl:    { ro: 'Asatiza-e-kiram — jin ke asbaq ki roshni mein', ur: 'اساتذۂ کرام — جن کے اسباق کی روشنی میں', en: 'Based on the lessons of our respected teachers', ar: 'في ضوء دروس أساتذتنا الكرام' },
+    asaN1:     { ro: 'Maulana Dr. Abid Jamshed (hafizahullah)', ur: 'مولانا ڈاکٹر عابد جمشید حفظہ اللہ', en: 'Maulana Dr. Abid Jamshed (hafizahullah)', ar: 'الشيخ الدكتور عابد جمشيد حفظه الله' },
+    asaN2:     { ro: 'Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', ur: 'مولانا محمد زہیر روحانی بازی حفظہ اللہ', en: 'Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', ar: 'الشيخ محمد زهير روحاني بازي حفظه الله' },
     contact:   { ro: 'Raye / ghalti batayen', ur: 'رائے / غلطی بتائیں', en: 'Feedback / report a mistake', ar: 'ملاحظة / الإبلاغ عن خطأ' },
     contactTo: { ro: 'Email', ur: 'ای میل', en: 'Email', ar: 'البريد' },
     mailSubj:  { ro: 'Nisf-ul-Ilm — raye / ghalti', ur: 'نصف العلم — رائے / غلطی', en: 'Nisf-ul-Ilm — feedback / mistake', ar: 'نصف العلم — ملاحظة' },

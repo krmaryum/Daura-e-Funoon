@@ -15,15 +15,29 @@
   a.card .ur { direction:rtl; text-align:right; font-family:"Noto Naskh Arabic", serif; }
   .disc { background:#fff7e6; border:1px solid #f0d9a8; border-radius:10px; padding:10px 14px; font-size:13px; }
   footer { text-align:center; font-size:12px; color:#667; padding:10px 0 30px; }
+
+/* Asatiza — sunehri patti */
+.gold-band{margin:10px auto 8px;padding:8px 14px 9px;border:1px solid rgba(255,215,0,.55);border-radius:12px;background:linear-gradient(180deg,rgba(255,215,0,.10),rgba(255,215,0,.03));box-shadow:0 0 14px rgba(255,200,40,.18) inset;text-align:center;max-width:820px}
+.gold-band .gl{font-size:12.5px;letter-spacing:.3px;color:#ffe9a3;margin-bottom:3px}
+.gold-band .gn{font-size:17px;font-weight:700;line-height:1.6}
+.gold{background:linear-gradient(90deg,#b8860b 0%,#ffd700 25%,#fff6c4 50%,#ffd700 75%,#b8860b 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:goldShine 5s linear infinite}
+.gold-band .star{color:#ffd700;display:inline;animation:twinkle 2.4s ease-in-out infinite;text-shadow:0 0 6px rgba(255,215,0,.8)}
+.gold-band .star.s2{animation-delay:1.2s}.gold-band .sep{color:#ffd700;opacity:.8;margin:0 6px}
+.gold-band .nw{white-space:normal}
+@keyframes goldShine{to{background-position:200% center}}
+@keyframes twinkle{0%,100%{opacity:.4;text-shadow:0 0 2px rgba(255,215,0,.4)}50%{opacity:1;text-shadow:0 0 10px rgba(255,230,120,1)}}
+@media (prefers-reduced-motion:reduce){.gold,.gold-band .star{animation:none}}
+@media print{.gold-band{border-color:#b8860b;background:none;box-shadow:none}.gold-band .gl{color:#6b5410}.gold{background:none;color:#8a6d0b;-webkit-text-fill-color:#8a6d0b}.gold-band .star,.gold-band .sep{color:#b8860b;text-shadow:none;animation:none}}
 </style>
 </head>
 <body>
 <header>
   <h1>📱 Nisf-ul-Ilm (نصف العلم) — Meeraas Aasan</h1>
+  <div class="gold-band"><div class="gl">✦ Asatiza-e-kiram — jin ke asbaq ki roshni mein · <span dir="rtl" style="font-family:'Noto Naskh Arabic',serif">اساتذۂ کرام — جن کے اسباق کی روشنی میں</span> ✦</div>
+    <div class="gn"><span class="nw"><span class="star">★</span>&nbsp;<span class="gold">Maulana Dr. Abid Jamshed</span> <small class="gold">(hafizahullah)</small></span><span class="sep">✦</span><span class="nw"><span class="gold">Maulana Muhammad Zuhair Rohani Bazi</span> <small class="gold">(hafizahullah)</small>&nbsp;<span class="star s2">★</span></span></div>
+    <div class="gn" dir="rtl" style="font-family:'Noto Naskh Arabic',serif;font-size:18px"><span class="gold">مولانا ڈاکٹر عابد جمشید حفظہ اللہ</span><span class="sep">✦</span><span class="gold">مولانا محمد زہیر روحانی بازی حفظہ اللہ</span></div>
+    <div class="gl" style="margin:4px 0 0;opacity:.85">Jamia Muhammad Musa Rohani Bazi · Daura-e-Funoon</div></div>
   <p>Islami wirasat — Al-Siraji (Hanafi) · Daura-e-Funoon · Roman Urdu · اردو · English · العربية</p>
-  <p class="asa">📖 Asatiza-e-kiram, jin ke asbaq ki roshni mein: <b>Maulana Dr. Abid Jamshed</b> (hafizahullah) · <b>Maulana Muhammad Zuhair Rohani Bazi</b> (hafizahullah)</p>
-  <p class="asa" dir="rtl" lang="ur" style="font-family:'Noto Naskh Arabic',serif">اساتذۂ کرام، جن کے اسباق کی روشنی میں: <b>مولانا ڈاکٹر عابد جمشید</b> حفظہ اللہ · <b>مولانا محمد زہیر روحانی بازی</b> حفظہ اللہ</p>
-  <p class="asa" style="font-size:12px">Jamia Muhammad Musa Rohani Bazi · Daura-e-Funoon</p>
 </header>
 <main>
   <a class="card" href="engine/test.html"><b>🧮 Hisaab lagayen (App)</b>
