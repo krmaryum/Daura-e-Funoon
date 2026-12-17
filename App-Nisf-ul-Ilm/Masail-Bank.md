@@ -201,3 +201,15 @@ Total: **44 masail** (+6 extra). **63 hal ho chuke (B-1…B-4, J-1…J-5, A-1…
 | U-4 | Zauj, umm, ab, 2 akh | **Pehle bhai behan dekho** — 2 bhai (khud mahjoob) → maa **suddus** | 1/2 · 1/6 · 1/3 · 0 | 📝 |
 | U-5 | Umm, akh_ab, ukht_umm | 2 bhai behan **mukhtalif qism** ke → maa suddus · akhyafi suddus · allati bhai baqi | 1/6 · 2/3 · 1/6 | 📝 |
 
+### Jaddat — dadi aur nani (v0.7 — ⏳ AI tajweez; sabaq abhi nahi aaya)
+
+| ID | Waris | Tajweez (Siraji ki ibarat se) | App | Match? |
+|---|---|---|---|---|
+| G-1 | Nani, ab | Nani suddus · baap baqi — nani baap se mahjoob nahi | 1/6 · 5/6 | 📝 |
+| G-2 | Dadi, ab | Dadi baap se mahjoob («والأبويات أيضاً بالأب») | 0 · 1 | 📝 |
+| G-3 | Dadi, nani, umm, ab | Maa se saari jaddat mahjoob («ويسقطن كلهن بالأم») | 0 · 0 · 1/3 · 2/3 | 📝 |
+| G-4 | Dadi, nani, ibn | Ek suddus mein barabar → 6 × 2 = 12: 1 · 1 · 10 | 1/12 · 1/12 · 5/6 | 📝 |
+| G-5 | Dadi, jadd | Dadi dada ke saath warisa («إلا أم الأب … ترث مع الجد») | 1/6 · 5/6 | 📝 |
+
+> **Nana (ab-ul-umm / اب الام)** jadd-e-fasid hai — ashab-ul-furooz mein nahi, **zawil arham** mein; is liye app mein shamil nahi.
+

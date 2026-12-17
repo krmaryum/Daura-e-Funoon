@@ -146,7 +146,7 @@ const tr = (k, lang) => (I.UI[k] || {})[lang || L()] || k;
 const fr = f => '<span class="ltr">' + E.str(f) + '</span>';
 const form = document.getElementById('form');
 Object.keys(E.HEIRS).forEach(k => {
-  const max = (k === 'zauj' || k === 'ab' || k === 'umm' || k === 'jadd') ? 1 : (k === 'zauja' ? 4 : 20);
+  const max = E.HEIRS[k].max || ((k === 'zauj' || k === 'ab' || k === 'umm' || k === 'jadd') ? 1 : (k === 'zauja' ? 4 : 20));
   form.insertAdjacentHTML('beforeend', `<label><span data-k="${k}"></span><input type="number" min="0" max="${max}" value="0" id="h_${k}"></label>`);
 });
 function applyLang() {
@@ -206,6 +206,7 @@ function calc() {
   `</tbody></table><ol>${r.stepKeys.map(s => '<li>' + step(s) + '</li>').join('')}</ol></details>` +
   (r.flags.includes('awl') ? '<p class="disc">' + tr('awlNote') + '</p>' : '') +
   (r.flags.includes('umariyyatain') ? '<p class="disc">' + tr('umarNote') + '</p>' : '') +
+  (r.flags.includes('jaddat_tajweez') ? '<p class="disc">' + tr('jaddaNote') + '</p>' : '') +
   (tarka ? '<p class="mut">' + tr('moneyNote') + '</p>' : '');
 }
 document.getElementById('go').onclick = calc;

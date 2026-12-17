@@ -39,6 +39,8 @@
     ab:       { ur: 'اب (باپ)',            ro: 'Ab (baap)',            en: 'Father',               ar: 'الأب',           sex: 'm', nasabi: true },
     umm:      { ur: 'ام (ماں)',            ro: 'Umm (maa)',            en: 'Mother',               ar: 'الأم',           sex: 'f', nasabi: true },
     jadd:     { ur: 'جدِ صحیح (دادا)',     ro: 'Jadd-e-saheeh (dada)', en: 'Paternal grandfather', ar: 'الجد الصحيح',    sex: 'm', nasabi: true },
+    jadda_ab:  { ur: 'ام الاب (دادی)',     ro: 'Umm-ul-ab (dadi)',     en: 'Paternal grandmother', ar: 'أم الأب',        sex: 'f', nasabi: true, max: 1 },
+    jadda_umm: { ur: 'ام الام (نانی)',     ro: 'Umm-ul-umm (nani)',    en: 'Maternal grandmother', ar: 'أم الأم',        sex: 'f', nasabi: true, max: 1 },
     akh:      { ur: 'حقیقی بھائی',         ro: 'Haqiqi bhai',          en: 'Full brother',         ar: 'الأخ الشقيق',    sex: 'm', nasabi: true },
     ukht:     { ur: 'حقیقی بہن',          ro: 'Haqiqi behan',         en: 'Full sister',          ar: 'الأخت الشقيقة',  sex: 'f', nasabi: true },
     akh_ab:   { ur: 'علاتی بھائی',        ro: 'Allati bhai',          en: 'Paternal half-brother', ar: 'الأخ لأب',      sex: 'm', nasabi: true },
@@ -93,6 +95,12 @@
     if (['akh_ab', 'ukht_ab'].some(k => g[k] && g[k].blocked)) { steps.push('Allati bhai/behan mahjoob'); S('allati_blocked'); }
     // Poti: 2+ betiyan → mahjoob, jab tak barabar (pota) ya neeche (parpota) koi muzakkar na ho (D11 haal 5–6)
     if (c('bint_ibn') && !c('ibn') && c('bint') >= 2 && !c('ibn_ibn') && !c('ibn_ibn_ibn')) { g.bint_ibn.blocked = true; g.bint_ibn.why.push('poti_blocked_two_daughters'); }
+
+    // Jaddat-e-saheeha (dadi, nani) — ⏳ tajweez (Siraji: «ويسقطن كلهن بالأم، والأبويات أيضاً بالأب»)
+    if (c('jadda_ab') && c('umm')) { g.jadda_ab.blocked = true; g.jadda_ab.why.push('jadda_blocked_mother'); }
+    else if (c('jadda_ab') && c('ab')) { g.jadda_ab.blocked = true; g.jadda_ab.why.push('jadda_blocked_father'); }
+    if (c('jadda_umm') && c('umm')) { g.jadda_umm.blocked = true; g.jadda_umm.why.push('jadda_blocked_mother'); }
+    if (['jadda_ab', 'jadda_umm'].some(k => g[k])) flags.push('jaddat_tajweez');
 
     const live = k => g[k] && !g[k].blocked;
 
@@ -161,6 +169,10 @@
       ['akh_umm', 'ukht_umm'].forEach(k => { if (live(k)) { g[k].furz = mul(share, F(c(k), siblings)); g[k].why.push(why); if (siblings > 1) g[k].why.push('akhyafi_equal'); } });
     }
 
+    // Jaddat: dono (ya ek) ko mil kar suddus — barabar
+    const jaddat = ['jadda_ab', 'jadda_umm'].filter(k => live(k));
+    jaddat.forEach(k => { g[k].furz = F(1, 6 * jaddat.length); g[k].why.push(jaddat.length > 1 ? 'jaddat_shared_sixth' : 'jadda_sixth'); });
+
     // 3. Asaba (darja 1: furoo, darja 2: usool)
     let asabaKeys = [];
     if (live('ibn')) { asabaKeys = ['ibn']; g.ibn.asaba = true; g.ibn.why.push('son_residuary'); if (live('bint')) asabaKeys.push('bint'); }
@@ -176,7 +188,8 @@
 
     // 4. Asl-e-masla (furooz ke maqam ka lcm)
     let furzSum = Z, asl = 1;
-    Object.values(g).forEach(x => { if (!x.blocked && !isZero(x.furz)) { furzSum = add(furzSum, x.furz); if (x.key !== 'akh_umm' && x.key !== 'ukht_umm') asl = lcm(asl, x.furz.d); } });
+    Object.values(g).forEach(x => { if (!x.blocked && !isZero(x.furz)) { furzSum = add(furzSum, x.furz); if (x.key !== 'akh_umm' && x.key !== 'ukht_umm' && !x.key.startsWith('jadda_')) asl = lcm(asl, x.furz.d); } });
+    if (jaddat.length) asl = lcm(asl, 6);   // jaddat ek giroh — suddus ka maqam
     if (siblings && !(hasChild || hasUsoolMale)) asl = lcm(asl, siblings === 1 ? 6 : 3);   // akhyafi ek giroh — sulus/suddus ka maqam
     steps.push('Furooz ka majmua: ' + str(furzSum) + ' · asl-e-masla: ' + asl); S('furz_sum', { sum: str(furzSum), asl });
 
@@ -240,6 +253,6 @@
     return { status: 'ok', groups, aslMasla: asl, awlBase, mukhtasar, tasheeh, steps, stepKeys, flags, hasChild };
   }
 
-  const api = { solve, HEIRS, F, str, cmp, version: '0.6.1 (Day 1-14, takhti, umariyyatain)' };
+  const api = { solve, HEIRS, F, str, cmp, version: '0.7.0 (Day 1-14, takhti, umariyyatain, jaddat tajweez)' };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.MeeraasEngine = api;
 })(typeof self !== 'undefined' ? self : this);

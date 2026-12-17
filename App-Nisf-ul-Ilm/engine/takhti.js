@@ -113,12 +113,16 @@
     const wt = g => (hasM && hasF) ? (E.HEIRS[g.key].sex === 'm' ? 2 : 1) : 1;
     const Wsum = AS.reduce((s, g) => s + wt(g) * g.count, 0);
     // tarteeb: pehle hissedar, phir asaba (takhti ki tarah), mahjoob apni jagah
-    const isAK = g => (g.key === 'akh_umm' || g.key === 'ukht_umm') && (g.kind === 'furz' || g.kind === 'radd');
+    // ek giroh jo ek hi hissa mil kar leta hai: akhyafi (1/6 ya 1/3) — warna jaddat (dadi + nani: ek 1/6)
+    const shareKind = g => g.kind === 'furz' || g.kind === 'radd';
+    const akhLive = r.groups.some(g => (g.key === 'akh_umm' || g.key === 'ukht_umm') && shareKind(g));
+    const POOL = akhLive ? ['akh_umm', 'ukht_umm'] : ['jadda_ab', 'jadda_umm'];
+    const isAK = g => POOL.includes(g.key) && shareKind(g);
     const order = { furz: 0, radd: 0, fallback: 0, both: 1, blocked: 2, asaba: 3 };
     const rank = g => order[g.kind] + (isAK(g) ? 0.5 : 0) + (g.kind === 'asaba' && E.HEIRS[g.key].sex === 'm' ? 0.1 : 0);   // asaba mein larki pehle (takhti ki tarah)
     const cols = r.groups.slice().sort((a, b) => rank(a) - rank(b));
     const AK = cols.filter(isAK), akHeads = AK.reduce((s, g) => s + g.count, 0);
-    const akFrac = akHeads > 1 ? '1/3' : '1/6';
+    const akFrac = (!akhLive || akHeads === 1) ? '1/6' : '1/3';
 
     const furzCols = cols.filter(g => g.kind !== 'blocked' && g.kind !== 'asaba');
     const asabaOnly = furzCols.length === 0 && AS.length > 0;
@@ -155,7 +159,7 @@
     };
     // 3. Tasdeeq — takhti engine ke jawab se milay; warna engine ka natija
     let mode = 'board';
-    if (raddSpouse || !Number.isInteger(C) || !cols.every(g => Math.abs(finalOf(g) / F - (isZ(g.share) ? 0 : val(g.share))) < 1e-9)) mode = 'engine';
+    if (raddSpouse || !Number.isInteger(C) || !cols.every(g => Number.isInteger(rnd(finalOf(g)))) || !cols.every(g => Math.abs(finalOf(g) / F - (isZ(g.share) ? 0 : val(g.share))) < 1e-9)) mode = 'engine';
     if (mode === 'engine') { C = B0; F = r.tasheeh; k = 0; }
     const finalVal = g => mode === 'engine' ? g.inTasheeh : finalOf(g);
 

@@ -11,7 +11,7 @@
 |---|---|---|
 | 1 | Qawaid aur masail jama karna (har Meeraas sabaq ke saath) | 🔄 Jari — Day 1-14 done (Masail Bank: 63 hal / 88) |
 | 2 | Maujooda apps se muqabla | ⏳ Course ke baad |
-| 3 | Hisaab engine (hajb, furooz, asaba, awl, radd, tasheeh) | 🔄 Shuru — v0.6: Ustad ke 63/63 masail ✅ · poti ke 6 ahwal · haqiqi aur **allati** bhai/behan · **maa ke 3 ahwal (umariyyatain)** · **takhti (rough work) + aasaan qadam + PNG/PDF** ([engine/](engine/README.md)) |
+| 3 | Hisaab engine (hajb, furooz, asaba, awl, radd, tasheeh) | 🔄 Shuru — v0.7: Ustad ke 63/63 masail ✅ · **dadi/nani (tajweez)** · poti ke 6 ahwal · haqiqi aur **allati** bhai/behan · **maa ke 3 ahwal (umariyyatain)** · **takhti (rough work) + aasaan qadam + PNG/PDF** ([engine/](engine/README.md)) |
 | 4 | Test: Ustad sahib ke masail — 100% match | ⏳ |
 | 5 | Ulama ki jaanch → release (web app, phir Android) | ⏳ |
 

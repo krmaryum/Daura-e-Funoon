@@ -20,6 +20,14 @@
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
+## v0.7 — Dadi aur nani (jaddat-e-saheeha) · ⏳ tajweez · 16 Dec 2026
+- Naye waris: **Umm-ul-ab (dadi)** aur **Umm-ul-umm (nani)** — har ek zyada se zyada 1
+- Qawaid (Siraji ki ibarat se, **AI tajweez — ustad sahib se tasdeeq baqi**): dono ko mil kar **ek suddus**, barabar · **maa** se dono mahjoob · **baap** se sirf dadi mahjoob · **dada** se dadi mahjoob nahi · nani baap se mahjoob nahi
+- Takhti mein dadi + nani ek giroh (jaise akhyafi): «Suddus (1/6) (mil kar)» → zaroorat ho to zarb (6 × 2 = 12)
+- Jawab ke saath note: «⏳ jaddat ke ahwal abhi class mein nahi parhe» · **Nana (ab-ul-umm)** jadd-e-fasid hai — zawil arham, is liye app mein nahi
+- Ahwal safhe par dadi/nani ke ahwal (4 zabanein) · tests **G-1…G-5** (tajweez)
+- Abhi nahi: oopar ki jaddat (pardadi, parnani), «qurba ba'da ko mahjoob karti hai», zawil arham
+
 ## v0.6.1 — Jawab ka muqaddima points mein · 16 Dec 2026
 - **Naya: «📘 Is sawal ke warison ke ahwal»** (`ahwal.js` + alag safha `ahwal.html`) — har waris ke **saare ahwal** (zauj 2, zauja 2, baap 3, dada 4, maa 3, beti 3, poti 6, haqiqi behan 5, allati behan 7, akhyafi 3, beta/pota/bhai) · jo haal **is sawal mein laagu** hua us par **✅** aur hara rang · neeche link: «Ahwal alag safhe par (print)» aur «Saare warison ke ahwal (Day 1–14)» — talaba ke liye yaad karne ki sheet · Roman Urdu / Urdu / English / **Arabi** (Siraji ki ibarat ke qareeb)
 - «Soorat-e-mas'oola…» wala lamba paragraph ab **4 bullets** mein: (1) tajheez-o-takfeen → (2) qarz → (3) wasiyyat (1/3 tak) → (4) baqi tarka {F} hisson mein — aakhri bullet bold
@@ -54,7 +62,7 @@
 - **Tasdeeq:** `run-tests.js` har masle ki takhti ko engine se milata hai — **56/56 ✅** (49 ustad ke tareeqe par; 7 mein «radd + miyan/biwi» — tareeqa aage aayega, is liye sirf natija)
 
 ## Test ka natija (16 Dec 2026)
-**Ustad sahib ke 63 masail: 63 ✅** (D14: K-1…K-10, L-5, L-6, L-9, L-11) · takhti 88/88
+**Ustad sahib ke 63 masail: 63 ✅** (D14: K-1…K-10, L-5, L-6, L-9, L-11) · takhti 93/93 · jaddat tajweez G-1…G-5
 
 ### 15 Dec 2026
 **Ustad sahib ke 49 masail: 49 ✅** (D13: H-3, H-6…H-9, H-13…H-16 takhti se pakke) · tajweez: P-4, P-9, H-1, H-2, H-4, H-5, H-10…H-12, L-1…L-13 · 1 pending (⏳ Z-11) · takhti 73/73

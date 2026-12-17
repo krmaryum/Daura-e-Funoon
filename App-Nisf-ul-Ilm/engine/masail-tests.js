@@ -102,7 +102,13 @@
     { id: 'U-2', day: 14, status: 'tajweez', heirs: { zauja: 1, umm: 1, ab: 1 }, expect: { zauja: '1/4', umm: '1/4', ab: '1/2' }, ustad: '📝 Umariyyatain: zauja rub\' · maa baqi ka sulus (1/4) · baap baqi — masla 4: 1 · 1 · 2' },
     { id: 'U-3', day: 14, status: 'tajweez', heirs: { zauj: 1, umm: 1, jadd: 1 }, expect: { zauj: '1/2', umm: '1/3', jadd: '1/6' }, ustad: '📝 Baap ki jagah dada — maa ko sulus-ul-kul (tarafain; Imam Abu Yusuf: baqi ka sulus)' },
     { id: 'U-4', day: 14, status: 'tajweez', heirs: { zauj: 1, umm: 1, ab: 1, akh: 2 }, expect: { zauj: '1/2', umm: '1/6', ab: '1/3', akh: '0' }, ustad: '📝 Pehle bhai behan dekho: 2 bhai (mahjoob bhi) → maa suddus · baap baqi' },
-    { id: 'U-5', day: 14, status: 'tajweez', heirs: { umm: 1, akh_ab: 1, ukht_umm: 1 }, expect: { umm: '1/6', akh_ab: '2/3', ukht_umm: '1/6' }, ustad: '📝 Mukhtalif qism ke 2 bhai behan → maa suddus · akhyafi suddus · allati bhai asaba' }
+    { id: 'U-5', day: 14, status: 'tajweez', heirs: { umm: 1, akh_ab: 1, ukht_umm: 1 }, expect: { umm: '1/6', akh_ab: '2/3', ukht_umm: '1/6' }, ustad: '📝 Mukhtalif qism ke 2 bhai behan → maa suddus · akhyafi suddus · allati bhai asaba' },
+    // ── Jaddat (dadi/nani) — ⏳ AI tajweez, Siraji ki ibarat se (sabaq aane par ustad se milana) ──
+    { id: 'G-1', day: 15, status: 'tajweez', heirs: { jadda_umm: 1, ab: 1 }, expect: { jadda_umm: '1/6', ab: '5/6' }, ustad: '📝 Nani suddus · baap baqi (nani baap se mahjoob nahi)' },
+    { id: 'G-2', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, ab: 1 }, expect: { jadda_ab: '0', ab: '1' }, ustad: '📝 Dadi baap se mahjoob («والأبويات أيضاً بالأب»)' },
+    { id: 'G-3', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, jadda_umm: 1, umm: 1, ab: 1 }, expect: { jadda_ab: '0', jadda_umm: '0', umm: '1/3', ab: '2/3' }, ustad: '📝 Maa se saari jaddat mahjoob' },
+    { id: 'G-4', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, jadda_umm: 1, ibn: 1 }, expect: { jadda_ab: '1/12', jadda_umm: '1/12', ibn: '5/6' }, ustad: '📝 Dadi + nani ek suddus mein barabar → 6 × 2 = 12: 1 · 1 · 10' },
+    { id: 'G-5', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, jadd: 1 }, expect: { jadda_ab: '1/6', jadd: '5/6' }, ustad: '📝 Dadi dada ke saath warisa («إلا أم الأب … ترث مع الجد»)' }
   ];
   if (typeof module !== 'undefined' && module.exports) module.exports = T; else root.MASAIL_TESTS = T;
 })(typeof self !== 'undefined' ? self : this);
