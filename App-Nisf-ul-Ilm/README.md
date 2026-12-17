@@ -12,7 +12,9 @@
 | 🧮 **Hisaab lagayen (App)** | **<https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/test.html>** |
 | 🏠 App ka safha (sab links) | <https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/> |
 | 📚 Saare warison ke ahwal (print) | <https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/ahwal.html> |
-| 🎬 **Video — app kaise chalayen (40 sec)** | [media/Nisf-ul-Ilm-App-Kaise-Chalayen.mp4](media/Nisf-ul-Ilm-App-Kaise-Chalayen.mp4) · [online](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/media/Nisf-ul-Ilm-App-Kaise-Chalayen.mp4) |
+| 🎬 **Video — app kaise chalayen (40 sec)** | **<https://youtu.be/-Zq48nhNyjc>** (YouTube) · [MP4](media/Nisf-ul-Ilm-App-Kaise-Chalayen.mp4) |
+
+[![App kaise chalayen — video](https://img.youtube.com/vi/-Zq48nhNyjc/hqdefault.jpg)](https://youtu.be/-Zq48nhNyjc)
 
 > Mobile par bhi khulta hai — kuch install karne ki zaroorat nahi. (GitHub par `.html` file kholne se sirf code dikhta hai; app chalane ke liye upar wala **github.io** link istemaal karein.)
 

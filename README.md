@@ -4,7 +4,7 @@ Is repo mein **Daura-e-Funoon** course ke sabaq ke notes aur **flashcards** hain
 
 **Online page:** https://krmaryum.github.io/Daura-e-Funoon/
 
-📱 **Meeraas app (Nisf-ul-Ilm):** [▶️ Hisaab lagayen](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/test.html) · [📚 Warison ke ahwal](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/ahwal.html) · [App ka safha](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/)
+📱 **Meeraas app (Nisf-ul-Ilm):** [▶️ Hisaab lagayen](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/test.html) · [📚 Warison ke ahwal](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/ahwal.html) · [App ka safha](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/) · [🎬 Video: app kaise chalayen](https://youtu.be/-Zq48nhNyjc)
 
 🇬🇧 **English edition:** saare notes aur flashcards English mein bhi hain — [English folder](English) · [online page](https://krmaryum.github.io/Daura-e-Funoon/English/)
 
