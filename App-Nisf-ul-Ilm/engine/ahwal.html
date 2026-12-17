@@ -28,11 +28,17 @@
 @keyframes twinkle{0%,100%{opacity:.4;text-shadow:0 0 2px rgba(255,215,0,.4)}50%{opacity:1;text-shadow:0 0 10px rgba(255,230,120,1)}}
 @media (prefers-reduced-motion:reduce){.gold,.gold-band .star{animation:none}}
 @media print{.gold-band{border-color:#b8860b;background:none;box-shadow:none}.gold-band .gl{color:#6b5410}.gold{background:none;color:#8a6d0b;-webkit-text-fill-color:#8a6d0b}.gold-band .star,.gold-band .sep{color:#b8860b;text-shadow:none;animation:none}}
+
+/* Bismillah */
+.bism{text-align:center;margin:0 0 6px;line-height:1.5}
+.bism .b1{display:block;font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif;font-size:26px;color:#fff6c4;text-shadow:0 0 8px rgba(255,215,0,.35)}
+.bism .b2{display:block;font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif;font-size:18px;color:#ffe9a3;opacity:.95}
+@media print{.bism .b1{color:#5a4508;text-shadow:none;font-size:22px}.bism .b2{color:#6b5410}}
 </style>
 <style id="ahcss"></style>
 </head>
 <body>
-<header><h1 id="h1"></h1><div class="gold-band"><div class="gl" id="asaL"></div><div class="gn"><span class="nw"><span class="star">★</span>&nbsp;<span class="gold" id="asa1"></span></span><span class="sep">✦</span><span class="nw"><span class="gold" id="asa2"></span>&nbsp;<span class="star s2">★</span></span></div></div><p id="sub"></p></header>
+<header><div class="bism" dir="rtl" lang="ar"><span class="b1">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span><span class="b2">نَحْمَدُهٗ وَنُصَلِّيْ عَلٰى رَسُوْلِهِ الْكَرِيْمِ ﷺ</span></div><h1 id="h1"></h1><div class="gold-band"><div class="gl" id="asaL"></div><div class="gn"><span class="nw"><span class="star">★</span>&nbsp;<span class="gold" id="asa1"></span></span><span class="sep">✦</span><span class="nw"><span class="gold" id="asa2"></span>&nbsp;<span class="star s2">★</span></span></div></div><p id="sub"></p></header>
 <main id="main">
   <div class="bar noprint">
     <select id="lang"><option value="ro">Roman Urdu</option><option value="ur">اردو</option><option value="en">English</option><option value="ar">العربية</option></select>
