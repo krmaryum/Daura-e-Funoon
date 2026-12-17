@@ -30,7 +30,7 @@
   <div id="list"></div>
   <p class="mut" id="tip"></p>
 </main>
-<footer dir="ltr">Tayyar karda: Muhammad Khalid Khan · Yeh taleemi madad hai, fatwa nahi.</footer>
+<footer dir="ltr">Tayyar karda: Muhammad Khalid Khan · Yeh taleemi madad hai, fatwa nahi.<br><span id="asa"></span></footer>
 <script src="engine.js"></script>
 <script src="i18n.js"></script>
 <script src="ahwal.js"></script>
@@ -60,6 +60,8 @@ function draw() {
     document.getElementById('hint').textContent = '';
   }
   document.getElementById('sub').textContent = sub;
+  const ASA = { ro: 'Asatiza-e-kiram, jin ke asbaq ki roshni mein: Maulana Dr. Abid Jamshed (hafizahullah) · Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', ur: 'اساتذۂ کرام، جن کے اسباق کی روشنی میں: مولانا ڈاکٹر عابد جمشید حفظہ اللہ · مولانا محمد زہیر روحانی بازی حفظہ اللہ', en: 'Based on the lessons of: Maulana Dr. Abid Jamshed (hafizahullah) · Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', ar: 'في ضوء دروس: الشيخ الدكتور عابد جمشيد حفظه الله · الشيخ محمد زهير روحاني بازي حفظه الله' };
+  const asa = document.getElementById('asa'); asa.textContent = '📖 ' + (ASA[lang] || ASA.ro); asa.dir = rtl ? 'rtl' : 'ltr';
   let html = A.render(items, lang);
   if (!rtl) html = html.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»\u200E');
   document.getElementById('list').innerHTML = html;

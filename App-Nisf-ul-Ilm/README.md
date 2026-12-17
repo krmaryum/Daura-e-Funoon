@@ -18,6 +18,17 @@
 
 > Mobile par bhi khulta hai — kuch install karne ki zaroorat nahi. (GitHub par `.html` file kholne se sirf code dikhta hai; app chalane ke liye upar wala **github.io** link istemaal karein.)
 
+## 📖 Asatiza-e-kiram / Teachers
+
+Yeh app in asatiza ke asbaq ki roshni mein tayyar ki gayi hai (ijazat ke saath) · This app is based on the lessons of (with their permission):
+
+| | Roman | اردو | العربية |
+|---|---|---|---|
+| 1 | **Maulana Dr. Abid Jamshed** (hafizahullah) | مولانا ڈاکٹر عابد جمشید حفظہ اللہ | الشيخ الدكتور عابد جمشيد حفظه الله |
+| 2 | **Maulana Muhammad Zuhair Rohani Bazi** (hafizahullah) | مولانا محمد زہیر روحانی بازی حفظہ اللہ | الشيخ محمد زهير روحاني بازي حفظه الله |
+
+Jamia Muhammad Musa Rohani Bazi · Daura-e-Funoon. Ghaltiyan agar hon to tayyar karne wale ki hain, asatiza ki nahi. App fatwa nahi — amal se pehle mufti sahib se tasdeeq karein.
+
 ## Status
 
 | Phase | Kya | Status |

@@ -2,6 +2,7 @@
 (function (root) {
   const UI = {
     by:        { ro: 'Tayyar karda: Muhammad Khalid Khan', ur: 'تیار کردہ: محمد خالد خان', en: 'Prepared by: Muhammad Khalid Khan', ar: 'إعداد: محمد خالد خان' },
+    asatiza:   { ro: 'Asatiza-e-kiram, jin ke asbaq ki roshni mein: Maulana Dr. Abid Jamshed (hafizahullah) · Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', ur: 'اساتذۂ کرام، جن کے اسباق کی روشنی میں: مولانا ڈاکٹر عابد جمشید حفظہ اللہ · مولانا محمد زہیر روحانی بازی حفظہ اللہ', en: 'Based on the lessons of: Maulana Dr. Abid Jamshed (hafizahullah) · Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', ar: 'في ضوء دروس: الشيخ الدكتور عابد جمشيد حفظه الله · الشيخ محمد زهير روحاني بازي حفظه الله' },
     contact:   { ro: 'Raye / ghalti batayen', ur: 'رائے / غلطی بتائیں', en: 'Feedback / report a mistake', ar: 'ملاحظة / الإبلاغ عن خطأ' },
     contactTo: { ro: 'Email', ur: 'ای میل', en: 'Email', ar: 'البريد' },
     mailSubj:  { ro: 'Nisf-ul-Ilm — raye / ghalti', ur: 'نصف العلم — رائے / غلطی', en: 'Nisf-ul-Ilm — feedback / mistake', ar: 'نصف العلم — ملاحظة' },
@@ -51,9 +52,9 @@
     jaddaNote: { ro: '⏳ Dadi aur dada ek saath: Siraji ke mutabiq dadi dada ke hote warisa hai («إلا أم الأب … ترث مع الجد») — yeh soorat class mein abhi nahi aayi; tajweez.', ur: '⏳ دادی اور دادا ایک ساتھ: سراجی کے مطابق دادی دادا کے ہوتے ہوئے وارثہ ہے («إلا أم الأب … ترث مع الجد») — یہ صورت کلاس میں ابھی نہیں آئی؛ تجویز۔', en: '⏳ Grandmother with grandfather: per the Sirajiyyah the paternal grandmother inherits with the grandfather — not yet taught in class; a proposal.', ar: '⏳ أم الأب مع الجد: ترث معه عند السراجية — لم يُدرَّس بعد.' },
     umarNote:  { ro: 'Umariyyatain (Day 14): maa ko poore maal ka nahi, zauj/zauja ke baad baqi ka sulus mila — baap ke saath; dada ho to sulus-ul-kul (tarafain, alaihil fatwa).', ur: 'عمریتین (دن 14): ماں کو کل مال کا نہیں، زوج/زوجہ کے بعد باقی کا ثلث ملا — باپ کے ساتھ؛ دادا ہو تو ثلث الکل (طرفین، علیہ الفتویٰ)۔', en: 'ʿUmariyyatān (Day 14): the mother gets 1/3 of the remainder after the spouse, not of the whole — only with the father; with a grandfather, 1/3 of the whole (the two imams; the fatwa view).', ar: 'العمريتان: للأم ثلث الباقي بعد فرض أحد الزوجين مع الأب؛ ومع الجد ثلث الكل عند الطرفين وعليه الفتوى.' },
     disc:      { ro: '⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–15 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan',
-                 ur: '⚠️ یہ تعلیمی مدد ہے، <b>فتویٰ نہیں</b>۔ عملی تقسیم سے پہلے مفتی صاحب سے رجوع کریں۔ انجن ابھی صرف سبق 1–12 کے وارث اور قواعد جانتا ہے۔ — تیار کردہ: محمد خالد خان',
-                 en: '⚠️ This is an educational aid, <b>not a fatwa</b>. Consult a mufti before any actual division. The engine currently knows only the heirs and rules of lessons 1–12. — Prepared by: Muhammad Khalid Khan',
-                 ar: '⚠️ هذه أداة تعليمية <b>وليست فتوى</b>. راجع المفتي قبل أي قسمة فعلية. يعرف المحرّك حالياً ورثة وقواعد الدروس 1–12 فقط. — إعداد: محمد خالد خان' }
+                 ur: '⚠️ یہ تعلیمی مدد ہے، <b>فتویٰ نہیں</b>۔ عملی تقسیم سے پہلے مفتی صاحب سے رجوع کریں۔ انجن ابھی صرف سبق 1–15 کے وارث اور قواعد جانتا ہے۔ — تیار کردہ: محمد خالد خان',
+                 en: '⚠️ This is an educational aid, <b>not a fatwa</b>. Consult a mufti before any actual division. The engine currently knows only the heirs and rules of lessons 1–15. — Prepared by: Muhammad Khalid Khan',
+                 ar: '⚠️ هذه أداة تعليمية <b>وليست فتوى</b>. راجع المفتي قبل أي قسمة فعلية. يعرف المحرّك حالياً ورثة وقواعد الدروس 1–15 فقط. — إعداد: محمد خالد خان' }
   };
 
   const WHY = {

@@ -9,7 +9,7 @@
   * { box-sizing:border-box; }
   body { margin:0; font-family: system-ui, "Segoe UI", "Noto Naskh Arabic", sans-serif; background:var(--bg); color:var(--ink); }
   header { background:var(--pri); color:#fff; padding:16px 20px; }
-  header h1 { margin:0; font-size:20px; } header p { margin:4px 0 0; opacity:.85; font-size:13px; } header p.by { opacity:1; font-size:14px; } header a.mail { color:#fff; text-decoration:underline; }
+  header h1 { margin:0; font-size:20px; } header p { margin:4px 0 0; opacity:.85; font-size:13px; } header p.by { opacity:1; font-size:14px; } header p.asa { font-size:13px; } header a.mail { color:#fff; text-decoration:underline; }
   main { max-width:1100px; margin:0 auto; padding:16px; display:grid; gap:16px; }
   .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
   h2 { margin:0 0 10px; font-size:17px; }
@@ -84,6 +84,7 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
   <h1>📱 Nisf-ul-Ilm — Meeraas Aasan <span id="ver"></span></h1>
   <p>Waris chunein → hisaab, takhti, jawab aur ahwal · Hanafi / Al-Siraji · Day 1–15 · <a href="../index.html" class="mail">🏠 App ka safha</a></p>
   <p class="by"><b data-t="by"></b> · <a href="#" class="mail" data-t="contact"></a></p>
+  <p class="by asa">📖 <span data-t="asatiza"></span></p>
 </header>
 <main>
 
@@ -94,7 +95,7 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
       <button type="button" data-lang="ro">Roman Urdu</button><button type="button" data-lang="ur">اردو</button><button type="button" data-lang="en">English</button><button type="button" data-lang="ar">العربية</button>
     </div>
     <h2 class="noprint">🧮 <span data-t="title"></span></h2>
-    <div id="printHead"><h1 data-t="printTitle"></h1><p><b data-t="by"></b></p><p id="printMeta"></p><p class="mut">✉️ <span class="mailtxt"></span></p></div>
+    <div id="printHead"><h1 data-t="printTitle"></h1><p><b data-t="by"></b></p><p class="mut" data-t="asatiza"></p><p id="printMeta"></p><p class="mut">✉️ <span class="mailtxt"></span></p></div>
     <p class="hint" data-t="relHint"></p>
     <div class="grid" id="form"></div>
     <div class="row">
@@ -117,7 +118,7 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
     </table>
   </details>
 
-  <p class="sig" id="sig"><b data-t="by"></b> · <span data-t="contactTo"></span>: <a href="#" class="mail mailtxt" dir="ltr"></a></p>
+  <p class="sig" id="sig"><b data-t="by"></b> · <span data-t="contactTo"></span>: <a href="#" class="mail mailtxt" dir="ltr"></a><br><span data-t="asatiza"></span></p>
   <p class="disc" id="foot" data-th="disc">⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–15 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan</p>
 </main>
 
@@ -218,11 +219,11 @@ function calc() {
   const tkHtml = tk.ok ? `<div class="tk"><h3>📝 ${TK.W.takhti[lang]}</h3><div class="tkbox" id="tkbox">${tk.svg}</div><p class="tkdate">${st.text}</p>
     <h3>🪜 ${TK.W.easy[lang]}</h3><ol class="easy">${tk.steps.map(s => '<li>' + s + '</li>').join('')}</ol>
     <h3>📜 ${TK.W.jawab[lang]}</h3><div class="jawab"><p class="jhead">${tk.answer.head}</p>${st.html}<p>${tk.answer.lead}</p><ul class="huq">${tk.answer.huq.map((s, i) => '<li' + (i === tk.answer.huq.length - 1 ? ' class="last"' : '') + '>' + s + '</li>').join('')}</ul>${tk.answer.note ? '<p class="mut">(' + tk.answer.note + ')</p>' : ''}
-    <ol>${tk.answer.points.map(s => '<li>' + ((lang === 'ur' || lang === 'ar') ? s : s.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»\u200E')) + '</li>').join('')}</ol><p class="mut">${tk.answer.detail}</p><p><b>${tk.answer.close}</b></p>
+    <ol>${tk.answer.points.map(s => '<li>' + ((lang === 'ur' || lang === 'ar') ? s : s.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»\u200E')) + '</li>').join('')}</ol><p class="mut">${tk.answer.detail}</p><p><b>${tk.answer.close}</b></p><p class="mut asa-j">📖 ${tr('asatiza', lang)}</p>
     <button class="sec" id="copyJ">${TK.W.copyJ[lang]}</button></div></div>` : '';
   lastSvg = tk.ok ? tk.svg : null;
   setTimeout(() => { const b = document.getElementById('copyJ'); if (b) b.onclick = () => { const done = () => { b.textContent = TK.W.copied[lang]; setTimeout(() => b.textContent = TK.W.copyJ[lang], 2000); };
-    if (navigator.clipboard) navigator.clipboard.writeText(withDate(tk.answer.text, st)).then(done, () => {}); else { const t = document.createElement('textarea'); t.value = withDate(tk.answer.text, st); document.body.appendChild(t); t.select(); try { document.execCommand('copy'); done(); } catch (e) {} t.remove(); } }; }, 0);
+    if (navigator.clipboard) navigator.clipboard.writeText(withDate(tk.answer.text, st) + '\n' + tr('asatiza', lang)).then(done, () => {}); else { const t = document.createElement('textarea'); t.value = withDate(tk.answer.text, st) + '\n' + tr('asatiza', lang); document.body.appendChild(t); t.select(); try { document.execCommand('copy'); done(); } catch (e) {} t.remove(); } }; }, 0);
   const AH = window.MeeraasAhwal, ahQ = r.groups.map(g => g.key + ':' + g.count).join(',');
   const ahHtml = AH ? `<details class="more ahwal" id="ahwalBox" open><summary>📘 ${AH.t(AH.W.title, lang)}</summary><p class="mut">${AH.t(AH.W.hint, lang)}</p>${bidi(AH.render(r.groups.map(g => ({ key: g.key, count: g.count, why: g.why, name: nm(g.key, lang) })), lang))}<p class="mut">${AH.t(AH.W.tip, lang)}</p><a class="ahlink noprint" href="ahwal.html?w=${ahQ}&lang=${lang}" target="_blank">🖨️ ${AH.t(AH.W.open, lang)}</a> · <a class="ahlink noprint" href="ahwal.html?lang=${lang}" target="_blank">📚 ${AH.t(AH.W.all, lang)}</a></details>` : '';
   document.getElementById('png').disabled = document.getElementById('printTk').disabled = !tk.ok;
