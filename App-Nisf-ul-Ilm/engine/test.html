@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nisf-ul-Ilm — Engine Test</title>
+<title>Nisf-ul-Ilm — Meeraas Aasan</title>
 <style>
   :root { --bg:#f6f7fb; --card:#fff; --ink:#1d2433; --mut:#5a6478; --line:#dde3ee; --ok:#2e7d4f; --bad:#a8443a; --warn:#b5651d; --pri:#2f5597; }
   * { box-sizing:border-box; }
@@ -69,27 +69,20 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
 .hint{background:#eef6ff;border-left:4px solid #3b82f6;padding:8px 12px;border-radius:6px;margin:6px 0 10px;font-size:14px}
 .rtl .hint{border-left:0;border-right:4px solid #3b82f6}
 .ahwal .ahwal-box{border:1px solid #d9e2f1;border-radius:10px;margin:8px 0;overflow:hidden;break-inside:avoid}.ahwal .ah-h{background:#eef3fb;padding:6px 12px;font-weight:700;color:#1f3c7a}.ahwal .ah-d{float:inline-end;font-weight:400;font-size:12px;color:#667}.ahwal .ah-t{width:100%;border-collapse:collapse;font-size:14px}.ahwal .ah-t td{padding:5px 10px;border-top:1px solid #eef1f6;vertical-align:top;background:none}.ahwal .ah-t td.n{width:30px;text-align:center;color:#889}.ahwal .ah-t tr.hit td{background:#e9f7ee;color:#14532d}.ahlink{font-size:14px}
+#testsCard summary{cursor:pointer;font-size:16px}
 </style>
 </head>
 <body>
 <header>
-  <h1>📱 Nisf-ul-Ilm — Hisaab Engine Test <span id="ver"></span></h1>
-  <p>Ustad sahib ki takhti ke masail vs engine · Hanafi / Al-Siraji · Day 1–14</p>
+  <h1>📱 Nisf-ul-Ilm — Meeraas Aasan <span id="ver"></span></h1>
+  <p>Waris chunein → hisaab, takhti, jawab aur ahwal · Hanafi / Al-Siraji · Day 1–14 · <a href="../index.html" class="mail">🏠 App ka safha</a></p>
   <p class="by"><b data-t="by"></b> · <a href="#" class="mail" data-t="contact"></a></p>
 </header>
 <main>
-  <section class="card" id="testsCard">
-    <h2>1. Masail-Bank test</h2>
-    <div class="sum" id="sum"></div>
-    <p class="mut">✅ engine = Ustad sahib · ❌ farq · 📝 notes ki tajweez (Ustad sahib se milana hai) · 🌐 doosre calculator se tasdeeq · ⏳ qaida abhi nahi padha (engine ka jawab sirf dikhaya)</p>
-    <table>
-      <thead><tr><th>ID</th><th>Waris</th><th>Ustad sahib</th><th>Engine (mukhtasar)</th><th>Natija</th></tr></thead>
-      <tbody id="rows"></tbody>
-    </table>
-  </section>
+
 
   <section class="card" id="calc">
-    <h2 class="noprint">2. <span data-t="title"></span></h2>
+    <h2 class="noprint">🧮 <span data-t="title"></span></h2>
     <div id="printHead"><h1 data-t="printTitle"></h1><p><b data-t="by"></b></p><p id="printMeta"></p><p class="mut">✉️ <span class="mailtxt"></span></p></div>
     <p class="hint" data-t="relHint"></p>
     <div class="grid" id="form"></div>
@@ -100,6 +93,17 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
     <div id="formBtns"><button id="go" data-t="go"></button> <button id="reset" class="sec" data-t="reset"></button> <button id="print" class="sec" data-t="print" disabled></button> <button id="printTk" class="sec" disabled></button> <button id="png" class="sec" disabled></button> <button id="fb" class="sec noprint">✉️ <span data-t="contact"></span></button></div>
     <div id="out"></div>
   </section>
+
+  <details class="card" id="testsCard">
+    <summary><b>🧪 Ustad sahib ke masail ka test <span id="sumMini"></span></b> <span class="mut">— app ki jaanch (Masail-Bank) · kholne ke liye click</span></summary>
+    <h2 style="margin-top:10px">Masail-Bank test</h2>
+    <div class="sum" id="sum"></div>
+    <p class="mut">✅ engine = Ustad sahib · ❌ farq · 📝 notes ki tajweez (Ustad sahib se milana hai) · 🌐 doosre calculator se tasdeeq · ⏳ qaida abhi nahi padha (engine ka jawab sirf dikhaya)</p>
+    <table>
+      <thead><tr><th>ID</th><th>Waris</th><th>Ustad sahib</th><th>Engine (mukhtasar)</th><th>Natija</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </details>
 
   <p class="sig" id="sig"><b data-t="by"></b> · <span data-t="contactTo"></span>: <a href="#" class="mail mailtxt" dir="ltr"></a></p>
   <p class="disc" id="foot" data-th="disc">⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–14 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan</p>
@@ -112,7 +116,7 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
 <script src="ahwal.js"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
-document.getElementById('ver').textContent = 'v' + E.version;
+document.getElementById('ver').textContent = 'v' + E.version.split(' ')[0];
 const nm = (k, lang) => E.HEIRS[k][lang || 'ro'];
 const heirsTxt = h => Object.entries(h).map(([k, n]) => (n > 1 ? n + ' × ' : '') + nm(k)).join(', ');
 
@@ -134,6 +138,7 @@ for (const t of T) {
   tr.innerHTML = `<td><b>${t.id}</b><br><span class="mut">D${t.day}</span></td><td>${heirsTxt(t.heirs)}</td><td>${t.ustad}</td><td>${eng}</td><td style="font-size:18px">${mark}</td>`;
   rows.appendChild(tr);
 }
+document.getElementById('sumMini').textContent = '(' + ok + ' / ' + (ok + bad) + (bad ? ' ❌' : ' ✅') + ')';
 document.getElementById('sum').innerHTML =
   `<span class="pill ok">Ustad ke masail: ${ok} / ${ok + bad} ✅</span>` +
   (bad ? `<span class="pill bad">${bad} ❌</span>` : '') +

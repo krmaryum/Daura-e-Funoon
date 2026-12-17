@@ -20,6 +20,11 @@
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
+## v0.7.1 — Naya layout · 16 Dec 2026
+- App khulte hi **«🧮 Khud hisaab lagayen»** sab se oopar — scroll ki zaroorat nahi
+- Ustad sahib ke masail ka test ab neeche **band (kholne ke liye click)** — «🧪 Ustad sahib ke masail ka test (63 / 63 ✅)» — sab kuch wahi, sirf chhupa hua
+- Header: «Nisf-ul-Ilm — Meeraas Aasan» + «🏠 App ka safha» link · 40 second video naye layout ke mutabiq
+
 ## v0.7 — Dadi aur nani (jaddat-e-saheeha) · ⏳ tajweez · 16 Dec 2026
 - Naye waris: **Umm-ul-ab (dadi)** aur **Umm-ul-umm (nani)** — har ek zyada se zyada 1
 - Qawaid (Siraji ki ibarat se, **AI tajweez — ustad sahib se tasdeeq baqi**): dono ko mil kar **ek suddus**, barabar · **maa** se dono mahjoob · **baap** se sirf dadi mahjoob · **dada** se dadi mahjoob nahi · nani baap se mahjoob nahi
