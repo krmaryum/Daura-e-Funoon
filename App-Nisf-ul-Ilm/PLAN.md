@@ -13,6 +13,16 @@
 | 4 | **Test:** Ustad sahib ke hal kiye hue masail app se hal karwa kar milana — 100% match zaroori | Engine ke baad | Baqi |
 | 5 | Ustad sahib / mufti sahib se jaanch, phir release (pehle web app, phir Android) | Test ke baad | Baqi |
 
+## Deploy ka rasta (faisla: 16 Dec 2026)
+
+| # | Kya | Kab | Kharcha |
+|---|---|---|---|
+| 1 | **PWA** — `manifest.json` + service worker: Android, iPhone, Mac, Windows par «Install», **offline** chale (gaon ke talaba ke liye) | Course ke aakhir mein (ya jab kaha jaye) | Muft (GitHub Pages) |
+| 2 | Course ke aakhir ke features — 3 huqooq input (tajheez, qarz, wasiyyat), kanal/marla, Seekho/Mashq | Course ke aakhir mein | — |
+| 3 | **Mufti sahib ki tasdeeq** | Store se pehle — lazmi | — |
+| 4 | **Google Play** — PWA se TWA (PWABuilder / Bubblewrap) | Tasdeeq ke baad | Ek dafa ki developer fees (account banate waqt check karein) |
+| 5 | Apple App Store / Mac App Store — Mac + Xcode chahiye; sirf web-wrapper aksar reject | Baad mein faisla — tab tak iPhone/Mac par PWA kaafi | Salana developer fees |
+
 ## Files
 
 | File | Kya hai |
