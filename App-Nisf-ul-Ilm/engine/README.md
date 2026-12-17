@@ -20,6 +20,10 @@
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
+## v0.7.4 — Jawab mein «kul … hisson mein se» · 17 Dec 2026 (talib-e-ilm ki tajweez)
+- Har point: «Pota ko 5 hisse milenge **kul 6 hisson mein se** — yaani kul tarke ka 5/6» · kai waris: «… mil kar 18 hisse milenge kul 144 hisson mein se — har ek ko 9 hisse» · 4 zabanein
+- Wajah wazeh: «Pota — asaba (**beta maujood nahi; pota muzakkar aulad hai**)» · parpota bhi isi tarah
+
 ## v0.7.3 — Ghalat ginti se hifazat · 16 Dec 2026
 - Baap, maa, zauj (khawand), dada, dadi, nani, nana: **sirf 1** · zauja: **4 tak** · baqi: 50 tak — zyada likhein to App **foran theek** kar deti hai aur peela paigham: «Ab (baap) sirf 1 ho sakta hai — 1 kar diya.» (4 zabanein)
 - Minus ya aadha adad (−3, 1.5) → poora adad / 0 · khaali khaana → 0
