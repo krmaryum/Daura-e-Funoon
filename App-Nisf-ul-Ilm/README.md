@@ -5,6 +5,16 @@
 **English:** A 4-language (Urdu, Roman Urdu, English, Arabic) app for learning and calculating Islamic inheritance (Meeraas), following **Al-Siraji** (Hanafi), built alongside the Daura-e-Funoon course.
 **Roman Urdu:** Islami wirasat (Meeraas) seekhne aur hisaab lagane ki 4 zabanon (Urdu, Roman Urdu, English, Arabic) wali app, **Siraji** (Hanafi) ki tarteeb par — Daura-e-Funoon course ke saath saath tayyar ho rahi hai.
 
+## ▶️ App chalayen / Open the app
+
+| | Link |
+|---|---|
+| 🧮 **Hisaab lagayen (App)** | **<https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/test.html>** |
+| 🏠 App ka safha (sab links) | <https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/> |
+| 📚 Saare warison ke ahwal (print) | <https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/ahwal.html> |
+
+> Mobile par bhi khulta hai — kuch install karne ki zaroorat nahi. (GitHub par `.html` file kholne se sirf code dikhta hai; app chalane ke liye upar wala **github.io** link istemaal karein.)
+
 ## Status
 
 | Phase | Kya | Status |

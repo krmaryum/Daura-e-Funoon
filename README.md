@@ -4,6 +4,8 @@ Is repo mein **Daura-e-Funoon** course ke sabaq ke notes aur **flashcards** hain
 
 **Online page:** https://krmaryum.github.io/Daura-e-Funoon/
 
+📱 **Meeraas app (Nisf-ul-Ilm):** [▶️ Hisaab lagayen](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/test.html) · [📚 Warison ke ahwal](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/ahwal.html) · [App ka safha](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/)
+
 🇬🇧 **English edition:** saare notes aur flashcards English mein bhi hain — [English folder](English) · [online page](https://krmaryum.github.io/Daura-e-Funoon/English/)
 
 ## Flashcards (din-war)
@@ -38,7 +40,7 @@ Daura-e-Funoon/
 │   ├── Nahaw/         Nahaw-Day01 … Day06 flashcards
 │   └── Wirasat/       Wirasat-Day01 … Day07 flashcards
 ├── English/           English edition: notes, trees, flashcards (Sarf, Nahw, Mirath) + English/Quizzes
-├── App-Nisf-ul-Ilm/   Meeraas app ka project (planning)
+├── App-Nisf-ul-Ilm/   Meeraas app (Nisf-ul-Ilm) — online chalti hai (github.io link upar)
 └── How-to-Create/     Guides: notes, flashcards aur app kaise banayein
 ```
 
