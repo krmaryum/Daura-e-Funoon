@@ -77,8 +77,8 @@
                ur: ['پہلے: تجہیز و تکفین (کفن دفن) کے اخراجات ادا کیے جائیں', 'پھر: میت کا قرض ادا کیا جائے', 'پھر: اگر کوئی جائز وصیت ہو تو باقی مال کے ایک تہائی (1/3) تک پوری کی جائے', 'آخر میں: باقی کل ترکہ (منقولہ و غیر منقولہ) {F} برابر حصوں میں تقسیم کیا جائے:'],
                en: ['First: funeral and burial expenses are paid', 'Then: the deceased\'s debts are paid', 'Then: any valid bequest is carried out from up to one-third (1/3) of what remains', 'Finally: the whole remaining estate (movable and immovable) is divided into {F} equal shares:'],
                ar: ['أولاً: مؤنة التجهيز والتكفين', 'ثم: تُقضى ديونه', 'ثم: تُنفَّذ وصيته الجائزة من ثلث ما بقي (1/3)', 'وأخيرًا: تُقسم بقية التركة (المنقولة وغير المنقولة) على {F} سهمًا متساوية:'] },
-    jOne:    { ro: '{h} ko {n} {v} — yaani kul tarke ka {f} ({p}%).', ur: '{h} کو {n} {v} — یعنی کل ترکہ کا {f} ({p}%)۔', en: '{h} receives {n} — that is {f} of the whole estate ({p}%).', ar: 'لـ{h} {n} — أي {f} من التركة ({p}%).' },
-    jMany:   { ro: '{h} ko mil kar {n} {v} — har ek ko {e}, yaani kul tarke ka {f} ({p}%).', ur: '{h} کو مل کر {n} {v} — ہر ایک کو {e}، یعنی کل ترکہ کا {f} ({p}%)۔', en: '{h} receive {n} together — {e} each, that is {f} of the whole estate each ({p}%).', ar: 'لـ{h} {n} مجتمعين — لكلٍّ {e}، أي {f} من التركة ({p}%).' },
+    jOne:    { ro: '{h} ko {n} {v} — yaani kul tarke ka {f}.', ur: '{h} کو {n} {v} — یعنی کل ترکہ کا {f}۔', en: '{h} receives {n} — that is {f} of the whole estate.', ar: 'لـ{h} {n} — أي {f} من التركة.' },
+    jMany:   { ro: '{h} ko mil kar {n} {v} — har ek ko {e}, yaani kul tarke ka {f}.', ur: '{h} کو مل کر {n} {v} — ہر ایک کو {e}، یعنی کل ترکہ کا {f}۔', en: '{h} receive {n} together — {e} each, that is {f} of the whole estate each.', ar: 'لـ{h} {n} مجتمعين — لكلٍّ {e}، أي {f} من التركة.' },
     jNone:   { ro: '{h} ko kuch nahi milega (mahjoob).', ur: '{h} کو کچھ نہیں ملے گا (محجوب)۔', en: '{h} receives nothing (excluded).', ar: 'لا شيء لـ{h} (محجوب).' },
     jWhy:    { ro: 'Wajah: {w}.', ur: 'وجہ: {w}۔', en: 'Reason: {w}.', ar: 'السبب: {w}.' },
     jAmt:    { ro: 'Raqam: {a}.', ur: 'رقم: {a}۔', en: 'Amount: {a}.', ar: 'المبلغ: {a}.' },
@@ -272,7 +272,6 @@
     }
     // 7. Jawab — mukammal jumlon mein (fatwa ke andaaz par), point ba point
     const full = k => E.HEIRS[k][lang];
-    const pct = x => (Math.round(x * 10000) / 100).toString();
     const verb = n => ({ ro: n === 1 ? 'milega' : 'milenge', ur: n === 1 ? 'ملے گا' : 'ملیں گے', en: '', ar: '' })[lang];
     const money2 = x => x.toLocaleString('en-US', { maximumFractionDigits: 2 });
     const jP = [], jT = [];
@@ -283,8 +282,8 @@
       if (g.kind === 'blocked' || isZ(g.share)) { jP.push(fill(S.jNone[lang], { h }) + ' ' + w); return; }
       const tot = finalVal(g), each = tot / g.count;
       let line = g.count > 1
-        ? fill(S.jMany[lang], { h, n: U(tot, lang), v: verb(tot), e: U(each, lang), f: ltr(each + '/' + F), p: pct(each / F) })
-        : fill(S.jOne[lang], { h, n: U(tot, lang), v: verb(tot), f: ltr(tot + '/' + F), p: pct(tot / F) });
+        ? fill(S.jMany[lang], { h, n: U(tot, lang), v: verb(tot), e: U(each, lang), f: ltr(each + '/' + F) })
+        : fill(S.jOne[lang], { h, n: U(tot, lang), v: verb(tot), f: ltr(tot + '/' + F) });
       line += ' ' + w;
       if (tarka) line += ' ' + fill(S.jAmt[lang], { a: ltr(money2(tarka * tot / F) + (g.count > 1 ? ' (' + money2(tarka * each / F) + ' × ' + g.count + ')' : '')) });
       jP.push(line.replace(/\s+/g, ' '));
