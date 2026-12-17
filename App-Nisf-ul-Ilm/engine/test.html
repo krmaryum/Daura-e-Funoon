@@ -91,6 +91,7 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
       <label class="mut"><span data-t="tarka"></span>: <input type="number" min="0" step="1" id="tarka"></label>
     </div>
     <div id="formBtns"><button id="go" data-t="go"></button> <button id="reset" class="sec" data-t="reset"></button> <button id="print" class="sec" data-t="print" disabled></button> <button id="printTk" class="sec" disabled></button> <button id="png" class="sec" disabled></button> <button id="fb" class="sec noprint">✉️ <span data-t="contact"></span></button></div>
+    <div id="inWarn" style="display:none;background:#fff4e5;border:1px solid #f0c27a;color:#7a4b00;border-radius:10px;padding:8px 12px;margin:8px 0;font-size:14px"></div>
     <div id="out"></div>
   </section>
 
@@ -151,7 +152,7 @@ const tr = (k, lang) => (I.UI[k] || {})[lang || L()] || k;
 const fr = f => '<span class="ltr">' + E.str(f) + '</span>';
 const form = document.getElementById('form');
 Object.keys(E.HEIRS).forEach(k => {
-  const max = E.HEIRS[k].max || ((k === 'zauj' || k === 'ab' || k === 'umm' || k === 'jadd') ? 1 : (k === 'zauja' ? 4 : 20));
+  const max = E.maxOf(k);
   form.insertAdjacentHTML('beforeend', `<label><span data-k="${k}"></span><input type="number" min="0" max="${max}" value="0" id="h_${k}"></label>`);
 });
 function applyLang() {
@@ -170,12 +171,13 @@ function applyLang() {
 let lastH = null, lastSvg = null;
 function calc() {
   const lang = L(), h = {};
-  Object.keys(E.HEIRS).forEach(k => { const v = +document.getElementById('h_' + k).value; if (v > 0) h[k] = v; });
+  Object.keys(E.HEIRS).forEach(k => { const i = document.getElementById('h_' + k); fixInput(k, i); const v = Math.floor(+i.value || 0); if (v > 0) h[k] = v; });
   const out = document.getElementById('out');
   if (!Object.keys(h).length) { out.innerHTML = '<p class="mut">' + tr('pick') + '</p>'; return; }
   if (h.zauj && h.zauja) { out.innerHTML = '<p class="mut">' + tr('bothSpouse') + '</p>'; return; }
   lastH = h;
   const r = E.solve(h);
+  if (r.status !== 'ok') { out.innerHTML = '<p class="mut">' + (r.reason ? tr(r.reason) : (r.steps || []).join(' ')) + '</p>'; return; }
   const tarka = +document.getElementById('tarka').value || 0;
   const money = f => '<span class="ltr">' + (tarka * f.n / f.d).toLocaleString('en-US', { maximumFractionDigits: 2 }) + '</span>';
   const heirList = Object.entries(h).map(([k, n]) => (n > 1 ? n + ' × ' : '') + nm(k, lang)).join('، ');
@@ -211,6 +213,7 @@ function calc() {
   `</tbody></table><ol>${r.stepKeys.map(s => '<li>' + step(s) + '</li>').join('')}</ol></details>` +
   (r.flags.includes('awl') ? '<p class="disc">' + tr('awlNote') + '</p>' : '') +
   (r.flags.includes('umariyyatain') ? '<p class="disc">' + tr('umarNote') + '</p>' : '') +
+  (r.flags.includes('zawil_arham_pending') ? '<p class="disc">' + tr('arhamNote') + '</p>' : '') +
   (r.flags.includes('jaddat_tajweez') ? '<p class="disc">' + tr('jaddaNote') + '</p>' : '') +
   (tarka ? '<p class="mut">' + tr('moneyNote') + '</p>' : '');
 }
@@ -244,7 +247,16 @@ applyLang();
 
 // Jis waris ki ginti 0 se ziyada ho, us ka khana rangeen
 function markOn() { Object.keys(E.HEIRS).forEach(k => { const i = document.getElementById('h_' + k); i.parentElement.classList.toggle('on', +i.value > 0); }); }
-Object.keys(E.HEIRS).forEach(k => document.getElementById('h_' + k).addEventListener('input', markOn));
+// hifazat: ghalat ginti foran theek — baap/maa/zauj/dada 1, zauja 4 tak, minus ya aadha adad nahi
+function fixInput(k, i) {
+  const max = E.maxOf(k), raw = i.value.trim(); if (raw === '') return;
+  let v = Math.floor(Number(raw)); if (!isFinite(v) || v < 0) v = 0;
+  if (v > max) { v = max; warn(fill(tr(max === 1 ? 'onlyOne' : 'maxN'), { h: nm(k, L()), n: max, v: E.HEIRS[k].sex === 'f' ? 'sakti' : 'sakta', vu: E.HEIRS[k].sex === 'f' ? 'سکتی' : 'سکتا' })); }
+  if (String(v) !== raw) i.value = v;
+}
+const fill = (t, o) => t.replace(/\{(\w+)\}/g, (m, k) => o[k] != null ? o[k] : m);
+function warn(msg) { const w = document.getElementById('inWarn'); w.textContent = '⚠️ ' + msg; w.style.display = 'block'; clearTimeout(warn.t); warn.t = setTimeout(() => w.style.display = 'none', 6000); }
+Object.keys(E.HEIRS).forEach(k => { const i = document.getElementById('h_' + k); i.addEventListener('input', () => { fixInput(k, i); markOn(); }); i.addEventListener('blur', () => { if (i.value.trim() === '') i.value = 0; }); });
 document.getElementById('reset').addEventListener('click', markOn);
 markOn();
 

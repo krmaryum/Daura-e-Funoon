@@ -213,3 +213,12 @@ Total: **44 masail** (+6 extra). **63 hal ho chuke (B-1…B-4, J-1…J-5, A-1…
 
 > **Nana (ab-ul-umm / اب الام)** jadd-e-fasid hai — ashab-ul-furooz mein nahi, **zawil arham** mein; is liye app mein shamil nahi.
 
+### Nana (ab-ul-umm) — zawil arham (v0.7.2 · talib-e-ilm ka sawal)
+
+| ID | Waris | Tajweez | App | Match? |
+|---|---|---|---|---|
+| R-1 | Ab, ibn, ab-ul-umm (nana) | Kitab ka sawal 3: baap suddus 1 · beta asaba 5 · **nana zawil arham** (jadd-e-fasid) — kuch nahi | 1/6 · 5/6 · 0 | 📝 |
+| R-2 | Umm, nana | Maa sulus + radd → sara maal · nana zawil arham | 1 · 0 | 📝 |
+
+> App mein nana ka khaana sirf is liye hai ke talaba aise sawal daal sakein — app «Zawil arham» likh kar wajah batati hai. Agar sirf zawil arham (aur miyan/biwi) hon to app note dikhati hai: bab abhi nahi parha.
+

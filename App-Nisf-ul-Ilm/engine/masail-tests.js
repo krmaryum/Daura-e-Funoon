@@ -108,7 +108,10 @@
     { id: 'G-2', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, ab: 1 }, expect: { jadda_ab: '0', ab: '1' }, ustad: '📝 Dadi baap se mahjoob («والأبويات أيضاً بالأب»)' },
     { id: 'G-3', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, jadda_umm: 1, umm: 1, ab: 1 }, expect: { jadda_ab: '0', jadda_umm: '0', umm: '1/3', ab: '2/3' }, ustad: '📝 Maa se saari jaddat mahjoob' },
     { id: 'G-4', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, jadda_umm: 1, ibn: 1 }, expect: { jadda_ab: '1/12', jadda_umm: '1/12', ibn: '5/6' }, ustad: '📝 Dadi + nani ek suddus mein barabar → 6 × 2 = 12: 1 · 1 · 10' },
-    { id: 'G-5', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, jadd: 1 }, expect: { jadda_ab: '1/6', jadd: '5/6' }, ustad: '📝 Dadi dada ke saath warisa («إلا أم الأب … ترث مع الجد»)' }
+    { id: 'G-5', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, jadd: 1 }, expect: { jadda_ab: '1/6', jadd: '5/6' }, ustad: '📝 Dadi dada ke saath warisa («إلا أم الأب … ترث مع الجد»)' },
+    // ── Nana (ab-ul-umm) — zawil arham (talib-e-ilm ka sawal, 16 Dec) ──
+    { id: 'R-1', day: 14, status: 'tajweez', heirs: { ab: 1, ibn: 1, ab_umm: 1 }, expect: { ab: '1/6', ibn: '5/6', ab_umm: '0' }, ustad: '📝 Kitab ka sawal 3: baap suddus 1 · beta asaba 5 · nana zawil arham (jadd-e-fasid) — kuch nahi' },
+    { id: 'R-2', day: 14, status: 'tajweez', heirs: { umm: 1, ab_umm: 1 }, expect: { umm: '1', ab_umm: '0' }, ustad: '📝 Maa sulus + radd → sara maal · nana zawil arham' }
   ];
   if (typeof module !== 'undefined' && module.exports) module.exports = T; else root.MASAIL_TESTS = T;
 })(typeof self !== 'undefined' ? self : this);

@@ -40,6 +40,7 @@
     umm:      { ur: 'ام (ماں)',            ro: 'Umm (maa)',            en: 'Mother',               ar: 'الأم',           sex: 'f', nasabi: true },
     jadd:     { ur: 'جدِ صحیح (دادا)',     ro: 'Jadd-e-saheeh (dada)', en: 'Paternal grandfather', ar: 'الجد الصحيح',    sex: 'm', nasabi: true },
     jadda_ab:  { ur: 'ام الاب (دادی)',     ro: 'Umm-ul-ab (dadi)',     en: 'Paternal grandmother', ar: 'أم الأب',        sex: 'f', nasabi: true, max: 1 },
+    ab_umm:    { ur: 'اب الام (نانا)',     ro: 'Ab-ul-umm (nana)',     en: 'Maternal grandfather', ar: 'أبو الأم',       sex: 'm', nasabi: true, max: 1, arham: true },
     jadda_umm: { ur: 'ام الام (نانی)',     ro: 'Umm-ul-umm (nani)',    en: 'Maternal grandmother', ar: 'أم الأم',        sex: 'f', nasabi: true, max: 1 },
     akh:      { ur: 'حقیقی بھائی',         ro: 'Haqiqi bhai',          en: 'Full brother',         ar: 'الأخ الشقيق',    sex: 'm', nasabi: true },
     ukht:     { ur: 'حقیقی بہن',          ro: 'Haqiqi behan',         en: 'Full sister',          ar: 'الأخت الشقيقة',  sex: 'f', nasabi: true },
@@ -50,12 +51,18 @@
   };
 
   // ---------- Hisaab ----------
+  const SINGLE = ['zauj', 'ab', 'umm', 'jadd', 'jadda_ab', 'jadda_umm', 'ab_umm'];
+  function maxOf(k) { return (HEIRS[k] && HEIRS[k].max) || (SINGLE.includes(k) ? 1 : (k === 'zauja' ? 4 : 50)); }
+
   function solve(input) {
     const h = {};
     for (const k of Object.keys(input)) {
       if (!HEIRS[k]) return { status: 'unsupported', heir: k, steps: ['⏳ "' + k + '" abhi engine mein nahi (course mein aage aayega)'] };
-      if (input[k] > 0) h[k] = input[k];
+      // hifazat: sirf poore adad · had se zyada nahi (baap, maa, zauj, dada… sirf 1 · zauja 4 tak)
+      const n = Math.floor(Number(input[k]) || 0);
+      if (n > 0) h[k] = Math.min(n, maxOf(k));
     }
+    if (h.zauj && h.zauja) return { status: 'invalid', reason: 'bothSpouse', steps: ['Zauj aur zauja dono ek saath nahi ho sakte'] };
     const c = k => h[k] || 0;
     const steps = [], flags = [], stepKeys = [];
     const S = (k, p) => stepKeys.push({ k, p: p || {} });
@@ -101,6 +108,10 @@
     else if (c('jadda_ab') && c('ab')) { g.jadda_ab.blocked = true; g.jadda_ab.why.push('jadda_blocked_father'); }
     if (c('jadda_umm') && c('umm')) { g.jadda_umm.blocked = true; g.jadda_umm.why.push('jadda_blocked_mother'); }
     if (['jadda_ab', 'jadda_umm'].some(k => g[k])) flags.push('jaddat_tajweez');
+    // Nana (ab-ul-umm) — jadd-e-fasid: zawil arham, ashab-ul-furooz ya asaba mein nahi → is hisaab mein hissa nahi
+    if (c('ab_umm')) { g.ab_umm.blocked = true; g.ab_umm.arham = true; g.ab_umm.why.push('nana_zawil_arham'); flags.push('zawil_arham');
+      const others = Object.keys(h).filter(k => k !== 'ab_umm' && k !== 'zauj' && k !== 'zauja');
+      if (!others.length) flags.push('zawil_arham_pending'); }
 
     const live = k => g[k] && !g[k].blocked;
 
@@ -253,6 +264,6 @@
     return { status: 'ok', groups, aslMasla: asl, awlBase, mukhtasar, tasheeh, steps, stepKeys, flags, hasChild };
   }
 
-  const api = { solve, HEIRS, F, str, cmp, version: '0.7.0 (Day 1-14, takhti, umariyyatain, jaddat tajweez)' };
+  const api = { solve, HEIRS, F, str, cmp, maxOf, version: '0.7.3 (Day 1-14, takhti, umariyyatain, jaddat tajweez)' };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.MeeraasEngine = api;
 })(typeof self !== 'undefined' ? self : this);

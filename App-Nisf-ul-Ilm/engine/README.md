@@ -20,6 +20,16 @@
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
+## v0.7.3 — Ghalat ginti se hifazat · 16 Dec 2026
+- Baap, maa, zauj (khawand), dada, dadi, nani, nana: **sirf 1** · zauja: **4 tak** · baqi: 50 tak — zyada likhein to App **foran theek** kar deti hai aur peela paigham: «Ab (baap) sirf 1 ho sakta hai — 1 kar diya.» (4 zabanein)
+- Minus ya aadha adad (−3, 1.5) → poora adad / 0 · khaali khaana → 0
+- Engine mein bhi yahi hifazat (`maxOf`) — koi bhi ghalat input crash nahi karta · zauj + zauja ek saath → paigham, hisaab nahi
+
+## v0.7.2 — Nana (ab-ul-umm) · 16 Dec 2026
+- Naya khaana **«Ab-ul-umm (nana)»** — jadd-e-fasid, **zawil arham**: takhti par «Zawil arham», jawab mein «kuch nahi milega (zawil arham)» + wajah · maa, akhyafi waghaira par koi asar nahi
+- Sirf zawil arham (aur miyan/biwi) hon → note: «zawil arham ka bab abhi nahi parha»
+- Tests **R-1** (kitab ka sawal: baap, beta, nana → 6: 1 · 5 · nana kuch nahi), **R-2** · ahwal safhe par nana
+
 ## v0.7.1 — Naya layout · 16 Dec 2026
 - App khulte hi **«🧮 Khud hisaab lagayen»** sab se oopar — scroll ki zaroorat nahi
 - Ustad sahib ke masail ka test ab neeche **band (kholne ke liye click)** — «🧪 Ustad sahib ke masail ka test (63 / 63 ✅)» — sab kuch wahi, sirf chhupa hua
