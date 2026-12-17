@@ -39,6 +39,7 @@
     ab:       { ur: 'اب (باپ)',            ro: 'Ab (baap)',            en: 'Father',               ar: 'الأب',           sex: 'm', nasabi: true },
     umm:      { ur: 'ام (ماں)',            ro: 'Umm (maa)',            en: 'Mother',               ar: 'الأم',           sex: 'f', nasabi: true },
     jadd:     { ur: 'جدِ صحیح (دادا)',     ro: 'Jadd-e-saheeh (dada)', en: 'Paternal grandfather', ar: 'الجد الصحيح',    sex: 'm', nasabi: true },
+    ab_ab_ab: { ur: 'اب اب الاب (پردادا)', ro: 'Ab ab-il-ab (pardada)', en: 'Paternal great-grandfather', ar: 'أبو أبي الأب', sex: 'm', nasabi: true, max: 1 },
     jadda_ab:  { ur: 'ام الاب (دادی)',     ro: 'Umm-ul-ab (dadi)',     en: 'Paternal grandmother', ar: 'أم الأب',        sex: 'f', nasabi: true, max: 1 },
     ab_umm:    { ur: 'اب الام (نانا)',     ro: 'Ab-ul-umm (nana)',     en: 'Maternal grandfather', ar: 'أبو الأم',       sex: 'm', nasabi: true, max: 1, arham: true },
     jadda_umm: { ur: 'ام الام (نانی)',     ro: 'Umm-ul-umm (nani)',    en: 'Maternal grandmother', ar: 'أم الأم',        sex: 'f', nasabi: true, max: 1 },
@@ -51,10 +52,28 @@
   };
 
   // ---------- Hisaab ----------
-  const SINGLE = ['zauj', 'ab', 'umm', 'jadd', 'jadda_ab', 'jadda_umm', 'ab_umm'];
+  const SINGLE = ['zauj', 'ab', 'umm', 'jadd', 'ab_ab_ab', 'jadda_ab', 'jadda_umm', 'ab_umm'];
   function maxOf(k) { return (HEIRS[k] && HEIRS[k].max) || (SINGLE.includes(k) ? 1 : (k === 'zauja' ? 4 : 50)); }
 
+  // Pardada (ab ab-il-ab) — jadd-e-saheeh «وإن علا»: baap aur dada na hon to bilkul dada ki tarah; warna mahjoob (qurb)
   function solve(input) {
+    const n = Math.floor(Number(input && input.ab_ab_ab) || 0);
+    if (n <= 0) return solveCore(input);
+    const rest = Object.assign({}, input); delete rest.ab_ab_ab;
+    const closer = (rest.ab > 0) ? 'ab' : (rest.jadd > 0) ? 'jadd' : null;
+    if (closer) {
+      const r = solveCore(rest); if (r.status !== 'ok') return r;
+      r.groups.push({ key: 'ab_ab_ab', name: HEIRS.ab_ab_ab, count: 1, blocked: true, share: F(0, 1), perHead: F(0, 1), why: [closer === 'ab' ? 'pardada_blocked_father' : 'pardada_blocked_dada'], furz: F(0, 1), furzAwl: F(0, 1), furzInAsl: F(0, 1), extra: F(0, 1), extraKind: '', inMukhtasar: 0, inTasheeh: 0, perHeadInTasheeh: 0 });
+      return r;
+    }
+    rest.jadd = 1;
+    const r = solveCore(rest); if (r.status !== 'ok') return r;
+    r.groups.forEach(g => { if (g.key === 'jadd') { g.key = 'ab_ab_ab'; g.name = HEIRS.ab_ab_ab; g.why.unshift('pardada_as_jadd'); } });
+    r.flags.push('pardada');
+    return r;
+  }
+
+  function solveCore(input) {
     const h = {};
     for (const k of Object.keys(input)) {
       if (!HEIRS[k]) return { status: 'unsupported', heir: k, steps: ['⏳ "' + k + '" abhi engine mein nahi (course mein aage aayega)'] };

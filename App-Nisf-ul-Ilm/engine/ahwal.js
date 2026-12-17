@@ -35,6 +35,9 @@
     jadda_umm: { day: '⏳', src: T('Umm-ul-umm (nani) — jadda-e-saheeha ⏳', 'ام الام (نانی) — جدۂ صحیحہ ⏳', 'Maternal grandmother — true grandmother ⏳', 'أم الأم — جدة صحيحة ⏳'), list: [
       H(T('Suddus (1/6)', 'سدس (1/6)', '1/6', 'السدس'), T('Akeli ho · dadi bhi ho to dono ek suddus mein barabar · baap se mahjoob nahi', 'اکیلی ہو · دادی بھی ہو تو دونوں ایک سدس میں برابر · باپ سے محجوب نہیں', 'alone · shares one 1/6 with the paternal grandmother · not excluded by the father', 'واحدة كانت أو أكثر · ولا تسقط بالأب'), ['jadda_sixth', 'jaddat_shared_sixth']),
       H(T('Mahjoob (maa)', 'محجوب (ماں)', 'Excluded (mother)', 'محجوبة بالأم'), T('Maa zinda ho', 'ماں زندہ ہو', 'the mother is alive', 'ويسقطن كلهن بالأم'), ['jadda_blocked_mother'])] },
+    ab_ab_ab: { day: 8, src: T('Ab ab-il-ab (pardada) — jadd-e-saheeh', 'اب اب الاب (پردادا) — جدِ صحیح', 'Paternal great-grandfather — true grandfather', 'أبو أبي الأب — جد صحيح'), list: [
+      H(T('Dada ki jagah — usi ke 4 ahwal', 'دادا کی جگہ — اسی کے 4 احوال', 'In the grandfather\'s place — his 4 cases', 'يقوم مقام الجد — أحواله الأربعة'), T('Baap aur dada dono na hon («wa in ala») — suddus / suddus + baqi / asaba', 'باپ اور دادا دونوں نہ ہوں («وإن علا») — سدس / سدس + باقی / عصبہ', 'no father and no grandfather ("however high") — 1/6, 1/6 + remainder, or residuary', 'عند عدم الأب والجد — السدس، أو السدس والباقي، أو التعصيب'), ['pardada_as_jadd']),
+      H(T('Mahjoob', 'محجوب', 'Excluded', 'محجوب'), T('Baap ya dada (qareeb) zinda ho', 'باپ یا دادا (قریب) زندہ ہو', 'the father or the (closer) grandfather is alive', 'بالأب أو بالجد الأقرب'), ['pardada_blocked_father', 'pardada_blocked_dada'])] },
     ab_umm: { day: 8, src: T('Ab-ul-umm (nana) — jadd-e-fasid', 'اب الام (نانا) — جدِ فاسد', 'Maternal grandfather — "false grandfather"', 'أبو الأم — جد فاسد'), list: [
       H(T('Zawil arham — hissa nahi', 'ذوی الارحام — حصہ نہیں', 'Distant kindred — no share', 'من ذوي الأرحام — لا فرض له ولا تعصيب'), T('Maa ke waste se rishta — ashab-ul-furooz ya asaba mein nahi; jab tak koi hissedar ya asaba ho, kuch nahi', 'ماں کے واسطے سے رشتہ — اصحاب الفروض یا عصبہ میں نہیں؛ جب تک کوئی حصہ دار یا عصبہ ہو، کچھ نہیں', 'related through the mother — neither a sharer nor a residuary; gets nothing while any sharer or residuary exists', 'يدلي إلى الميت بأنثى — فلا يرث مع أصحاب الفروض والعصبات'), ['nana_zawil_arham'])] },
     ibn: { day: 7, src: T('Ibn (beta)', 'ابن (بیٹا)', 'Son', 'الابن'), list: [
@@ -111,7 +114,7 @@
       return `<div class="ahwal-box"><div class="ah-h">${t(A.src, L)}${h.count > 1 && h.why.length ? ' <span class="ah-d" style="float:none">(× ' + h.count + ')</span>' : ''} <span class="ah-d">${t(W.day, L)} ${A.day}</span></div><table class="ah-t"><tbody>${rows}</tbody></table></div>`;
     }).join('');
   }
-  const ORDER = ['zauj', 'zauja', 'ab', 'jadd', 'umm', 'jadda_ab', 'jadda_umm', 'ab_umm', 'ibn', 'bint', 'ibn_ibn', 'bint_ibn', 'ibn_ibn_ibn', 'akh', 'ukht', 'akh_ab', 'ukht_ab', 'akh_umm'];
+  const ORDER = ['zauj', 'zauja', 'ab', 'jadd', 'ab_ab_ab', 'umm', 'jadda_ab', 'jadda_umm', 'ab_umm', 'ibn', 'bint', 'ibn_ibn', 'bint_ibn', 'ibn_ibn_ibn', 'akh', 'ukht', 'akh_ab', 'ukht_ab', 'akh_umm'];
   const CSS = '.ahwal-box{border:1px solid #d9e2f1;border-radius:10px;margin:8px 0;overflow:hidden;break-inside:avoid}' +
     '.ah-h{background:#eef3fb;padding:6px 12px;font-weight:700;color:#1f3c7a}.ah-d{float:inline-end;font-weight:400;font-size:12px;color:#667}' +
     '.ah-t{width:100%;border-collapse:collapse;font-size:14px}.ah-t td{padding:5px 10px;border-top:1px solid #eef1f6;vertical-align:top}' +

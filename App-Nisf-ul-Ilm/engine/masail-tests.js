@@ -111,7 +111,11 @@
     { id: 'G-5', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, jadd: 1 }, expect: { jadda_ab: '1/6', jadd: '5/6' }, ustad: '📝 Dadi dada ke saath warisa («إلا أم الأب … ترث مع الجد»)' },
     // ── Nana (ab-ul-umm) — zawil arham (talib-e-ilm ka sawal, 16 Dec) ──
     { id: 'R-1', day: 14, status: 'tajweez', heirs: { ab: 1, ibn: 1, ab_umm: 1 }, expect: { ab: '1/6', ibn: '5/6', ab_umm: '0' }, ustad: '📝 Kitab ka sawal 3: baap suddus 1 · beta asaba 5 · nana zawil arham (jadd-e-fasid) — kuch nahi' },
-    { id: 'R-2', day: 14, status: 'tajweez', heirs: { umm: 1, ab_umm: 1 }, expect: { umm: '1', ab_umm: '0' }, ustad: '📝 Maa sulus + radd → sara maal · nana zawil arham' }
+    { id: 'R-2', day: 14, status: 'tajweez', heirs: { umm: 1, ab_umm: 1 }, expect: { umm: '1', ab_umm: '0' }, ustad: '📝 Maa sulus + radd → sara maal · nana zawil arham' },
+    // ── Pardada (ab ab-il-ab) — talib-e-ilm ka sawal 5 ──
+    { id: 'R-3', day: 14, status: 'tajweez', heirs: { bint_ibn: 1, ab_umm: 1, ab_ab_ab: 1 }, expect: { bint_ibn: '1/2', ab_umm: '0', ab_ab_ab: '1/2' }, ustad: '📝 Kitab ka sawal 5: poti nisf 3 · pardada suddus + baqi 1+2 = 3 · nana zawil arham' },
+    { id: 'R-4', day: 14, status: 'tajweez', heirs: { ab: 1, ab_ab_ab: 1, ibn: 1 }, expect: { ab: '1/6', ab_ab_ab: '0', ibn: '5/6' }, ustad: '📝 Baap ke hote hue pardada mahjoob' },
+    { id: 'R-5', day: 14, status: 'tajweez', heirs: { jadd: 1, ab_ab_ab: 1, bint: 1 }, expect: { jadd: '1/2', ab_ab_ab: '0', bint: '1/2' }, ustad: '📝 Dada (qareeb) ke hote hue pardada mahjoob' }
   ];
   if (typeof module !== 'undefined' && module.exports) module.exports = T; else root.MASAIL_TESTS = T;
 })(typeof self !== 'undefined' ? self : this);

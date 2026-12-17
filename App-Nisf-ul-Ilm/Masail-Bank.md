@@ -221,4 +221,6 @@ Total: **44 masail** (+6 extra). **63 hal ho chuke (B-1…B-4, J-1…J-5, A-1…
 | R-2 | Umm, nana | Maa sulus + radd → sara maal · nana zawil arham | 1 · 0 | 📝 |
 
 > App mein nana ka khaana sirf is liye hai ke talaba aise sawal daal sakein — app «Zawil arham» likh kar wajah batati hai. Agar sirf zawil arham (aur miyan/biwi) hon to app note dikhati hai: bab abhi nahi parha.
-
+| R-3 | Bint-ul-ibn, ab-ul-umm (nana), ab ab-il-ab (pardada) | Kitab ka sawal 5: poti nisf 3 · **pardada** (jadd-e-saheeh, dada ki jagah) suddus + baqi 1 + 2 = 3 · nana zawil arham | 1/2 · 0 · 1/2 | 📝 |
+| R-4 | Ab, pardada, ibn | Baap ke hote hue pardada mahjoob | 1/6 · 0 · 5/6 | 📝 |
+| R-5 | Jadd, pardada, bint | Dada (qareeb) ke hote hue pardada mahjoob | 1/2 · 0 · 1/2 | 📝 |

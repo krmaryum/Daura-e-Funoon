@@ -20,6 +20,10 @@
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
+## v0.7.5 — Pardada (ab ab-il-ab) · 17 Dec 2026 (kitab ka sawal 5)
+- Naya khaana **«Ab ab-il-ab (pardada)»** — jadd-e-saheeh «وإن علا»: baap aur dada na hon to **bilkul dada ki tarah** (suddus / suddus + baqi / asaba); baap ya dada ho to mahjoob
+- Sawal 5 (poti, nana, pardada) → **6: poti 3 · pardada 1 + 2 = 3 · nana zawil arham** · tests R-3, R-4, R-5 · ahwal safhe par pardada
+
 ## v0.7.4 — Jawab mein «kul … hisson mein se» · 17 Dec 2026 (talib-e-ilm ki tajweez)
 - Har point: «Pota ko 5 hisse milenge **kul 6 hisson mein se** — yaani kul tarke ka 5/6» · kai waris: «… mil kar 18 hisse milenge kul 144 hisson mein se — har ek ko 9 hisse» · 4 zabanein
 - Wajah wazeh: «Pota — asaba (**beta maujood nahi; pota muzakkar aulad hai**)» · parpota bhi isi tarah
