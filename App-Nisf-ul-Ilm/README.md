@@ -24,8 +24,8 @@ Yeh app in asatiza ke asbaq ki roshni mein tayyar ki gayi hai (ijazat ke saath) 
 
 | | Roman | اردو | العربية |
 |---|---|---|---|
-| 1 | **Maulana Dr. Abid Jamshed** (hafizahullah) | مولانا ڈاکٹر عابد جمشید حفظہ اللہ | الشيخ الدكتور عابد جمشيد حفظه الله |
-| 2 | **Maulana Muhammad Zuhair Rohani Bazi** (hafizahullah) | مولانا محمد زہیر روحانی بازی حفظہ اللہ | الشيخ محمد زهير روحاني بازي حفظه الله |
+| 1 | **Maulana Muhammad Zuhair Rohani Bazi** (hafizahullah) | مولانا محمد زہیر روحانی بازی حفظہ اللہ | الشيخ محمد زهير روحاني بازي حفظه الله |
+| 2 | **Maulana Dr. Abid Jamshed** (hafizahullah) | مولانا ڈاکٹر عابد جمشید حفظہ اللہ | الشيخ الدكتور عابد جمشيد حفظه الله |
 
 Jamia Muhammad Musa Rohani Bazi · Daura-e-Funoon. Ghaltiyan agar hon to tayyar karne wale ki hain, asatiza ki nahi. App fatwa nahi — amal se pehle mufti sahib se tasdeeq karein.
 
