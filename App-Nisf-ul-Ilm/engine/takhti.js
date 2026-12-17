@@ -72,6 +72,11 @@
     money:   { ro: 'Raqam: {x}', ur: 'رقم: {x}', en: 'Amounts: {x}', ar: 'المبالغ: {x}' },
     eachOf:  { ro: '{F} mein se {n}', ur: '{F} میں سے {n}', en: '{n} out of {F}', ar: '{n} من {F}' },
     jIntro:  { ro: 'Soorat-e-mas\'oola mein mayyit ke tarke mein se sab se pehle tajheez-o-takfeen (kafan dafan) ke ikhrajaat, phir qarz ada kiya jaye; phir agar mayyit ne koi jaiz wasiyyat ki ho to use baqi maal ke ek tihai (1/3) tak poora kiya jaye. Is ke baad baqi kul tarka (manqoola aur ghair-manqoola) {F} barabar hisson mein taqseem kiya jaye:', ur: 'صورتِ مسئولہ میں میت کے ترکہ میں سے سب سے پہلے تجہیز و تکفین کے اخراجات، پھر قرض ادا کیا جائے؛ پھر اگر میت نے کوئی جائز وصیت کی ہو تو اسے باقی مال کے ایک تہائی (1/3) تک پورا کیا جائے۔ اس کے بعد باقی کل ترکہ (منقولہ و غیر منقولہ) کو {F} برابر حصوں میں تقسیم کیا جائے:', en: 'In the case asked about, the funeral and burial expenses are paid first from the estate, then any debts; then any valid bequest is carried out from up to one-third of what remains. After that, the whole remaining estate (movable and immovable) is divided into {F} equal shares:', ar: 'في الصورة المسؤول عنها: تُقدَّم من تركة الميت مؤنة التجهيز والتكفين، ثم تُقضى ديونه، ثم تُنفَّذ وصيته الجائزة من ثلث ما بقي؛ ثم تُقسم بقية التركة (المنقولة وغير المنقولة) على {F} سهمًا متساوية:' },
+    jLead:   { ro: 'Soorat-e-mas\'oola mein mayyit ke tarke mein se is tarteeb se:', ur: 'صورتِ مسئولہ میں میت کے ترکہ میں سے اس ترتیب سے:', en: 'In the case asked about, from the estate, in this order:', ar: 'في الصورة المسؤول عنها، من تركة الميت بهذا الترتيب:' },
+    jHuq:    { ro: ['Pehle: tajheez-o-takfeen (kafan dafan) ke ikhrajaat ada kiye jayein', 'Phir: mayyit ka qarz ada kiya jaye', 'Phir: agar koi jaiz wasiyyat ho to baqi maal ke ek tihai (1/3) tak poori ki jaye', 'Aakhir mein: baqi kul tarka (manqoola aur ghair-manqoola) {F} barabar hisson mein taqseem kiya jaye:'],
+               ur: ['پہلے: تجہیز و تکفین (کفن دفن) کے اخراجات ادا کیے جائیں', 'پھر: میت کا قرض ادا کیا جائے', 'پھر: اگر کوئی جائز وصیت ہو تو باقی مال کے ایک تہائی (1/3) تک پوری کی جائے', 'آخر میں: باقی کل ترکہ (منقولہ و غیر منقولہ) {F} برابر حصوں میں تقسیم کیا جائے:'],
+               en: ['First: funeral and burial expenses are paid', 'Then: the deceased\'s debts are paid', 'Then: any valid bequest is carried out from up to one-third (1/3) of what remains', 'Finally: the whole remaining estate (movable and immovable) is divided into {F} equal shares:'],
+               ar: ['أولاً: مؤنة التجهيز والتكفين', 'ثم: تُقضى ديونه', 'ثم: تُنفَّذ وصيته الجائزة من ثلث ما بقي (1/3)', 'وأخيرًا: تُقسم بقية التركة (المنقولة وغير المنقولة) على {F} سهمًا متساوية:'] },
     jOne:    { ro: '{h} ko {n} {v} — yaani kul tarke ka {f} ({p}%).', ur: '{h} کو {n} {v} — یعنی کل ترکہ کا {f} ({p}%)۔', en: '{h} receives {n} — that is {f} of the whole estate ({p}%).', ar: 'لـ{h} {n} — أي {f} من التركة ({p}%).' },
     jMany:   { ro: '{h} ko mil kar {n} {v} — har ek ko {e}, yaani kul tarke ka {f} ({p}%).', ur: '{h} کو مل کر {n} {v} — ہر ایک کو {e}، یعنی کل ترکہ کا {f} ({p}%)۔', en: '{h} receive {n} together — {e} each, that is {f} of the whole estate each ({p}%).', ar: 'لـ{h} {n} مجتمعين — لكلٍّ {e}، أي {f} من التركة ({p}%).' },
     jNone:   { ro: '{h} ko kuch nahi milega (mahjoob).', ur: '{h} کو کچھ نہیں ملے گا (محجوب)۔', en: '{h} receives nothing (excluded).', ar: 'لا شيء لـ{h} (محجوب).' },
@@ -285,11 +290,11 @@
       jP.push(line.replace(/\s+/g, ' '));
       jT.push(full(g.key) + ' ' + ltr(g.count + ' × ' + each + ' = ' + tot));
     });
-    const answer = { head: 'الجواب حامداً ومصلياً', intro: fill(S.jIntro[lang], { F: ltr(F) }), points: jP,
+    const answer = { head: 'الجواب حامداً ومصلياً', intro: fill(S.jIntro[lang], { F: ltr(F) }), lead: S.jLead[lang], huq: S.jHuq[lang].map(x => fill(x, { F: ltr(F) })), points: jP,
       detail: S.jDet[lang] + ': ' + jT.join(' · ') + ' · ' + S.jTot[lang] + ' ' + ltr(F), close: S.jClose[lang] };
     answer.note = awl ? fill(S.awl[lang], { s: ltr(r.awlBase), b: ltr(B0) }) : raddPlain ? fill(S.radd[lang], { s: ltr(sumF), b: ltr(B0), l: U(B0 - sumF, lang) }) : raddSpouse ? S.raddSp[lang] : '';
     const strip = x => x.replace(/<[^>]+>/g, '');
-    answer.text = [answer.head, strip(answer.intro), ...(answer.note ? ['(' + strip(answer.note) + ')'] : []), ...answer.points.map((x, i) => (i + 1) + '. ' + strip(x)), strip(answer.detail), answer.close].join('\n');
+    answer.text = [answer.head, strip(answer.lead), ...answer.huq.map(x => '• ' + strip(x)), ...(answer.note ? ['(' + strip(answer.note) + ')'] : []), ...answer.points.map((x, i) => (i + 1) + '. ' + strip(x)), strip(answer.detail), answer.close].join('\n');
 
     return { ok: true, mode, svg, steps: st, answer, F, C, k, B0, cols: cols.map(g => ({ key: g.key, kind: g.kind, final: finalVal(g) })) };
   }

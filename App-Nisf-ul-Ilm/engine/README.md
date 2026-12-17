@@ -20,6 +20,10 @@
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
+## v0.6.1 — Jawab ka muqaddima points mein · 16 Dec 2026
+- «Soorat-e-mas'oola…» wala lamba paragraph ab **4 bullets** mein: (1) tajheez-o-takfeen → (2) qarz → (3) wasiyyat (1/3 tak) → (4) baqi tarka {F} hisson mein — aakhri bullet bold
+- «Jawab copy karein» ke text mein bhi «•» ke saath — WhatsApp par seedha bhej sakte hain · chaaron zabanein
+
 ## v0.6 — Maa ke 3 ahwal · umariyyatain · 16 Dec 2026
 - **Umariyyatain ab engine mein** (pehle sirf note tha): zauj/zauja + maa + **baap** → maa ko **baqi ka sulus** — zauj ke saath 1/6, zauja ke saath 1/4 · takhti par «**Sulus-e-baqi (1/6)**»
 - Baap ki jagah **dada** → maa **sulus-ul-kul** (tarafain, alaihil fatwa; Imam Abu Yusuf ka qaul note mein)
