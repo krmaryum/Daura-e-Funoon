@@ -241,4 +241,16 @@
 | `tarafain` | طرفین | Tarafain | Imam Abu Hanifa and Imam Muhammad | الطرفان |
 | `mahroom_istilahi` | محروم (اصطلاحی) | Mahroom (istilahi) | Disqualified (slave, killer, other religion) | محروم |
 
+### Day 15 (17 Dec 2026) — jaddat
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `jadda_saheeha` | جدۂ صحیحہ | Jadda-e-saheeha | True grandmother | الجدة الصحيحة |
+| `jadda_fasida` | جدۂ فاسدہ | Jadda-e-fasida | False grandmother (distant kindred) | الجدة الفاسدة |
+| `zul_wasta` | ذو الواسطہ | Zul-waasta | One linked through another | ذو الواسطة |
+| `ittihad_sabab` | اتحادِ سبب | Ittihad-e-sabab | One shared cause (all are "mothers") | اتحاد السبب |
+| `hajb_nuqsan` | حجبِ نقصان | Hajb-e-nuqsan | Partial exclusion (share reduced) | حجب النقصان |
+| `farz_taseeb` | فرض مع التعصیب | Farz ma'a al-ta'seeb | Share with residue | الفرض مع التعصيب |
+| `suls_ma_baqi` | ثلث ما بقی بعد فرض احد الزوجین | Sulus ma baqiya ba'd farz ahad-iz-zaujain | One-third of the rest after one spouse's share | ثلث ما بقي بعد فرض أحد الزوجين |
+
 > Yeh list har Meeraas sabaq ke saath barhti rahegi.

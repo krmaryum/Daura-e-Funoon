@@ -124,7 +124,7 @@
     // ek giroh jo ek hi hissa mil kar leta hai: akhyafi (1/6 ya 1/3) — warna jaddat (dadi + nani: ek 1/6)
     const shareKind = g => g.kind === 'furz' || g.kind === 'radd';
     const akhLive = r.groups.some(g => (g.key === 'akh_umm' || g.key === 'ukht_umm') && shareKind(g));
-    const POOL = akhLive ? ['akh_umm', 'ukht_umm'] : ['jadda_ab', 'jadda_umm'];
+    const POOL = akhLive ? ['akh_umm', 'ukht_umm'] : ['jadda_ab', 'jadda_umm', 'jadda_jadd', 'jadda_umm_ab', 'jadda_umm_umm'];
     const isAK = g => POOL.includes(g.key) && shareKind(g);
     const order = { furz: 0, radd: 0, fallback: 0, both: 1, blocked: 2, asaba: 3 };
     const rank = g => order[g.kind] + (isAK(g) ? 0.5 : 0) + (g.kind === 'asaba' && E.HEIRS[g.key].sex === 'm' ? 0.1 : 0);   // asaba mein larki pehle (takhti ki tarah)

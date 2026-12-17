@@ -98,16 +98,16 @@
     { id: 'K-9', day: 14, status: 'ustad', heirs: { zauj: 1, bint_ibn: 1, ukht_ab: 1 }, expect: { zauj: '1/4', bint_ibn: '1/2', ukht_ab: '1/4' }, ustad: "📋 D14 takhti: masla 4 — zauj 1 · poti 2 · allati behan ma'al-ghair 1" },
     { id: 'K-10', day: 14, status: 'ustad', heirs: { akh: 1, jadd: 1, bint: 1, ukht_ab: 2 }, expect: { akh: '0', jadd: '1/2', bint: '1/2', ukht_ab: '0' }, ustad: '📋 D14 takhti: masla 6 — jadd suddus + asaba 2+1 = 3 · beti 3 · bhai aur allati mahroom' },
     // ── Day 14 — maa ke 3 ahwal / umariyyatain: AI tajweez (misalein agle sabaq mein) ──
-    { id: 'U-1', day: 14, status: 'tajweez', heirs: { zauj: 1, umm: 1, ab: 1 }, expect: { zauj: '1/2', umm: '1/6', ab: '1/3' }, ustad: '📝 Umariyyatain: zauj nisf · maa baqi ka sulus (1/6) · baap baqi — masla 6: 3 · 1 · 2' },
-    { id: 'U-2', day: 14, status: 'tajweez', heirs: { zauja: 1, umm: 1, ab: 1 }, expect: { zauja: '1/4', umm: '1/4', ab: '1/2' }, ustad: '📝 Umariyyatain: zauja rub\' · maa baqi ka sulus (1/4) · baap baqi — masla 4: 1 · 1 · 2' },
-    { id: 'U-3', day: 14, status: 'tajweez', heirs: { zauj: 1, umm: 1, jadd: 1 }, expect: { zauj: '1/2', umm: '1/3', jadd: '1/6' }, ustad: '📝 Baap ki jagah dada — maa ko sulus-ul-kul (tarafain; Imam Abu Yusuf: baqi ka sulus)' },
+    { id: 'U-1', day: 15, status: 'ustad', heirs: { zauj: 1, umm: 1, ab: 1 }, expect: { zauj: '1/2', umm: '1/6', ab: '1/3' }, ustad: "📋 D15 takhti: 6 = 3 · 1 · 2 (zauj nisf · maa sulus ma baqiya ba'd farz ahad-iz-zaujain · baap asaba)" },
+    { id: 'U-2', day: 15, status: 'ustad', heirs: { zauja: 1, umm: 1, ab: 1 }, expect: { zauja: '1/4', umm: '1/4', ab: '1/2' }, ustad: "📋 D15 takhti: 4 = 1 · 1 · 2" },
+    { id: 'U-3', day: 15, status: 'ustad', heirs: { zauj: 1, umm: 1, jadd: 1 }, expect: { zauj: '1/2', umm: '1/3', jadd: '1/6' }, ustad: "📋 D15 takhti: 6 = 3 · 2 · 1 (dada ke saath maa ko sulus-ul-kul)" },
     { id: 'U-4', day: 14, status: 'tajweez', heirs: { zauj: 1, umm: 1, ab: 1, akh: 2 }, expect: { zauj: '1/2', umm: '1/6', ab: '1/3', akh: '0' }, ustad: '📝 Pehle bhai behan dekho: 2 bhai (mahjoob bhi) → maa suddus · baap baqi' },
     { id: 'U-5', day: 14, status: 'tajweez', heirs: { umm: 1, akh_ab: 1, ukht_umm: 1 }, expect: { umm: '1/6', akh_ab: '2/3', ukht_umm: '1/6' }, ustad: '📝 Mukhtalif qism ke 2 bhai behan → maa suddus · akhyafi suddus · allati bhai asaba' },
     // ── Jaddat (dadi/nani) — ⏳ AI tajweez, Siraji ki ibarat se (sabaq aane par ustad se milana) ──
-    { id: 'G-1', day: 15, status: 'tajweez', heirs: { jadda_umm: 1, ab: 1 }, expect: { jadda_umm: '1/6', ab: '5/6' }, ustad: '📝 Nani suddus · baap baqi (nani baap se mahjoob nahi)' },
-    { id: 'G-2', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, ab: 1 }, expect: { jadda_ab: '0', ab: '1' }, ustad: '📝 Dadi baap se mahjoob («والأبويات أيضاً بالأب»)' },
-    { id: 'G-3', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, jadda_umm: 1, umm: 1, ab: 1 }, expect: { jadda_ab: '0', jadda_umm: '0', umm: '1/3', ab: '2/3' }, ustad: '📝 Maa se saari jaddat mahjoob' },
-    { id: 'G-4', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, jadda_umm: 1, ibn: 1 }, expect: { jadda_ab: '1/12', jadda_umm: '1/12', ibn: '5/6' }, ustad: '📝 Dadi + nani ek suddus mein barabar → 6 × 2 = 12: 1 · 1 · 10' },
+    { id: 'G-1', day: 15, status: 'ustad', heirs: { jadda_umm: 1, ab: 1 }, expect: { jadda_umm: '1/6', ab: '5/6' }, ustad: "📘 D15 kitab ke zawabit: nani ka waasta maa hai, baap nahi → nani suddus" },
+    { id: 'G-2', day: 15, status: 'ustad', heirs: { jadda_ab: 1, ab: 1 }, expect: { jadda_ab: '0', ab: '1' }, ustad: "📘 D15 zabita 2: waasta (baap) ke hote zul-waasta (dadi) mahjoob" },
+    { id: 'G-3', day: 15, status: 'ustad', heirs: { jadda_ab: 1, jadda_umm: 1, umm: 1, ab: 1 }, expect: { jadda_ab: '0', jadda_umm: '0', umm: '1/3', ab: '2/3' }, ustad: "📘 D15 zabita 3 (ittihad-e-sabab): maa ke hote saari jaddat mahjoob" },
+    { id: 'G-4', day: 15, status: 'ustad', heirs: { jadda_ab: 1, jadda_umm: 1, ibn: 1 }, expect: { jadda_ab: '1/12', jadda_umm: '1/12', ibn: '5/6' }, ustad: "📘 D15 zabita 5: ek darje ki jaddat — ek hi suddus barabar" },
     { id: 'G-5', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, jadd: 1 }, expect: { jadda_ab: '1/6', jadd: '5/6' }, ustad: '📝 Dadi dada ke saath warisa («إلا أم الأب … ترث مع الجد»)' },
     // ── Nana (ab-ul-umm) — zawil arham (talib-e-ilm ka sawal, 16 Dec) ──
     { id: 'R-1', day: 14, status: 'tajweez', heirs: { ab: 1, ibn: 1, ab_umm: 1 }, expect: { ab: '1/6', ibn: '5/6', ab_umm: '0' }, ustad: '📝 Kitab ka sawal 3: baap suddus 1 · beta asaba 5 · nana zawil arham (jadd-e-fasid) — kuch nahi' },
@@ -115,7 +115,22 @@
     // ── Pardada (ab ab-il-ab) — talib-e-ilm ka sawal 5 ──
     { id: 'R-3', day: 14, status: 'tajweez', heirs: { bint_ibn: 1, ab_umm: 1, ab_ab_ab: 1 }, expect: { bint_ibn: '1/2', ab_umm: '0', ab_ab_ab: '1/2' }, ustad: '📝 Kitab ka sawal 5: poti nisf 3 · pardada suddus + baqi 1+2 = 3 · nana zawil arham' },
     { id: 'R-4', day: 14, status: 'tajweez', heirs: { ab: 1, ab_ab_ab: 1, ibn: 1 }, expect: { ab: '1/6', ab_ab_ab: '0', ibn: '5/6' }, ustad: '📝 Baap ke hote hue pardada mahjoob' },
-    { id: 'R-5', day: 14, status: 'tajweez', heirs: { jadd: 1, ab_ab_ab: 1, bint: 1 }, expect: { jadd: '1/2', ab_ab_ab: '0', bint: '1/2' }, ustad: '📝 Dada (qareeb) ke hote hue pardada mahjoob' }
+    { id: 'R-5', day: 14, status: 'tajweez', heirs: { jadd: 1, ab_ab_ab: 1, bint: 1 }, expect: { jadd: '1/2', ab_ab_ab: '0', bint: '1/2' }, ustad: '📝 Dada (qareeb) ke hote hue pardada mahjoob' },
+    // ── Day 15 — ustad sahib ki takhti (maa ke ahwal) ──
+    { id: 'M-1', day: 15, status: 'ustad', heirs: { zauja: 1, umm: 1, jadd: 1 }, expect: { zauja: '1/4', umm: '1/3', jadd: '5/12' }, ustad: '📋 D15 takhti: 12 = 3 · 4 · 5 (rub\' aur suddus → 12; maa sulus-ul-kul)' },
+    { id: 'M-2', day: 15, status: 'ustad', heirs: { umm: 1, bint: 1 }, expect: { umm: '1/4', bint: '3/4' }, ustad: '📋 D15 takhti: «6 radd 4» — maa 1 · beti 3' },
+    { id: 'M-3', day: 15, status: 'ustad', heirs: { umm: 1, ab: 1 }, expect: { umm: '1/3', ab: '2/3' }, ustad: '📋 D15 takhti: 3 = maa sulus-ul-kul 1 · baap asaba 2' },
+    { id: 'M-4', day: 15, status: 'ustad', heirs: { zauj: 1, umm: 1 }, expect: { zauj: '1/2', umm: '1/2' }, ustad: '📋 D15 takhti: 6 — zauj 3 · maa sulus-ul-kul 2 + radd 1 = 3 (aadha aadha)' },
+    { id: 'M-5', day: 15, status: 'ustad', heirs: { umm: 1, ukht: 2, bint_ibn: 1 }, expect: { umm: '1/6', ukht: '1/3', bint_ibn: '1/2' }, ustad: "📋 D15 takhti: 6 = maa suddus 1 · 2 haqiqi behnein ma'al-ghair 2 · poti 3" },
+    { id: 'M-6', day: 15, status: 'ustad', heirs: { umm: 1, bint: 1, akh: 1, ab: 1 }, expect: { umm: '1/6', bint: '1/2', akh: '0', ab: '1/3' }, ustad: "📋 D15 takhti: 6 = maa 1 · beti 3 · bhai mahjoob · baap farz ma'a ta'seeb 1+1 = 2" },
+    { id: 'M-7', day: 15, status: 'ustad', heirs: { zauj: 1, umm: 1, bint: 1, akh_ab: 1 }, expect: { zauj: '1/4', umm: '1/6', bint: '1/2', akh_ab: '1/12' }, ustad: '📋 D15 takhti: 12 = zauj 3 · maa 2 · beti 6 · allati bhai asaba 1' },
+    { id: 'M-8', day: 15, status: 'ustad', heirs: { zauja: 1, umm: 1, ukht: 1, ukht_umm: 1, ab: 1 }, expect: { zauja: '1/4', umm: '1/6', ukht: '0', ukht_umm: '0', ab: '7/12' }, ustad: '📋 D15 takhti: 12 = zauja 3 · maa suddus 2 (2 behnein — khud mahjoob, phir bhi hajb-e-nuqsan) · baap 7' },
+    { id: 'M-9', day: 15, status: 'ustad', heirs: { zauja: 1, umm: 1, ab: 1, bint: 1 }, expect: { zauja: '1/8', umm: '1/6', ab: '5/24', bint: '1/2' }, ustad: "📋 D15 takhti: 24 = zauja 3 · maa 4 · baap farz ma'a ta'seeb 4+1 = 5 · beti 12" },
+    // ── Day 15 — kitab (safha 56) ki mashq — jaddat ──
+    { id: 'Q-1', day: 15, status: 'tajweez', heirs: { bint: 1, umm: 1, jadda_ab: 1, jadda_umm: 1, jadda_umm_umm: 1, jadda_jadd: 1 }, expect: { bint: '3/4', umm: '1/4', jadda_ab: '0', jadda_umm: '0', jadda_umm_umm: '0', jadda_jadd: '0' }, ustad: '📝 Mashq 1: maa ke hote saari jaddat mahjoob · 6 radd 4: beti 3 · maa 1' },
+    { id: 'Q-2', day: 15, status: 'tajweez', heirs: { ab: 1, umm: 1, jadda_jadd: 1 }, expect: { ab: '2/3', umm: '1/3', jadda_jadd: '0' }, ustad: '📝 Mashq 2: pardadi mahjoob (maa bhi, baap bhi) · 3: maa 1 · baap 2' },
+    { id: 'Q-3', day: 15, status: 'tajweez', heirs: { jadd: 1, jadda_umm: 1, jadda_ab: 1, jadda_jadd: 1, jadda_umm_umm: 1 }, expect: { jadd: '5/6', jadda_umm: '1/12', jadda_ab: '1/12', jadda_jadd: '0', jadda_umm_umm: '0' }, ustad: '📝 Mashq 3: nani + dadi ek suddus (6 × 2 = 12: 1 · 1) · pardadi (dada waasta) aur parnani (nani waasta) mahjoob · dada 10' },
+    { id: 'Q-4', day: 15, status: 'tajweez', heirs: { ab: 1, jadda_ab: 1, jadda_umm_umm: 1, ibn: 1 }, expect: { ab: '1/6', jadda_ab: '0', jadda_umm_umm: '0', ibn: '5/6' }, ustad: '📝 Zabita 4: dadi khud mahjoob (baap) — phir bhi parnani ko mahjoob karti hai' }
   ];
   if (typeof module !== 'undefined' && module.exports) module.exports = T; else root.MASAIL_TESTS = T;
 })(typeof self !== 'undefined' ? self : this);

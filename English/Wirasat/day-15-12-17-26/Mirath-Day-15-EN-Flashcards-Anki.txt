@@ -1,0 +1,36 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Sirajiyyah name for the father's '1/6 and residue' case?	Farḍ maʿa al-taʿṣīb — a fixed share and residuary too.
+Meaning of taʿṣīb?	Making someone residuary.
+Full name of the mother's second case?	One third of the remainder after the spouse's share.
+Which mother case is checked first?	The first (1/6) — children or 2 siblings; else the second.
+H + M + F?	6: H 3 · M 1 · F 2.
+W + M + F?	4: W 1 · M 1 · F 2.
+H + M + GF?	6: H 3 · M 2 (1/3 of whole) · GF 1.
+W + M + GF?	12: W 3 · M 4 · GF 5.
+1/4 with 1/3 — base?	12.
+M + D?	6 radd 4: M 1 · D 3.
+Why 6 becomes 4 in radd?	D gets 3× M — the surplus goes the same way; estate in 4 parts.
+H + M?	6: H 3 · M 2 + 1 radd = 3 — half each.
+Why no radd to the husband?	Radd goes to blood sharers; spouses are by marriage.
+M + 2 FS + SD?	6: M 1 · sisters 2 (with another) · SD 3.
+M + D + FB + F?	6: M 1 · D 3 · FB excluded · F 1+1 = 2.
+H + M + D + paternal brother?	12: H 3 · M 2 · D 6 · PB 1 (residuary).
+Why isn't the PB excluded by the daughter?	No ascendant or male descendant — so he is residuary.
+W + M + FS + MS + F?	12: W 3 · M 2 (1/6) · sisters excluded · F 7.
+Ḥajb al-nuqṣān?	Excluded heirs still reduce another's share — sisters cut M from 1/3 to 1/6.
+W + M + F + D?	24: W 3 · M 4 · F 4+1 = 5 · D 12.
+True grandmother?	No false grandfather between her and the deceased — MM, MMM, FM.
+False grandmother — example and rank?	Maternal grandfather's mother — distant kindred, after radd.
+False grandfather?	Linked through a woman — maternal grandfather, grandmother's father.
+Rule 2 (the link)?	Mother excludes MM, father excludes FM — maternal siblings excepted.
+Rule 3 (one cause)?	The mother excludes all grandmothers — all are 'mothers'.
+Rule 4 (nearer)?	A nearer grandmother, even if excluded herself, excludes a farther one.
+MM + father's grandmother?	The farther one is excluded — side does not matter.
+Rule 5 (same level)?	MM + FM share one 1/6 equally.
+Cases of a true grandmother?	2: excluded · 1/6.
+Exercise 1: D, M, 4 grandmothers?	M excludes all · 6 radd 4: D 3 · M 1.
+Exercise 2: F, M, GF's mother?	3: M 1 · F 2 · great-grandmother excluded.
+Exercise 3: GF, MM, FM, GF's mother, MMM?	12: MM 1 · FM 1 · GF 10 · others excluded (proposal).

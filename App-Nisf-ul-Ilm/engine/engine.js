@@ -43,6 +43,9 @@
     jadda_ab:  { ur: 'ام الاب (دادی)',     ro: 'Umm-ul-ab (dadi)',     en: 'Paternal grandmother', ar: 'أم الأب',        sex: 'f', nasabi: true, max: 1 },
     ab_umm:    { ur: 'اب الام (نانا)',     ro: 'Ab-ul-umm (nana)',     en: 'Maternal grandfather', ar: 'أبو الأم',       sex: 'm', nasabi: true, max: 1, arham: true },
     jadda_umm: { ur: 'ام الام (نانی)',     ro: 'Umm-ul-umm (nani)',    en: 'Maternal grandmother', ar: 'أم الأم',        sex: 'f', nasabi: true, max: 1 },
+    jadda_jadd: { ur: 'ام الجد (پردادی)',  ro: 'Umm-ul-jadd (pardadi)', en: "Grandfather's mother", ar: 'أم الجد',       sex: 'f', nasabi: true, max: 1 },
+    jadda_umm_ab: { ur: 'ام ام الاب (دادی کی ماں)', ro: 'Umm umm-il-ab (dadi ki maa)', en: "Grandmother's mother (paternal)", ar: 'أم أم الأب', sex: 'f', nasabi: true, max: 1 },
+    jadda_umm_umm: { ur: 'ام ام الام (پرنانی)', ro: 'Umm umm-il-umm (parnani)', en: "Grandmother's mother (maternal)", ar: 'أم أم الأم', sex: 'f', nasabi: true, max: 1 },
     akh:      { ur: 'حقیقی بھائی',         ro: 'Haqiqi bhai',          en: 'Full brother',         ar: 'الأخ الشقيق',    sex: 'm', nasabi: true },
     ukht:     { ur: 'حقیقی بہن',          ro: 'Haqiqi behan',         en: 'Full sister',          ar: 'الأخت الشقيقة',  sex: 'f', nasabi: true },
     akh_ab:   { ur: 'علاتی بھائی',        ro: 'Allati bhai',          en: 'Paternal half-brother', ar: 'الأخ لأب',      sex: 'm', nasabi: true },
@@ -54,7 +57,7 @@
   };
 
   // ---------- Hisaab ----------
-  const SINGLE = ['zauj', 'ab', 'umm', 'jadd', 'ab_ab_ab', 'jadda_ab', 'jadda_umm', 'ab_umm'];
+  const SINGLE = ['zauj', 'ab', 'umm', 'jadd', 'ab_ab_ab', 'jadda_ab', 'jadda_umm', 'jadda_jadd', 'jadda_umm_ab', 'jadda_umm_umm', 'ab_umm'];
   function maxOf(k) { return (HEIRS[k] && HEIRS[k].max) || (SINGLE.includes(k) ? 1 : (k === 'zauja' ? 4 : 50)); }
 
   // Pardada (ab ab-il-ab) — jadd-e-saheeh «وإن علا»: baap aur dada na hon to bilkul dada ki tarah; warna mahjoob (qurb)
@@ -125,10 +128,19 @@
     if (c('bint_ibn') && !c('ibn') && c('bint') >= 2 && !c('ibn_ibn') && !c('ibn_ibn_ibn')) { g.bint_ibn.blocked = true; g.bint_ibn.why.push('poti_blocked_two_daughters'); }
 
     // Jaddat-e-saheeha (dadi, nani) — ⏳ tajweez (Siraji: «ويسقطن كلهن بالأم، والأبويات أيضاً بالأب»)
-    if (c('jadda_ab') && c('umm')) { g.jadda_ab.blocked = true; g.jadda_ab.why.push('jadda_blocked_mother'); }
-    else if (c('jadda_ab') && c('ab')) { g.jadda_ab.blocked = true; g.jadda_ab.why.push('jadda_blocked_father'); }
-    if (c('jadda_umm') && c('umm')) { g.jadda_umm.blocked = true; g.jadda_umm.why.push('jadda_blocked_mother'); }
-    if (['jadda_ab', 'jadda_umm'].some(k => g[k])) flags.push('jaddat_tajweez');
+    // Jaddat-e-saheeha (D15 — kitab ke 5 zawabit): (1) maa ke hote sab mahjoob (ittihad-e-sabab) · (2) waasta ke hote zul-waasta mahjoob
+    // (baap → dadi waghaira, dada → pardadi, nani → parnani) · (3) qareeb jadda — khud mahjoob ho tab bhi — door wali ko mahjoob · (4) ek darje ki sab ek suddus mein barabar
+    const JD = { jadda_ab: { lv: 1, w: ['ab'] }, jadda_umm: { lv: 1, w: [] }, jadda_jadd: { lv: 2, w: ['ab', 'jadd'] }, jadda_umm_ab: { lv: 2, w: ['ab', 'jadda_ab'] }, jadda_umm_umm: { lv: 2, w: ['jadda_umm'] } };
+    const jdIn = Object.keys(JD).filter(k => c(k));
+    jdIn.forEach(k => {
+      const w = JD[k].w.find(x => c(x));
+      if (c('umm')) { g[k].blocked = true; g[k].why.push('jadda_blocked_mother'); }
+      else if (w === 'ab') { g[k].blocked = true; g[k].why.push('jadda_blocked_father'); }
+      else if (w === 'jadd') { g[k].blocked = true; g[k].why.push('jadda_blocked_dada'); }
+      else if (w) { g[k].blocked = true; g[k].why.push('jadda_blocked_wasta'); }
+      else if (jdIn.some(o => JD[o].lv < JD[k].lv)) { g[k].blocked = true; g[k].why.push('jadda_blocked_qurb'); }
+    });
+    if (c('jadda_ab') && c('jadd') && !c('ab') && !c('umm')) flags.push('jaddat_tajweez');   // dadi + dada: Siraji «إلا أم الأب … ترث مع الجد» — class mein abhi nahi
     // Nana (ab-ul-umm) — jadd-e-fasid: zawil arham, ashab-ul-furooz ya asaba mein nahi → is hisaab mein hissa nahi
     if (c('ab_umm')) { g.ab_umm.blocked = true; g.ab_umm.arham = true; g.ab_umm.why.push('nana_zawil_arham'); flags.push('zawil_arham');
       const others = Object.keys(h).filter(k => k !== 'ab_umm' && k !== 'zauj' && k !== 'zauja');
@@ -205,7 +217,7 @@
     }
 
     // Jaddat: dono (ya ek) ko mil kar suddus — barabar
-    const jaddat = ['jadda_ab', 'jadda_umm'].filter(k => live(k));
+    const jaddat = Object.keys(HEIRS).filter(k => k.startsWith('jadda_') && live(k));
     jaddat.forEach(k => { g[k].furz = F(1, 6 * jaddat.length); g[k].why.push(jaddat.length > 1 ? 'jaddat_shared_sixth' : 'jadda_sixth'); });
 
     // 3. Asaba (darja 1: furoo, darja 2: usool)
@@ -294,6 +306,6 @@
     return { status: 'ok', groups, aslMasla: asl, awlBase, mukhtasar, tasheeh, steps, stepKeys, flags, hasChild };
   }
 
-  const api = { solve, HEIRS, F, str, cmp, maxOf, version: '0.8.1 (Day 1-14, takhti, umariyyatain, jaddat tajweez)' };
+  const api = { solve, HEIRS, F, str, cmp, maxOf, version: '0.9.0 (Day 1-15, takhti, umariyyatain, jaddat)' };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.MeeraasEngine = api;
 })(typeof self !== 'undefined' ? self : this);

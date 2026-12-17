@@ -1,4 +1,4 @@
-# Hisaab Engine — v0.6 (Day 1–14, takhti · allati · umariyyatain)
+# Hisaab Engine — v0.9 (Day 1–15, takhti · allati · umariyyatain · jaddat)
 
 **Roman Urdu:** Meeraas ka hisaab lagane wala engine (Hanafi / Al-Siraji). Hisse **fraction** mein — decimal nahi.
 **English:** The inheritance calculation engine. Shares are kept as exact fractions.
@@ -19,6 +19,13 @@
 - **Asaba:** darja 1 furoo (bete/pote/parpote, behnon ke saath 2:1) · darja 2 usool (baap/jadd) · darja 3 haqiqi bhai (behan ke saath 2:1) · haqiqi behan **asaba ma'al-ghair** betiyon/potiyon ke saath (v0.3)
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
+
+## v0.9 — Jaddat ke 5 zawabit · maa ke ahwal ki takhti · 17 Dec 2026 (Day 15)
+- **Ustad sahib ne khud class mein farmaya:** baap/dada ke liye «**فرض مع التعصیب**» — App mein v0.8 se yahi hai ✅ (PDF mein bhi «فرض مع التعصیب (سدس و عصبہ)»)
+- **Jaddat ab kitab ke zawabit par** (tajweez se ustad): maa ke hote sab mahjoob (ittihad-e-sabab) · waasta ke hote zul-waasta mahjoob · **qareeb jadda (khud mahjoob ho tab bhi)** door wali ko mahjoob · ek darje wali sab **ek suddus** mein
+- **Naye waris (doosra darja):** «Umm-ul-jadd (pardadi)» · «Umm umm-il-ab (dadi ki maa)» · «Umm umm-il-umm (parnani)» — takhti mein sab jaddat ek giroh
+- D15 takhti ke 9 masail **M-1…M-9** ✅ · umariyyatain **U-1…U-3 tajweez → ustad ✅** · G-1…G-4 → ustad (zawabit) · kitab ki mashq **Q-1…Q-4** · sirf «dadi + dada» abhi tajweez (note)
+- **Test:** ustad **79/79 ✅** · takhti **111/111 ✅**
 
 ## v0.8.2 — Zaban ki pattee · 17 Dec 2026
 - Zaban ka chhota sa dropdown neeche chhupa tha — ab **«Khud hisaab lagayen» ke bilkul oopar peeli pattee**: «🌐 Zaban · زبان · Language · اللغة» + 4 button (Roman Urdu · اردو · English · العربية); chuni hui zaban ka button neela

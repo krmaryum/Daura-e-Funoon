@@ -49,7 +49,7 @@
 | P-9 | Bint-ul-ibn | Bint-ul-ibn, bint, ibn ibn-ul-ibn (parpota) | 📝 tajweez: masla **6**: beti **3** · poti suddus **1** (asar nahi — hissa mil raha hai) · parpota asaba **2** | 1/2 · 1/6 · 1/3 | 📝 |
 | T-1 | Tashbib | 3 fariq (PDF ka aakhri naqsha) | | | |
 
-Total: **44 masail** (+6 extra). **63 hal ho chuke (B-1…B-4, J-1…J-5, A-1…A-7, Z-1…Z-7, Z-9, Z-10, N-1…N-8, P-1…P-3, P-5…P-8, H-3, H-6…H-9, H-13…H-16, L-5, L-6, L-9, L-11, K-1…K-10)** · P-4, P-9, H-1, H-2, H-4, H-5, H-10…H-12, baqi L aur U-1…U-5 (umariyyatain) ki tajweez (📝) — Ustad sahib se milani hai. Aage ke sabaq ke masail yahin add honge.
+Total: **44 masail** (+6 extra). **79 hal ho chuke (B-1…B-4, J-1…J-5, A-1…A-7, Z-1…Z-7, Z-9, Z-10, N-1…N-8, P-1…P-3, P-5…P-8, H-3, H-6…H-9, H-13…H-16, L-5, L-6, L-9, L-11, K-1…K-10, U-1…U-3, G-1…G-4, M-1…M-9)** · P-4, P-9, H-1, H-2, H-4, H-5, H-10…H-12, baqi L aur U-1…U-5 (umariyyatain) ki tajweez (📝) — Ustad sahib se milani hai. Aage ke sabaq ke masail yahin add honge.
 
 > Day 6 (2 Dec 2026): koi naya hal kiya hua masla nahi — Ustad sahib ne kaha mahjoob ke asar ki misalein aage aayengi.
 
@@ -195,20 +195,20 @@ Total: **44 masail** (+6 extra). **63 hal ho chuke (B-1…B-4, J-1…J-5, A-1…
 
 | ID | Waris | Tajweez (AI) | App | Match? |
 |---|---|---|---|---|
-| U-1 | Zauj, umm, ab | Zauj nisf · maa **baqi ka sulus** (1/2 × 1/3 = 1/6) · baap baqi → 6: 3 · 1 · 2 | 1/2 · 1/6 · 1/3 | 📝 |
-| U-2 | Zauja, umm, ab | Zauja rub' · maa baqi ka sulus (3/4 × 1/3 = 1/4) · baap baqi → 4: 1 · 1 · 2 | 1/4 · 1/4 · 1/2 | 📝 |
-| U-3 | Zauj, umm, jadd | Baap ki jagah **dada** → maa **sulus-ul-kul** (tarafain, alaihil fatwa) | 1/2 · 1/3 · 1/6 | 📝 |
+| U-1 | Zauj, umm, ab | Zauj nisf · maa **baqi ka sulus** (1/2 × 1/3 = 1/6) · baap baqi → 6: 3 · 1 · 2 | 1/2 · 1/6 · 1/3 | ✅ D15 takhti |
+| U-2 | Zauja, umm, ab | Zauja rub' · maa baqi ka sulus (3/4 × 1/3 = 1/4) · baap baqi → 4: 1 · 1 · 2 | 1/4 · 1/4 · 1/2 | ✅ D15 takhti |
+| U-3 | Zauj, umm, jadd | Baap ki jagah **dada** → maa **sulus-ul-kul** (tarafain, alaihil fatwa) | 1/2 · 1/3 · 1/6 | ✅ D15 takhti |
 | U-4 | Zauj, umm, ab, 2 akh | **Pehle bhai behan dekho** — 2 bhai (khud mahjoob) → maa **suddus** | 1/2 · 1/6 · 1/3 · 0 | 📝 |
 | U-5 | Umm, akh_ab, ukht_umm | 2 bhai behan **mukhtalif qism** ke → maa suddus · akhyafi suddus · allati bhai baqi | 1/6 · 2/3 · 1/6 | 📝 |
 
-### Jaddat — dadi aur nani (v0.7 — ⏳ AI tajweez; sabaq abhi nahi aaya)
+### Jaddat — dadi aur nani (v0.7 tajweez → **D15 kitab ke zawabit se G-1…G-4 ✅**; G-5 dada + dadi abhi tajweez)
 
 | ID | Waris | Tajweez (Siraji ki ibarat se) | App | Match? |
 |---|---|---|---|---|
-| G-1 | Nani, ab | Nani suddus · baap baqi — nani baap se mahjoob nahi | 1/6 · 5/6 | 📝 |
-| G-2 | Dadi, ab | Dadi baap se mahjoob («والأبويات أيضاً بالأب») | 0 · 1 | 📝 |
-| G-3 | Dadi, nani, umm, ab | Maa se saari jaddat mahjoob («ويسقطن كلهن بالأم») | 0 · 0 · 1/3 · 2/3 | 📝 |
-| G-4 | Dadi, nani, ibn | Ek suddus mein barabar → 6 × 2 = 12: 1 · 1 · 10 | 1/12 · 1/12 · 5/6 | 📝 |
+| G-1 | Nani, ab | Nani suddus · baap baqi — nani baap se mahjoob nahi | 1/6 · 5/6 | ✅ D15 |
+| G-2 | Dadi, ab | Dadi baap se mahjoob («والأبويات أيضاً بالأب») | 0 · 1 | ✅ D15 |
+| G-3 | Dadi, nani, umm, ab | Maa se saari jaddat mahjoob («ويسقطن كلهن بالأم») | 0 · 0 · 1/3 · 2/3 | ✅ D15 |
+| G-4 | Dadi, nani, ibn | Ek suddus mein barabar → 6 × 2 = 12: 1 · 1 · 10 | 1/12 · 1/12 · 5/6 | ✅ D15 |
 | G-5 | Dadi, jadd | Dadi dada ke saath warisa («إلا أم الأب … ترث مع الجد») | 1/6 · 5/6 | 📝 |
 
 > **Nana (ab-ul-umm / اب الام)** jadd-e-fasid hai — ashab-ul-furooz mein nahi, **zawil arham** mein; is liye app mein shamil nahi.
@@ -245,4 +245,29 @@ Total: **44 masail** (+6 extra). **63 hal ho chuke (B-1…B-4, J-1…J-5, A-1…
 | 14 | Umm-ul-umm, ab, ibn | 6: nani 1 · baap 1 · beta 4 |
 | 15 | Ab, umm, 3 zaujat | Umariyyatain: 4 × 3 = 12: biwiyan 3 (har ek 1) · maa 3 · baap 6 |
 | 16 | Ab-ul-umm, ibn ibn-il-ibn, ab | 6: baap 1 · parpota 5 · nana zawil arham |
+
+### Day 15 (17 Dec 2026) — maa ke ahwal: ustad sahib ki takhti
+
+> Umariyyatain ki tajweez **U-1, U-2, U-3** takhti se **match** ✅ · U-4 wali baat (2 bhai behan khud mahjoob, phir bhi maa suddus) masla M-8 mein ✅
+
+| ID | Waris | Ustad sahib ki takhti | App | Match? |
+|---|---|---|---|---|
+| M-1 | Zauja, umm, jadd | 12 = 3 · 4 · 5 (rub' + suddus → 12; maa sulus-ul-kul) | 1/4 · 1/3 · 5/12 | ✅ D15 |
+| M-2 | Umm, bint | «6 radd 4» — maa 1 · beti 3 | 1/4 · 3/4 | ✅ D15 |
+| M-3 | Umm, ab | 3 = maa sulus-ul-kul 1 · baap 2 | 1/3 · 2/3 | ✅ D15 |
+| M-4 | Zauj, umm | 6 = zauj 3 · maa 2 + radd 1 = 3 | 1/2 · 1/2 | ✅ D15 |
+| M-5 | Umm, 2 ukht, poti | 6 = maa 1 · behnein ma'al-ghair 2 · poti 3 | 1/6 · 1/3 · 1/2 | ✅ D15 |
+| M-6 | Umm, bint, akh, ab | 6 = maa 1 · beti 3 · bhai mahjoob · baap **farz ma'a ta'seeb** 1+1 | 1/6 · 1/2 · 0 · 1/3 | ✅ D15 |
+| M-7 | Zauj, umm, bint, akh_ab | 12 = 3 · 2 · 6 · allati bhai asaba 1 | 1/4 · 1/6 · 1/2 · 1/12 | ✅ D15 |
+| M-8 | Zauja, umm, ukht, ukht_umm, ab | 12 = 3 · maa **suddus** 2 (do behnein khud mahjoob — **hajb-e-nuqsan**) · baap 7 | 1/4 · 1/6 · 0 · 0 · 7/12 | ✅ D15 |
+| M-9 | Zauja, umm, ab, bint | 24 = 3 · 4 · baap 4+1 = 5 · beti 12 | 1/8 · 1/6 · 5/24 · 1/2 | ✅ D15 |
+
+### Kitab (safha 56) ki mashq — jaddat (📝 app ka hal)
+
+| ID | Waris | Hal |
+|---|---|---|
+| Q-1 | Beti, maa, dadi, nani, maa ki nani, baap ki dadi | Maa ke hote **saari jaddat mahjoob** · 6 radd 4: beti 3 · maa 1 |
+| Q-2 | Ab, umm, umm-ul-jadd (pardadi) | Pardadi mahjoob · 3: maa 1 · baap 2 |
+| Q-3 | Jadd, nani, dadi, pardadi, maa ki nani | Nani + dadi **ek suddus** · pardadi (dada waasta) aur parnani (nani waasta) mahjoob · 6 × 2 = 12: 1 · 1 · dada 10 |
+| Q-4 | Ab, dadi, parnani, ibn | **Zabita 4:** dadi khud mahjoob (baap), phir bhi parnani ko mahjoob karti hai · 6: baap 1 · beta 5 |
 

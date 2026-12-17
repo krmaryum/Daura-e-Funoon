@@ -158,6 +158,15 @@ Rule: `mahroom = qisas || kaffara` → types 1-4. Kaffara: ghulam azad ya 60 mus
 | 57 | **Maa ke ahwal ki tarteeb (D14):** pehle **aulad**, phir **2 bhai behan**, phir **baap + zauj/zauja** — «aqall (suddus) yaqeeni» | ✅ (U-4) |
 | 58 | **Baap ki jagah dada (Siraji):** maa ko **sulus-ul-kul** — Imam Abu Yusuf: sulus-e-baqi · fatwa **tarafain** par | ✅ (U-3) |
 | 59 | **Saqoot (Siraji):** haqiqi aur allati — beta, pota (neeche tak), baap (bil-ittifaq), **dada (Imam Abu Hanifa — alaihil fatwa)** · allati — haqiqi bhai, aur haqiqi behan jab asaba ban jaye | ✅ |
+| 60 | **Ism ki tabdeeli (D15):** baap/dada ka «suddus o asaba» → Siraji ki istilah **«فرض مع التعصیب»** — «sab ulama is ko pehchante hain» · PDF mein bhi | ✅ v0.8 |
+| 61 | **Maa ke ahwal ki tarteeb (D15 takhti):** pehli haalat (aulad / 2 bhai behan) pehle — zauja + baap ho tab bhi agar beti hai to **suddus** (M-9) | ✅ |
+| 62 | **Hajb-e-nuqsan (D15):** 2 bhai behan **khud mahjoob** hon (baap se) phir bhi maa ko sulus se suddus kar dete hain (M-8) — «mahjoob hone ke bawajood doosron ke hisson par asar» | ✅ |
+| 63 | **Jadda saheeha / fasida (D15):** saheeha — mayyit aur jadda ke darmiyan **jadd-e-fasid** ka waasta nahi (nani, maa ki nani, dadi) · fasida — waasta ho (nana ki maa) → **zawil arham** | ✅ |
+| 64 | **Zabita 2:** waasta ke hote **zul-waasta** mahjoob — maa → nani · baap → dadi · (**akhyafi mustasna**) | ✅ v0.9 |
+| 65 | **Zabita 3 — ittihad-e-sabab:** sab jaddat «mayyit ki maaein» — maa ke hote **saari** jaddat mahjoob (baap ki taraf wali bhi) | ✅ v0.9 |
+| 66 | **Zabita 4:** **qareeb** jadda — **chahe khud mahjoob** — door wali ko mahjoob (dadi baap se mahjoob, phir bhi maa ki nani mahjoob) | ✅ v0.9 |
+| 67 | **Zabita 5:** ek hi darje (pusht) ki jaddat — **ek hi suddus** barabar (nani + dadi) | ✅ v0.9 |
+| 68 | **Jadda ke 2 ahwal:** (1) mahjoob — maa, waasta ya qareeb jadda (2) **suddus** — warna, ek ho ya zyada | ✅ v0.9 |
 
 ## 9. ⏳ Abhi aana hai
 Asl-e-masla ke poore qawaid, awl, radd ka tareeqa, tasheeh ke qawaid, takhrij, munasikha, zawil arham ki tarteeb, maa / jadda / behnon ke ahwal (akhyafi ✅ D9, zauj/zauja/bint ✅ D10, poti ✅ D11, haqiqi behan ✅ D12), awl (Z-11 mein zaroorat) (D8 mein sirf hukm suna: biwi aulad ke saath 1/8, maa 1/3), hamal / mafqood / ghareeq waghera.
