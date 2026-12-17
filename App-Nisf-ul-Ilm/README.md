@@ -42,6 +42,7 @@ One language switch for the whole app; the engine returns keys, so every result 
 | [Apps-Muqabla.md](Apps-Muqabla.md) | Survey of existing apps | Maujooda apps ka jaiza |
 | [Istilahat-4-Zabanein.md](Istilahat-4-Zabanein.md) | Term list in 4 languages | Istilahat 4 zabanon mein |
 | [engine/](engine/README.md) | Calculation engine v0.6 + board-style working + tests (`test.html`) | Hisaab engine v0.6 (takhti, allati, umariyyatain) + test page |
+| [engine/ahwal.html](engine/ahwal.html) | Each heir's cases — study sheet (✅ = case that applies) | Warison ke ahwal — talaba ke liye yaad karne ki sheet |
 | [GUIDE-English.md](GUIDE-English.md) | Step-by-step build guide (English) | App banane ki guide (English) |
 | [GUIDE-Roman-Urdu.md](GUIDE-Roman-Urdu.md) | Step-by-step build guide (Roman Urdu) | App banane ki guide (Roman Urdu) |
 

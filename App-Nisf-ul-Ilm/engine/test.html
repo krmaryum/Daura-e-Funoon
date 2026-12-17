@@ -68,6 +68,7 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
 @media print{ .tk{break-inside:avoid} body.onlyTakhti #detailBox, body.onlyTakhti .disc:not(#foot){display:none !important} details.more{display:block} details.more>summary{display:none} }
 .hint{background:#eef6ff;border-left:4px solid #3b82f6;padding:8px 12px;border-radius:6px;margin:6px 0 10px;font-size:14px}
 .rtl .hint{border-left:0;border-right:4px solid #3b82f6}
+.ahwal .ahwal-box{border:1px solid #d9e2f1;border-radius:10px;margin:8px 0;overflow:hidden;break-inside:avoid}.ahwal .ah-h{background:#eef3fb;padding:6px 12px;font-weight:700;color:#1f3c7a}.ahwal .ah-d{float:inline-end;font-weight:400;font-size:12px;color:#667}.ahwal .ah-t{width:100%;border-collapse:collapse;font-size:14px}.ahwal .ah-t td{padding:5px 10px;border-top:1px solid #eef1f6;vertical-align:top;background:none}.ahwal .ah-t td.n{width:30px;text-align:center;color:#889}.ahwal .ah-t tr.hit td{background:#e9f7ee;color:#14532d}.ahlink{font-size:14px}
 </style>
 </head>
 <body>
@@ -108,6 +109,7 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
 <script src="masail-tests.js"></script>
 <script src="i18n.js"></script>
 <script src="takhti.js"></script>
+<script src="ahwal.js"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 document.getElementById('ver').textContent = 'v' + E.version;
@@ -179,20 +181,22 @@ function calc() {
   // Ek hi maqam (D) — sab hisse isi mein: awl ho to awl ka adad, warna asl-e-masla (zaroorat ho to tasheeh)
   const gcd = (a, b) => b ? gcd(b, a % b) : a, D = (x => x / gcd(x, r.mukhtasar) * r.mukhtasar)(r.awlBase || r.aslMasla);
   const uf = f => '<span class="ltr">' + (f.n * D / f.d) + '/' + D + '</span>';
-  const bidi = t => (lang === 'ur' || lang === 'ar') ? t : t.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»');
+  const bidi = t => (lang === 'ur' || lang === 'ar') ? t : t.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»\u200E');
   const why = g => bidi(g.why.map(w => (I.WHY[w] || {})[lang] || w).join(' · '));
   const step = s => { let x = (I.STEP[s.k] || {})[lang] || s.k; for (const [p, v] of Object.entries(s.p)) x = x.replace('{' + p + '}', p === 'heirs' ? v.map(k => nm(k, lang)).join('، ') : '<span class="ltr">' + v + '</span>'); return x; };
   const TK = window.MeeraasTakhti, tk = TK.build(r, h, lang, tarka, I.WHY);
   const tkHtml = tk.ok ? `<div class="tk"><h3>📝 ${TK.W.takhti[lang]}</h3><div class="tkbox" id="tkbox">${tk.svg}</div>
     <h3>🪜 ${TK.W.easy[lang]}</h3><ol class="easy">${tk.steps.map(s => '<li>' + s + '</li>').join('')}</ol>
     <h3>📜 ${TK.W.jawab[lang]}</h3><div class="jawab"><p class="jhead">${tk.answer.head}</p><p>${tk.answer.lead}</p><ul class="huq">${tk.answer.huq.map((s, i) => '<li' + (i === tk.answer.huq.length - 1 ? ' class="last"' : '') + '>' + s + '</li>').join('')}</ul>${tk.answer.note ? '<p class="mut">(' + tk.answer.note + ')</p>' : ''}
-    <ol>${tk.answer.points.map(s => '<li>' + ((lang === 'ur' || lang === 'ar') ? s : s.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»')) + '</li>').join('')}</ol><p class="mut">${tk.answer.detail}</p><p><b>${tk.answer.close}</b></p>
+    <ol>${tk.answer.points.map(s => '<li>' + ((lang === 'ur' || lang === 'ar') ? s : s.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»\u200E')) + '</li>').join('')}</ol><p class="mut">${tk.answer.detail}</p><p><b>${tk.answer.close}</b></p>
     <button class="sec" id="copyJ">${TK.W.copyJ[lang]}</button></div></div>` : '';
   lastSvg = tk.ok ? tk.svg : null;
   setTimeout(() => { const b = document.getElementById('copyJ'); if (b) b.onclick = () => { const done = () => { b.textContent = TK.W.copied[lang]; setTimeout(() => b.textContent = TK.W.copyJ[lang], 2000); };
     if (navigator.clipboard) navigator.clipboard.writeText(tk.answer.text).then(done, () => {}); else { const t = document.createElement('textarea'); t.value = tk.answer.text; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); done(); } catch (e) {} t.remove(); } }; }, 0);
+  const AH = window.MeeraasAhwal, ahQ = r.groups.map(g => g.key + ':' + g.count).join(',');
+  const ahHtml = AH ? `<details class="more ahwal" id="ahwalBox" open><summary>📘 ${AH.t(AH.W.title, lang)}</summary><p class="mut">${AH.t(AH.W.hint, lang)}</p>${bidi(AH.render(r.groups.map(g => ({ key: g.key, count: g.count, why: g.why, name: nm(g.key, lang) })), lang))}<p class="mut">${AH.t(AH.W.tip, lang)}</p><a class="ahlink noprint" href="ahwal.html?w=${ahQ}&lang=${lang}" target="_blank">🖨️ ${AH.t(AH.W.open, lang)}</a> · <a class="ahlink noprint" href="ahwal.html?lang=${lang}" target="_blank">📚 ${AH.t(AH.W.all, lang)}</a></details>` : '';
   document.getElementById('png').disabled = document.getElementById('printTk').disabled = !tk.ok;
-  out.innerHTML = tkHtml + `<details class="more" id="detailBox"${tk.ok ? '' : ' open'}><summary>${tr('result')} — ${tr('detail')}</summary><h3>${tr('result')} — ${tr('asl')} <span class="ltr">${r.aslMasla}</span>${r.awlBase ? ' → ' + tr('awlHead') + ' <span class="ltr">' + r.awlBase + '</span>' : ''} · ${tr('short')} <span class="ltr">${r.mukhtasar}</span> · ${tr('tash')} <span class="ltr">${r.tasheeh}</span></h3>
+  out.innerHTML = tkHtml + ahHtml + `<details class="more" id="detailBox"${tk.ok ? '' : ' open'}><summary>${tr('result')} — ${tr('detail')}</summary><h3>${tr('result')} — ${tr('asl')} <span class="ltr">${r.aslMasla}</span>${r.awlBase ? ' → ' + tr('awlHead') + ' <span class="ltr">' + r.awlBase + '</span>' : ''} · ${tr('short')} <span class="ltr">${r.mukhtasar}</span> · ${tr('tash')} <span class="ltr">${r.tasheeh}</span></h3>
   <table><thead><tr><th>${tr('heir')}</th><th>${tr('count')}</th><th>${tr('furz')}</th><th>${tr('inAsl')} ${r.aslMasla}</th>${r.awlBase ? '<th>' + tr('awlCol') + ' (' + r.awlBase + ')</th>' : ''}<th>${tr('extra')}</th><th>${tr('total')}</th><th>${tr('masla')} ${r.mukhtasar}</th><th>${tr('perHead')} (${tr('masla')} ${r.tasheeh})</th>${tarka ? '<th>' + tr('amtTotal') + '</th><th>' + tr('amtEach') + '</th>' : ''}<th>${tr('why')}</th></tr></thead><tbody>` +
   r.groups.map(g => {
     const fz = g.blocked ? tr('blocked') : (E.cmp(g.furz, E.F(0)) ? '<b>' + fr(g.furz) + '</b>' : '—');

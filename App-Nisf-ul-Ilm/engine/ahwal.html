@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warison ke ahwal — Nisf-ul-Ilm</title>
+<style>
+  body { margin:0; font-family: system-ui, "Segoe UI", "Noto Naskh Arabic", sans-serif; background:#f5f7fb; color:#1d2433; }
+  header { background:#1f3c7a; color:#fff; padding:14px 18px; } header h1 { margin:0; font-size:19px; } header p { margin:4px 0 0; font-size:13px; opacity:.9; }
+  main { max-width:900px; margin:0 auto; padding:14px; }
+  .bar { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:8px; }
+  select, button { font-size:14px; padding:6px 10px; border-radius:8px; border:1px solid #c8d2e4; background:#fff; cursor:pointer; }
+  button.pri { background:#1f3c7a; color:#fff; border:0; }
+  .mut { color:#667; font-size:13px; }
+  .rtl { direction:rtl; text-align:right; } .rtl .ah-d { float:left; }
+  footer { max-width:900px; margin:0 auto; padding:10px 14px 30px; font-size:12px; color:#667; }
+  @media print { .noprint { display:none !important; } body { background:#fff; } header { background:#fff; color:#000; padding:0 0 6px; } main { padding:0; } }
+</style>
+<style id="ahcss"></style>
+</head>
+<body>
+<header><h1 id="h1"></h1><p id="sub"></p></header>
+<main id="main">
+  <div class="bar noprint">
+    <select id="lang"><option value="ro">Roman Urdu</option><option value="ur">اردو</option><option value="en">English</option></select>
+    <button class="pri" onclick="window.print()">🖨️ Print / PDF</button>
+    <a href="test.html">← Hisaab</a>
+  </div>
+  <p class="mut" id="hint"></p>
+  <div id="list"></div>
+  <p class="mut" id="tip"></p>
+</main>
+<footer dir="ltr">Tayyar karda: Muhammad Khalid Khan · Yeh taleemi madad hai, fatwa nahi.</footer>
+<script src="engine.js"></script>
+<script src="i18n.js"></script>
+<script src="ahwal.js"></script>
+<script>
+const A = window.MeeraasAhwal, E = window.MeeraasEngine || window.Meeraas;
+document.getElementById('ahcss').textContent = A.CSS;
+const q = new URLSearchParams(location.search);
+const langSel = document.getElementById('lang');
+if (q.get('lang')) langSel.value = A.lg(q.get('lang'));
+// ?w=bint:1,ukht:1 → sirf yeh waris, engine se laagu haal highlight
+const heirs = {}; (q.get('w') || '').split(',').filter(Boolean).forEach(p => { const [k, n] = p.split(':'); heirs[k] = +n || 1; });
+function draw() {
+  const lang = langSel.value, rtl = lang === 'ur';
+  document.getElementById('main').classList.toggle('rtl', rtl); document.documentElement.dir = rtl ? 'rtl' : 'ltr';
+  const nm = k => (E && E.HEIRS && E.HEIRS[k]) ? (E.HEIRS[k][lang] || E.HEIRS[k].ro) : k;
+  let items, sub;
+  if (Object.keys(heirs).length && E) {
+    const r = E.solve(heirs);
+    items = r.groups.map(g => ({ key: g.key, count: g.count, why: g.why, name: nm(g.key) }));
+    sub = Object.keys(heirs).map(k => nm(k) + (heirs[k] > 1 ? ' × ' + heirs[k] : '')).join(' · ');
+    document.getElementById('h1').textContent = '📘 ' + A.t(A.W.title, lang);
+    document.getElementById('hint').textContent = A.t(A.W.hint, lang);
+  } else {
+    items = A.ORDER.map(k => ({ key: k }));
+    sub = 'Siraji · Daura-e-Funoon';
+    document.getElementById('h1').textContent = '📚 ' + A.t(A.W.all, lang);
+    document.getElementById('hint').textContent = '';
+  }
+  document.getElementById('sub').textContent = sub;
+  let html = A.render(items, lang);
+  if (!rtl) html = html.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»\u200E');
+  document.getElementById('list').innerHTML = html;
+  document.getElementById('tip').textContent = A.t(A.W.tip, lang);
+}
+langSel.onchange = draw; draw();
+</script>
+</body>
+</html>
