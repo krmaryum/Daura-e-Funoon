@@ -1,0 +1,38 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Broken plural?	The singular's structure is not kept — rijāl, masājid.
+Meaning of taksīr?	Breaking — the singular's shape breaks in the plural.
+masjid → masājid: what changed?	The sīn had sukūn; now fatḥa then alif.
+Sound plural?	The singular's structure is kept — muslimūna, muslimāt.
+Sound masculine sign?	wāw after ḍamma or yāʾ after kasra, plus nūn with fatḥa.
+Sound feminine sign?	alif and tāʾ at the end.
+Triliteral broken patterns?	Heard (samāʿī) — no rule.
+Four-letter broken plural?	faʿālil — jaʿfar → jaʿāfir.
+Five-letter broken plural?	faʿālil, dropping the 5th letter — jaḥmarish → jaḥāmir.
+Plural of paucity?	Used for fewer than ten.
+Four paucity patterns?	afʿul (aklub) · afʿāl (aqwāl) · afʿila (aʿwina) · fiʿla (ghilma).
+What else counts as paucity?	Both sound plurals without al-.
+Plural of abundance?	More than ten — all other patterns.
+Sound plural with al-?	al- of genus → the genus · of totality → every member.
+Demonstrative + noun with al-?	Together the subject; the next clause is the predicate.
+kum in dhālikum?	A particle of address — not parsed.
+Other parsings of demonstrative + referent?	Noun–adjective · substitute · explicative.
+Why thābitatun in sentence 1?	The subject (salāma) is feminine.
+Kind of feminine in salāma?	Pronounced tāʾ.
+Feminine marker in ṣafrāʾ?	Long alif + hamzah.
+What is laḥn?	Wrong raising/lowering of the voice — not caused by a round tāʾ.
+Parse ash-shamsu tukawwaru.	Passive verb, hiya deputy agent → verbal clause → predicate.
+Translate tukawwaru here?	Will be folded up — pick the meaning that fits.
+dawlatu l-ardhāli āfatu r-rijāl?	The wealth of the base is a calamity for men.
+Is al-mulūk a pronoun?	No — broken plural of malik.
+What is yawmayn?	Dual — alif/yāʾ after fatḥa plus nūn with kasra.
+Who are ash-shaykhān?	Abu Bakr and Umar — dual, nominative.
+Parse hadaynāhu n-najdayn.	nā agent · hu first object · an-najdayn second object.
+Why is wāsiʿa feminine for arḍ?	Implied tāʾ — diminutive urayḍa.
+safārij — singular and kind?	safarjal — five-letter, 5th letter dropped, abundance.
+akhyār?	Broken plural of khayr, paucity (afʿāl), triliteral.
+How to translate when studying?	Literal and parsing-based — find the predicate.
+Role of Urdu commentaries?	Only a helper — use Arabic ones (al-Lubāb, al-Bināya).
+How to tell active from passive?	From Ṣarf — learn conjugations and verb forms.
