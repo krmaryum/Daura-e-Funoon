@@ -179,7 +179,8 @@ function calc() {
   // Ek hi maqam (D) — sab hisse isi mein: awl ho to awl ka adad, warna asl-e-masla (zaroorat ho to tasheeh)
   const gcd = (a, b) => b ? gcd(b, a % b) : a, D = (x => x / gcd(x, r.mukhtasar) * r.mukhtasar)(r.awlBase || r.aslMasla);
   const uf = f => '<span class="ltr">' + (f.n * D / f.d) + '/' + D + '</span>';
-  const why = g => g.why.map(w => (I.WHY[w] || {})[lang] || w).join(' · ');
+  const bidi = t => (lang === 'ur' || lang === 'ar') ? t : t.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»');
+  const why = g => bidi(g.why.map(w => (I.WHY[w] || {})[lang] || w).join(' · '));
   const step = s => { let x = (I.STEP[s.k] || {})[lang] || s.k; for (const [p, v] of Object.entries(s.p)) x = x.replace('{' + p + '}', p === 'heirs' ? v.map(k => nm(k, lang)).join('، ') : '<span class="ltr">' + v + '</span>'); return x; };
   const TK = window.MeeraasTakhti, tk = TK.build(r, h, lang, tarka, I.WHY);
   const tkHtml = tk.ok ? `<div class="tk"><h3>📝 ${TK.W.takhti[lang]}</h3><div class="tkbox" id="tkbox">${tk.svg}</div>
