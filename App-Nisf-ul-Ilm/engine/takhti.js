@@ -35,6 +35,8 @@
     akh_umm: { ur: 'اخیافی بھائی', ro: 'akhyafi bhai', ar: 'إخوة لأم', en: "maternal brothers" },
     ukht_umm: { ur: 'اخیافی بہنیں', ro: 'akhyafi behnein', ar: 'أخوات لأم', en: "maternal sisters" }
   };
+  // Urdu jawab: «کو / میں» se pehle jama ki muhavaraati shakal (2 حقیقی بھائیوں کو)
+  const OBL_UR = { zauja: 'بیویوں', ibn: 'بیٹوں', bint: 'بیٹیوں', ibn_ibn: 'پوتوں', bint_ibn: 'پوتیوں', ibn_ibn_ibn: 'پڑپوتوں', akh: 'حقیقی بھائیوں', ukht: 'حقیقی بہنوں', akh_ab: 'علاتی بھائیوں', ukht_ab: 'علاتی بہنوں', ibn_akh: 'بھتیجوں', bint_ukht: 'بھانجیوں', akh_umm: 'اخیافی بھائیوں', ukht_umm: 'اخیافی بہنوں', jadda_ab: 'دادیوں' };
   function shortName(k, lang) {
     const s = E.HEIRS[k][lang];
     if (lang === 'ar' || lang === 'en') return s;
@@ -84,13 +86,13 @@
     sArh:     { ro: ' {x} zawil arham mein se hain, is liye hissa nahi.', ur: ' {x} ذوی الارحام میں سے ہیں، اس لیے حصہ نہیں۔', en: ' {x}: distant kindred, no share.', ar: ' {x} من ذوي الأرحام فلا شيء له.' },
     sBlkAll:  { ro: ' Baqi tamam waris mahroom honge.', ur: ' باقی تمام وارث محروم ہوں گے۔', en: ' All the other heirs are excluded.', ar: ' وبقية الورثة محجوبون.' },
     awl:      { ro: 'awl', ur: 'عول', en: 'ʿawl', ar: 'عول' },
-    takhti:   { ro: 'Takhti (rough work)', ur: 'تختی (رف ورک)', en: 'Board (rough work)', ar: 'السبورة (المسودة)' },
-    easy:     { ro: 'Aasaan qadam — kaise hal hua', ur: 'آسان قدم — کیسے حل ہوا', en: 'Easy steps — how it was solved', ar: 'خطوات سهلة — كيف حُلّت' },
+    takhti:   { ro: "Soorat-e-mas'ala", ur: 'صورتِ مسئلہ', en: 'The problem (board)', ar: 'صورة المسألة' },
+    easy:     { ro: 'Masla kaise hal kiya gaya — mukammal tafseel dekhiye', ur: 'مسئلہ کیسے حل کیا گیا — مکمل تفصیل دیکھیے', en: 'How the problem was solved — see the full details', ar: 'كيف حُلّت المسألة — التفصيل الكامل' },
     png:      { ro: '🖼️ Takhti tasveer (PNG)', ur: '🖼️ تختی تصویر (PNG)', en: '🖼️ Board image (PNG)', ar: '🖼️ صورة السبورة (PNG)' },
     thKul:    { ro: 'Sulus-ul-kul', ur: 'ثلث الکل', en: 'third of the whole', ar: 'ثلث الكل' },
     thBaqi:   { ro: 'Sulus-e-baqi', ur: 'ثلثِ باقی', en: 'third of the rest', ar: 'ثلث الباقي' },
     together: { ro: ' (mil kar)', ur: ' (مل کر)', en: ' (together)', ar: ' (مشتركاً)' },
-    jawab:    { ro: 'Jawab — mukammal jumlon mein (fatwa ke andaaz par)', ur: 'جواب — مکمل جملوں میں (فتویٰ کے انداز پر)', en: 'Answer — in full sentences (fatwa style)', ar: 'الجواب — بجمل كاملة (على طريقة الفتوى)' },
+    jawab:    { ro: 'Jawab — fatwa ke andaaz mein masle ki mukammal tafseelat (mufti hazraat ke liye)', ur: 'جواب — فتویٰ کے انداز میں مسئلے کی مکمل تفصیلات (مفتی حضرات کے لیے)', en: 'Answer — full details in fatwa style (for muftis)', ar: 'الجواب — تفاصيل المسألة كاملة على طريقة الفتوى (للسادة المفتين)' },
     copyJ:    { ro: '📋 Jawab copy karein', ur: '📋 جواب کاپی کریں', en: '📋 Copy answer', ar: '📋 نسخ الجواب' },
     copied:   { ro: '✓ Copy ho gaya', ur: '✓ کاپی ہو گیا', en: '✓ Copied', ar: '✓ تم النسخ' },
     printT:   { ro: '🖨️ Sirf takhti print / PDF', ur: '🖨️ صرف تختی پرنٹ / PDF', en: '🖨️ Print board only / PDF', ar: '🖨️ طباعة السبورة فقط / PDF' }
@@ -120,15 +122,20 @@
     check:   { ro: 'Jama check: {eq}', ur: 'جمع چیک: {eq}', en: 'Check the total: {eq}', ar: 'التحقق: {eq}' },
     money:   { ro: 'Raqam: {x}', ur: 'رقم: {x}', en: 'Amounts: {x}', ar: 'المبالغ: {x}' },
     eachOf:  { ro: '{F} mein se {n}', ur: '{F} میں سے {n}', en: '{n} out of {F}', ar: '{n} من {F}' },
-    jIntro:  { ro: 'Soorat-e-mas\'oola mein mayyit ke tarke mein se sab se pehle tajheez-o-takfeen (kafan dafan) ke ikhrajaat, phir qarz ada kiya jaye; phir agar mayyit ne koi jaiz wasiyyat ki ho to use baqi maal ke ek tihai (1/3) tak poora kiya jaye. Is ke baad baqi kul tarka (manqoola aur ghair-manqoola) {F} barabar hisson mein taqseem kiya jaye:', ur: 'صورتِ مسئولہ میں میت کے ترکہ میں سے سب سے پہلے تجہیز و تکفین کے اخراجات، پھر قرض ادا کیا جائے؛ پھر اگر میت نے کوئی جائز وصیت کی ہو تو اسے باقی مال کے ایک تہائی (1/3) تک پورا کیا جائے۔ اس کے بعد باقی کل ترکہ (منقولہ و غیر منقولہ) کو {F} برابر حصوں میں تقسیم کیا جائے:', en: 'In the case asked about, the funeral and burial expenses are paid first from the estate, then any debts; then any valid bequest is carried out from up to one-third of what remains. After that, the whole remaining estate (movable and immovable) is divided into {F} equal shares:', ar: 'في الصورة المسؤول عنها: تُقدَّم من تركة الميت مؤنة التجهيز والتكفين، ثم تُقضى ديونه، ثم تُنفَّذ وصيته الجائزة من ثلث ما بقي؛ ثم تُقسم بقية التركة (المنقولة وغير المنقولة) على {F} سهمًا متساوية:' },
+    jIntro:  { ro: 'Soorat-e-mas\'oola mein mayyit ke tarke mein se sab se pehle tajheez-o-takfeen (kafan dafan) ke ikhrajaat, phir tamam qarz ada kiya jaye; phir agar mayyit ne koi jaiz wasiyyat ki ho to use baqi maal ke ek tihai (1/3) tak poora kiya jaye. Is ke baad baqi kul tarka (manqoola aur ghair-manqoola) {F} barabar hisson mein taqseem kiya jaye:', ur: 'صورتِ مسئولہ میں میت کے ترکہ میں سے سب سے پہلے تجہیز و تکفین کے اخراجات، پھر تمام قرض ادا کیا جائے؛ پھر اگر میت نے کوئی جائز وصیت کی ہو تو اسے باقی مال کے ایک تہائی (1/3) تک پورا کیا جائے۔ اس کے بعد باقی کل ترکہ (منقولہ و غیر منقولہ) کو {F} برابر حصوں میں تقسیم کیا جائے:', en: 'In the case asked about, the funeral and burial expenses are paid first from the estate, then any debts; then any valid bequest is carried out from up to one-third of what remains. After that, the whole remaining estate (movable and immovable) is divided into {F} equal shares:', ar: 'في الصورة المسؤول عنها: تُقدَّم من تركة الميت مؤنة التجهيز والتكفين، ثم تُقضى ديونه، ثم تُنفَّذ وصيته الجائزة من ثلث ما بقي؛ ثم تُقسم بقية التركة (المنقولة وغير المنقولة) على {F} سهمًا متساوية:' },
     jLead:   { ro: 'Soorat-e-mas\'oola mein mayyit ke tarke mein se is tarteeb se:', ur: 'صورتِ مسئولہ میں میت کے ترکہ میں سے اس ترتیب سے:', en: 'In the case asked about, from the estate, in this order:', ar: 'في الصورة المسؤول عنها، من تركة الميت بهذا الترتيب:' },
-    jHuq:    { ro: ['Pehle: tajheez-o-takfeen (kafan dafan) ke ikhrajaat ada kiye jayein', 'Phir: mayyit ka qarz ada kiya jaye', 'Phir: agar koi jaiz wasiyyat ho to baqi maal ke ek tihai (1/3) tak poori ki jaye', 'Aakhir mein: baqi kul tarka (manqoola aur ghair-manqoola) {F} barabar hisson mein taqseem kiya jaye:'],
-               ur: ['پہلے: تجہیز و تکفین (کفن دفن) کے اخراجات ادا کیے جائیں', 'پھر: میت کا قرض ادا کیا جائے', 'پھر: اگر کوئی جائز وصیت ہو تو باقی مال کے ایک تہائی (1/3) تک پوری کی جائے', 'آخر میں: باقی کل ترکہ (منقولہ و غیر منقولہ) {F} برابر حصوں میں تقسیم کیا جائے:'],
-               en: ['First: funeral and burial expenses are paid', 'Then: the deceased\'s debts are paid', 'Then: any valid bequest is carried out from up to one-third (1/3) of what remains', 'Finally: the whole remaining estate (movable and immovable) is divided into {F} equal shares:'],
-               ar: ['أولاً: مؤنة التجهيز والتكفين', 'ثم: تُقضى ديونه', 'ثم: تُنفَّذ وصيته الجائزة من ثلث ما بقي (1/3)', 'وأخيرًا: تُقسم بقية التركة (المنقولة وغير المنقولة) على {F} سهمًا متساوية:'] },
+    jHuq:    { ro: ['Pehle: tajheez-o-takfeen (kafan dafan) ke ikhrajaat ada kiye jayein', 'Phir: mayyit ka tamam qarz ada kiya jaye', 'Phir: agar koi jaiz wasiyyat ho to baqi maal ke ek tihai (1/3) tak poori ki jaye', 'Aakhir mein: baqi kul tarka (manqoola aur ghair-manqoola) {F} barabar hisson mein taqseem kiya jaye:'],
+               ur: ['پہلے: تجہیز و تکفین (کفن دفن) کے اخراجات ادا کیے جائیں', 'پھر: میت کا تمام قرض ادا کیا جائے', 'پھر: اگر کوئی جائز وصیت ہو تو باقی مال کے ایک تہائی (1/3) تک پوری کی جائے', 'آخر میں: باقی کل ترکہ (منقولہ و غیر منقولہ) {F} برابر حصوں میں تقسیم کیا جائے:'],
+               en: ['First: funeral and burial expenses are paid', 'Then: all of the deceased\'s debts are paid', 'Then: any valid bequest is carried out from up to one-third (1/3) of what remains', 'Finally: the whole remaining estate (movable and immovable) is divided into {F} equal shares:'],
+               ar: ['أولاً: مؤنة التجهيز والتكفين', 'ثم: تُقضى ديونه كلها', 'ثم: تُنفَّذ وصيته الجائزة من ثلث ما بقي (1/3)', 'وأخيرًا: تُقسم بقية التركة (المنقولة وغير المنقولة) على {F} سهمًا متساوية:'] },
     jOne:    { ro: '{h} ko {n} {v}{of} — yaani kul tarke ka {f}.', ur: '{h} کو{of} {n} {v} — یعنی کل ترکہ کا {f}۔', en: '{h} receives {n}{of} — that is {f} of the whole estate.', ar: 'لـ{h} {n}{of} — أي {f} من التركة.' },
     jOf:     { ro: ' kul {F} hisson mein se', ur: ' کل {F} حصوں میں سے', en: ' out of {F} shares', ar: ' من {F} أسهم' },
     jMany:   { ro: '{h} ko mil kar {n} {v}{of} — har ek ko {e}, yaani kul tarke ka {f}.', ur: '{h} کو{of} مل کر {n} {v} — ہر ایک کو {e}، یعنی کل ترکہ کا {f}۔', en: '{h} receive {n} together{of} — {e} each, that is {f} of the whole estate each.', ar: 'لـ{h} {n} مجتمعين{of} — لكلٍّ {e}، أي {f} من التركة.' },
+    // Ustad sahib (18 Dec): jab ek hi waris (asaba) sara maal le — alag, bamuhavara jumle
+    jHuqAll1:{ ro: 'Aakhir mein: baqi tamam tarka (manqoola aur ghair-manqoola) {h} ko milega.', ur: 'آخر میں: باقی تمام ترکہ (منقولہ و غیر منقولہ) {h} کو ملے گا۔', en: 'Finally: the whole remaining estate (movable and immovable) goes to the {h}.', ar: 'وأخيرًا: تكون بقية التركة كلها (المنقولة وغير المنقولة) لـ{h}.' },
+    jHuqAllN:{ ro: 'Aakhir mein: baqi tamam tarka (manqoola aur ghair-manqoola) {h} mein barabar barabar taqseem kiya jaye.', ur: 'آخر میں: باقی تمام ترکہ (منقولہ و غیر منقولہ) {h} میں برابر برابر تقسیم کیا جائے۔', en: 'Finally: the whole remaining estate (movable and immovable) is divided equally among the {h}.', ar: 'وأخيرًا: تُقسم بقية التركة كلها بين {h} بالسوية.' },
+    jAll1:   { ro: 'Mazkoora warison mein se sirf {h} waris hai, is liye saara maal usi ko milega.', ur: 'مذکورہ وارثوں میں سے صرف {h} وارث ہے، اس لیے سارا مال اسی کو ملے گا۔', en: 'Of the heirs listed, only the {h} inherits, so the whole estate goes to them.', ar: 'الوارث من المذكورين هو {h} وحده، فله المال كله.' },
+    jAllN:   { ro: 'Mazkoora warison mein se sirf {h} waris hain, is liye saara maal unhi mein barabar taqseem hoga — har ek ko {f}.', ur: 'مذکورہ وارثوں میں سے صرف {h} وارث ہیں، اس لیے سارا مال انہی میں برابر تقسیم ہوگا — ہر ایک کو {f}۔', en: 'Of the heirs listed, only the {h} inherit, so the whole estate is divided equally among them — {f} each.', ar: 'الوارثون من المذكورين هم {h} وحدهم، فالمال كله بينهم بالسوية — لكلٍّ {f}.' },
     jArham:  { ro: '{h} ko kuch nahi milega (zawil arham).', ur: '{h} کو کچھ نہیں ملے گا (ذوی الارحام)۔', en: '{h} receives nothing (distant kindred).', ar: 'لا شيء لـ{h} (من ذوي الأرحام).' },
     jNone:   { ro: '{h} ko kuch nahi milega (mahjoob).', ur: '{h} کو کچھ نہیں ملے گا (محجوب)۔', en: '{h} receives nothing (excluded).', ar: 'لا شيء لـ{h} (محجوب).' },
     jWhy:    { ro: 'Wajah: {w}.', ur: 'وجہ: {w}۔', en: 'Reason: {w}.', ar: 'السبب: {w}.' },
@@ -413,11 +420,15 @@
     const ofF = F > 1 ? fill(S.jOf[lang], { F: ltr(F) }) : '';
     const order2 = r.groups.slice().sort((a, b) => (a.blocked || isZ(a.share) ? 1 : 0) - (b.blocked || isZ(b.share) ? 1 : 0));
     order2.forEach(g => {
-      const h = (g.count > 1 ? g.count + ' × ' : '') + full(g.key);
+      const plN = PLURAL[g.key] ? (lang === 'ro' ? PLURAL[g.key].ro.replace(/^./, c => c.toUpperCase()) : PLURAL[g.key][lang]) : full(g.key);
+      const hN = g.count > 1 ? g.count + '\u2002' + plN : full(g.key);
+      const h = g.count > 1 ? g.count + '\u2002' + (lang === 'ur' && OBL_UR[g.key] ? OBL_UR[g.key] : plN) : full(g.key);
       const w = fill(S.jWhy[lang], { w: whyTxt(g) });
       if (g.kind === 'blocked' || isZ(g.share)) { jP.push(fill((g.why.some(w => w.endsWith('_zawil_arham')) ? S.jArham : S.jNone)[lang], { h }) + ' ' + w); return; }
       const tot = finalVal(g), each = tot / g.count;
-      let line = g.count > 1
+      const solo = liveT.length === 1 && (g.kind === 'asaba' || g.kind === 'both');
+      let line = solo ? fill((g.count > 1 ? S.jAllN : S.jAll1)[lang], { h: hN, f: ltr('1/' + g.count) })
+        : g.count > 1
         ? fill(S.jMany[lang], { h, n: U(tot, lang), v: verb(tot), e: U(each, lang), f: ltr(each + '/' + F), of: ofF })
         : fill(S.jOne[lang], { h, n: U(tot, lang), v: verb(tot), f: ltr(tot + '/' + F), of: ofF });
       line += ' ' + w;
@@ -425,11 +436,14 @@
       jP.push(line.replace(/\s+/g, ' '));
       jT.push(full(g.key) + ' ' + ltr(g.count + ' × ' + each + ' = ' + tot));
     });
-    const answer = { head: 'الجواب حامداً ومصلياً', intro: fill(S.jIntro[lang], { F: ltr(F) }), lead: S.jLead[lang], huq: S.jHuq[lang].map(x => fill(x, { F: ltr(F) })), points: jP,
-      detail: S.jDet[lang] + ': ' + jT.join(' · ') + ' · ' + S.jTot[lang] + ' ' + ltr(F), close: S.jClose[lang] };
+    const soloG = liveT.length === 1 && (liveT[0].kind === 'asaba' || liveT[0].kind === 'both') ? liveT[0] : null;
+    const huqL = S.jHuq[lang].map(x => fill(x, { F: ltr(F) }));
+    if (soloG) huqL[3] = fill((soloG.count > 1 ? S.jHuqAllN : S.jHuqAll1)[lang], { h: soloG.count > 1 ? soloG.count + '\u2002' + (lang === 'ur' && OBL_UR[soloG.key] ? OBL_UR[soloG.key] : PLURAL[soloG.key] ? PLURAL[soloG.key][lang] : full(soloG.key)) : full(soloG.key) });
+    const answer = { head: 'الجواب حامداً ومصلياً', intro: fill(S.jIntro[lang], { F: ltr(F) }), lead: S.jLead[lang], huq: huqL, points: jP,
+      detail: soloG ? '' : S.jDet[lang] + ': ' + jT.join(' · ') + ' · ' + S.jTot[lang] + ' ' + ltr(F), close: S.jClose[lang] };
     answer.note = awl ? fill(S.awl[lang], { s: ltr(r.awlBase), b: ltr(B0) }) : raddPlain ? fill(S.radd[lang], { s: ltr(sumF), b: ltr(B0), l: U(B0 - sumF, lang) }) : raddSpouse ? S.raddSp[lang] : '';
     const strip = x => x.replace(/<[^>]+>/g, '');
-    answer.text = [answer.head, strip(answer.lead), ...answer.huq.map(x => '• ' + strip(x)), ...(answer.note ? ['(' + strip(answer.note) + ')'] : []), ...answer.points.map((x, i) => (i + 1) + '. ' + strip(x)), strip(answer.detail), answer.close].join('\n');
+    answer.text = [answer.head, strip(answer.lead), ...answer.huq.map(x => '• ' + strip(x)), ...(answer.note ? ['(' + strip(answer.note) + ')'] : []), ...answer.points.map((x, i) => (i + 1) + '. ' + strip(x)), ...(answer.detail ? [strip(answer.detail)] : []), answer.close].join('\n');
 
     return { ok: true, mode, svg, steps: st, answer, F, C, k, B0, cols: cols.map(g => ({ key: g.key, kind: g.kind, final: finalVal(g) })) };
   }

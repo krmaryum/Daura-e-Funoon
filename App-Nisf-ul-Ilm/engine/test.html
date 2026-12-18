@@ -66,6 +66,9 @@
 .tkbox{overflow-x:auto;padding:4px 0 10px;scrollbar-width:auto;scrollbar-color:#1f4fa8 #dfe6f3}.tkbox svg{max-width:none;height:auto;display:block}
 .tkbox::-webkit-scrollbar{height:14px}.tkbox::-webkit-scrollbar-track{background:#dfe6f3;border-radius:8px}.tkbox::-webkit-scrollbar-thumb{background:#1f4fa8;border-radius:8px;border:3px solid #dfe6f3}
 main>*,#out,.tk,#calc{min-width:0;max-width:100%}.tkbox{max-width:100%}
+#formBtns #printTk,#formBtns #png{display:none}
+.tkhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px}.tkhead h3{margin:6px 0}.tktools{display:flex;flex-wrap:wrap;gap:6px}.tktools button{font-size:14px;padding:6px 10px}
+@media print{.tktools{display:none!important}}
 .tkrange{display:none;width:100%;margin:4px 0 2px;accent-color:#1f4fa8;height:22px;cursor:ew-resize}
 .tkscroll{display:none;font-size:13px;color:#1f4fa8;margin:2px 0 4px}.tkscroll.on{display:block}
 @media print{.tkbox{overflow:visible}.tkbox svg{max-width:100%}.tkscroll,.tkrange{display:none!important}}
@@ -169,11 +172,11 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
   <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
 </main>
 
-<script src="engine.js?v=0.9.5"></script>
-<script src="masail-tests.js?v=0.9.5"></script>
-<script src="i18n.js?v=0.9.5"></script>
-<script src="takhti.js?v=0.9.5"></script>
-<script src="ahwal.js?v=0.9.5"></script>
+<script src="engine.js?v=0.9.6"></script>
+<script src="masail-tests.js?v=0.9.6"></script>
+<script src="i18n.js?v=0.9.6"></script>
+<script src="takhti.js?v=0.9.6"></script>
+<script src="ahwal.js?v=0.9.6"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 document.getElementById('ver').textContent = 'v' + E.version.split(' ')[0];
@@ -265,10 +268,10 @@ function calc() {
   const why = g => bidi(g.why.map(w => (I.WHY[w] || {})[lang] || w).join(' · '));
   const step = s => { let x = (I.STEP[s.k] || {})[lang] || s.k; for (const [p, v] of Object.entries(s.p)) x = x.replace('{' + p + '}', p === 'heirs' ? v.map(k => nm(k, lang)).join('، ') : '<span class="ltr">' + v + '</span>'); return x; };
   const TK = window.MeeraasTakhti, tk = TK.build(r, h, lang, tarka, I.WHY);
-  const tkHtml = tk.ok ? `<div class="tk"><h3>📝 ${TK.W.takhti[lang]}</h3><div class="tkbox" id="tkbox">${tk.svg}</div><input type="range" class="tkrange" id="tkrange" min="0" value="0" aria-label="scroll"><p class="tkscroll" id="tkscroll">${{ro:"↔ Takhti ko dayen bayen scroll karein",ur:"↔ تختی کو دائیں بائیں سکرول کریں",en:"↔ Scroll the board left and right",ar:"↔ اسحب اللوح يميناً ويساراً"}[lang]}</p><p class="tkdate">${st.text}</p>
+  const tkHtml = tk.ok ? `<div class="tk"><div class="tkhead"><h3>📝 ${TK.W.takhti[lang]}</h3><span class="tktools"><button class="sec" onclick="document.getElementById('printTk').click()">${TK.W.printT[lang]}</button> <button class="sec" onclick="document.getElementById('png').click()">${TK.W.png[lang]}</button></span></div><div class="tkbox" id="tkbox">${tk.svg}</div><input type="range" class="tkrange" id="tkrange" min="0" value="0" aria-label="scroll"><p class="tkscroll" id="tkscroll">${{ro:"↔ Takhti ko dayen bayen scroll karein",ur:"↔ تختی کو دائیں بائیں سکرول کریں",en:"↔ Scroll the board left and right",ar:"↔ اسحب اللوح يميناً ويساراً"}[lang]}</p><p class="tkdate">${st.text}</p>
     <h3>🪜 ${TK.W.easy[lang]}</h3><ol class="easy">${tk.steps.map(s => '<li>' + s + '</li>').join('')}</ol>
     <h3>📜 ${TK.W.jawab[lang]}</h3><div class="jawab"><p class="jhead">${tk.answer.head}</p>${st.html}<p>${tk.answer.lead}</p><ul class="huq">${tk.answer.huq.map((s, i) => '<li' + (i === tk.answer.huq.length - 1 ? ' class="last"' : '') + '>' + s + '</li>').join('')}</ul>${tk.answer.note ? '<p class="mut">(' + tk.answer.note + ')</p>' : ''}
-    <ol>${tk.answer.points.map(s => '<li>' + ((lang === 'ur' || lang === 'ar') ? s : s.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»\u200E')) + '</li>').join('')}</ol><p class="mut">${tk.answer.detail}</p><p><b>${tk.answer.close}</b></p><p class="mut asa-j">📖 ${tr('asatiza', lang)}</p>
+    <ol>${tk.answer.points.map(s => '<li>' + ((lang === 'ur' || lang === 'ar') ? s : s.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»\u200E')) + '</li>').join('')}</ol>${tk.answer.detail ? '<p class="mut">' + tk.answer.detail + '</p>' : ''}<p><b>${tk.answer.close}</b></p><p class="mut asa-j">📖 ${tr('asatiza', lang)}</p>
     <button class="sec" id="copyJ">${TK.W.copyJ[lang]}</button></div></div>` : '';
   lastSvg = tk.ok ? tk.svg : null;
   setTimeout(() => { const b = document.getElementById('copyJ'); if (b) b.onclick = () => { const done = () => { b.textContent = TK.W.copied[lang]; setTimeout(() => b.textContent = TK.W.copyJ[lang], 2000); };
