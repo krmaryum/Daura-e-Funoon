@@ -18,6 +18,23 @@
   const val = f => f.n / f.d;
 
   // Takhti / qadam mein aasaan naam (qausain wala hissa)
+  // Ustad sahib (18 Dec): «3 × اخیافی بہن» nahi — «3 اخیافی بہنیں» (sirf faasla, jama ka lafz)
+  const PLURAL = {
+    zauja: { ur: 'بیویاں', ro: 'biwiyan', ar: 'زوجات', en: "wives" },
+    ibn: { ur: 'بیٹے', ro: 'bete', ar: 'أبناء', en: "sons" },
+    bint: { ur: 'بیٹیاں', ro: 'betiyan', ar: 'بنات', en: "daughters" },
+    ibn_ibn: { ur: 'پوتے', ro: 'pote', ar: 'أبناء الابن', en: "son's sons" },
+    bint_ibn: { ur: 'پوتیاں', ro: 'potiyan', ar: 'بنات الابن', en: "son's daughters" },
+    ibn_ibn_ibn: { ur: 'پڑپوتے', ro: 'parpote', ar: 'أبناء ابن الابن', en: "son's son's sons" },
+    akh: { ur: 'حقیقی بھائی', ro: 'haqiqi bhai', ar: 'إخوة أشقاء', en: "full brothers" },
+    ukht: { ur: 'حقیقی بہنیں', ro: 'haqiqi behnein', ar: 'أخوات شقيقات', en: "full sisters" },
+    akh_ab: { ur: 'علاتی بھائی', ro: 'allati bhai', ar: 'إخوة لأب', en: "paternal half-brothers" },
+    ukht_ab: { ur: 'علاتی بہنیں', ro: 'allati behnein', ar: 'أخوات لأب', en: "paternal half-sisters" },
+    ibn_akh: { ur: 'بھتیجے', ro: 'bhateeje', ar: 'أبناء الأخ', en: "brother's sons" },
+    bint_ukht: { ur: 'بھانجیاں', ro: 'bhanjiyan', ar: 'بنات الأخت', en: "sister's daughters" },
+    akh_umm: { ur: 'اخیافی بھائی', ro: 'akhyafi bhai', ar: 'إخوة لأم', en: "maternal brothers" },
+    ukht_umm: { ur: 'اخیافی بہنیں', ro: 'akhyafi behnein', ar: 'أخوات لأم', en: "maternal sisters" }
+  };
   function shortName(k, lang) {
     const s = E.HEIRS[k][lang];
     if (lang === 'ar' || lang === 'en') return s;
@@ -70,6 +87,7 @@
     takhti:   { ro: 'Takhti (rough work)', ur: 'تختی (رف ورک)', en: 'Board (rough work)', ar: 'السبورة (المسودة)' },
     easy:     { ro: 'Aasaan qadam — kaise hal hua', ur: 'آسان قدم — کیسے حل ہوا', en: 'Easy steps — how it was solved', ar: 'خطوات سهلة — كيف حُلّت' },
     png:      { ro: '🖼️ Takhti tasveer (PNG)', ur: '🖼️ تختی تصویر (PNG)', en: '🖼️ Board image (PNG)', ar: '🖼️ صورة السبورة (PNG)' },
+    thKul:    { ro: 'Sulus-ul-kul', ur: 'ثلث الکل', en: 'third of the whole', ar: 'ثلث الكل' },
     thBaqi:   { ro: 'Sulus-e-baqi', ur: 'ثلثِ باقی', en: 'third of the rest', ar: 'ثلث الباقي' },
     together: { ro: ' (mil kar)', ur: ' (مل کر)', en: ' (together)', ar: ' (مشتركاً)' },
     jawab:    { ro: 'Jawab — mukammal jumlon mein (fatwa ke andaaz par)', ur: 'جواب — مکمل جملوں میں (فتویٰ کے انداز پر)', en: 'Answer — in full sentences (fatwa style)', ar: 'الجواب — بجمل كاملة (على طريقة الفتوى)' },
@@ -130,7 +148,7 @@
   function build(r, heirs, lang, tarka, WHY) {
     if (!r || r.status !== 'ok') return { ok: false };
     const sep = RTL(lang) ? '، ' : ', ';
-    const nm = (g, withCount) => (withCount && g.count > 1 ? g.count + ' × ' : '') + shortName(g.key, lang);
+    const nm = (g, withCount) => withCount && g.count > 1 ? g.count + '\u2002' + (PLURAL[g.key] ? (lang === 'ro' ? PLURAL[g.key].ro.replace(/^./, c => c.toUpperCase()) : PLURAL[g.key][lang]) : shortName(g.key, lang)) : shortName(g.key, lang);
     const spouseLive = r.groups.some(g => !g.blocked && (g.key === 'zauj' || g.key === 'zauja'));
 
     // 1. Har waris ki qism
@@ -227,16 +245,20 @@
       if (g.kind === 'blocked') return haal(g, true);
       if (isAK(g)) return FN[akFrac][lang] + n(akFrac) + (AK.length > 1 || g.count > 1 ? W.together[lang] : '');
       if (g.why.includes('mother_third_of_rest')) return W.thBaqi[lang] + n(E.str(g.furz));
+      if (g.key === 'umm' && E.str(g.furz) === '1/3') return W.thKul[lang] + n('1/3');   // Ustad sahib: Siraji ki istilah
       const fn = ((FN[E.str(g.furz)] || {})[lang] || '') + n(E.str(g.furz));
       if (g.kind === 'both') return (g.key === 'ab' || g.key === 'jadd' || g.key === 'ab_ab_ab') ? W.farzTaseeb[lang] + n(E.str(g.furz)) : fn + W.plusAsaba[lang];
       if (g.kind === 'radd' || g.kind === 'fallback') return fn;
+      if (g.kind === 'asaba') return haal(g, true);
       return haal(g, false);
     };
     const names = cols.map(g => nm(g, true)), haals = cols.map(haalTk), fracs = cols.map(() => null);
-    const maxLen = Math.max(...names.map(s => s.length), ...haals.map(s => s.length));
-    const colW = Math.max(120, Math.min(260, maxLen * (rtl ? 10 : 9) + 28));
-    const Wd = Math.max(520, 140 + colW * cols.length), mx = (Wd - colW * cols.length) / 2;
-    const cx = i => rtl ? Wd - mx - (i + 0.5) * colW : mx + (i + 0.5) * colW;
+    // Ustad sahib (18 Dec): font chhota nahi — har khane ki chaurai us ke lafz ke mutabiq; zyada waris hon to takhti scroll ho
+    const cw = cols.map((g, i) => Math.max(92, Math.max(names[i].length * (rtl ? 11 : 9.6), haals[i].length * (rtl ? 9.6 : 8.4)) + 22));
+    const tot = cw.reduce((a, b) => a + b, 0), pad = 34;
+    const Wd = Math.max(rtl ? 400 : 420, tot + 2 * pad), mx = (Wd - tot) / 2;
+    const cOff = cw.map((w, i) => cw.slice(0, i).reduce((a, b) => a + b, 0) + w / 2);
+    const cx = i => rtl ? Wd - mx - cOff[i] : mx + cOff[i];
     const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
     const font = "'Noto Naskh Arabic','Segoe UI','Segoe Print',system-ui,sans-serif";
     // khari kasr: oopar chhota adad, beech mein lakeer, neeche chhota adad
@@ -247,7 +269,7 @@
         `<text x="${x}" y="${y0 + 24}" font-size="17" font-weight="700" text-anchor="middle" fill="${col}" direction="ltr">${esc(b)}</text>`; };
     let y = 20, o = '';
     const headParts = multiStep ? [String(F)] : asabaOnly ? [String(B0)] : awl ? [String(B0), W.awl[lang], String(r.awlBase)] : raddPlain ? [String(B0), W.radd[lang], String(C)] : [String(B0)];
-    const L0 = Math.min(mx - 20, 50), L1 = Wd - L0;
+    const L0 = Math.max(18, Math.min(mx - 6, 40)), L1 = Wd - L0;
     if (rtl) {
       // Ustad sahib (18 Dec): kitab wala «میــت»; masle ka adad us ke shuru (dayen) hisse ke OOPAR; radd/awl: asl adad dayen, baad wala bayen
       y += 34; let xr = L1 - 22;
@@ -269,7 +291,7 @@
       o += `<path d="M ${L0 + lw} ${y - 8} Q ${(L0 + L1) / 2} ${y + 14} ${L1} ${y - 8}" fill="none" stroke="#1f4fa8" stroke-width="2.5" stroke-linecap="round"/>`;
       o += `<text x="${L0}" y="${y - 2}" font-size="20" font-weight="700" text-anchor="start" fill="#1f4fa8">${esc(lab)}</text>`;
     }
-    y += 40; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="19" font-weight="700" text-anchor="middle">${esc(names[i])}</text>`);
+    y += rtl ? 26 : 34; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="19" font-weight="700" text-anchor="middle">${esc(names[i])}</text>`);
     y += 28; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="${rtl ? 18 : 16}" text-anchor="middle" fill="${g.kind === 'blocked' ? '#a8443a' : '#2e7d4f'}">${esc(haals[i])}</text>`);
     if (fracs.some(Boolean)) { y += 24; cols.forEach((g, i) => { if (fracs[i]) o += frac(cx(i), y, fracs[i], '#2e7d4f'); }); y += 26; }
     const sideX = rtl ? 40 : Wd - 40;
@@ -277,6 +299,15 @@
       y += 44;
       vals.forEach(v => { if (v.t !== null) o += `<text x="${v.x}" y="${y}" font-size="28" font-weight="700" text-anchor="middle" direction="ltr">${esc(v.t)}</text>`; });
     };
+    // Ustad sahib (18 Dec): asaba + asaba bil-ghair — neeche lakeer, oopar «لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ», neeche pehle ikattha hissa, phir har ek ka alag
+    const mixIdx = hasM && hasF ? cols.map((g, i) => g.kind === 'asaba' ? i : -1).filter(i => i >= 0) : [];
+    const mixXs = mixIdx.map(cx), mixL = mixIdx.length ? Math.min(...mixIdx.map(i => cx(i) - cw[i] / 2)) + 10 : 0, mixR = mixIdx.length ? Math.max(...mixIdx.map(i => cx(i) + cw[i] / 2)) - 10 : 0;
+    if (mixIdx.length) {
+      y += 30; o += `<text x="${(mixL + mixR) / 2}" y="${y}" font-size="16" text-anchor="middle" fill="#2e7d4f" direction="${rtl ? 'rtl' : 'ltr'}">${lang === 'en' || lang === 'ro' ? (lang === 'ro' ? 'Larke ko larki ka dugna' : 'male = 2 × female') : 'لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ'}</text>`;
+      y += 10; o += `<line x1="${mixL}" y1="${y}" x2="${mixR}" y2="${y}" stroke="#2e7d4f" stroke-width="2"/>`;
+      y -= 8;
+    }
+    const indivRow = () => { if (!mixIdx.length || awl) return; y += 40; mixIdx.forEach(i => o += `<text x="${cx(i)}" y="${y}" font-size="24" font-weight="700" text-anchor="middle" direction="ltr">${esc(String(finalVal(cols[i])))}</text>`); };
     if (!asabaOnly && !multiStep) {
       const row1 = [];
       cols.forEach((g, i) => {
@@ -289,6 +320,11 @@
       if (AK.length) { const xs = cols.map((g, i) => isAK(g) ? cx(i) : null).filter(x => x !== null); row1.push({ x: (Math.min(...xs) + Math.max(...xs)) / 2, t: String(akV) }); }
       if (AS.length) { const idx = cols.map((g, i) => g.kind === 'asaba' ? i : -1).filter(i => i >= 0); const xs = idx.map(cx); row1.push({ x: (Math.min(...xs) + Math.max(...xs)) / 2, t: awl ? '—' : String(remB) }); }
       numRow(row1, awl ? r.awlBase : C);
+      indivRow();
+    } else if (mixIdx.length) {
+      const row = cols.map((g, i) => mixIdx.includes(i) ? null : { x: cx(i), t: g.kind === 'blocked' ? '—' : String(finalVal(g)) }).filter(Boolean);
+      row.push({ x: (Math.min(...mixXs) + Math.max(...mixXs)) / 2, t: String(mixIdx.reduce((a, i) => a + finalVal(cols[i]), 0)) });
+      numRow(row, F); indivRow();
     } else {
       numRow(cols.map((g, i) => ({ x: cx(i), t: g.kind === 'blocked' ? '—' : String(finalVal(g)) })), F);
     }
