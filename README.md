@@ -44,6 +44,12 @@ Daura-e-Funoon/
 └── How-to-Create/     Guides: notes, flashcards aur app kaise banayein
 ```
 
+## 📚 Ustaz sahib ki kitab
+
+| Kitab | Kya hai |
+|---|---|
+| [Siraji — Tamaam Sawalaat (PDF)](Wirasat/Siraji-Tamaam-Sawalaat.pdf) | Ustaz sahib ki tayyar karda: har sabaq ke naqshe aur masail, takhti ke saath (ijazat se shamil) |
+
 ## 📱 App Project: Nisf-ul-Ilm — Meeraas Aasan
 
 Urdu mein Islami wirasat (Siraji, Hanafi) ki app — **Seekho · Mashq · Hisaab · Shajra**. Abhi **planning** marhale mein hai; course ke saath qawaid aur masail jama ho rahe hain, course ke baad app banegi.
