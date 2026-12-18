@@ -34,6 +34,15 @@
 .bism .b1{display:block;font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif;font-size:26px;color:#fff6c4;text-shadow:0 0 8px rgba(255,215,0,.35)}
 .bism .b2{display:block;font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif;font-size:18px;color:#ffe9a3;opacity:.95}
 @media print{.bism .b1{color:#5a4508;text-shadow:none;font-size:22px}.bism .b2{color:#6b5410}}
+
+/* Fonts: Jameel Noori Nastaleeq (Urdu) · Al Qalam Quran Majeed (Arabic) — repo /fonts */
+@font-face{font-family:'Jameel Noori Nastaleeq';src:local('Jameel Noori Nastaleeq'),url('../../fonts/JameelNooriNastaleeq.woff') format('woff');font-display:swap}
+@font-face{font-family:'Al Qalam Quran Majeed Web';src:local('Al Qalam Quran Majeed Web'),url('../../fonts/AlQalamQuranMajeedWeb.woff') format('woff');font-display:swap}
+.bism .b1,.bism .b2,.ar,[lang=ar]{font-family:'Al Qalam Quran Majeed Web','Amiri','Noto Naskh Arabic',serif!important}
+.bism .b1{font-size:30px!important}.bism .b2{font-size:20px!important}
+.urdu,.nq{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif!important;line-height:1.9}
+html[data-ul=ur] body{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;line-height:1.95;font-size:1.15em}html[data-ul=ar] body{font-family:'Al Qalam Quran Majeed Web','Noto Naskh Arabic',serif}
+html[data-ul=ur] .gold-band .gn{font-size:clamp(15px,1.7vw,20px)}
 </style>
 <style id="ahcss"></style>
 </head>
@@ -63,7 +72,7 @@ if (q.get('lang')) langSel.value = A.lg(q.get('lang'));
 const heirs = {}; (q.get('w') || '').split(',').filter(Boolean).forEach(p => { const [k, n] = p.split(':'); heirs[k] = +n || 1; });
 function draw() {
   const lang = langSel.value, rtl = lang === 'ur' || lang === 'ar';
-  document.getElementById('main').classList.toggle('rtl', rtl); document.documentElement.dir = rtl ? 'rtl' : 'ltr';
+  document.getElementById('main').classList.toggle('rtl', rtl); document.documentElement.dir = rtl ? 'rtl' : 'ltr'; document.documentElement.setAttribute('data-ul', lang);
   const nm = k => (E && E.HEIRS && E.HEIRS[k]) ? (E.HEIRS[k][lang] || E.HEIRS[k].ro) : k;
   let items, sub;
   if (Object.keys(heirs).length && E) {

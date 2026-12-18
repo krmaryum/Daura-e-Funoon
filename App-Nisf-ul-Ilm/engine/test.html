@@ -96,6 +96,19 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
 .bism .b1{display:block;font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif;font-size:26px;color:#fff6c4;text-shadow:0 0 8px rgba(255,215,0,.35)}
 .bism .b2{display:block;font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif;font-size:18px;color:#ffe9a3;opacity:.95}
 @media print{.bism .b1{color:#5a4508;text-shadow:none;font-size:22px}.bism .b2{color:#6b5410}}
+
+/* Fonts: Jameel Noori Nastaleeq (Urdu) · Al Qalam Quran Majeed (Arabic) — repo /fonts */
+@font-face{font-family:'Jameel Noori Nastaleeq';src:local('Jameel Noori Nastaleeq'),url('../../fonts/JameelNooriNastaleeq.woff') format('woff');font-display:swap}
+@font-face{font-family:'Al Qalam Quran Majeed Web';src:local('Al Qalam Quran Majeed Web'),url('../../fonts/AlQalamQuranMajeedWeb.woff') format('woff');font-display:swap}
+.bism .b1,.bism .b2,.ar,[lang=ar]{font-family:'Al Qalam Quran Majeed Web','Amiri','Noto Naskh Arabic',serif!important}
+.bism .b1{font-size:30px!important}.bism .b2{font-size:20px!important}
+.urdu,.nq{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif!important;line-height:1.9}
+html[data-ul=ur] #calc.rtl,html[data-ul=ur] #foot.rtl,html[data-ul=ur] header .gold-band,html[data-ul=ur] #printHead{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;line-height:1.95}
+html[data-ul=ur] #calc.rtl{font-size:1.2em}html[data-ul=ur] #foot.rtl{font-size:1.15em}html[data-ul=ur] .jawab{font-size:1.06em}html[data-ul=ur] .grid label{font-size:17px}html[data-ul=ur] .info,html[data-ul=ur] .tip{font-size:1.05em}html[data-ul=ur] .gold-band .gn{font-size:clamp(15px,1.7vw,20px)}
+html[data-ul=ar] #calc.rtl,html[data-ul=ar] #foot.rtl,html[data-ul=ar] header .gold-band,html[data-ul=ar] #printHead{font-family:'Al Qalam Quran Majeed Web','Noto Naskh Arabic',serif;line-height:1.9}
+html[data-ul=ar] #calc.rtl{font-size:1.06em}
+html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=ar] #calc.rtl input,html[data-ul=ar] #calc.rtl button{font-family:inherit}
+.langbar,.langbar button{font-family:system-ui,'Segoe UI','Noto Naskh Arabic',sans-serif!important;font-size:15px}
 </style>
 </head>
 <body>
@@ -199,6 +212,7 @@ function applyLang() {
   document.getElementById('calc').classList.toggle('rtl', rtl);
   document.getElementById('foot').classList.toggle('rtl', rtl);
   document.getElementById('sig').dir = rtl ? 'rtl' : 'ltr';
+  document.documentElement.setAttribute('data-ul', lang);
   if (lastH) calc();
 }
 let lastH = null, lastSvg = null;

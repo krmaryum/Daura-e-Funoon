@@ -34,15 +34,23 @@
 .bism .b1{display:block;font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif;font-size:26px;color:#fff6c4;text-shadow:0 0 8px rgba(255,215,0,.35)}
 .bism .b2{display:block;font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif;font-size:18px;color:#ffe9a3;opacity:.95}
 @media print{.bism .b1{color:#5a4508;text-shadow:none;font-size:22px}.bism .b2{color:#6b5410}}
+
+/* Fonts: Jameel Noori Nastaleeq (Urdu) · Al Qalam Quran Majeed (Arabic) — repo /fonts */
+@font-face{font-family:'Jameel Noori Nastaleeq';src:local('Jameel Noori Nastaleeq'),url('../fonts/JameelNooriNastaleeq.woff') format('woff');font-display:swap}
+@font-face{font-family:'Al Qalam Quran Majeed Web';src:local('Al Qalam Quran Majeed Web'),url('../fonts/AlQalamQuranMajeedWeb.woff') format('woff');font-display:swap}
+.bism .b1,.bism .b2,.ar,[lang=ar]{font-family:'Al Qalam Quran Majeed Web','Amiri','Noto Naskh Arabic',serif!important}
+.bism .b1{font-size:30px!important}.bism .b2{font-size:20px!important}
+.urdu,.nq{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif!important;line-height:1.9}
+a.card .ur{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif!important;font-size:1.15em;line-height:1.9}
 </style>
 </head>
 <body>
 <header>
   <div class="bism" dir="rtl" lang="ar"><span class="b1">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span><span class="b2">نَحْمَدُهٗ وَنُصَلِّيْ عَلٰى رَسُوْلِهِ الْكَرِيْمِ ﷺ</span></div>
   <h1>📱 Nisf-ul-Ilm (نصف العلم) — Meeraas Aasan</h1>
-  <div class="gold-band"><div class="gl">✦ Asatiza-e-kiram — jin ke asbaq ki roshni mein · <span dir="rtl" style="font-family:'Noto Naskh Arabic',serif">اساتذۂ کرام — جن کے اسباق کی روشنی میں</span> ✦</div>
+  <div class="gold-band"><div class="gl">✦ Asatiza-e-kiram — jin ke asbaq ki roshni mein · <span dir="rtl" class="nq">اساتذۂ کرام — جن کے اسباق کی روشنی میں</span> ✦</div>
     <div class="gn"><span class="nw"><span class="star">★</span>&nbsp;<span class="gold">Maulana Muhammad Zuhair Rohani Bazi</span> <small class="gold">(hafizahullah)</small></span><span class="sep">✦</span><span class="nw"><span class="gold">Maulana Dr. Abid Jamshed</span> <small class="gold">(hafizahullah)</small>&nbsp;<span class="star s2">★</span></span></div>
-    <div class="gn" dir="rtl" style="font-family:'Noto Naskh Arabic',serif;font-size:18px"><span class="gold">مولانا محمد زہیر روحانی بازی حفظہ اللہ</span><span class="sep">✦</span><span class="gold">مولانا ڈاکٹر عابد جمشید حفظہ اللہ</span></div>
+    <div class="gn nq" dir="rtl" style="font-size:21px"><span class="gold">مولانا محمد زہیر روحانی بازی حفظہ اللہ</span><span class="sep">✦</span><span class="gold">مولانا ڈاکٹر عابد جمشید حفظہ اللہ</span></div>
     <div class="gl" style="margin:4px 0 0;opacity:.85">Jamia Muhammad Musa Rohani Bazi · Daura-e-Funoon</div></div>
   <p>Islami wirasat — Al-Siraji (Hanafi) · Daura-e-Funoon · Roman Urdu · اردو · English · العربية</p>
 </header>
