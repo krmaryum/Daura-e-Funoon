@@ -83,3 +83,8 @@ After each Meeraas lesson, say: **«app file bhi update karo»** — the Qawaid 
 Prepared by / Tayyar karda: محمد خالد خان (Muhammad Khalid Khan)
 
 Feedback / Raye ya ghalti: **nisfulilm.app [at] gmail [dot] com** (app ke andar «Raye / ghalti batayen» ka button masle ke saath email khol deta hai)
+
+
+## ⚖️ License
+
+© 2026 Muhammad Khalid Khan — All rights reserved. Taleem ke liye istemal aur link share karna muft hai; code ki naqal, tabdeeli, ya kisi aur naam se chalana bagair likhit ijazat mana hai. Tafseel: [LICENSE.md](LICENSE.md)

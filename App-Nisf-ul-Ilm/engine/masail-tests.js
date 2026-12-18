@@ -1,3 +1,10 @@
+/*!
+ * Nisf-ul-Ilm (نصف العلم) — Meeraas Aasan
+ * © 2026 Muhammad Khalid Khan (محمد خالد خان). All rights reserved.
+ * Asatiza-e-kiram (ijazat ke saath): Maulana Muhammad Zuhair Rohani Bazi · Maulana Dr. Abid Jamshed (hafizahumallah)
+ * Is code ki naqal, tabdeeli, ya kisi aur naam se chalana bagair likhit ijazat mana hai. Dekhein: App-Nisf-ul-Ilm/LICENSE.md
+ * Copying, modifying or republishing this code without written permission is not allowed. See App-Nisf-ul-Ilm/LICENSE.md
+ */
 /* Masail-Bank ke test — Ustad sahib ki takhti ka hal (expected) vs engine.
  * expect: har waris ka KUL hissa (fraction "n/d"; mahjoob = "0").
  * status: 'ustad' = takhti se pakka hal · 'tajweez' = notes ki tajweez (Ustad sahib se milana hai) · 'pending' = qaida abhi nahi padha · 'bahar' = doosre calculator se tasdeeq

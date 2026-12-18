@@ -1,3 +1,10 @@
+/*!
+ * Nisf-ul-Ilm (نصف العلم) — Meeraas Aasan
+ * © 2026 Muhammad Khalid Khan (محمد خالد خان). All rights reserved.
+ * Asatiza-e-kiram (ijazat ke saath): Maulana Muhammad Zuhair Rohani Bazi · Maulana Dr. Abid Jamshed (hafizahumallah)
+ * Is code ki naqal, tabdeeli, ya kisi aur naam se chalana bagair likhit ijazat mana hai. Dekhein: App-Nisf-ul-Ilm/LICENSE.md
+ * Copying, modifying or republishing this code without written permission is not allowed. See App-Nisf-ul-Ilm/LICENSE.md
+ */
 /* Nisf-ul-Ilm — Meeraas engine v0.3 (Hanafi / Al-Siraji)
  * Day 1-12 ke qawaid (v0.2: parpota + poti ke 6 ahwal · v0.3: haqiqi bhai/behan, asaba ma'al-ghair). Hisse hamesha FRACTION mein (decimal nahi).
  * Input:  { zauj, zauja, ibn, bint, ibn_ibn, bint_ibn, ibn_ibn_ibn, ab, umm, jadd, akh, ukht, akh_ab, ukht_ab, akh_umm, ukht_umm } — har waris ki ginti

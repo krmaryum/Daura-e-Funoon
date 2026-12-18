@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Nisf-ul-Ilm · © 2026 Muhammad Khalid Khan · All rights reserved · See App-Nisf-ul-Ilm/LICENSE.md -->
 <html lang="ur">
 <head>
 <meta charset="utf-8">
@@ -109,6 +110,12 @@ html[data-ul=ar] #calc.rtl,html[data-ul=ar] #foot.rtl,html[data-ul=ar] header .g
 html[data-ul=ar] #calc.rtl{font-size:1.06em}
 html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=ar] #calc.rtl input,html[data-ul=ar] #calc.rtl button{font-family:inherit}
 .langbar,.langbar button{font-family:system-ui,'Segoe UI','Noto Naskh Arabic',sans-serif!important;font-size:15px}
+
+/* © watermark (print) */
+@media print{body::after{content:'Nisf-ul-Ilm · Muhammad Khalid Khan';position:fixed;top:45%;left:0;right:0;text-align:center;font:700 54px system-ui,sans-serif;color:rgba(20,48,107,.06);transform:rotate(-28deg);pointer-events:none;z-index:9999}
+.copyline{display:block!important}}
+.copyline{font:12px system-ui,'Segoe UI',sans-serif;color:#6b7280;text-align:center;margin:6px 0 14px;direction:ltr}
+.copyline a{color:#6b7280}
 </style>
 </head>
 <body>
@@ -153,13 +160,14 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
 
   <p class="sig" id="sig">📖 <span data-t="asatiza"></span><br><span data-t="by"></span> · <span data-t="contactTo"></span>: <a href="#" class="mail mailtxt" dir="ltr"></a></p>
   <p class="disc" id="foot" data-th="disc">⚠️ Yeh taleemi madad hai, <b>fatwa nahi</b>. Amli taqseem se pehle mufti sahib se rujoo karein. Engine abhi sirf Day 1–15 ke waris aur qawaid jaanta hai. — Tayyar karda: Muhammad Khalid Khan</p>
+  <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
 </main>
 
-<script src="engine.js?v=0.9.2"></script>
-<script src="masail-tests.js?v=0.9.2"></script>
-<script src="i18n.js?v=0.9.2"></script>
-<script src="takhti.js?v=0.9.2"></script>
-<script src="ahwal.js?v=0.9.2"></script>
+<script src="engine.js?v=0.9.3"></script>
+<script src="masail-tests.js?v=0.9.3"></script>
+<script src="i18n.js?v=0.9.3"></script>
+<script src="takhti.js?v=0.9.3"></script>
+<script src="ahwal.js?v=0.9.3"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 document.getElementById('ver').textContent = 'v' + E.version.split(' ')[0];
@@ -301,8 +309,8 @@ document.getElementById('png').onclick = () => {
   if (!lastSvg) return;
   const img = new Image(), sc = 2;
   img.onload = () => {
-    const c = document.createElement('canvas'); c.width = img.width * sc; c.height = img.height * sc;
-    const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.scale(sc, sc); x.drawImage(img, 0, 0);
+    const c = document.createElement('canvas'); c.width = img.width * sc; c.height = (img.height + 22) * sc;
+    const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.scale(sc, sc); x.drawImage(img, 0, 0); x.font = '11px system-ui, sans-serif'; x.fillStyle = 'rgba(80,90,110,.75)'; x.textAlign = 'right'; x.fillText('© Nisf-ul-Ilm · Muhammad Khalid Khan · krmaryum.github.io/Daura-e-Funoon', img.width - 8, img.height + 15);
     c.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'Takhti-' + new Date().toISOString().slice(0, 10) + '.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }, 'image/png');
   };
   img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(lastSvg);
