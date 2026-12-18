@@ -36,4 +36,11 @@ I am a student of the Daura-e-Funoon course (Sarf, Nahw, Ilm-ul-Mirath / Siraji)
    - Put each day's files in one folder and give me a zip for that day.
    - Give the final hand-off message in Roman Urdu.
 
+6. FONTS (from 17 Dec 2026, for ALL new work)
+   - Urdu text: Jameel Noori Nastaleeq.  Arabic text (with aaraab, aayaat, ahadees, ﷺ): Al Qalam Quran Majeed Web.
+   - Both fonts are in this repo: fonts/JameelNooriNastaleeq.ttf and fonts/AlQalamQuranMajeedWeb.ttf (and .woff for web pages).
+   - Use them in notes (PDF + Word), English notes (for any Urdu/Arabic words), flashcards (PDF + online HTML), shajre, and the Nisf-ul-Ilm app.
+   - Nastaleeq looks smaller, so use a slightly bigger size and more line spacing. Keep Arabic with aaraab in Al Qalam, not in Nastaleeq.
+   - Old files (before 17 Dec 2026) stay as they are.
+
 Keep this same pattern for every lecture I send from now on. When I only write "This is Day-04 Sarf" (or similar) with a file, follow all of the above.
