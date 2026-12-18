@@ -95,6 +95,8 @@
     jawab:    { ro: 'Jawab — fatwa ke andaaz mein masle ki mukammal tafseelat (mufti hazraat ke liye)', ur: 'جواب — فتویٰ کے انداز میں مسئلے کی مکمل تفصیلات (مفتی حضرات کے لیے)', en: 'Answer — full details in fatwa style (for muftis)', ar: 'الجواب — تفاصيل المسألة كاملة على طريقة الفتوى (للسادة المفتين)' },
     copyJ:    { ro: '📋 Jawab copy karein', ur: '📋 جواب کاپی کریں', en: '📋 Copy answer', ar: '📋 نسخ الجواب' },
     copied:   { ro: '✓ Copy ho gaya', ur: '✓ کاپی ہو گیا', en: '✓ Copied', ar: '✓ تم النسخ' },
+    pctOn:    { ro: '٪ Feesad mein dekhein', ur: '٪ فیصد میں دیکھیں', en: '% Show percentages', ar: '٪ عرض النسب المئوية' },
+    pctOff:   { ro: '٪ Feesad chhupayen', ur: '٪ فیصد چھپائیں', en: '% Hide percentages', ar: '٪ إخفاء النسب' },
     printT:   { ro: '🖨️ Sirf takhti print / PDF', ur: '🖨️ صرف تختی پرنٹ / PDF', en: '🖨️ Print board only / PDF', ar: '🖨️ طباعة السبورة فقط / PDF' }
   };
   const S = {
@@ -138,6 +140,8 @@
     jAllN:   { ro: 'Mazkoora warison mein se sirf {h} waris hain, is liye saara maal unhi mein barabar taqseem hoga — har ek ko {f}.', ur: 'مذکورہ وارثوں میں سے صرف {h} وارث ہیں، اس لیے سارا مال انہی میں برابر تقسیم ہوگا — ہر ایک کو {f}۔', en: 'Of the heirs listed, only the {h} inherit, so the whole estate is divided equally among them — {f} each.', ar: 'الوارثون من المذكورين هم {h} وحدهم، فالمال كله بينهم بالسوية — لكلٍّ {f}.' },
     jArham:  { ro: '{h} ko kuch nahi milega (zawil arham).', ur: '{h} کو کچھ نہیں ملے گا (ذوی الارحام)۔', en: '{h} receives nothing (distant kindred).', ar: 'لا شيء لـ{h} (من ذوي الأرحام).' },
     jNone:   { ro: '{h} ko kuch nahi milega (mahjoob).', ur: '{h} کو کچھ نہیں ملے گا (محجوب)۔', en: '{h} receives nothing (excluded).', ar: 'لا شيء لـ{h} (محجوب).' },
+    jPct1:   { ro: '(Feesad: {p})', ur: '(فیصد: {p})', en: '(Percent: {p})', ar: '(النسبة: {p})' },
+    jPctN:   { ro: '(Feesad: mil kar {p}, har ek {e})', ur: '(فیصد: مل کر {p}، ہر ایک {e})', en: '(Percent: {p} together, {e} each)', ar: '(النسبة: {p} مجتمعين، لكلٍّ {e})' },
     jWhy:    { ro: 'Wajah: {w}.', ur: 'وجہ: {w}۔', en: 'Reason: {w}.', ar: 'السبب: {w}.' },
     jAmt:    { ro: 'Raqam: {a}.', ur: 'رقم: {a}۔', en: 'Amount: {a}.', ar: 'المبلغ: {a}.' },
     jDet:    { ro: 'Tafseel', ur: 'تفصیل', en: 'Details', ar: 'التفصيل' },
@@ -152,7 +156,9 @@
   const U = (n, lang) => ltr(n) + ' ' + uw(n, lang);                     // adad + «hissa/hisse»
   const fill = (t, p) => t.replace(/\{(\w+)\}/g, (_, k) => p[k] !== undefined ? p[k] : '');
 
-  function build(r, heirs, lang, tarka, WHY) {
+  function build(r, heirs, lang, tarka, WHY, opts) {
+    const PCT = !!(opts && opts.pct);   // Ustad sahib: feesad ka button
+    const pf = x => (Math.round(x * 100) / 100).toLocaleString('en-US', { maximumFractionDigits: 2 }) + '%';
     if (!r || r.status !== 'ok') return { ok: false };
     const sep = RTL(lang) ? '، ' : ', ';
     const nm = (g, withCount) => withCount && g.count > 1 ? g.count + '\u2002' + (PLURAL[g.key] ? (lang === 'ro' ? PLURAL[g.key].ro.replace(/^./, c => c.toUpperCase()) : PLURAL[g.key][lang]) : shortName(g.key, lang)) : shortName(g.key, lang);
@@ -335,6 +341,11 @@
     } else {
       numRow(cols.map((g, i) => ({ x: cx(i), t: g.kind === 'blocked' ? '—' : String(finalVal(g)) })), F);
     }
+    if (PCT) {   // har khane ke neeche us ka feesad (alag rang)
+      y += 34;
+      cols.forEach((g, i) => { if (g.kind === 'blocked') return;
+        o += `<text x="${cx(i)}" y="${y}" font-size="18" font-weight="700" text-anchor="middle" fill="#b5541b" direction="ltr">${esc(pf(finalVal(g) / F * 100))}</text>`; });
+    }
     // Ustad sahib (18 Dec): takhti ke andar neeche ek mukammal satar — radd/awl/zarb ya ahem baat
     const liveT = cols.filter(g => g.kind !== 'blocked');
     const blk = cols.filter(g => g.kind === 'blocked' && !g.why.some(w => w.endsWith('_zawil_arham'))).map(g => shortName(g.key, lang));
@@ -431,6 +442,7 @@
         : g.count > 1
         ? fill(S.jMany[lang], { h, n: U(tot, lang), v: verb(tot), e: U(each, lang), f: ltr(each + '/' + F), of: ofF })
         : fill(S.jOne[lang], { h, n: U(tot, lang), v: verb(tot), f: ltr(tot + '/' + F), of: ofF });
+      if (PCT) line += ' ' + (g.count > 1 ? fill(S.jPctN[lang], { p: ltr(pf(tot / F * 100)), e: ltr(pf(each / F * 100)) }) : fill(S.jPct1[lang], { p: ltr(pf(tot / F * 100)) }));
       line += ' ' + w;
       if (tarka) line += ' ' + fill(S.jAmt[lang], { a: ltr(money2(tarka * tot / F) + (g.count > 1 ? ' (' + money2(tarka * each / F) + ' × ' + g.count + ')' : '')) });
       jP.push(line.replace(/\s+/g, ' '));
