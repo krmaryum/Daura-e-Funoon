@@ -149,6 +149,7 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
     - Jawab ke aakhir mein «🏫 جامعہ …».
     - Takhti ki JPG tasveer ke neeche bhi naam aata hai.
     - README mein bhi likha.
+    - Baad mein: safhe ke neeche (asatiza ke naamon ke oopar) bhi «🏫 جامعہ … · www.jamiaruhanibazi.org», aur landing va Ahwal ke footer mein bhi.
 - **Ustaz sahib:** Hazrat Abdullah ibn Mas'ud ka mazhab shamil karne ke liye ek button ho jo har waqt saamne na rahe, sirf khaas masail/suraton mein aaye.
   - **Tajweez (manzoor):** har waris ke liye «mahroom (kafir/qatil)» ka ikhtiyari khana; Hanafi jawab waisa hi; button sirf tab zahir ho jab mahroom waris kisi ka hissa kam kare.
   - **Kiya gaya:**
