@@ -73,6 +73,7 @@ header p.by{opacity:1!important;text-align:center}
 .fbbox button{background:#1f4fa8;color:#fff;border:0;border-radius:12px;padding:11px 22px;font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 2px 6px rgba(31,79,168,.3)}.fbbox button:hover{background:#173d84}
 .byb2{display:inline-block;margin-top:4px;font-weight:700;color:#1f3c7a}
 html[data-ul=ur] .fbbox,html[data-ul=ur] .byb{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif}html[data-ul=ur] .fbbox p{font-size:20px;line-height:2}html[data-ul=ur] .fbbox button{font-size:22px;font-family:inherit}html[data-ul=ur] .byb{font-size:21px}
+.jamiaP{display:none}@media print{#printHead .jamiaP{display:block;text-align:center;font-weight:700;color:#14306b;margin:2px 0 4px}}
 .tkhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px}.tkhead h3{margin:6px 0}.tktools{display:flex;flex-wrap:wrap;gap:6px}.tktools button{font-size:14px;padding:6px 10px}.tktools .pctbtn{background:#fff4ec;color:#b5541b;border:1.5px solid #b5541b;border-radius:8px;font-weight:700}.tktools .pctbtn.on{background:#b5541b;color:#fff}
 @media print{.tktools{display:none!important}}
 .tkrange{display:none;width:100%;margin:4px 0 2px;accent-color:#1f4fa8;height:22px;cursor:ew-resize}
@@ -109,6 +110,11 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
 
 /* Bismillah */
 .bism{text-align:center;margin:0 0 6px;line-height:1.5}
+.jamia{text-align:center;margin:8px auto 10px;max-width:760px;padding:8px 14px 6px;border-top:1px solid rgba(255,214,102,.55);border-bottom:1px solid rgba(255,214,102,.55)}
+.jamia .jm1{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;font-size:27px;line-height:1.7;color:#fff;font-weight:700;text-shadow:0 1px 6px rgba(0,0,0,.25)}.jamia .jy{color:#ffe08a;font-size:.85em}
+.jamia .jm2{font-size:17px;font-weight:700;color:#ffe9a3;letter-spacing:.2px;margin-top:2px}.jamia .jm3{font-size:13px;color:#e8eefc;margin-top:3px}.jamia .jm3 span{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;font-size:16px}.jamia a{color:#fff;text-decoration:underline}
+@media print{.jamia{border-color:#c9a227}.jamia .jm1{color:#14306b;text-shadow:none}.jamia .jm2{color:#5a4508}.jamia .jm3,.jamia a{color:#333}}
+@media (max-width:600px){.jamia .jm1{font-size:22px}.jamia .jm2{font-size:14px}}
 .bism .b4{display:block;font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',system-ui,sans-serif;font-size:15px;color:#fff3c9;opacity:.9;margin-top:2px}.bism .b4[hidden]{display:none}@media print{.bism .b4{display:none!important}}
 .bism .b3{display:block;font-family:'Al Qalam Quran Majeed Web','Amiri','Noto Naskh Arabic',serif;font-size:19px;color:#ffe9a3;opacity:.92;margin-top:2px}.bism .b3 small{font-size:12px;opacity:.85}
 @media print{.bism .b3{color:#6b5410}}
@@ -139,6 +145,7 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
 <body>
 <header>
   <div class="bism" dir="rtl" lang="ar"><span class="b1">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span><span class="b2">نَحْمَدُهٗ وَنُصَلِّيْ عَلٰى رَسُوْلِهِ الْكَرِيْمِ ﷺ</span><span class="b3">﴿ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا ﴾ <small>(الإسراء: ٢٤)</small></span></div>
+<div class="jamia"><div class="jm1" dir="rtl" lang="ur">جامعہ محمد موسیٰ روحانی بازی <span class="jy">— دورۂ فنون 2026</span></div><div class="jm2">Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026</div><div class="jm3"><span dir="rtl" lang="ur">رائیونڈ، لاہور، پاکستان</span> · Raiwind, Lahore, Pakistan · <a href="https://www.jamiaruhanibazi.org" target="_blank" rel="noopener" dir="ltr">www.jamiaruhanibazi.org</a></div></div>
   <h1>📱 Nisf-ul-Ilm — Meeraas Aasan <span id="ver"></span></h1>
   <div class="gold-band"><div class="gl">✦ <span data-t="asaLbl"></span> ✦</div><div class="gn"><span class="nw"><span class="star">★</span>&nbsp;<span class="gold" data-t="asaN1"></span></span><span class="sep">✦</span><span class="nw"><span class="gold" data-t="asaN2"></span>&nbsp;<span class="star s2">★</span></span></div></div>
   <p>Waris chunein → hisaab, takhti, jawab aur ahwal · Hanafi / Al-Siraji · Day 1–15 · <a href="../index.html" class="mail">🏠 App ka safha</a></p>
@@ -153,7 +160,7 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
       <button type="button" data-lang="ro">Roman Urdu</button><button type="button" data-lang="ur">اردو</button><button type="button" data-lang="en">English</button><button type="button" data-lang="ar">العربية</button>
     </div>
     <h2 class="noprint">🧮 <span data-t="title"></span></h2>
-    <div id="printHead"><div class="bism" dir="rtl" lang="ar"><span class="b1">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span><span class="b2">نَحْمَدُهٗ وَنُصَلِّيْ عَلٰى رَسُوْلِهِ الْكَرِيْمِ ﷺ</span><span class="b3">﴿ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا ﴾ <small>(الإسراء: ٢٤)</small></span></div><h1 data-t="printTitle"></h1><p class="mut" data-t="asatiza"></p><p style="font-size:12px"><span data-t="by"></span></p><p id="printMeta"></p><p class="mut">✉️ <span class="mailtxt"></span></p></div>
+    <div id="printHead"><div class="bism" dir="rtl" lang="ar"><span class="b1">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span><span class="b2">نَحْمَدُهٗ وَنُصَلِّيْ عَلٰى رَسُوْلِهِ الْكَرِيْمِ ﷺ</span><span class="b3">﴿ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا ﴾ <small>(الإسراء: ٢٤)</small></span></div><div class="jamiaP">جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026 · Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026</div><h1 data-t="printTitle"></h1><p class="mut" data-t="asatiza"></p><p style="font-size:12px"><span data-t="by"></span></p><p id="printMeta"></p><p class="mut">✉️ <span class="mailtxt"></span></p></div>
     <p class="hint" data-t="relHint"></p>
     <div class="grid" id="form"></div>
     <div class="row">
@@ -182,11 +189,11 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
   <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
 </main>
 
-<script src="engine.js?v=0.9.9"></script>
-<script src="masail-tests.js?v=0.9.9"></script>
-<script src="i18n.js?v=0.9.9"></script>
-<script src="takhti.js?v=0.9.9"></script>
-<script src="ahwal.js?v=0.9.9"></script>
+<script src="engine.js?v=0.9.10"></script>
+<script src="masail-tests.js?v=0.9.10"></script>
+<script src="i18n.js?v=0.9.10"></script>
+<script src="takhti.js?v=0.9.10"></script>
+<script src="ahwal.js?v=0.9.10"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 document.getElementById('ver').textContent = 'v' + E.version.split(' ')[0];
@@ -282,7 +289,7 @@ function calc() {
   const tkHtml = tk.ok ? `<div class="tk"><div class="tkhead"><h3>📝 ${TK.W.takhti[lang]}</h3><span class="tktools"><button class="pctbtn${pctOn ? ' on' : ''}" onclick="pctOn = !pctOn; calc()">${pctOn ? TK.W.pctOff[lang] : TK.W.pctOn[lang]}</button> <button class="sec" onclick="document.getElementById('printTk').click()">${TK.W.printT[lang]}</button> <button class="sec" onclick="document.getElementById('png').click()">${TK.W.png[lang]}</button></span></div><div class="tkbox" id="tkbox">${tk.svg}</div><input type="range" class="tkrange" id="tkrange" min="0" value="0" aria-label="scroll"><p class="tkscroll" id="tkscroll">${{ro:"↔ Takhti ko dayen bayen scroll karein",ur:"↔ تختی کو دائیں بائیں سکرول کریں",en:"↔ Scroll the board left and right",ar:"↔ اسحب اللوح يميناً ويساراً"}[lang]}</p><p class="tkdate">${st.text}</p>
     <h3>🪜 ${TK.W.easy[lang]}</h3><ol class="easy">${tk.steps.map(s => '<li>' + s + '</li>').join('')}</ol>
     <h3>📜 ${TK.W.jawab[lang]}</h3><div class="jawab"><p class="jhead">${tk.answer.head}</p>${st.html}<p>${tk.answer.lead}</p><ul class="huq">${tk.answer.huq.map((s, i) => '<li' + (i === tk.answer.huq.length - 1 ? ' class="last"' : '') + '>' + s + '</li>').join('')}</ul>${tk.answer.note ? '<p class="mut">(' + tk.answer.note + ')</p>' : ''}
-    <ol>${tk.answer.points.map(s => '<li>' + ((lang === 'ur' || lang === 'ar') ? s : s.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»\u200E')) + '</li>').join('')}</ol>${tk.answer.detail ? '<p class="mut">' + tk.answer.detail + '</p>' : ''}<p><b>${tk.answer.close}</b></p><p class="mut asa-j">📖 ${tr('asatiza', lang)}</p>
+    <ol>${tk.answer.points.map(s => '<li>' + ((lang === 'ur' || lang === 'ar') ? s : s.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»\u200E')) + '</li>').join('')}</ol>${tk.answer.detail ? '<p class="mut">' + tk.answer.detail + '</p>' : ''}<p><b>${tk.answer.close}</b></p><p class="mut asa-j">🏫 ${tr('jamia', lang)}<br>📖 ${tr('asatiza', lang)}</p>
     <button class="sec" id="copyJ">${TK.W.copyJ[lang]}</button></div></div>` : '';
   lastSvg = tk.ok ? tk.svg : null;
   setTimeout(() => { const b = document.getElementById('copyJ'); if (b) b.onclick = () => { const done = () => { b.textContent = TK.W.copied[lang]; setTimeout(() => b.textContent = TK.W.copyJ[lang], 2000); };
@@ -334,8 +341,8 @@ document.getElementById('png').onclick = () => {
   if (!lastSvg) return;
   const img = new Image(), sc = 2;
   img.onload = () => {
-    const c = document.createElement('canvas'); c.width = img.width * sc; c.height = (img.height + 22) * sc;
-    const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.scale(sc, sc); x.drawImage(img, 0, 0); x.font = '11px system-ui, sans-serif'; x.fillStyle = 'rgba(80,90,110,.75)'; x.textAlign = 'right'; x.fillText('© Nisf-ul-Ilm · Muhammad Khalid Khan · krmaryum.github.io/Daura-e-Funoon', img.width - 8, img.height + 15);
+    const c = document.createElement('canvas'); c.width = img.width * sc; c.height = (img.height + 38) * sc;
+    const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.scale(sc, sc); x.drawImage(img, 0, 0); x.font = '11px system-ui, sans-serif'; x.fillStyle = 'rgba(80,90,110,.75)'; x.textAlign = 'right'; x.fillText('© Nisf-ul-Ilm · Muhammad Khalid Khan · krmaryum.github.io/Daura-e-Funoon', img.width - 8, img.height + 15); x.textAlign = 'right'; x.fillText('Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026 · jamiaruhanibazi.org', img.width - 8, img.height + 31);
     c.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'Takhti-' + new Date().toISOString().slice(0, 10) + '.jpg'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }, 'image/jpeg', 0.95);   // Ustad sahib (19 Dec): JPG — WhatsApp mein khud nazar aati hai
   };
   img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(lastSvg);

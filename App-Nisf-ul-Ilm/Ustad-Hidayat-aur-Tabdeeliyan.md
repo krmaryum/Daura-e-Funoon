@@ -2,6 +2,8 @@
 
 **Nisf-ul-Ilm (نصف العلم) — Meeraas Aasan**
 
+🏫 **جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026** · Jamia Muhammad Musa Ruhani Bazi, Raiwind, Lahore · [www.jamiaruhanibazi.org](https://www.jamiaruhanibazi.org)
+
 **Asatiza-e-kiram, jin ke asbaq ki roshni mein:**
 - مولانا محمد زہیر روحانی بازی حفظہ اللہ
 - مولانا ڈاکٹر عابد جمشید حفظہ اللہ
@@ -34,6 +36,7 @@ Is file mein Ustaz sahib ke paigham hoo-ba-hoo nahi, sirf un ka khulasa likha ga
 | 11 | Do ya zyada jaddat (ya akhyafi): un ke neeche ek lakeer, phir «سدس (1/6)» aur «ایک ہی سدس ان سب میں تقسیم کیا جائے گا». Lafz «(مل کر)» nahi. | Ustaz sahib, 19 Dec |
 | 12 | Takhti ki tasveer **JPG** mein (WhatsApp mein khud nazar aati hai). | Ustaz sahib, 19 Dec |
 | 13 | Raye ke liye sirf **ek** button: «ایپ کی بہتری کے لیے اپنی رائے دیجیے», saath jumla «… آپ کی رائے ہمارے لیے نہایت قیمتی اور اہم ہے۔» | Ustaz sahib, 19 Dec |
+| 15 | **Jamia ka naam** har safhe ke oopar (dua ke neeche, app ke naam se pehle), Urdu aur English dono: «جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026» · «Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026», saath Raiwind, Lahore aur website. | Ustaz sahib, 19 Dec |
 | 14 | Maqsad: dekhne wale ko ek hi nazar mein poora masla samajh aa jaye; mobile/computer se nawaqif shakhs bhi foran seekh le. Jo tabdeeli pecheedgi barhaye, use baad mein hataya ja sakta hai. | Ustaz sahib, 19 Dec |
 
 ---
@@ -137,6 +140,17 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - Kitab ke 103 masail ka hal (PDF) naye andaaz (tasheeh ki satar) ke saath dobara banaya.
 - Chhoti durusti: «میت» ki lakeer ke SVG path mein ek ghalti (browser console error) theek ki.
 
+### 19 Dec (doosri baar): Jamia ka naam aur Ibn Mas'ud ka mazhab
+- **Ustaz sahib:** app mein idare ka naam aisi jagah ho jahan sab ki nazar pare, Urdu aur English mein, maslan «جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026». Ameer-ul-Jamia Maulana Muhammad Zubair mudda zillahu bhi dekhenge.
+  - **Kiya gaya:**
+    - App ke teeno safhon (Hisaab, Ahwal, landing) par dua ke neeche aur app ke naam se pehle sunehri lakeeron ke beech Jamia ka naam (Urdu bara, English neeche), Raiwind, Lahore aur [www.jamiaruhanibazi.org](https://www.jamiaruhanibazi.org).
+    - Print ke header mein bhi naam aata hai.
+    - Jawab ke aakhir mein «🏫 جامعہ …».
+    - Takhti ki JPG tasveer ke neeche bhi naam aata hai.
+    - README mein bhi likha.
+- **Ustaz sahib:** Hazrat Abdullah ibn Mas'ud ka mazhab shamil karne ke liye ek button ho jo har waqt saamne na rahe, sirf khaas masail/suraton mein aaye.
+  - **Haal:** design tajweez ki gayi, Ustaz sahib se tasdeeq ka intezar (neeche sawal dekhein).
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
@@ -149,6 +163,7 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 | Kya kitab ki tarah tasheeh ki do qataren dikhayi jayen? | 17 Dec | 17 Dec: nahi. **19 Dec: haan** — tasheeh ka marhala alag nazar aaye (pakka faisla #2) |
 | Kya app mein ek ikhtiyar ho ke muqasamat-ul-jadd sahibain ke qaul par bhi dekha ja sake? | 18 Dec (report) | *Intezar* |
 | Kya chacha (عم) aur chacha zad bhai ko app mein shamil kiya jaye? | 18 Dec (report) | *Intezar* |
+| Ibn Mas'ud ka button kin suraton mein zahir ho? (tajweez: jab koi waris «mahroom» — kafir/qatil — darj ho aur woh miyan/biwi ya maa ka hissa kam karta ho) | 19 Dec | *Intezar* |
 
 ---
 

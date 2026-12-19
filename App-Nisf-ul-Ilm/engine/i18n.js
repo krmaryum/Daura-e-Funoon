@@ -9,6 +9,7 @@
 (function (root) {
   const UI = {
     by:        { ro: 'Tayyar karda: Muhammad Khalid Khan', ur: 'تیار کردہ: محمد خالد خان', en: 'Prepared by: Muhammad Khalid Khan', ar: 'إعداد: محمد خالد خان' },
+    jamia:     { ro: 'Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026', ur: 'جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026', en: 'Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026', ar: 'جامعة محمد موسى روحاني بازي — دورة الفنون 2026' },
     asatiza:   { ro: 'Asatiza-e-kiram, jin ke asbaq ki roshni mein: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah) · Maulana Dr. Abid Jamshed (hafizahullah)', ur: 'اساتذۂ کرام، جن کے اسباق کی روشنی میں: مولانا محمد زہیر روحانی بازی حفظہ اللہ · مولانا ڈاکٹر عابد جمشید حفظہ اللہ', en: 'Based on the lessons of: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah) · Maulana Dr. Abid Jamshed (hafizahullah)', ar: 'في ضوء دروس: الشيخ محمد زهير روحاني بازي حفظه الله · الشيخ الدكتور عابد جمشيد حفظه الله' },
     asaLbl:    { ro: 'Asatiza-e-kiram — jin ke asbaq ki roshni mein', ur: 'اساتذۂ کرام — جن کے اسباق کی روشنی میں', en: 'Based on the lessons of our respected teachers', ar: 'في ضوء دروس أساتذتنا الكرام' },
     asaN1:     { ro: 'Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', ur: 'مولانا محمد زہیر روحانی بازی حفظہ اللہ', en: 'Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', ar: 'الشيخ محمد زهير روحاني بازي حفظه الله' },

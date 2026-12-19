@@ -1,5 +1,7 @@
 # Daura-e-Funoon (دورۂ فنون)
 
+🏫 **جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026** · **Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026** · Raiwind, Lahore, Pakistan · [www.jamiaruhanibazi.org](https://www.jamiaruhanibazi.org)
+
 Is repo mein **Daura-e-Funoon** course ke sabaq ke notes aur **flashcards** hain — **Al-Sarf**, **Al-Nahw (Nahw Mir)** aur **Ilm-ul-Mirath (Siraji)**. Har sabaq Urdu mein samjhaya gaya hai, Arabic aur Farsi ibarat aaraab ke saath.
 
 **Online page:** https://krmaryum.github.io/Daura-e-Funoon/

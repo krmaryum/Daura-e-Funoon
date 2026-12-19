@@ -27,7 +27,7 @@ Yeh app in asatiza ke asbaq ki roshni mein tayyar ki gayi hai (ijazat ke saath) 
 | 1 | **Maulana Muhammad Zuhair Rohani Bazi** (hafizahullah) | مولانا محمد زہیر روحانی بازی حفظہ اللہ | الشيخ محمد زهير روحاني بازي حفظه الله |
 | 2 | **Maulana Dr. Abid Jamshed** (hafizahullah) | مولانا ڈاکٹر عابد جمشید حفظہ اللہ | الشيخ الدكتور عابد جمشيد حفظه الله |
 
-Jamia Muhammad Musa Rohani Bazi · Daura-e-Funoon. Ghaltiyan agar hon to tayyar karne wale ki hain, asatiza ki nahi. App fatwa nahi — amal se pehle mufti sahib se tasdeeq karein.
+🏫 **Jamia Muhammad Musa Ruhani Bazi** (جامعہ محمد موسیٰ روحانی بازی), Raiwind, Lahore, Pakistan — **Daura-e-Funoon 2026** · [www.jamiaruhanibazi.org](https://www.jamiaruhanibazi.org). Ghaltiyan agar hon to tayyar karne wale ki hain, asatiza ki nahi. App fatwa nahi — amal se pehle mufti sahib se tasdeeq karein.
 
 ## Status
 
