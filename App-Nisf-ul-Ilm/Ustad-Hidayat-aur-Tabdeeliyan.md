@@ -182,6 +182,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - Kitab ke 103 masail ka hal (PDF) naye fonts aur nayi takhti ke saath dobara banaya.
 - App mein kitabon ka link: home page par «📖 Meeraas ki kitabein» card, aur hisaab wale safhe aur ahwal mein «📖 Kitabein».
 - Asatiza-e-kiram ke naamon ke saath «حفظہ اللہ تعالیٰ» (Arabi: «حفظه الله تعالى», Roman/English: hafizahullah ta’ala) — app mein har jagah.
+- App ab yaad rakhti hai: chuni hui zaban aur aakhri masla (waris, tarka, mahroom ki tafseel) — sirf usi phone/computer ke browser mein, koi id ya login nahi. «Naya sawal» dabane par sab saaf. Ibn Mas'ud ka button yaad nahi rehta (chhupa hi rahe).
+- Naya button «🔗 Masle ka link»: masla link mein (maslan `?m=zauja.1-ibn.2-bint.1`), WhatsApp par bhejein — kholne wale ke paas wahi masla hal ke saath khulta hai.
 
 ### Agli hidayat
 - *(yahan darj hongi)*

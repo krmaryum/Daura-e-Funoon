@@ -180,7 +180,7 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
       <label class="mut" style="display:none"><span data-t="lang"></span>: <select id="lang"><option value="ro">Roman Urdu</option><option value="ur">اردو</option><option value="en">English</option><option value="ar">العربية</option></select></label>
       <label class="mut"><span data-t="tarka"></span>: <input type="number" min="0" step="any" id="tarka"></label>
     </div>
-    <div id="formBtns"><button id="go" data-t="go"></button> <button id="reset" class="sec" data-t="reset"></button> <button id="print" class="sec" data-t="print" disabled></button> <button id="printTk" class="sec" disabled></button> <button id="png" class="sec" disabled></button></div>
+    <div id="formBtns"><button id="go" data-t="go"></button> <button id="reset" class="sec" data-t="reset"></button> <button id="print" class="sec" data-t="print" disabled></button> <button id="printTk" class="sec" disabled></button> <button id="png" class="sec" disabled></button> <button id="share" class="sec" data-t="shareBtn" disabled></button></div>
     <div id="inWarn" style="display:none;background:#fff4e5;border:1px solid #f0c27a;color:#7a4b00;border-radius:10px;padding:8px 12px;margin:8px 0;font-size:14px"></div>
     <div id="out"></div>
   </section>
@@ -202,11 +202,11 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
   <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
 </main>
 
-<script src="engine.js?v=0.9.15"></script>
-<script src="masail-tests.js?v=0.9.15"></script>
-<script src="i18n.js?v=0.9.15"></script>
-<script src="takhti.js?v=0.9.15"></script>
-<script src="ahwal.js?v=0.9.15"></script>
+<script src="engine.js?v=0.9.16"></script>
+<script src="masail-tests.js?v=0.9.16"></script>
+<script src="i18n.js?v=0.9.16"></script>
+<script src="takhti.js?v=0.9.16"></script>
+<script src="ahwal.js?v=0.9.16"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 document.getElementById('ver').textContent = 'v' + E.version.split(' ')[0];
@@ -425,6 +425,65 @@ function openMail(e) {
 document.querySelectorAll('a.mail').forEach(a => a.onclick = openMail);
 document.querySelectorAll('.mailtxt').forEach(s => s.textContent = MAIL);
 document.getElementById('fb').onclick = openMail;
+
+// ===== Yaad rakhna (localStorage) + masle ka link (Ustad sahib / WhatsApp) =====
+// Sab kuch sirf isi phone/computer ke browser mein — koi id, login ya server nahi.
+(function () {
+  const KEY = 'nisfulilm.v1', $ = id => document.getElementById(id), HK = Object.keys(E.HEIRS);
+  const ls = { get() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } },
+               set(o) { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} },
+               lang(l) { try { localStorage.setItem('nisfulilm.lang', l); } catch (e) {} } };
+  const num = (v, max) => { v = Math.floor(+v || 0); return v < 0 ? 0 : (v > max ? max : v); };
+  function read() {
+    const h = {}, m = {};
+    HK.forEach(k => { const v = num($('h_' + k).value, E.maxOf(k)); if (v) h[k] = v; });
+    MKEYS.forEach(k => { const v = num($('m_' + k).value, 20); if (v) m[k] = v; });
+    const t = +$('tarka').value; return { h, m, t: t > 0 ? t : 0 };
+  }
+  function fill(o) {
+    HK.forEach(k => $('h_' + k).value = num((o.h || {})[k], E.maxOf(k)));
+    MKEYS.forEach(k => $('m_' + k).value = num((o.m || {})[k], 20));
+    $('tarka').value = o.t > 0 ? o.t : '';
+    if (Object.keys(o.m || {}).length) $('mahroom').open = true;
+  }
+  let shown = false;
+  function save() { const o = read(); o.lang = L(); o.shown = shown; ls.set(o); ls.lang(o.lang); }
+  // link: ?m=zauj.1-umm.1-ab.1&mh=ibn.1&t=12000&lang=ur
+  const enc = o => Object.entries(o).map(([k, n]) => k + '.' + n).join('-');
+  const dec = (str, keys) => { const o = {}; (str || '').split('-').forEach(p => { const [k, n] = p.split('.'); if (keys.includes(k) && +n > 0) o[k] = +n; }); return o; };
+  function link() {
+    const o = read(), q = new URLSearchParams();
+    q.set('m', enc(o.h)); if (Object.keys(o.m).length) q.set('mh', enc(o.m)); if (o.t) q.set('t', o.t); q.set('lang', L());
+    return location.origin + location.pathname + '?' + q.toString();
+  }
+  // --- shuru mein: pehle link, warna pichhli baar ka masla ---
+  const q = new URLSearchParams(location.search), saved = ls.get();
+  let fromLink = false, st = null;
+  if (q.get('m')) { st = { h: dec(q.get('m'), HK), m: dec(q.get('mh'), MKEYS), t: +q.get('t') || 0, lang: q.get('lang'), shown: true }; fromLink = Object.keys(st.h).length > 0; if (!fromLink) st = null; }
+  if (!st) st = saved || (() => { try { const l = localStorage.getItem('nisfulilm.lang'); return l ? { lang: l } : null; } catch (e) { return null; } })();
+  if (st) {
+    if (st.lang && ['ro', 'ur', 'en', 'ar'].includes(st.lang) && st.lang !== L()) { $('lang').value = st.lang; $('lang').dispatchEvent(new Event('change')); }
+    if (st.h) fill(st);
+    if (st.shown && st.h && Object.keys(st.h).length) { calc(); shown = !!lastH; }
+  }
+  if (q.get('m')) { try { history.replaceState(null, '', location.pathname); } catch (e) {} if (fromLink) { save(); { const w = $('inWarn'); w.textContent = tr('linkLoaded'); w.style.display = 'block'; clearTimeout(warn.t); warn.t = setTimeout(() => w.style.display = 'none', 5000); } setTimeout(() => { try { $('inWarn').scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} }, 300); } }
+  if (typeof markOn === 'function') markOn();
+  const shareBtn = $('share'); shareBtn.disabled = !lastH;
+  // --- har tabdeeli par mehfooz ---
+  document.querySelectorAll('#form input, #mform input, #tarka').forEach(i => i.addEventListener('input', save));
+  $('lang').addEventListener('change', save);
+  $('go').addEventListener('click', () => { shown = !!lastH; shareBtn.disabled = !lastH; save(); });
+  $('reset').addEventListener('click', () => { shown = false; shareBtn.disabled = true; save(); });
+  // --- link copy / share ---
+  shareBtn.onclick = async () => {
+    if (!lastH) return; const url = link(), lbl = tr('shareBtn');
+    const ok = () => { shareBtn.textContent = tr('shareDone'); setTimeout(() => shareBtn.textContent = lbl, 2500); };
+    if (navigator.share && matchMedia('(pointer:coarse)').matches) { try { await navigator.share({ title: 'Nisf-ul-Ilm', url }); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+    try { await navigator.clipboard.writeText(url); ok(); return; } catch (e) {}
+    try { const ta = document.createElement('textarea'); ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); const d = document.execCommand('copy'); ta.remove(); if (d) { ok(); return; } } catch (e) {}
+    window.prompt(tr('shareFail'), url);
+  };
+})();
 </script>
 <script>/* Walidain ki dua: tarjuma zaban ke mutabiq (mouse par tooltip, tap par neeche chhoti satar) */
 (function(){var T={ro:'Aye mere Rabb! In dono par rahm farma, jaisa inhon ne mujhe bachpan mein pala. (Surah Bani Israeel 17:24)',ur:'اے میرے رب! ان دونوں پر رحم فرما، جیسا کہ انہوں نے مجھے بچپن میں پالا۔ (سورۂ بنی اسرائیل: ۲۴)',en:'My Lord, have mercy on them as they raised me when I was small. (Surah Al-Isra 17:24)',ar:'سورة الإسراء، الآية ٢٤'};
