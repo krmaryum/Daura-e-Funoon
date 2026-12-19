@@ -158,6 +158,10 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
     - Agar mahroom ka koi asar na ho to button nahi aata, sirf likha aata hai: «اس مسئلے میں حضرت ابن مسعودؓ کے مذہب پر بھی جواب یہی ہے».
     - Kitab ki misal 26 (24 عول 31) ab is button se **bilkul kitab ke mutabiq** aati hai. `kitab-check.js` mein bhi shamil.
     - Print aur JPG mein sirf Hanafi jawab aata hai.
+- **Doosri durusti (khud dekhi):**
+  - Header ki zeli satar «Waris chunein → …» ab chuni hui zaban mein aati hai.
+  - «App ka safha» ka link pehle ghalti se email kholta tha, woh theek kar diya.
+- **Report:** [19 Dec (doosri)](Nisf-ul-Ilm-Ustad-Hidayat-19Dec-Report-2.pdf) · [19 Dec (pehli)](Nisf-ul-Ilm-Ustad-Hidayat-19Dec-Report.pdf)
 
 ### Agli hidayat
 - *(yahan darj hongi)*
