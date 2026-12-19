@@ -1,5 +1,7 @@
 <div dir="rtl">
 
+> 📖 **نئے فونٹس کے ساتھ پڑھنے کے لیے:** [ویب صفحہ](https://krmaryum.github.io/Daura-e-Funoon/Wirasat/Kutub/Siraji-Matn-Aarab-Urdu.html) · [PDF](Siraji-Matn-Aarab-Urdu.pdf)
+
 # اَلسِّرَاجِيُّ فِي الْمِيْرَاثِ
 
 **متن مع اعراب اور اردو ترجمہ** — ہر صفحے کے اوپر والے جلی متن کا، صفحہ بہ صفحہ۔

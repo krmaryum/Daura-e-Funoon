@@ -11,7 +11,7 @@ Daura-e-Funoon ke meeraas (Siraji) ke sabaq ki saari kitabein ek jagah. Sab kita
 | [Duroos-e-Ilm-e-Meeraas — v5](Duroos-Ilm-Miraas-Mukammal-v5.pdf) | Isi kitab ka purana version (dars 1–3) |
 | [Meeras Duroos](Meeras-Duroos.pdf) | Meeraas ke ibtidai asbaq ke notes (17 safhe) |
 | [Siraji — mukammal kitab](Siraji-Complete-Book.pdf) | Al-Sirajiyyah, poori kitab |
-| [Siraji — matn, aaraab aur Urdu](Siraji-Matn-Aarab-Urdu.pdf) · [docx](Siraji-Matn-Aarab-Urdu.docx) · [md](Siraji-Matn-Aarab-Urdu.md) | Siraji ka Arabic matn aaraab ke saath, Urdu tarjume ke saath |
+| [Siraji — matn, aaraab aur Urdu](Siraji-Matn-Aarab-Urdu.pdf) · [docx](Siraji-Matn-Aarab-Urdu.docx) · [md](Siraji-Matn-Aarab-Urdu.md) · [🌐 web page](https://krmaryum.github.io/Daura-e-Funoon/Wirasat/Kutub/Siraji-Matn-Aarab-Urdu.html) | Siraji ka Arabic matn aaraab ke saath, Urdu tarjume ke saath |
 | [Siraji — Urdu tarjuma](Siraji-Urdu-Tarjuma.pdf) | Siraji ka Urdu tarjuma |
 | [Siraji — nasab ke naqshe](Siraji-Nasab-Naqshe.pdf) | Warison ke rishton ke naqshe |
 
