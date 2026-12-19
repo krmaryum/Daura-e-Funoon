@@ -170,6 +170,12 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - **Aakhri faisla:** tab ke chhote size par «نصف العلم» saaf nahi parha jata tha, is liye nishan «الله» kar diya. Ustaz sahib ki website ke andaaz par: **bina background, neele rang mein «الله»** (Al Qalam font, hamara apna banaya hua). Kale aur safed dono tab par saaf aata hai.
 - Yeh nishan teeno safhon ke tab par aata hai, aur mobile home screen ka icon bhi yahi hai (`media/icon/`).
 
+### 19 Dec: Takhti mein bhi naye fonts
+- Takhti (صورتِ مسئلہ) abhi tak purane Naskh font mein thi. Ab Urdu mein **Jameel Noori Nastaleeq**, Arabic mein **Al Qalam** hai, aur «لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ» jaisi ayat bhi Al Qalam mein. Adad saaf sans font mein (tasheeh ke adad bhi).
+- Khulasa satar mein ayat ab toot kar do satron mein nahi jati.
+- Janch mein ek purani kami bhi mili aur theek ki: jab akhyafi bhai behan aur 2+ jaddat dono hon, to jaddat ki satar mein kasr (0.666…) aa jati thi. Ab dono giroh alag alag lakeer ke saath, aur jaddat ka ikattha hissa (maslan kitab ki misal 57: 2 → tasheeh 40، 40، 40).
+- Takhti ki **JPG** tasveer mein bhi yahi fonts aate hain (font tasveer ke andar shamil kiya jata hai). Neeche ki satar lambi ho to chhoti ho jati hai, kat'ti nahi.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 

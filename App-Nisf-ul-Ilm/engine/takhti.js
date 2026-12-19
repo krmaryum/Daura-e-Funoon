@@ -185,13 +185,16 @@
     // ek giroh jo ek hi hissa mil kar leta hai: akhyafi (1/6 ya 1/3) — warna jaddat (dadi + nani: ek 1/6)
     const shareKind = g => g.kind === 'furz' || g.kind === 'radd';
     const akhLive = r.groups.some(g => (g.key === 'akh_umm' || g.key === 'ukht_umm') && shareKind(g));
-    const POOL = akhLive ? ['akh_umm', 'ukht_umm'] : ['jadda_ab', 'jadda_umm', 'jadda_jadd', 'jadda_umm_ab', 'jadda_umm_umm'];
-    const isAK = g => POOL.includes(g.key) && shareKind(g);
+    // do giroh ho sakte hain: akhyafi (1/6 ya 1/3) aur jaddat (ek 1/6) — dono saath bhi
+    const POOLS = [['akh_umm', 'ukht_umm'], ['jadda_ab', 'jadda_umm', 'jadda_jadd', 'jadda_umm_ab', 'jadda_umm_umm']];
+    const poolOf = g => shareKind(g) ? POOLS.findIndex(P0 => P0.includes(g.key)) : -1;
+    const isAK = g => poolOf(g) >= 0;
     const order = { furz: 0, radd: 0, fallback: 0, both: 1, blocked: 2, asaba: 3 };
-    const rank = g => order[g.kind] + (isAK(g) ? 0.5 : 0) + (g.kind === 'asaba' && E.HEIRS[g.key].sex === 'm' ? 0.1 : 0);   // asaba mein larki pehle (takhti ki tarah)
+    const rank = g => order[g.kind] + (isAK(g) ? 0.5 + poolOf(g) * 0.01 : 0) + (g.kind === 'asaba' && E.HEIRS[g.key].sex === 'm' ? 0.1 : 0);   // asaba mein larki pehle (takhti ki tarah)
     const cols = r.groups.slice().sort((a, b) => rank(a) - rank(b));
-    const AK = cols.filter(isAK), akHeads = AK.reduce((s, g) => s + g.count, 0);
-    const akFrac = (!akhLive || akHeads === 1) ? '1/6' : '1/3';
+    const GR = POOLS.map((P0, pi) => { const cs = cols.filter(g => poolOf(g) === pi), hd = cs.reduce((s, g) => s + g.count, 0); return { pi, cols: cs, heads: hd, frac: (pi === 1 || hd === 1) ? '1/6' : '1/3' }; }).filter(G => G.cols.length);
+    const grpOf = g => GR.find(G => G.pi === poolOf(g));
+    const AK = cols.filter(isAK);
 
     const furzCols = cols.filter(g => g.kind !== 'blocked' && g.kind !== 'asaba');
     const asabaOnly = furzCols.length === 0 && AS.length > 0;
@@ -199,7 +202,7 @@
     const fin = g => (isZ(g.furzInAsl) ? 0 : val(g.furzInAsl));
     const rnd = x => Math.round(x * 1e9) / 1e9;
     const sumF = rnd(furzCols.reduce((s, g) => s + fin(g), 0));
-    const akV = rnd(AK.reduce((s, g) => s + fin(g), 0));
+    GR.forEach(G => { G.v = rnd(G.cols.reduce((s, g) => s + fin(g), 0)); });
     const awl = !!r.awlBase;
     const raddPlain = r.flags.includes('radd') && !spouseLive;
     const raddSpouse = r.flags.includes('radd') && spouseLive;
@@ -214,7 +217,7 @@
       else if (g.kind === 'both') units.push({ cols: [g], v: fin(g) + remB, heads: g.count, a: fin(g), b: remB });
       else if (g.kind === 'fallback') units.push({ cols: [g], v: B0, heads: g.count, a: fin(g), b: B0 - sumF });
     });
-    if (AK.length) units.push({ cols: AK, v: akV, heads: akHeads, ak: true });
+    GR.forEach(G => units.push({ cols: G.cols, v: G.v, heads: G.heads, ak: true }));
     if (AS.length) units.push({ cols: cols.filter(g => g.kind === 'asaba'), v: asabaOnly ? Wsum : remB, heads: Wsum, asaba: true });
     let k = 1;
     const culprits = [];
@@ -223,7 +226,7 @@
     const finalOf = g => {
       if (g.kind === 'blocked') return 0;
       if (g.kind === 'asaba') { const u = units.find(x => x.asaba); return u.v * k * wt(g) * g.count / Wsum; }
-      if (isAK(g)) return akV * k * g.count / akHeads;
+      if (isAK(g)) { const G = grpOf(g); return G.v * k * g.count / G.heads; }
       const u = units.find(x => x.cols[0] === g); return u.v * k;
     };
     // 3. Tasdeeq — takhti engine ke jawab se milay; warna engine ka natija
@@ -238,11 +241,11 @@
 
     // 4. Haal ka label
     const num = f => ' (\u2066' + f + '\u2069)';                        // lafz ke saath adad: Sumun (1/8)
-    const fracOf = g => { if (g.kind === 'blocked' || g.kind === 'asaba') return null; if (isAK(g)) return akFrac; return E.str(g.furz); };
+    const fracOf = g => { if (g.kind === 'blocked' || g.kind === 'asaba') return null; if (isAK(g)) return grpOf(g).frac; return E.str(g.furz); };
     const haal = (g, plain) => {
       const num = f => plain ? '' : ' (\u2066' + f + '\u2069)';
       if (g.kind === 'blocked') return g.why.some(w => w.endsWith('_zawil_arham')) ? W.arham[lang] : W.blocked[lang];
-      if (isAK(g)) return FN[akFrac][lang] + num(akFrac) + (AK.length > 1 || g.count > 1 ? W.together[lang] : '') + (g.kind === 'radd' ? W.plusRadd[lang] : '');
+      if (isAK(g)) { const G = grpOf(g); return FN[G.frac][lang] + num(G.frac) + (g.kind === 'radd' ? W.plusRadd[lang] : ''); }
       if (g.why.includes('mother_third_of_rest')) return W.thBaqi[lang] + num(E.str(g.furz));
       const fn = ((FN[E.str(g.furz)] || {})[lang] || '') + num(E.str(g.furz));
       if (g.kind === 'both') return (g.key === 'ab' || g.key === 'jadd' || g.key === 'ab_ab_ab') ? W.farzTaseeb[lang] + (plain ? '' : ' ' + W.fsAsaba[lang]) : fn + W.plusAsaba[lang];
@@ -268,12 +271,13 @@
     const hasTas = (showZarb && !asabaOnly) || tasSp;
     const TC = '#7b3aa6';
     const labW = hasTas ? (rtl ? 70 : 96) : 0;
-    const grpAK = AK.length > 1;
+    const grpAK = GR.some(G => G.cols.length > 1);
+    const inGrp = g => isAK(g) && grpOf(g).cols.length > 1;
     // Ustad sahib (18 Dec): «سدس (1/6)» ek satar mein; «+ رد» nahi — sirf hissa
     const haalTk = g => {
       const n = f => ' (\u2066' + f + '\u2069)';
       if (g.kind === 'blocked') return haal(g, true);
-      if (isAK(g)) return FN[akFrac][lang] + n(akFrac) + (AK.length > 1 || g.count > 1 ? W.together[lang] : '');
+      if (isAK(g)) { const G = grpOf(g); return FN[G.frac][lang] + n(G.frac); }
       if (g.why.includes('mother_third_of_rest')) return W.thBaqi[lang] + n(E.str(g.furz));
       if (g.key === 'umm' && E.str(g.furz) === '1/3') return W.thKul[lang] + n('1/3');   // Ustad sahib: Siraji ki istilah
       const fn = ((FN[E.str(g.furz)] || {})[lang] || '') + n(E.str(g.furz));
@@ -295,20 +299,24 @@
     const cOff = cw.map((w, i) => cw.slice(0, i).reduce((a, b) => a + b, 0) + w / 2);
     const cx = i => rtl ? Wd - labW - mx - cOff[i] : labW + mx + cOff[i];
     const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-    const font = "'Noto Naskh Arabic','Segoe UI','Segoe Print',system-ui,sans-serif";
+    // 17 Dec ka faisla: Urdu = Jameel Noori Nastaleeq, Arabic = Al Qalam; adad saaf sans font mein
+    const UR = lang === 'ur', AR = lang === 'ar';
+    const font = UR ? "'Jameel Noori Nastaleeq','Noto Nastaliq Urdu','Noto Naskh Arabic',serif" : AR ? "'Al Qalam Quran Majeed Web','Noto Naskh Arabic','Amiri',serif" : "'Noto Naskh Arabic','Segoe UI','Segoe Print',system-ui,sans-serif";
+    const NF = ` font-family="'Segoe UI','Noto Sans',system-ui,sans-serif"`, QF = ` font-family="'Al Qalam Quran Majeed Web','Noto Naskh Arabic','Amiri',serif"`;
+    const zU = (n, u, a) => UR ? u : (AR && a) ? a : n;   // Urdu (Nastaleeq) ke liye thoda bara size
     // khari kasr: oopar chhota adad, beech mein lakeer, neeche chhota adad
-    const frac = (x, y0, f, col) => { const [a, b] = String(f).split('/'); if (!b) return `<text x="${x}" y="${y0 + 14}" font-size="18" text-anchor="middle" fill="${col}" direction="ltr">${esc(f)}</text>`;
+    const frac = (x, y0, f, col) => { const [a, b] = String(f).split('/'); if (!b) return `<text x="${x}" y="${y0 + 14}" font-size="18" text-anchor="middle" fill="${col}" direction="ltr"${NF}>${esc(f)}</text>`;
       const w = Math.max(a.length, b.length) * 9 + 8;
-      return `<text x="${x}" y="${y0}" font-size="17" font-weight="700" text-anchor="middle" fill="${col}" direction="ltr">${esc(a)}</text>` +
+      return `<text x="${x}" y="${y0}" font-size="17" font-weight="700" text-anchor="middle" fill="${col}" direction="ltr"${NF}>${esc(a)}</text>` +
         `<line x1="${x - w / 2}" y1="${y0 + 6}" x2="${x + w / 2}" y2="${y0 + 6}" stroke="${col}" stroke-width="1.8"/>` +
-        `<text x="${x}" y="${y0 + 24}" font-size="17" font-weight="700" text-anchor="middle" fill="${col}" direction="ltr">${esc(b)}</text>`; };
+        `<text x="${x}" y="${y0 + 24}" font-size="17" font-weight="700" text-anchor="middle" fill="${col}" direction="ltr"${NF}>${esc(b)}</text>`; };
     let y = 20, o = '';
     const L0 = Math.max(18, Math.min(mx - 6, 40)), L1 = Wd - L0;
     if (rtl) {
       // Ustad sahib (18 Dec): kitab wala «میــت»; masle ka adad us ke shuru (dayen) hisse ke OOPAR; radd/awl: asl adad dayen, baad wala bayen
       y += 34; let xr = L1 - 22;
       HP.forEach(p => { const fs = p.w ? 22 : 30;
-        o += `<text x="${xr}" y="${y}" font-size="${fs}" font-weight="700" text-anchor="end" direction="ltr"${p.c ? ` fill="${p.c}"` : ''}>${esc(p.t)}</text>`;
+        o += `<text x="${xr}" y="${y}" font-size="${p.w ? zU(fs, 26) : fs}" font-weight="700" text-anchor="end" direction="ltr"${p.c ? ` fill="${p.c}"` : ''}${p.w ? '' : NF}>${esc(p.t)}</text>`;
         xr -= (p.w ? p.t.length * 10 + 2 : p.t.length * 18) + 10; });
       y += 8; const sc = 1.25, Wt = (L1 - L0) / sc, sx = Math.max(0.05, (Wt - 106) / 430);
       const top = y - 2;
@@ -319,44 +327,47 @@
         `<g transform="translate(${Wt - 536} 0)"><use href="#mtP" clip-path="url(#mtC)"/></g></g>`;
       y += 20 * sc;
     } else {
-      y += 38; o += `<text x="${Wd / 2}" y="${y}" font-size="30" font-weight="700" text-anchor="middle" direction="ltr">` + HP.map(p => `<tspan${p.c ? ` fill="${p.c}"` : ''}${p.w ? ' font-size="22"' : ''}>${esc(p.t)} </tspan>`).join('') + `</text>`;
+      y += 38; o += `<text x="${Wd / 2}" y="${y}" font-size="30" font-weight="700" text-anchor="middle" direction="ltr">` + HP.map(p => `<tspan${p.c ? ` fill="${p.c}"` : ''}${p.w ? ' font-size="22"' : NF}>${esc(p.t)} </tspan>`).join('') + `</text>`;
       y += 26; const lab = W.mayyit[lang], lw = lab.length * 11 + 14;
       o += `<path d="M ${L0 + lw} ${y - 8} Q ${(L0 + L1) / 2} ${y + 14} ${L1} ${y - 8}" fill="none" stroke="#1f4fa8" stroke-width="2.5" stroke-linecap="round"/>`;
       o += `<text x="${L0}" y="${y - 2}" font-size="20" font-weight="700" text-anchor="start" fill="#1f4fa8">${esc(lab)}</text>`;
     }
-    y += rtl ? 26 : 34; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="19" font-weight="700" text-anchor="middle">${esc(names[i])}</text>`);
+    y += rtl ? 26 : 34; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="${zU(19, 26, 23)}" font-weight="700" text-anchor="middle">${esc(names[i])}</text>`);
     const yNames = y;
-    y += 28; cols.forEach((g, i) => { if (grpAK && isAK(g)) return; o += `<text x="${cx(i)}" y="${y}" font-size="${rtl ? 18 : 16}" text-anchor="middle" fill="${g.kind === 'blocked' ? '#a8443a' : '#2e7d4f'}">${esc(haals[i])}</text>`; });
+    y += zU(28, 34, 36); cols.forEach((g, i) => { if (inGrp(g)) return; o += `<text x="${cx(i)}" y="${y}" font-size="${zU(rtl ? 18 : 16, 22, 20)}" text-anchor="middle" fill="${g.kind === 'blocked' ? '#a8443a' : '#2e7d4f'}">${esc(haals[i])}</text>`; });
     // Ustad sahib (19 Dec): do ya zyada naniyan/dadiyan (ya akhyafi) — un ke neeche lakeer, phir «سدس (1/6)» aur «ایک ہی سدس ان سب میں تقسیم کیا جائے گا»
-    if (grpAK) {
-      const ii = cols.map((g, i) => isAK(g) ? i : -1).filter(i => i >= 0);
+    const yHaal = y; let grpLine = 0;
+    GR.filter(G => G.cols.length > 1).forEach(G => {
+      const ii = cols.map((g, i) => G.cols.includes(g) ? i : -1).filter(i => i >= 0), akFrac = G.frac;
       const gL = Math.min(...ii.map(i => cx(i) - cw[i] / 2)) + 10, gR = Math.max(...ii.map(i => cx(i) + cw[i] / 2)) - 10, gC = (gL + gR) / 2;
       o += `<line x1="${gL}" y1="${yNames + 10}" x2="${gR}" y2="${yNames + 10}" stroke="#2e7d4f" stroke-width="2"/>`;
-      o += `<text x="${gC}" y="${y}" font-size="${rtl ? 18 : 16}" text-anchor="middle" fill="#2e7d4f">${esc(FN[akFrac][lang] + ' (\u2066' + akFrac + '\u2069)')}</text>`;
+      o += `<text x="${gC}" y="${yHaal}" font-size="${zU(rtl ? 18 : 16, 22)}" text-anchor="middle" fill="#2e7d4f">${esc(FN[akFrac][lang] + ' (\u2066' + akFrac + '\u2069)')}</text>`;
       const sx = Math.min(Math.max(gC, 150), Wd - 150);
-      y += 24; o += `<text x="${sx}" y="${y}" font-size="15" text-anchor="middle" fill="#2e7d4f">${esc(fill(W[akhLive ? 'akOneEq' : 'akOne'][lang], { n: FN[akFrac][lang] }))}</text>`;
-    }
+      o += `<text x="${sx}" y="${yHaal + zU(24, 30, 30) * (grpLine + 1)}" font-size="${zU(15, 19, 17)}" text-anchor="middle" fill="#2e7d4f">${esc(fill(W[G.pi === 0 ? 'akOneEq' : 'akOne'][lang], { n: FN[akFrac][lang] }))}</text>`;
+      grpLine++;
+    });
+    y += zU(24, 30, 30) * grpLine;
     if (fracs.some(Boolean)) { y += 24; cols.forEach((g, i) => { if (fracs[i]) o += frac(cx(i), y, fracs[i], '#2e7d4f'); }); y += 26; }
     const sideX = rtl ? 40 : Wd - 40;
     function tasRow() {
       y += 42;
-      o += `<text x="${rtl ? Wd - 30 : 26}" y="${y - 4}" font-size="${rtl ? 19 : 16}" font-weight="700" text-anchor="${rtl ? 'end' : 'start'}" fill="${TC}" direction="ltr">${esc(W.tas[lang])}</text>`;
+      o += `<text x="${rtl ? Wd - 30 : 26}" y="${y - 4}" font-size="${zU(rtl ? 19 : 16, 24)}" font-weight="700" text-anchor="${rtl ? 'end' : 'start'}" fill="${TC}" direction="ltr">${esc(W.tas[lang])}</text>`;
       o += `<line x1="${rtl ? 40 : labW}" y1="${y - 32}" x2="${rtl ? Wd - labW : Wd - 40}" y2="${y - 32}" stroke="#e6dcef" stroke-width="1.2" stroke-dasharray="4 4"/>`;
-      cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="26" font-weight="700" text-anchor="middle" direction="ltr" fill="${TC}">${esc(g.kind === 'blocked' ? '—' : String(finalVal(g)))}</text>`);
+      cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="26" font-weight="700" text-anchor="middle" direction="ltr" fill="${TC}"${NF}>${esc(g.kind === 'blocked' ? '—' : String(finalVal(g)))}</text>`);
     }
     const numRow = (vals, base) => {
       y += 44;
-      vals.forEach(v => { if (v.t !== null) o += `<text x="${v.x}" y="${y}" font-size="28" font-weight="700" text-anchor="middle" direction="ltr">${esc(v.t)}</text>`; });
+      vals.forEach(v => { if (v.t !== null) o += `<text x="${v.x}" y="${y}" font-size="28" font-weight="700" text-anchor="middle" direction="ltr"${NF}>${esc(v.t)}</text>`; });
     };
     // Ustad sahib (18 Dec): asaba + asaba bil-ghair — neeche lakeer, oopar «لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ», neeche pehle ikattha hissa, phir har ek ka alag
     const mixIdx = hasM && hasF ? cols.map((g, i) => g.kind === 'asaba' ? i : -1).filter(i => i >= 0) : [];
     const mixXs = mixIdx.map(cx), mixL = mixIdx.length ? Math.min(...mixIdx.map(i => cx(i) - cw[i] / 2)) + 10 : 0, mixR = mixIdx.length ? Math.max(...mixIdx.map(i => cx(i) + cw[i] / 2)) - 10 : 0;
     if (mixIdx.length) {
-      y += 30; o += `<text x="${(mixL + mixR) / 2}" y="${y}" font-size="16" text-anchor="middle" fill="#2e7d4f" direction="${rtl ? 'rtl' : 'ltr'}">${lang === 'en' || lang === 'ro' ? (lang === 'ro' ? 'Larke ko larki ka dugna' : 'male = 2 × female') : 'لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ'}</text>`;
+      y += 30; o += `<text x="${(mixL + mixR) / 2}" y="${y}" font-size="${lang === 'en' || lang === 'ro' ? 16 : 20}" text-anchor="middle" fill="#2e7d4f" direction="${rtl ? 'rtl' : 'ltr'}"${lang === 'en' || lang === 'ro' ? '' : QF}>${lang === 'en' || lang === 'ro' ? (lang === 'ro' ? 'Larke ko larki ka dugna' : 'male = 2 × female') : 'لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ'}</text>`;
       y += 10; o += `<line x1="${mixL}" y1="${y}" x2="${mixR}" y2="${y}" stroke="#2e7d4f" stroke-width="2"/>`;
       y -= 8;
     }
-    const indivRow = () => { if (!mixIdx.length || awl || hasTas) return; y += 40; mixIdx.forEach(i => o += `<text x="${cx(i)}" y="${y}" font-size="24" font-weight="700" text-anchor="middle" direction="ltr">${esc(String(finalVal(cols[i])))}</text>`); };
+    const indivRow = () => { if (!mixIdx.length || awl || hasTas) return; y += 40; mixIdx.forEach(i => o += `<text x="${cx(i)}" y="${y}" font-size="24" font-weight="700" text-anchor="middle" direction="ltr"${NF}>${esc(String(finalVal(cols[i])))}</text>`); };
     if (!asabaOnly && (!multiStep || hasTas) && !tasSp) {
       const row1 = [];
       cols.forEach((g, i) => {
@@ -366,7 +377,7 @@
         if (g.kind === 'both' || g.kind === 'fallback') { const u = units.find(x => x.cols[0] === g); t = u.b ? u.a + '+' + u.b : String(u.a); }
         row1.push({ x: cx(i), t });
       });
-      if (AK.length) { const xs = cols.map((g, i) => isAK(g) ? cx(i) : null).filter(x => x !== null); row1.push({ x: (Math.min(...xs) + Math.max(...xs)) / 2, t: String(akV) }); }
+      GR.forEach(G => { const xs = cols.map((g, i) => G.cols.includes(g) ? cx(i) : null).filter(x => x !== null); row1.push({ x: (Math.min(...xs) + Math.max(...xs)) / 2, t: String(G.v) }); });
       if (AS.length) { const idx = cols.map((g, i) => g.kind === 'asaba' ? i : -1).filter(i => i >= 0); const xs = idx.map(cx); row1.push({ x: (Math.min(...xs) + Math.max(...xs)) / 2, t: awl ? '—' : String(remB) }); }
       numRow(row1, awl ? r.awlBase : C);
       indivRow();
@@ -388,7 +399,7 @@
     if (PCT) {   // har khane ke neeche us ka feesad (alag rang)
       y += 34;
       cols.forEach((g, i) => { if (g.kind === 'blocked') return;
-        o += `<text x="${cx(i)}" y="${y}" font-size="18" font-weight="700" text-anchor="middle" fill="#b5541b" direction="ltr">${esc(pf(finalVal(g) / F * 100))}</text>`; });
+        o += `<text x="${cx(i)}" y="${y}" font-size="18" font-weight="700" text-anchor="middle" fill="#b5541b" direction="ltr"${NF}>${esc(pf(finalVal(g) / F * 100))}</text>`; });
     }
     // Ustad sahib (18 Dec): takhti ke andar neeche ek mukammal satar — radd/awl/zarb ya ahem baat
     const liveT = cols.filter(g => g.kind !== 'blocked');
@@ -408,13 +419,14 @@
     else sum = W.sExact[lang];
     if (showZarb && (awl || raddPlain)) sum += ' ' + fill(W.sZarb2[lang], { a: C, k, F });
     if (!(liveT.length === 1 && (liveT[0].kind === 'asaba' || liveT[0].kind === 'both'))) { if (blk.length) sum += fill(W.sBlk[lang], { x: jn(blk) }); if (arh.length) sum += fill(W.sArh[lang], { x: jn(arh) }); }
-    const maxC = Math.max(30, Math.floor((Wd - 70) / (rtl ? 8.2 : 7.6)));
+    const maxC = Math.max(30, Math.floor((Wd - 70) / (UR ? 6.6 : rtl ? 8.2 : 7.6)));
     const lines = []; let cur = '';
-    sum.split(' ').forEach(w => { if ((cur + ' ' + w).trim().length > maxC && cur) { lines.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); });
+    (sum.match(/«[^»]*»\S*|\S+/g) || []).forEach(w => { if ((cur + ' ' + w).trim().length > maxC && cur) { lines.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); });
     if (cur) lines.push(cur);
     if (lines.length > 1 && lines[lines.length - 1].length < 12) { const last = lines.pop(); lines[lines.length - 1] += ' ' + last; }   // akela chhota tukra pichli line mein
     y += 18; o += `<line x1="40" y1="${y}" x2="${Wd - 40}" y2="${y}" stroke="#e3e8f1" stroke-width="1.5"/>`;
-    lines.forEach(l => { y += 26; o += `<text x="${Wd / 2}" y="${y}" font-size="16" text-anchor="middle" fill="#3b4660">${esc(l)}</text>`; });
+    const qt = t => esc(t).replace(/«([^»]*[\u064B-\u0652][^»]*)»/g, (m0, a) => `«<tspan${QF}>${a}</tspan>»`);   // ayat/Arabic ibarat Al Qalam mein
+    lines.forEach(l => { y += zU(26, 32, 32); o += `<text x="${Wd / 2}" y="${y}" font-size="${zU(16, 21, 19)}" text-anchor="middle" fill="#3b4660"${/^[\x00-\x7F]*$/.test(l) && UR ? NF : ''}>${qt(l)}</text>`; });
     y += 22;
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${Wd}" height="${y}" viewBox="0 0 ${Wd} ${y}" font-family="${font}" fill="#1f4fa8" direction="${rtl ? 'rtl' : 'ltr'}">` +
       `<rect x="2" y="2" width="${Wd - 4}" height="${y - 4}" rx="14" fill="#fff" stroke="#c9d3e3" stroke-width="2"/>` +
@@ -427,7 +439,7 @@
     cols.filter(g => g.kind === 'blocked').forEach(g => P(g.why.some(w => w.endsWith('_zawil_arham')) ? 'blockedA' : 'blocked', { h: nm(g), why: whyTxt(g) }));
     cols.forEach(g => {
       const f = E.str(g.furz), fn = g.why.includes('mother_third_of_rest') ? W.thBaqi[lang] : ((FN[f] || {})[lang] || f);
-      if (isAK(g)) { if (g === AK[0]) P('akh', { h: AK.map(x => nm(x, true)).join(' + '), n: FN[akFrac][lang], f: ltr(akFrac) }); return; }
+      if (isAK(g)) { const G = grpOf(g); if (g === G.cols[0]) P('akh', { h: G.cols.map(x => nm(x, true)).join(' + '), n: FN[G.frac][lang], f: ltr(G.frac) }); return; }
       if (g.kind === 'furz' || g.kind === 'radd' || g.kind === 'fallback') P('furz', { h: (lang === 'ur' && g.count > 1 && OBL_UR[g.key]) ? g.count + '\u2002' + OBL_UR[g.key] : nm(g, true), n: fn, f: ltr(f) });
       else if (g.kind === 'both') P('both', { h: nm(g) });
       else if (g.kind === 'asaba') {
@@ -439,11 +451,11 @@
       const wTxt = AS.map(g => nm(g, true) + ' ' + U(wt(g) * g.count, lang)).join(' + ') + ' = ' + U(Wsum, lang);
       P('baseAs', { w: wTxt, b: ltr(B0) });
     } else {
-      const fr = [...new Set(furzCols.map(g => isAK(g) ? akFrac : E.str(g.furz)))];
+      const fr = [...new Set(furzCols.map(g => isAK(g) ? grpOf(g).frac : E.str(g.furz)))];
       if (fr.length === 1) P('base1', { f: ltr(fr[0]), b: ltr(B0) });
       else P('baseN', { fs: fr.map(ltr).join(sep), b: ltr(B0) });
       const ib = furzCols.filter(g => !isAK(g)).map(g => nm(g, true) + ': ' + U(fin(g), lang));
-      if (AK.length) ib.push(AK.map(g => nm(g, true)).join(' + ') + ': ' + U(akV, lang));
+      GR.forEach(G => ib.push(G.cols.map(g => nm(g, true)).join(' + ') + ': ' + U(G.v, lang)));
       P('inBase', { b: ltr(B0), x: ib.join(sep) });
       if (awl) P('awl', { s: ltr(r.awlBase), b: ltr(B0) });
       else if (AS.length || cols.some(g => g.kind === 'both')) {
