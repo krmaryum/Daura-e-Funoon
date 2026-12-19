@@ -73,6 +73,7 @@
     sAwl:     { ro: 'Asl masla {a} se bana, magar hisson ka majmoo\'a {b} ho gaya, is liye awl hua aur masla {b} se hal kiya gaya.', ur: 'اصل مسئلہ {a} سے بنا، مگر حصوں کا مجموعہ {b} ہو گیا، اس لیے عول ہوا اور مسئلہ {b} سے حل کیا گیا۔', en: 'The base was {a}, but the shares added up to {b}, so ʿawl applied and the problem was solved from {b}.', ar: 'أصل المسألة {a}، ومجموع السهام {b}، فعالت المسألة إلى {b}.' },
     sRadd:    { ro: 'Masla {a} se bana; ashab-ul-furooz ke hisson ka majmoo\'a {s} raha aur koi asaba nahi, is liye baqi maal unhi par un ke hisson ke tanasub se radd kiya gaya aur masla {s} se hal hua.', ur: 'مسئلہ {a} سے بنا؛ اصحابِ فروض کے حصوں کا مجموعہ {s} رہا اور کوئی عصبہ نہیں، اس لیے باقی مال انہی پر ان کے حصوں کے تناسب سے رد کیا گیا اور مسئلہ {s} سے حل ہوا۔', en: 'The base was {a}; the sharers\' shares came to {s} and there is no residuary, so the rest was returned (radd) to them in proportion and the problem was solved from {s}.', ar: 'أصل المسألة {a}، ومجموع السهام {s} ولا عصبة، فرُدّ الباقي على أصحاب الفروض بنسبة سهامهم، وصحّت من {s}.' },
     sRaddSp:  { ro: 'Miyan/biwi par radd nahi hota; un ka hissa dene ke baad baqi maal doosre ashab-ul-furooz par radd kiya gaya aur masla {F} se hal hua.', ur: 'میاں/بیوی پر رد نہیں ہوتا؛ ان کا حصہ دینے کے بعد باقی مال دوسرے اصحابِ فروض پر رد کیا گیا اور مسئلہ {F} سے حل ہوا۔', en: 'There is no radd to a spouse; after the spouse\'s share, the rest was returned to the other sharers and the problem was solved from {F}.', ar: 'لا يُرد على أحد الزوجين؛ فبعد نصيبه رُدّ الباقي على بقية أصحاب الفروض، وصحّت من {F}.' },
+    sRadd1:   { ro: 'Sirf ek hi qism ke waris ({h}) hain aur koi asaba nahi, is liye radd mein masla un ki tadaad {n} se hal hua aur sara maal un mein barabar taqseem hua.', ur: 'صرف ایک ہی قسم کے وارث ({h}) ہیں اور کوئی عصبہ نہیں، اس لیے رد میں مسئلہ ان کی تعداد {n} سے حل ہوا اور سارا مال ان میں برابر تقسیم ہوا۔', en: 'There is only one class of heirs ({h}) and no residuary, so with radd the problem is solved from their number, {n}, and the whole estate is shared equally.', ar: 'الورثة صنف واحد ({h}) ولا عصبة، فبالرد تصح المسألة من عدد رؤوسهم {n}، ويُقسم المال بينهم بالسوية.' },
     sZarb2:   { ro: 'Phir kasr se bachne ke liye {a} ko {k} se zarb di gayi aur masla {F} se hal hua.', ur: 'پھر کسر سے بچنے کے لیے {a} کو {k} سے ضرب دی گئی اور مسئلہ {F} سے حل ہوا۔', en: 'Then {a} was multiplied by {k} to avoid fractions, and the problem was solved from {F}.', ar: 'ثم ضُربت {a} في {k} لتصحيح الكسر، فصحّت من {F}.' },
     sZarb:    { ro: 'Asl masla {a} se bana; kasr se bachne ke liye {k} se zarb di gayi aur masla {F} se hal hua.', ur: 'اصل مسئلہ {a} سے بنا؛ کسر سے بچنے کے لیے {k} سے ضرب دی گئی اور مسئلہ {F} سے حل ہوا۔', en: 'The base was {a}; it was multiplied by {k} to avoid fractions, and the problem was solved from {F}.', ar: 'أصل المسألة {a}، وضُربت في {k} لتصحيح الكسر، فصحّت من {F}.' },
     sTas:     { ro: 'Asl masla {a} se bana aur tasheeh ke baad {F} se hal hua.', ur: 'اصل مسئلہ {a} سے بنا اور تصحیح کے بعد {F} سے حل ہوا۔', en: 'The base was {a}; after correction the problem was solved from {F}.', ar: 'أصل المسألة {a}، وصحّت من {F}.' },
@@ -87,7 +88,6 @@
     sArh:     { ro: ' {x} zawil arham mein se hain, is liye hissa nahi.', ur: ' {x} ذوی الارحام میں سے ہیں، اس لیے حصہ نہیں۔', en: ' {x}: distant kindred, no share.', ar: ' {x} من ذوي الأرحام فلا شيء له.' },
     sBlkAll:  { ro: ' Baqi tamam waris mahroom honge.', ur: ' باقی تمام وارث محروم ہوں گے۔', en: ' All the other heirs are excluded.', ar: ' وبقية الورثة محجوبون.' },
     awl:      { ro: 'awl', ur: 'عول', en: 'ʿawl', ar: 'عول' },
-    tas:      { ro: 'tasheeh', ur: 'تصحیح', en: '→', ar: 'تصحیح' },
     takhti:   { ro: "Soorat-e-mas'ala", ur: 'صورتِ مسئلہ', en: 'The problem (board)', ar: 'صورة المسألة' },
     easy:     { ro: 'Masla kaise hal kiya gaya — mukammal tafseel dekhiye', ur: 'مسئلہ کیسے حل کیا گیا — مکمل تفصیل دیکھیے', en: 'How the problem was solved — see the full details', ar: 'كيف حُلّت المسألة — التفصيل الكامل' },
     png:      { ro: '🖼️ Takhti tasveer (PNG)', ur: '🖼️ تختی تصویر (PNG)', en: '🖼️ Board image (PNG)', ar: '🖼️ صورة السبورة (PNG)' },
@@ -226,6 +226,10 @@
     // 3. Tasdeeq — takhti engine ke jawab se milay; warna engine ka natija
     let mode = 'board';
     if (raddSpouse || !Number.isInteger(C) || !cols.every(g => Number.isInteger(rnd(finalOf(g)))) || !cols.every(g => Math.abs(finalOf(g) / F - (isZ(g.share) ? 0 : val(g.share))) < 1e-9)) mode = 'engine';
+    // Siraji: rad mein sirf ek hi jins (kai afraad) — masla un ke adad-e-ru'oos se (kitab: 3 behnein → 3, 4 betiyan → 4)
+    const liveG = cols.filter(g => g.kind !== 'blocked' && !isZ(g.share));
+    const radd1 = raddPlain && liveG.length === 1 && liveG[0].count > 1;
+    if (radd1) mode = 'engine';
     if (mode === 'engine') { C = B0; F = r.tasheeh; k = 0; }
     const finalVal = g => mode === 'engine' ? g.inTasheeh : finalOf(g);
 
@@ -250,7 +254,7 @@
       : awl ? B0 + ' ⁨' + W.awl[lang] + '⁩ ' + r.awlBase
       : raddPlain ? B0 + ' ⁨' + W.radd[lang] + '⁩ ' + C : String(B0);
     const showZarb = mode === 'board' && k > 1;
-    const multiStep = showZarb || (mode === 'engine' && F !== B0);
+    const multiStep = showZarb || radd1 || (mode === 'engine' && F !== B0);
     // Ustad sahib ki hidayat (17 Dec): zarb wali do qataarein nahi — board par sirf aakhri masla, zarb ka zikr chhoti line mein
     const heads = [multiStep ? String(F) : head1];
     const rtl = RTL(lang);
@@ -283,14 +287,12 @@
         `<line x1="${x - w / 2}" y1="${y0 + 6}" x2="${x + w / 2}" y2="${y0 + 6}" stroke="${col}" stroke-width="1.8"/>` +
         `<text x="${x}" y="${y0 + 24}" font-size="17" font-weight="700" text-anchor="middle" fill="${col}" direction="ltr">${esc(b)}</text>`; };
     let y = 20, o = '';
-    // radd + miyan/biwi: kitab ki tarah pehle miyan/biwi ka masla (4 ya 8), phir tasheeh
-    const spG = (r.flags || []).includes('radd') && !raddPlain ? r.groups.find(g => (g.key === 'zauj' || g.key === 'zauja') && !g.blocked) : null, spB = spG && spG.furz ? spG.furz.d : 0;
-    const headParts = spB ? (spB !== F ? [String(spB), W.tas[lang], String(F)] : [String(F)]) : multiStep ? (asabaOnly ? [String(F)] : awl ? [String(B0), W.awl[lang], String(r.awlBase), W.tas[lang], String(F)] : (raddPlain && C !== F) ? [String(B0), W.radd[lang], String(C), W.tas[lang], String(F)] : [String(B0), W.tas[lang], String(F)]) : asabaOnly ? [String(B0)] : awl ? [String(B0), W.awl[lang], String(r.awlBase)] : raddPlain ? [String(B0), W.radd[lang], String(C)] : [String(B0)];
+    const headParts = radd1 ? [String(F)] : multiStep ? [String(F)] : asabaOnly ? [String(B0)] : awl ? [String(B0), W.awl[lang], String(r.awlBase)] : raddPlain ? [String(B0), W.radd[lang], String(C)] : [String(B0)];
     const L0 = Math.max(18, Math.min(mx - 6, 40)), L1 = Wd - L0;
     if (rtl) {
       // Ustad sahib (18 Dec): kitab wala «میــت»; masle ka adad us ke shuru (dayen) hisse ke OOPAR; radd/awl: asl adad dayen, baad wala bayen
       y += 34; let xr = L1 - 22;
-      headParts.forEach((t, i) => { const isW = i % 2 === 1, fs = isW ? 22 : 30;
+      headParts.forEach((t, i) => { const isW = i === 1, fs = isW ? 22 : 30;
         o += `<text x="${xr}" y="${y}" font-size="${fs}" font-weight="700" text-anchor="end" direction="ltr">${esc(t)}</text>`;
         xr -= (isW ? t.length * 10 + 2 : t.length * 18) + 10; });
       y += 8; const sc = 1.25, Wt = (L1 - L0) / sc, sx = Math.max(0.05, (Wt - 106) / 430);
@@ -302,7 +304,7 @@
         `<g transform="translate(${Wt - 536} 0)"><use href="#mtP" clip-path="url(#mtC)"/></g></g>`;
       y += 20 * sc;
     } else {
-      const h = headParts.map((t, i) => i % 2 ? '⁨' + t + '⁩' : t).join(' ');
+      const h = headParts.length === 3 ? headParts[0] + ' ⁨' + headParts[1] + '⁩ ' + headParts[2] : headParts[0];
       y += 38; o += `<text x="${Wd / 2}" y="${y}" font-size="30" font-weight="700" text-anchor="middle" direction="ltr">${esc(h)}</text>`;
       y += 26; const lab = W.mayyit[lang], lw = lab.length * 11 + 14;
       o += `<path d="M ${L0 + lw} ${y - 8} Q ${(L0 + L1) / 2} ${y + 14} ${L1} ${y - 8}" fill="none" stroke="#1f4fa8" stroke-width="2.5" stroke-linecap="round"/>`;
@@ -357,6 +359,7 @@
     const jn = a => a.join(sep);
     let sum = '';
     if (awl) sum = fill(W.sAwl[lang], { a: B0, b: r.awlBase });
+    else if (radd1) sum = fill(W.sRadd1[lang], { n: liveG[0].count, h: shortName(liveG[0].key, lang) });
     else if (raddPlain) sum = fill(W.sRadd[lang], { a: B0, s: sumF });
     else if (raddSpouse) sum = fill(W.sRaddSp[lang], { F });
     else if (liveT.length === 1 && (liveT[0].kind === 'asaba' || liveT[0].kind === 'both')) { const ob = blk.length + arh.length > 0, h = shortName(liveT[0].key, lang); sum = liveT[0].count === 1 ? fill(W[ob ? 'sAll1B' : 'sAll1'][lang], { h }) : fill(W[ob ? 'sAllNB' : 'sAllN'][lang], { n: liveT[0].count, h }); }
@@ -461,7 +464,7 @@
     const strip = x => x.replace(/<[^>]+>/g, '');
     answer.text = [answer.head, strip(answer.lead), ...answer.huq.map(x => '• ' + strip(x)), ...(answer.note ? ['(' + strip(answer.note) + ')'] : []), ...answer.points.map((x, i) => (i + 1) + '. ' + strip(x)), ...(answer.detail ? [strip(answer.detail)] : []), answer.close].join('\n');
 
-    return { ok: true, mode, svg, steps: st, answer, F, C, k, B0, cols: cols.map(g => ({ key: g.key, kind: g.kind, final: finalVal(g) })) };
+    return { ok: true, mode: radd1 ? 'radd1' : mode, svg, steps: st, answer, F, C, k, B0, cols: cols.map(g => ({ key: g.key, kind: g.kind, final: finalVal(g) })) };
   }
 
   // Raqam: ashariya (1.33) + kitab ki tarah mixed kasr (1 1/3) jab poora na ho
