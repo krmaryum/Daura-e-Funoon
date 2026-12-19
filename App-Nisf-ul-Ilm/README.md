@@ -61,6 +61,7 @@ One language switch for the whole app; the engine returns keys, so every result 
 | File | Description (English) | Tafseel (Roman Urdu) |
 |---|---|---|
 | [Ustad-Hidayat-aur-Tabdeeliyan.md](Ustad-Hidayat-aur-Tabdeeliyan.md) | App history: teacher's instructions and changes, by date | 📜 App ka safar — Ustaz sahib ki hidayat aur tabdeeliyan |
+| [SECURITY.md](SECURITY.md) | How the app is secured; report a security issue privately | 🔒 App ki hifazat |
 | [PLAN.md](PLAN.md) | Project plan and phases | Plan aur marahil |
 | [Qawaid-Register.md](Qawaid-Register.md) | All rules for the engine, with sources | Engine ke saare qawaid, maakhaz ke saath |
 | [Masail-Bank.md](Masail-Bank.md) | Test problems + teacher's answers | Test ke masail + Ustad sahib ka hal |
