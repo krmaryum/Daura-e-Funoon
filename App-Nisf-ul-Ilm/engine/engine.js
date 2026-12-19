@@ -68,24 +68,26 @@
   function maxOf(k) { return (HEIRS[k] && HEIRS[k].max) || (SINGLE.includes(k) ? 1 : (k === 'zauja' ? 4 : 50)); }
 
   // Pardada (ab ab-il-ab) — jadd-e-saheeh «وإن علا»: baap aur dada na hon to bilkul dada ki tarah; warna mahjoob (qurb)
-  function solve(input) {
+  // opts (ikhtiyari): { mChild, mSib } — Hazrat Ibn Mas'ud ka mazhab: mahroom (kafir/qatil) waris hajb-e-nuqsan karta hai (miyan/biwi aur maa ka hissa kam)
+  function solve(input, opts) {
     const n = Math.floor(Number(input && input.ab_ab_ab) || 0);
-    if (n <= 0) return solveCore(input);
+    if (n <= 0) return solveCore(input, opts);
     const rest = Object.assign({}, input); delete rest.ab_ab_ab;
     const closer = (rest.ab > 0) ? 'ab' : (rest.jadd > 0) ? 'jadd' : null;
     if (closer) {
-      const r = solveCore(rest); if (r.status !== 'ok') return r;
+      const r = solveCore(rest, opts); if (r.status !== 'ok') return r;
       r.groups.push({ key: 'ab_ab_ab', name: HEIRS.ab_ab_ab, count: 1, blocked: true, share: F(0, 1), perHead: F(0, 1), why: [closer === 'ab' ? 'pardada_blocked_father' : 'pardada_blocked_dada'], furz: F(0, 1), furzAwl: F(0, 1), furzInAsl: F(0, 1), extra: F(0, 1), extraKind: '', inMukhtasar: 0, inTasheeh: 0, perHeadInTasheeh: 0 });
       return r;
     }
     rest.jadd = 1;
-    const r = solveCore(rest); if (r.status !== 'ok') return r;
+    const r = solveCore(rest, opts); if (r.status !== 'ok') return r;
     r.groups.forEach(g => { if (g.key === 'jadd') { g.key = 'ab_ab_ab'; g.name = HEIRS.ab_ab_ab; g.why.unshift('pardada_as_jadd'); } });
     r.flags.push('pardada');
     return r;
   }
 
-  function solveCore(input) {
+  function solveCore(input, opts) {
+    const pC = !!(opts && opts.mChild), pS = (opts && Math.floor(opts.mSib)) || 0;   // Ibn Mas'ud: mahroom aulad / mahroom bhai behan
     const h = {};
     for (const k of Object.keys(input)) {
       if (!HEIRS[k]) return { status: 'unsupported', heir: k, steps: ['⏳ "' + k + '" abhi engine mein nahi (course mein aage aayega)'] };
@@ -159,11 +161,12 @@
     const live = k => g[k] && !g[k].blocked;
 
     // 2. Furooz
-    if (live('zauj')) { g.zauj.furz = hasChild ? F(1, 4) : F(1, 2); g.zauj.why.push(hasChild ? 'husband_child' : 'husband_no_child'); }
-    if (live('zauja')) { g.zauja.furz = hasChild ? F(1, 8) : F(1, 4); g.zauja.why.push(hasChild ? 'wife_child' : 'wife_no_child'); if (c('zauja') > 1) g.zauja.why.push('wives_share_one'); }
+    const chS = hasChild || pC;   // Ibn Mas'ud: mahroom aulad bhi miyan/biwi ka hissa kam karti hai
+    if (live('zauj')) { g.zauj.furz = chS ? F(1, 4) : F(1, 2); g.zauj.why.push(chS ? 'husband_child' : 'husband_no_child'); if (chS && !hasChild) g.zauj.why.push('mahroom_nuqsan'); }
+    if (live('zauja')) { g.zauja.furz = chS ? F(1, 8) : F(1, 4); g.zauja.why.push(chS ? 'wife_child' : 'wife_no_child'); if (chS && !hasChild) g.zauja.why.push('mahroom_nuqsan'); if (c('zauja') > 1) g.zauja.why.push('wives_share_one'); }
 
     if (live('umm')) {
-      if (hasChild || allSiblings >= 2) { g.umm.furz = F(1, 6); g.umm.why.push('mother_sixth'); }
+      if (hasChild || pC || allSiblings + pS >= 2) { g.umm.furz = F(1, 6); g.umm.why.push('mother_sixth'); if (!(hasChild || allSiblings >= 2)) g.umm.why.push('mahroom_nuqsan'); }
       else {
         if ((c('zauj') || c('zauja')) && c('ab')) {
           // D14: «ثلث ما يبقى بعد فرض أحد الزوجين» — zauj/zauja + maa + BAAP (dada nahi — tarafain, alaihil fatwa)
@@ -310,6 +313,7 @@
       x.inTasheeh = x.blocked ? 0 : mul(x.share, F(tasheeh)).n;
       x.perHeadInTasheeh = x.blocked ? 0 : mul(x.perHead, F(tasheeh)).n;
     });
+    if (pC || pS) flags.push('ibn_masud');
     return { status: 'ok', groups, aslMasla: asl, awlBase, mukhtasar, tasheeh, steps, stepKeys, flags, hasChild };
   }
 

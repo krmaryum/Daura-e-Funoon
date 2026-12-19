@@ -27,6 +27,9 @@ for(const m of M){
     for(const k in app){const n=T[0]*app[k],d=T[1]*r.tasheeh,G=g(n,d);o.money[k]=(n/G)+(d/G>1?'/'+(d/G):'')}
     if(m.bt){o.moneyOk=Object.keys(m.bt).every(k=>{const per=fr(m.bt[k]);const c=m.heirs[k];const tot=[T[0]*app[k],T[1]*r.tasheeh];return eq([per[0]*c,per[1]],tot)||eq(per,tot)})}
   }
+  if(m.cat==='qaul'){ // Ibn Mas'ud: mahroom beta hajb-e-nuqsan — app ka chhupa button
+    const r2=E.solve(H,{mChild:true}); o.ibnMasud=Object.keys(m.heirs).every(k=>{const g2=r2.groups.find(x=>x.key===k);return eq([g2?g2.inTasheeh:0,r2.tasheeh],[m.book[k]||0,m.base])}); if(o.ibnMasud){ok=true;o.diff=[];}
+  }
   o.status=ok?'ok':'diff';out.push(o);
 }
 

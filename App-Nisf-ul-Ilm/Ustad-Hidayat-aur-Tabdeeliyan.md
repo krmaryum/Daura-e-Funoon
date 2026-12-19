@@ -36,6 +36,7 @@ Is file mein Ustaz sahib ke paigham hoo-ba-hoo nahi, sirf un ka khulasa likha ga
 | 11 | Do ya zyada jaddat (ya akhyafi): un ke neeche ek lakeer, phir «سدس (1/6)» aur «ایک ہی سدس ان سب میں تقسیم کیا جائے گا». Lafz «(مل کر)» nahi. | Ustaz sahib, 19 Dec |
 | 12 | Takhti ki tasveer **JPG** mein (WhatsApp mein khud nazar aati hai). | Ustaz sahib, 19 Dec |
 | 13 | Raye ke liye sirf **ek** button: «ایپ کی بہتری کے لیے اپنی رائے دیجیے», saath jumla «… آپ کی رائے ہمارے لیے نہایت قیمتی اور اہم ہے۔» | Ustaz sahib, 19 Dec |
+| 16 | **Ibn Mas'ud ka mazhab** sirf chhupe button se, aur sirf tab jab mahroom (kafir/qatil) waris kisi ka hissa kam kare. Asal jawab hamesha Hanafi. | Ustaz sahib, 19 Dec |
 | 15 | **Jamia ka naam** har safhe ke oopar (dua ke neeche, app ke naam se pehle), Urdu aur English dono: «جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026» · «Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026», saath Raiwind, Lahore aur website. | Ustaz sahib, 19 Dec |
 | 14 | Maqsad: dekhne wale ko ek hi nazar mein poora masla samajh aa jaye; mobile/computer se nawaqif shakhs bhi foran seekh le. Jo tabdeeli pecheedgi barhaye, use baad mein hataya ja sakta hai. | Ustaz sahib, 19 Dec |
 
@@ -149,7 +150,14 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
     - Takhti ki JPG tasveer ke neeche bhi naam aata hai.
     - README mein bhi likha.
 - **Ustaz sahib:** Hazrat Abdullah ibn Mas'ud ka mazhab shamil karne ke liye ek button ho jo har waqt saamne na rahe, sirf khaas masail/suraton mein aaye.
-  - **Haal:** design tajweez ki gayi, Ustaz sahib se tasdeeq ka intezar (neeche sawal dekhein).
+  - **Tajweez (manzoor):** har waris ke liye «mahroom (kafir/qatil)» ka ikhtiyari khana; Hanafi jawab waisa hi; button sirf tab zahir ho jab mahroom waris kisi ka hissa kam kare.
+  - **Kiya gaya:**
+    - Form ke neeche band dabba «⚖️ محروم وارث (کافر / قاتل) — اختیاری»: beta, beti, pota, poti aur har qism ke bhai behan.
+    - Hanafi takhti aur jawab mein mahroom shumar nahi, aur ek note aata hai: «محروم وارث: … — حنفی مذہب میں شمار نہیں».
+    - Agar mahroom waris miyan/biwi ya maa ka hissa kam karta ho (Ibn Mas'ud ke nazdeek hajb-e-nuqsan), sirf tab button «⚖️ حضرت عبد اللہ بن مسعودؓ کا مذہب دیکھیں» aata hai. Dabane par alag hare dabbe mein us mazhab ki takhti aur qadam aate hain, saath note «یہ صرف معلومات کے لیے ہے».
+    - Agar mahroom ka koi asar na ho to button nahi aata, sirf likha aata hai: «اس مسئلے میں حضرت ابن مسعودؓ کے مذہب پر بھی جواب یہی ہے».
+    - Kitab ki misal 26 (24 عول 31) ab is button se **bilkul kitab ke mutabiq** aati hai. `kitab-check.js` mein bhi shamil.
+    - Print aur JPG mein sirf Hanafi jawab aata hai.
 
 ### Agli hidayat
 - *(yahan darj hongi)*
@@ -163,7 +171,7 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 | Kya kitab ki tarah tasheeh ki do qataren dikhayi jayen? | 17 Dec | 17 Dec: nahi. **19 Dec: haan** — tasheeh ka marhala alag nazar aaye (pakka faisla #2) |
 | Kya app mein ek ikhtiyar ho ke muqasamat-ul-jadd sahibain ke qaul par bhi dekha ja sake? | 18 Dec (report) | *Intezar* |
 | Kya chacha (عم) aur chacha zad bhai ko app mein shamil kiya jaye? | 18 Dec (report) | *Intezar* |
-| Ibn Mas'ud ka button kin suraton mein zahir ho? (tajweez: jab koi waris «mahroom» — kafir/qatil — darj ho aur woh miyan/biwi ya maa ka hissa kam karta ho) | 19 Dec | *Intezar* |
+| Ibn Mas'ud ka button kin suraton mein zahir ho? (tajweez: jab koi waris «mahroom» — kafir/qatil — darj ho aur woh miyan/biwi ya maa ka hissa kam karta ho) | 19 Dec | **Manzoor** (19 Dec) — bana diya |
 
 ---
 

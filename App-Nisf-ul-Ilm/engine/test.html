@@ -74,6 +74,12 @@ header p.by{opacity:1!important;text-align:center}
 .byb2{display:inline-block;margin-top:4px;font-weight:700;color:#1f3c7a}
 html[data-ul=ur] .fbbox,html[data-ul=ur] .byb{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif}html[data-ul=ur] .fbbox p{font-size:20px;line-height:2}html[data-ul=ur] .fbbox button{font-size:22px;font-family:inherit}html[data-ul=ur] .byb{font-size:21px}
 .jamiaP{display:none}@media print{#printHead .jamiaP{display:block;text-align:center;font-weight:700;color:#14306b;margin:2px 0 4px}}
+.mahroom{margin:10px 0 4px;border:1px dashed #c9b27a;border-radius:10px;padding:4px 12px;background:#fffdf5}.mahroom summary{cursor:pointer;color:#7a5a00;font-weight:700;padding:4px 0}.mahroom .grid{margin-top:6px}
+.tktools .imbtn{background:#eef8f6;color:#14675c;border:1.5px solid #14675c;border-radius:8px;font-weight:700}.tktools .imbtn.on{background:#14675c;color:#fff}
+.mhnote{margin:8px 0;padding:6px 12px;background:#fffbea;border:1px solid #efd88a;border-radius:8px;color:#6b5410;font-size:14px}
+.imbox{margin:10px 0;padding:8px 12px;border:2px solid #14675c;border-radius:12px;background:#f4fbf9}.imbox h3{color:#14675c;margin:4px 0}.imwho{color:#14675c;font-weight:700;margin:4px 0}
+html[data-ul=ur] .mhnote{font-size:19px}html[data-ul=ur] .mahroom summary{font-size:21px}
+@media print{.mahroom,.imbox,.tktools .imbtn{display:none!important}}
 .tkhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px}.tkhead h3{margin:6px 0}.tktools{display:flex;flex-wrap:wrap;gap:6px}.tktools button{font-size:14px;padding:6px 10px}.tktools .pctbtn{background:#fff4ec;color:#b5541b;border:1.5px solid #b5541b;border-radius:8px;font-weight:700}.tktools .pctbtn.on{background:#b5541b;color:#fff}
 @media print{.tktools{display:none!important}}
 .tkrange{display:none;width:100%;margin:4px 0 2px;accent-color:#1f4fa8;height:22px;cursor:ew-resize}
@@ -163,6 +169,7 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
     <div id="printHead"><div class="bism" dir="rtl" lang="ar"><span class="b1">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span><span class="b2">نَحْمَدُهٗ وَنُصَلِّيْ عَلٰى رَسُوْلِهِ الْكَرِيْمِ ﷺ</span><span class="b3">﴿ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا ﴾ <small>(الإسراء: ٢٤)</small></span></div><div class="jamiaP">جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026 · Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026</div><h1 data-t="printTitle"></h1><p class="mut" data-t="asatiza"></p><p style="font-size:12px"><span data-t="by"></span></p><p id="printMeta"></p><p class="mut">✉️ <span class="mailtxt"></span></p></div>
     <p class="hint" data-t="relHint"></p>
     <div class="grid" id="form"></div>
+    <details class="mahroom" id="mahroom"><summary data-t="mhTitle"></summary><p class="mut" data-t="mhHint"></p><div class="grid" id="mform"></div></details>
     <div class="row">
       <label class="mut" style="display:none"><span data-t="lang"></span>: <select id="lang"><option value="ro">Roman Urdu</option><option value="ur">اردو</option><option value="en">English</option><option value="ar">العربية</option></select></label>
       <label class="mut"><span data-t="tarka"></span>: <input type="number" min="0" step="any" id="tarka"></label>
@@ -189,11 +196,11 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
   <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
 </main>
 
-<script src="engine.js?v=0.9.10"></script>
-<script src="masail-tests.js?v=0.9.10"></script>
-<script src="i18n.js?v=0.9.10"></script>
-<script src="takhti.js?v=0.9.10"></script>
-<script src="ahwal.js?v=0.9.10"></script>
+<script src="engine.js?v=0.9.11"></script>
+<script src="masail-tests.js?v=0.9.11"></script>
+<script src="i18n.js?v=0.9.11"></script>
+<script src="takhti.js?v=0.9.11"></script>
+<script src="ahwal.js?v=0.9.11"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 document.getElementById('ver').textContent = 'v' + E.version.split(' ')[0];
@@ -235,6 +242,9 @@ Object.keys(E.HEIRS).forEach(k => {
   const max = E.maxOf(k);
   form.insertAdjacentHTML('beforeend', `<label><span data-k="${k}"></span><input type="number" min="0" max="${max}" value="0" id="h_${k}"></label>`);
 });
+const MKEYS = ['ibn', 'bint', 'ibn_ibn', 'bint_ibn', 'akh', 'ukht', 'akh_ab', 'ukht_ab', 'akh_umm', 'ukht_umm'];
+MKEYS.forEach(k => document.getElementById('mform').insertAdjacentHTML('beforeend', `<label><span data-k="${k}"></span><input type="number" min="0" max="20" value="0" id="m_${k}"></label>`));
+function mahroomOf() { const m = {}; MKEYS.forEach(k => { const i = document.getElementById('m_' + k); let v = Math.floor(+i.value || 0); if (v < 0) { v = 0; i.value = 0; } if (v > 0) m[k] = v; }); return m; }
 function applyLang() {
   const lang = L(), rtl = lang === 'ur' || lang === 'ar';
   document.querySelectorAll('[data-k]').forEach(s => s.textContent = nm(s.dataset.k, lang));
@@ -250,7 +260,7 @@ function applyLang() {
   document.documentElement.setAttribute('data-ul', lang);
   if (lastH) calc();
 }
-let lastH = null, lastSvg = null, pctOn = false;   // Ustad sahib: feesad ka button
+let lastH = null, lastSvg = null, pctOn = false, imOn = false;   // imOn: Ibn Mas'ud ka button   // Ustad sahib: feesad ka button
 // tareekh aur waqt (fatwa ki tarah) — ishvi + hijri (umm-ul-qura, ek din ka farq mumkin)
 function withDate(txt, st) { const i = txt.indexOf('\n'); return i < 0 ? txt + '\n' + st.text : txt.slice(0, i) + '\n' + st.text + txt.slice(i); }
 function stamp(lang) {
@@ -286,7 +296,17 @@ function calc() {
   const why = g => bidi(g.why.map(w => (I.WHY[w] || {})[lang] || w).join(' · '));
   const step = s => { let x = (I.STEP[s.k] || {})[lang] || s.k; for (const [p, v] of Object.entries(s.p)) x = x.replace('{' + p + '}', p === 'heirs' ? v.map(k => nm(k, lang)).join('، ') : '<span class="ltr">' + v + '</span>'); return x; };
   const TK = window.MeeraasTakhti, tk = TK.build(r, h, lang, tarka, I.WHY, { pct: pctOn });
-  const tkHtml = tk.ok ? `<div class="tk"><div class="tkhead"><h3>📝 ${TK.W.takhti[lang]}</h3><span class="tktools"><button class="pctbtn${pctOn ? ' on' : ''}" onclick="pctOn = !pctOn; calc()">${pctOn ? TK.W.pctOff[lang] : TK.W.pctOn[lang]}</button> <button class="sec" onclick="document.getElementById('printTk').click()">${TK.W.printT[lang]}</button> <button class="sec" onclick="document.getElementById('png').click()">${TK.W.png[lang]}</button></span></div><div class="tkbox" id="tkbox">${tk.svg}</div><input type="range" class="tkrange" id="tkrange" min="0" value="0" aria-label="scroll"><p class="tkscroll" id="tkscroll">${{ro:"↔ Takhti ko dayen bayen scroll karein",ur:"↔ تختی کو دائیں بائیں سکرول کریں",en:"↔ Scroll the board left and right",ar:"↔ اسحب اللوح يميناً ويساراً"}[lang]}</p><p class="tkdate">${st.text}</p>
+  // Ustad sahib (19 Dec): Hazrat Ibn Mas'ud ka mazhab — button sirf tab jab mahroom waris kisi ka hissa kam kare; warna chhupa
+  const mh = mahroomOf(), mhKeys = Object.keys(mh);
+  const mC = ['ibn', 'bint', 'ibn_ibn', 'bint_ibn'].some(k => mh[k]), mS = ['akh', 'ukht', 'akh_ab', 'ukht_ab', 'akh_umm', 'ukht_umm'].reduce((a, k) => a + (mh[k] || 0), 0);
+  const rIM = mhKeys.length ? E.solve(h, { mChild: mC, mSib: mS }) : null;
+  const imDiff = !!(rIM && rIM.status === 'ok' && r.groups.some(g => { const x = rIM.groups.find(y => y.key === g.key); return !x || E.cmp(x.share, g.share) !== 0; }));
+  if (!imDiff) imOn = false;
+  const mhList = mhKeys.map(k => (mh[k] > 1 ? mh[k] + ' × ' : '') + nm(k, lang)).join('، ');
+  const tkIM = imDiff && imOn ? TK.build(rIM, h, lang, tarka, I.WHY, { pct: pctOn }) : null;
+  const imHtml = !mhKeys.length ? '' : `<div class="mhnote">⚖️ ${tr('mhNote', lang).replace('{x}', mhList)}${imDiff ? '' : ' ' + tr('mhSame', lang)}</div>` +
+    (tkIM && tkIM.ok ? `<div class="imbox"><h3>⚖️ ${tr('imHead', lang)}</h3><p class="mut">${tr('imNote', lang)}</p><p class="imwho">${tr('imWho', lang).replace('{x}', rIM.groups.filter(g => g.why.includes('mahroom_nuqsan')).map(g => nm(g.key, lang)).join(lang === 'ur' || lang === 'ar' ? ' اور ' : ' and '))}</p><div class="tkbox">${tkIM.svg}</div><ol class="easy">${tkIM.steps.map(s => '<li>' + s + '</li>').join('')}</ol></div>` : '');
+  const tkHtml = tk.ok ? `<div class="tk"><div class="tkhead"><h3>📝 ${TK.W.takhti[lang]}</h3><span class="tktools"><button class="pctbtn${pctOn ? ' on' : ''}" onclick="pctOn = !pctOn; calc()">${pctOn ? TK.W.pctOff[lang] : TK.W.pctOn[lang]}</button>${imDiff ? ` <button class="imbtn${imOn ? ' on' : ''}" onclick="imOn = !imOn; calc()">${tr(imOn ? 'imBtnOff' : 'imBtn', lang)}</button>` : ''} <button class="sec" onclick="document.getElementById('printTk').click()">${TK.W.printT[lang]}</button> <button class="sec" onclick="document.getElementById('png').click()">${TK.W.png[lang]}</button></span></div><div class="tkbox" id="tkbox">${tk.svg}</div><input type="range" class="tkrange" id="tkrange" min="0" value="0" aria-label="scroll"><p class="tkscroll" id="tkscroll">${{ro:"↔ Takhti ko dayen bayen scroll karein",ur:"↔ تختی کو دائیں بائیں سکرول کریں",en:"↔ Scroll the board left and right",ar:"↔ اسحب اللوح يميناً ويساراً"}[lang]}</p><p class="tkdate">${st.text}</p>${imHtml}
     <h3>🪜 ${TK.W.easy[lang]}</h3><ol class="easy">${tk.steps.map(s => '<li>' + s + '</li>').join('')}</ol>
     <h3>📜 ${TK.W.jawab[lang]}</h3><div class="jawab"><p class="jhead">${tk.answer.head}</p>${st.html}<p>${tk.answer.lead}</p><ul class="huq">${tk.answer.huq.map((s, i) => '<li' + (i === tk.answer.huq.length - 1 ? ' class="last"' : '') + '>' + s + '</li>').join('')}</ul>${tk.answer.note ? '<p class="mut">(' + tk.answer.note + ')</p>' : ''}
     <ol>${tk.answer.points.map(s => '<li>' + ((lang === 'ur' || lang === 'ar') ? s : s.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»\u200E')) + '</li>').join('')}</ol>${tk.answer.detail ? '<p class="mut">' + tk.answer.detail + '</p>' : ''}<p><b>${tk.answer.close}</b></p><p class="mut asa-j">🏫 ${tr('jamia', lang)}<br>📖 ${tr('asatiza', lang)}</p>
@@ -326,6 +346,7 @@ document.getElementById('lang').addEventListener('change', markLang); markLang()
 document.getElementById('reset').onclick = () => {
   Object.keys(E.HEIRS).forEach(k => document.getElementById('h_' + k).value = 0);
   document.getElementById('tarka').value = '';
+  MKEYS.forEach(k => document.getElementById('m_' + k).value = 0); imOn = false;
   document.getElementById('out').innerHTML = '';
   document.getElementById('print').disabled = true;
   document.getElementById('png').disabled = document.getElementById('printTk').disabled = true;
