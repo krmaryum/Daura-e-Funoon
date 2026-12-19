@@ -22,7 +22,7 @@ Is file mein Ustaz sahib ke paigham hoo-ba-hoo nahi, sirf un ka khulasa likha ga
 | # | Faisla | Kab / kis ne |
 |---|---|---|
 | 1 | App **Hanafi** hai: Al-Siraji, aur ikhtilafi masail mein Imam Abu Hanifa ka qaul. Misal ke taur par, dada haqiqi aur allati bhai behnon ko mahjoob karta hai. | Shuru se |
-| 2 | Takhti (board) par **sirf aakhri masla** aaye. Tasheeh/zarb ki do qataren nahi hongi; zarb ka zikr neeche chhoti line mein hoga. | Ustaz sahib, 17 Dec |
+| 2 | **Tasheeh ka marhala alag nazar aaye:** «میت» ke oopar «6 تصحیح 12»، awl ho to «12 عول 15 تصحیح 45». Neeche pehle asl masle ke hisse, phir alag satar jis ke shuru mein «تصحیح» aur har waris ke neeche us ka tasheeh wala adad. Tasheeh ka lafz aur adad halke mukhtalif (jamni) rang mein. *(17 Dec ki hidayat «sirf aakhri masla» ki jagah ab yeh hai.)* | Ustaz sahib, 19 Dec |
 | 3 | «میــت» ki lakeer kitab wali ho. Masle ka adad us ke shuru (dayen) hisse ke **oopar** ho. Radd/awl mein asl adad dayen aur baad wala bayen ho. | Ustaz sahib, 18 Dec |
 | 4 | Waris ke neeche sirf us ka hissa likha jaye, «+ رد» nahi. «سدس (1/6)» ek hi satar mein ho. | Ustaz sahib, 18 Dec |
 | 5 | Kai waris hon to font chhota nahi hoga. Takhti scroll hogi aur scroll ki patti saaf nazar aayegi. | Ustaz sahib, 18 Dec |
@@ -30,7 +30,11 @@ Is file mein Ustaz sahib ke paigham hoo-ba-hoo nahi, sirf un ka khulasa likha ga
 | 7 | Asatiza ke naam is tarteeb se aayen: pehle مولانا محمد زہیر روحانی بازی, phir مولانا ڈاکٹر عابد جمشید. Banane wale ka naam un ke **neeche** aaye. | Asatiza ki ijazat, 17 Dec |
 | 8 | Fonts: Urdu ke liye **Jameel Noori Nastaleeq**, Arabic ke liye **Al Qalam Quran Majeed Web**. | 17 Dec |
 | 9 | App ka code "All rights reserved" hai. Doosri apps ka code ya design copy nahi kiya jata. | 17 Dec |
-| 10 | Yeh taleemi madad hai, **fatwa nahi**. | Shuru se |
+| 10 | Yeh taleemi madad hai, **fatwa nahi** — «لہٰذا مفتی حضرات سے تصدیق کے بعد اس پر عمل کریں۔» | Shuru se · ibarat Ustaz sahib, 19 Dec |
+| 11 | Do ya zyada jaddat (ya akhyafi): un ke neeche ek lakeer, phir «سدس (1/6)» aur «ایک ہی سدس ان سب میں تقسیم کیا جائے گا». Lafz «(مل کر)» nahi. | Ustaz sahib, 19 Dec |
+| 12 | Takhti ki tasveer **JPG** mein (WhatsApp mein khud nazar aati hai). | Ustaz sahib, 19 Dec |
+| 13 | Raye ke liye sirf **ek** button: «ایپ کی بہتری کے لیے اپنی رائے دیجیے», saath jumla «… آپ کی رائے ہمارے لیے نہایت قیمتی اور اہم ہے۔» | Ustaz sahib, 19 Dec |
+| 14 | Maqsad: dekhne wale ko ek hi nazar mein poora masla samajh aa jaye; mobile/computer se nawaqif shakhs bhi foran seekh le. Jo tabdeeli pecheedgi barhaye, use baad mein hataya ja sakta hai. | Ustaz sahib, 19 Dec |
 
 ---
 
@@ -117,8 +121,24 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - **Dost ki raye:** ek doosri app (Sahm) se muqable ke liye sheet banai gayi. Us app ka code nahi dekha gaya, sirf us ke jawab milaye jate hain.
 - **Walidain ki dua** lagayi: ﴿ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا ﴾ (الإسراء: ٢٤). Yeh bismillah aur durood ke neeche hai, aur tarjuma chuni hui zaban mein aata hai.
 
-### 19 Dec
-- Ustaz sahib ki nayi hidayat: *(yahan darj hongi)*
+### 19 Dec: Ustaz sahib ki teesri hidayat
+
+| # | Hidayat | Kya kiya gaya |
+|---|---|---|
+| 1 | Tasveer PNG ki jagah **JPG** | Button «تختی تصویر (JPG)» — `.jpg` file |
+| 2 | 2+ naniyan/dadiyan: neeche lakeer, «سدس (1/6)» aur «ایک ہی سدس ان سب میں تقسیم کیا جائے گا» | Lagaya; akhyafi ke liye «ایک ہی ثلث ان سب میں برابر تقسیم کیا جائے گا» |
+| 3 | Tasheeh ka marhala alag: oopar «6 تصحیح 12», neeche asl hisse, phir «تصحیح» wali satar, halka alag rang | Lagaya — awl/radd ke saath bhi («12 عول 15 تصحیح 45»), miyan/biwi ke radd mein «8 تصحیح 40» |
+| 4 | Lafz «(مل کر)» khatam | Takhti, qadam aur jawab — har jagah se hataya («کل 16 حصے») |
+| 5 | Fatwa wala jumla behtar | «(یہ تعلیمی جواب ہے، فتویٰ نہیں — لہٰذا مفتی حضرات سے تصدیق کے بعد اس پر عمل کریں۔)» |
+| 6 | Misal 33 mein awl aur tasheeh dono «میت» ke oopar | «12 عول 15 تصحیح 45» + dono satrein |
+| 7 | Banane wale ka naam alag aur wazeh | Header mein alag sunehri kinare wala badge, beech mein |
+| 8 | «رائے / غلطی بتائیں» ki jagah ek hi button + jumla | Neeche alag dabba: jumla + bara button «ایپ کی بہتری کے لیے اپنی رائے دیجیے»; header aur doosri jagah ke links hataye |
+
+- Kitab ke 103 masail ka hal (PDF) naye andaaz (tasheeh ki satar) ke saath dobara banaya.
+- Chhoti durusti: «میت» ki lakeer ke SVG path mein ek ghalti (browser console error) theek ki.
+
+### Agli hidayat
+- *(yahan darj hongi)*
 
 ---
 
@@ -126,7 +146,7 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 | Sawal | Kab poochha | Jawab |
 |---|---|---|
-| Kya kitab ki tarah tasheeh ki do qataren dikhayi jayen? | 17 Dec | **Nahi**, board par sirf aakhri masla (pakka faisla #2) |
+| Kya kitab ki tarah tasheeh ki do qataren dikhayi jayen? | 17 Dec | 17 Dec: nahi. **19 Dec: haan** — tasheeh ka marhala alag nazar aaye (pakka faisla #2) |
 | Kya app mein ek ikhtiyar ho ke muqasamat-ul-jadd sahibain ke qaul par bhi dekha ja sake? | 18 Dec (report) | *Intezar* |
 | Kya chacha (عم) aur chacha zad bhai ko app mein shamil kiya jaye? | 18 Dec (report) | *Intezar* |
 

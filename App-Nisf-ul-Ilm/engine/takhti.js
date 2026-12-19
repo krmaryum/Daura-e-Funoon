@@ -54,7 +54,7 @@
     '1/6': { ro: 'Suddus', ur: 'سدس', en: 'sixth', ar: 'السدس' }
   };
   // «میــت» ka lamba khat — Sirajee Tamaam Sawalaat (kitab) se, 536 × 20
-  const MAYYIT_D = 'M 509.79 7.27 C 509.73 7.61 509.66 7.93 509.57 8.25 C 509.59 8.32 509.59 8.40 509.57 8.49 C 509.55 8.63 509.47 8.77 509.37 8.91 C 509.06 9.81 508.63 10.65 508.09 11.40 C 509.49 11.43 511.26 11.57 512.64 11.27 C 514.28 10.92 515.73 10.30 517.07 9.47 C 517.62 9.10 518.13 8.67 518.56 8.14 C 519.00 7.61 519.45 7.22 520.03 6.91 C 521.04 6.39 521.94 6.61 522.79 7.63 C 523.24 8.24 523.68 8.42 524.06 8.16 C 524.46 7.85 524.80 7.54 525.11 7.17 C 525.89 6.33 526.71 5.49 527.49 4.64 C 528.27 3.80 529.26 3.13 530.39 2.69 C 530.75 2.28 531.11 1.88 531.43 1.47 C 531.75 1.05 532.11 0.65 532.52 0.25 C 532.70 0.05 532.95 -0.04 533.18 0.00 C 533.41 0.04 533.67 0.19 533.94 0.48 C 534.38 0.94 534.81 1.41 535.19 1.91 C 535.52 2.40 535.79 2.97 535.90 3.61 C 535.98 3.96 535.95 4.33 535.89 4.65 C 535.84 4.93 535.74 5.19 535.60 5.45 C 535.25 6.00 534.92 6.50 534.54 7.00 C 534.10 7.53 533.65 7.92 533.20 8.26 C 532.76 8.60 532.29 8.56 531.75 8.17 C 531.02 7.75 530.37 7.48 529.69 7.30 C 529.01 7.12 528.18 7.24 527.30 7.60 C 526.62 7.94 525.90 8.47 525.16 9.13 C 524.41 9.79 523.70 10.32 523.00 10.71 C 521.85 11.29 520.88 11.15 520.11 10.20 C 519.75 9.84 519.43 9.78 519.05 10.04 C 518.68 10.25 518.40 10.48 518.12 10.67 C 517.23 11.35 516.33 12.08 515.38 12.84 C 514.42 13.61 513.39 14.03 512.34 14.11 L 512.34 14.11 C 511.47 14.18 510.58 14.10 509.73 13.84 C 508.96 13.57 507.74 13.01 506.89 12.76 C 506.43 13.18 505.93 13.58 505.37 13.94 C 502.90 15.52 500.38 16.64 497.87 17.29 C 492.32 18.74 486.54 19.62 480.53 19.95 C 474.52 20.23 27.82 20.32 22.36 20.27 C 18.96 20.27 15.66 20.13 12.44 19.85 C 9.23 19.57 6.29 19.11 3.68 18.41 C 1.02 17.71 -0.23 16.03 0.00 13.33 C 0.19 12.07 0.51 11.47 1.02 11.61 C 1.49 11.70 2.38 11.89 3.63 12.17 C 8.39 13.33 13.23 14.03 18.12 14.36 C 23.02 14.68 468.93 14.82 473.78 14.87 C 478.72 14.92 483.70 14.73 488.78 14.31 C 493.86 13.89 498.70 12.91 503.32 11.47 C 504.57 11.09 505.69 10.58 506.72 9.98 C 507.74 9.32 508.58 8.39 509.23 7.18 C 509.42 6.81 509.56 6.67 509.70 6.76 C 509.84 6.81 509.84 6.99 509.79 7.27 H  Z';
+  const MAYYIT_D = 'M 509.79 7.27 C 509.73 7.61 509.66 7.93 509.57 8.25 C 509.59 8.32 509.59 8.40 509.57 8.49 C 509.55 8.63 509.47 8.77 509.37 8.91 C 509.06 9.81 508.63 10.65 508.09 11.40 C 509.49 11.43 511.26 11.57 512.64 11.27 C 514.28 10.92 515.73 10.30 517.07 9.47 C 517.62 9.10 518.13 8.67 518.56 8.14 C 519.00 7.61 519.45 7.22 520.03 6.91 C 521.04 6.39 521.94 6.61 522.79 7.63 C 523.24 8.24 523.68 8.42 524.06 8.16 C 524.46 7.85 524.80 7.54 525.11 7.17 C 525.89 6.33 526.71 5.49 527.49 4.64 C 528.27 3.80 529.26 3.13 530.39 2.69 C 530.75 2.28 531.11 1.88 531.43 1.47 C 531.75 1.05 532.11 0.65 532.52 0.25 C 532.70 0.05 532.95 -0.04 533.18 0.00 C 533.41 0.04 533.67 0.19 533.94 0.48 C 534.38 0.94 534.81 1.41 535.19 1.91 C 535.52 2.40 535.79 2.97 535.90 3.61 C 535.98 3.96 535.95 4.33 535.89 4.65 C 535.84 4.93 535.74 5.19 535.60 5.45 C 535.25 6.00 534.92 6.50 534.54 7.00 C 534.10 7.53 533.65 7.92 533.20 8.26 C 532.76 8.60 532.29 8.56 531.75 8.17 C 531.02 7.75 530.37 7.48 529.69 7.30 C 529.01 7.12 528.18 7.24 527.30 7.60 C 526.62 7.94 525.90 8.47 525.16 9.13 C 524.41 9.79 523.70 10.32 523.00 10.71 C 521.85 11.29 520.88 11.15 520.11 10.20 C 519.75 9.84 519.43 9.78 519.05 10.04 C 518.68 10.25 518.40 10.48 518.12 10.67 C 517.23 11.35 516.33 12.08 515.38 12.84 C 514.42 13.61 513.39 14.03 512.34 14.11 L 512.34 14.11 C 511.47 14.18 510.58 14.10 509.73 13.84 C 508.96 13.57 507.74 13.01 506.89 12.76 C 506.43 13.18 505.93 13.58 505.37 13.94 C 502.90 15.52 500.38 16.64 497.87 17.29 C 492.32 18.74 486.54 19.62 480.53 19.95 C 474.52 20.23 27.82 20.32 22.36 20.27 C 18.96 20.27 15.66 20.13 12.44 19.85 C 9.23 19.57 6.29 19.11 3.68 18.41 C 1.02 17.71 -0.23 16.03 0.00 13.33 C 0.19 12.07 0.51 11.47 1.02 11.61 C 1.49 11.70 2.38 11.89 3.63 12.17 C 8.39 13.33 13.23 14.03 18.12 14.36 C 23.02 14.68 468.93 14.82 473.78 14.87 C 478.72 14.92 483.70 14.73 488.78 14.31 C 493.86 13.89 498.70 12.91 503.32 11.47 C 504.57 11.09 505.69 10.58 506.72 9.98 C 507.74 9.32 508.58 8.39 509.23 7.18 C 509.42 6.81 509.56 6.67 509.70 6.76 C 509.84 6.81 509.84 6.99 509.79 7.27 Z';
   const W = {
     blocked:  { ro: 'Mahjoob', ur: 'محجوب', en: 'excluded', ar: 'محجوب' },
     arham:    { ro: 'Zawil arham', ur: 'ذوی الارحام', en: 'distant kindred', ar: 'ذوو الأرحام' },
@@ -90,10 +90,13 @@
     awl:      { ro: 'awl', ur: 'عول', en: 'ʿawl', ar: 'عول' },
     takhti:   { ro: "Soorat-e-mas'ala", ur: 'صورتِ مسئلہ', en: 'The problem (board)', ar: 'صورة المسألة' },
     easy:     { ro: 'Masla kaise hal kiya gaya — mukammal tafseel dekhiye', ur: 'مسئلہ کیسے حل کیا گیا — مکمل تفصیل دیکھیے', en: 'How the problem was solved — see the full details', ar: 'كيف حُلّت المسألة — التفصيل الكامل' },
-    png:      { ro: '🖼️ Takhti tasveer (PNG)', ur: '🖼️ تختی تصویر (PNG)', en: '🖼️ Board image (PNG)', ar: '🖼️ صورة السبورة (PNG)' },
+    png:      { ro: '🖼️ Takhti tasveer (JPG)', ur: '🖼️ تختی تصویر (JPG)', en: '🖼️ Board image (JPG)', ar: '🖼️ صورة السبورة (JPG)' },
     thKul:    { ro: 'Sulus-ul-kul', ur: 'ثلث الکل', en: 'third of the whole', ar: 'ثلث الكل' },
     thBaqi:   { ro: 'Sulus-e-baqi', ur: 'ثلثِ باقی', en: 'third of the rest', ar: 'ثلث الباقي' },
-    together: { ro: ' (mil kar)', ur: ' (مل کر)', en: ' (together)', ar: ' (مشتركاً)' },
+    together: { ro: '', ur: '', en: '', ar: '' },   // Ustad sahib (19 Dec): «(مل کر)» ki zaroorat nahi
+    tas:      { ro: 'Tasheeh', ur: 'تصحیح', en: 'Corrected', ar: 'تصحيح' },
+    akOne:    { ro: 'Ek hi {n} in sab mein taqseem kiya jayega', ur: 'ایک ہی {n} ان سب میں تقسیم کیا جائے گا', en: 'One {n} is shared among them all', ar: 'يُقسم {n} واحد بينهم جميعاً' },
+    akOneEq:  { ro: 'Ek hi {n} in sab mein barabar taqseem kiya jayega', ur: 'ایک ہی {n} ان سب میں برابر تقسیم کیا جائے گا', en: 'One {n} is shared equally among them all', ar: 'يُقسم {n} واحد بينهم بالسوية' },
     jawab:    { ro: 'Jawab — fatwa ke andaaz mein masle ki mukammal tafseelat (mufti hazraat ke liye)', ur: 'جواب — فتویٰ کے انداز میں مسئلے کی مکمل تفصیلات (مفتی حضرات کے لیے)', en: 'Answer — full details in fatwa style (for muftis)', ar: 'الجواب — تفاصيل المسألة كاملة على طريقة الفتوى (للسادة المفتين)' },
     copyJ:    { ro: '📋 Jawab copy karein', ur: '📋 جواب کاپی کریں', en: '📋 Copy answer', ar: '📋 نسخ الجواب' },
     copied:   { ro: '✓ Copy ho gaya', ur: '✓ کاپی ہو گیا', en: '✓ Copied', ar: '✓ تم النسخ' },
@@ -106,7 +109,7 @@
     blockedA: { ro: '{h} ko kuch nahi milega (zawil arham) — {why}', ur: '{h} کو کچھ نہیں ملے گا (ذوی الارحام) — {why}', en: '{h} gets nothing (distant kindred) — {why}', ar: '{h} لا يرث (من ذوي الأرحام) — {why}' },
     blocked: { ro: '{h} ko kuch nahi milega (mahjoob) — {why}', ur: '{h} کو کچھ نہیں ملے گا (محجوب) — {why}', en: '{h} gets nothing (excluded) — {why}', ar: '{h} لا يرث (محجوب) — {why}' },
     furz:    { ro: '{h} ka hissa: {n} ({f})', ur: '{h} کا حصہ: {n} ({f})', en: "{h}'s share: {n} ({f})", ar: 'نصيب {h}: {n} ({f})' },
-    akh:     { ro: '{h}: {n} ({f}) — mil kar, sab barabar', ur: '{h}: {n} ({f}) — مل کر، سب برابر', en: '{h}: {n} ({f}) together — all equally', ar: '{h}: {n} ({f}) بالتساوي — الذكر كالأنثى' },
+    akh:     { ro: '{h}: {n} ({f}) — ek hi {n} in sab mein barabar taqseem hoga', ur: '{h}: {n} ({f}) — ایک ہی {n} ان سب میں برابر تقسیم ہوگا', en: '{h}: {n} ({f}) together — all equally', ar: '{h}: {n} ({f}) بالتساوي — الذكر كالأنثى' },
     both:    { ro: '{h}: Suddus (1/6) — aur jo bache woh bhi (asaba)', ur: '{h}: سدس (1/6) — اور جو بچے وہ بھی (عصبہ)', en: '{h}: one-sixth (1/6) — plus whatever is left (residue)', ar: '{h}: السدس فرضاً والباقي تعصيباً' },
     asaba:   { ro: '{h}: koi muqarrar hissa nahi — jo bache woh lega (asaba)', ur: '{h}: کوئی مقررہ حصہ نہیں — جو بچے وہ لے گا (عصبہ)', en: '{h}: no fixed share — takes what is left (residuary)', ar: '{h}: لا فرض له — يأخذ الباقي (عصبة)' },
     bilghair:{ ro: '{h}: larke (bhai ya neeche wale ladke) ke saath asaba bil-ghair — larke ko 2 hisse, larki ko 1 hissa', ur: '{h}: لڑکے (بھائی یا نیچے والے لڑکے) کے ساتھ عصبہ بالغیر — لڑکے کو 2 حصے، لڑکی کو 1 حصہ', en: '{h}: residuary through a male (her brother or a lower boy) — a male gets 2 parts, a female 1 part', ar: '{h}: عصبة بالغير — للذكر مثل حظ الأنثيين' },
@@ -134,7 +137,7 @@
                ar: ['أولاً: مؤنة التجهيز والتكفين', 'ثم: تُقضى ديونه كلها', 'ثم: تُنفَّذ وصيته الجائزة من ثلث ما بقي (1/3)', 'وأخيرًا: تُقسم بقية التركة (المنقولة وغير المنقولة) على {F} سهمًا متساوية:'] },
     jOne:    { ro: '{h} ko {n} {v}{of} — yaani kul tarke ka {f}.', ur: '{h} کو{of} {n} {v} — یعنی کل ترکہ کا {f}۔', en: '{h} receives {n}{of} — that is {f} of the whole estate.', ar: 'لـ{h} {n}{of} — أي {f} من التركة.' },
     jOf:     { ro: ' kul {F} hisson mein se', ur: ' کل {F} حصوں میں سے', en: ' out of {F} shares', ar: ' من {F} أسهم' },
-    jMany:   { ro: '{h} ko mil kar {n} {v}{of} — har ek ko {e}, yaani kul tarke ka {f}.', ur: '{h} کو{of} مل کر {n} {v} — ہر ایک کو {e}، یعنی کل ترکہ کا {f}۔', en: '{h} receive {n} together{of} — {e} each, that is {f} of the whole estate each.', ar: 'لـ{h} {n} مجتمعين{of} — لكلٍّ {e}، أي {f} من التركة.' },
+    jMany:   { ro: '{h} ko kul {n} {v}{of} — har ek ko {e}, yaani kul tarke ka {f}.', ur: '{h} کو{of} کل {n} {v} — ہر ایک کو {e}، یعنی کل ترکہ کا {f}۔', en: '{h} receive {n} together{of} — {e} each, that is {f} of the whole estate each.', ar: 'لـ{h} {n} مجتمعين{of} — لكلٍّ {e}، أي {f} من التركة.' },
     // Ustad sahib (18 Dec): jab ek hi waris (asaba) sara maal le — alag, bamuhavara jumle
     jHuqAll1:{ ro: 'Aakhir mein: baqi tamam tarka (manqoola aur ghair-manqoola) {h} ko milega.', ur: 'آخر میں: باقی تمام ترکہ (منقولہ و غیر منقولہ) {h} کو ملے گا۔', en: 'Finally: the whole remaining estate (movable and immovable) goes to the {h}.', ar: 'وأخيرًا: تكون بقية التركة كلها (المنقولة وغير المنقولة) لـ{h}.' },
     jHuqAllN:{ ro: 'Aakhir mein: baqi tamam tarka (manqoola aur ghair-manqoola) {h} mein barabar barabar taqseem kiya jaye.', ur: 'آخر میں: باقی تمام ترکہ (منقولہ و غیر منقولہ) {h} میں برابر برابر تقسیم کیا جائے۔', en: 'Finally: the whole remaining estate (movable and immovable) is divided equally among the {h}.', ar: 'وأخيرًا: تُقسم بقية التركة كلها بين {h} بالسوية.' },
@@ -143,12 +146,12 @@
     jArham:  { ro: '{h} ko kuch nahi milega (zawil arham).', ur: '{h} کو کچھ نہیں ملے گا (ذوی الارحام)۔', en: '{h} receives nothing (distant kindred).', ar: 'لا شيء لـ{h} (من ذوي الأرحام).' },
     jNone:   { ro: '{h} ko kuch nahi milega (mahjoob).', ur: '{h} کو کچھ نہیں ملے گا (محجوب)۔', en: '{h} receives nothing (excluded).', ar: 'لا شيء لـ{h} (محجوب).' },
     jPct1:   { ro: '(Feesad: {p})', ur: '(فیصد: {p})', en: '(Percent: {p})', ar: '(النسبة: {p})' },
-    jPctN:   { ro: '(Feesad: mil kar {p}, har ek {e})', ur: '(فیصد: مل کر {p}، ہر ایک {e})', en: '(Percent: {p} together, {e} each)', ar: '(النسبة: {p} مجتمعين، لكلٍّ {e})' },
+    jPctN:   { ro: '(Feesad: kul {p}, har ek {e})', ur: '(فیصد: کل {p}، ہر ایک {e})', en: '(Percent: {p} together, {e} each)', ar: '(النسبة: {p} مجتمعين، لكلٍّ {e})' },
     jWhy:    { ro: 'Wajah: {w}.', ur: 'وجہ: {w}۔', en: 'Reason: {w}.', ar: 'السبب: {w}.' },
     jAmt:    { ro: 'Raqam: {a}.', ur: 'رقم: {a}۔', en: 'Amount: {a}.', ar: 'المبلغ: {a}.' },
     jDet:    { ro: 'Tafseel', ur: 'تفصیل', en: 'Details', ar: 'التفصيل' },
     jTot:    { ro: 'Kul', ur: 'کل', en: 'Total', ar: 'المجموع' },
-    jClose:  { ro: 'Wallahu a\'lam bis-sawab. (Yeh taleemi jawab hai, fatwa nahi — amal se pehle mufti sahib se tasdeeq karein.)', ur: 'واللہ اعلم بالصواب۔ (یہ تعلیمی جواب ہے، فتویٰ نہیں — عمل سے پہلے مفتی صاحب سے تصدیق کریں۔)', en: 'And Allah knows best. (This is an educational answer, not a fatwa — confirm with a mufti before acting.)', ar: 'والله أعلم بالصواب. (جواب تعليمي وليس فتوى — يُراجَع المفتي قبل العمل.)' },
+    jClose:  { ro: 'Wallahu a\'lam bis-sawab. (Yeh taleemi jawab hai, fatwa nahi — lihaza mufti hazraat se tasdeeq ke baad is par amal karein.)', ur: 'واللہ اعلم بالصواب۔ (یہ تعلیمی جواب ہے، فتویٰ نہیں — لہٰذا مفتی حضرات سے تصدیق کے بعد اس پر عمل کریں۔)', en: 'And Allah knows best. (This is an educational answer, not a fatwa — so act on it only after confirming with the muftis.)', ar: 'والله أعلم بالصواب. (جواب تعليمي وليس فتوى — فلا يُعمل به إلا بعد مراجعة أهل الفتوى.)' },
     people:  { ro: '{n} afraad', ur: '{n} افراد', en: '{n} people', ar: '{n}' }
   };
 
@@ -258,6 +261,14 @@
     // Ustad sahib ki hidayat (17 Dec): zarb wali do qataarein nahi — board par sirf aakhri masla, zarb ka zikr chhoti line mein
     const heads = [multiStep ? String(F) : head1];
     const rtl = RTL(lang);
+    // Ustad sahib (19 Dec): tasheeh ka marhala alag nazar aaye — «میت» ke oopar «6 تصحیح 12»، neeche asl hisse aur phir «تصحیح» wali alag satar (halka mukhtalif rang)
+    const spG = raddSpouse ? cols.find(g => (g.key === 'zauj' || g.key === 'zauja') && g.kind !== 'blocked') : null;
+    const spB = spG && spG.furz ? spG.furz.d : 0, spV = spB ? val(spG.furz) * spB : 0;
+    const tasSp = !!(spB && Number.isInteger(spV) && F !== spB && F % spB === 0);
+    const hasTas = (showZarb && !asabaOnly) || tasSp;
+    const TC = '#7b3aa6';
+    const labW = hasTas ? (rtl ? 70 : 96) : 0;
+    const grpAK = AK.length > 1;
     // Ustad sahib (18 Dec): «سدس (1/6)» ek satar mein; «+ رد» nahi — sirf hissa
     const haalTk = g => {
       const n = f => ' (\u2066' + f + '\u2069)';
@@ -275,9 +286,14 @@
     // Ustad sahib (18 Dec): font chhota nahi — har khane ki chaurai us ke lafz ke mutabiq; zyada waris hon to takhti scroll ho
     const cw = cols.map((g, i) => Math.max(92, Math.max(names[i].length * (rtl ? 11 : 9.6), haals[i].length * (rtl ? 9.6 : 8.4)) + 22));
     const tot = cw.reduce((a, b) => a + b, 0), pad = 34;
-    const Wd = Math.max(rtl ? 400 : 420, tot + 2 * pad), mx = (Wd - tot) / 2;
+    const HP = asabaOnly ? [{ t: String(B0) }] : radd1 ? [{ t: String(F) }]
+      : tasSp ? [{ t: String(spB) }, { t: W.tas[lang], w: 1, c: TC }, { t: String(F), c: TC }]
+      : hasTas ? [{ t: String(B0) }].concat(awl ? [{ t: W.awl[lang], w: 1 }, { t: String(r.awlBase) }] : raddPlain ? [{ t: W.radd[lang], w: 1 }, { t: String(C) }] : [], [{ t: W.tas[lang], w: 1, c: TC }, { t: String(F), c: TC }])
+      : multiStep ? [{ t: String(F) }] : awl ? [{ t: String(B0) }, { t: W.awl[lang], w: 1 }, { t: String(r.awlBase) }] : raddPlain ? [{ t: String(B0) }, { t: W.radd[lang], w: 1 }, { t: String(C) }] : [{ t: String(B0) }];
+    const hpW = HP.reduce((a, p) => a + (p.w ? p.t.length * 10 + 2 : p.t.length * 18) + 10, 0);
+    const Wd = Math.max(rtl ? 400 : 420, tot + 2 * pad + labW, hpW + 90, grpAK ? 340 : 0), mx = (Wd - labW - tot) / 2;
     const cOff = cw.map((w, i) => cw.slice(0, i).reduce((a, b) => a + b, 0) + w / 2);
-    const cx = i => rtl ? Wd - mx - cOff[i] : mx + cOff[i];
+    const cx = i => rtl ? Wd - labW - mx - cOff[i] : labW + mx + cOff[i];
     const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
     const font = "'Noto Naskh Arabic','Segoe UI','Segoe Print',system-ui,sans-serif";
     // khari kasr: oopar chhota adad, beech mein lakeer, neeche chhota adad
@@ -287,14 +303,13 @@
         `<line x1="${x - w / 2}" y1="${y0 + 6}" x2="${x + w / 2}" y2="${y0 + 6}" stroke="${col}" stroke-width="1.8"/>` +
         `<text x="${x}" y="${y0 + 24}" font-size="17" font-weight="700" text-anchor="middle" fill="${col}" direction="ltr">${esc(b)}</text>`; };
     let y = 20, o = '';
-    const headParts = radd1 ? [String(F)] : multiStep ? [String(F)] : asabaOnly ? [String(B0)] : awl ? [String(B0), W.awl[lang], String(r.awlBase)] : raddPlain ? [String(B0), W.radd[lang], String(C)] : [String(B0)];
     const L0 = Math.max(18, Math.min(mx - 6, 40)), L1 = Wd - L0;
     if (rtl) {
       // Ustad sahib (18 Dec): kitab wala «میــت»; masle ka adad us ke shuru (dayen) hisse ke OOPAR; radd/awl: asl adad dayen, baad wala bayen
       y += 34; let xr = L1 - 22;
-      headParts.forEach((t, i) => { const isW = i === 1, fs = isW ? 22 : 30;
-        o += `<text x="${xr}" y="${y}" font-size="${fs}" font-weight="700" text-anchor="end" direction="ltr">${esc(t)}</text>`;
-        xr -= (isW ? t.length * 10 + 2 : t.length * 18) + 10; });
+      HP.forEach(p => { const fs = p.w ? 22 : 30;
+        o += `<text x="${xr}" y="${y}" font-size="${fs}" font-weight="700" text-anchor="end" direction="ltr"${p.c ? ` fill="${p.c}"` : ''}>${esc(p.t)}</text>`;
+        xr -= (p.w ? p.t.length * 10 + 2 : p.t.length * 18) + 10; });
       y += 8; const sc = 1.25, Wt = (L1 - L0) / sc, sx = Math.max(0.05, (Wt - 106) / 430);
       const top = y - 2;
       o += `<defs><path id="mtP" d="${MAYYIT_D}"/><clipPath id="mtA" clipPathUnits="userSpaceOnUse"><rect x="-5" y="-5" width="35" height="35"/></clipPath><clipPath id="mtB" clipPathUnits="userSpaceOnUse"><rect x="29.5" y="-5" width="431" height="35"/></clipPath><clipPath id="mtC" clipPathUnits="userSpaceOnUse"><rect x="460" y="-5" width="90" height="35"/></clipPath></defs>`;
@@ -304,16 +319,31 @@
         `<g transform="translate(${Wt - 536} 0)"><use href="#mtP" clip-path="url(#mtC)"/></g></g>`;
       y += 20 * sc;
     } else {
-      const h = headParts.length === 3 ? headParts[0] + ' ⁨' + headParts[1] + '⁩ ' + headParts[2] : headParts[0];
-      y += 38; o += `<text x="${Wd / 2}" y="${y}" font-size="30" font-weight="700" text-anchor="middle" direction="ltr">${esc(h)}</text>`;
+      y += 38; o += `<text x="${Wd / 2}" y="${y}" font-size="30" font-weight="700" text-anchor="middle" direction="ltr">` + HP.map(p => `<tspan${p.c ? ` fill="${p.c}"` : ''}${p.w ? ' font-size="22"' : ''}>${esc(p.t)} </tspan>`).join('') + `</text>`;
       y += 26; const lab = W.mayyit[lang], lw = lab.length * 11 + 14;
       o += `<path d="M ${L0 + lw} ${y - 8} Q ${(L0 + L1) / 2} ${y + 14} ${L1} ${y - 8}" fill="none" stroke="#1f4fa8" stroke-width="2.5" stroke-linecap="round"/>`;
       o += `<text x="${L0}" y="${y - 2}" font-size="20" font-weight="700" text-anchor="start" fill="#1f4fa8">${esc(lab)}</text>`;
     }
     y += rtl ? 26 : 34; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="19" font-weight="700" text-anchor="middle">${esc(names[i])}</text>`);
-    y += 28; cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="${rtl ? 18 : 16}" text-anchor="middle" fill="${g.kind === 'blocked' ? '#a8443a' : '#2e7d4f'}">${esc(haals[i])}</text>`);
+    const yNames = y;
+    y += 28; cols.forEach((g, i) => { if (grpAK && isAK(g)) return; o += `<text x="${cx(i)}" y="${y}" font-size="${rtl ? 18 : 16}" text-anchor="middle" fill="${g.kind === 'blocked' ? '#a8443a' : '#2e7d4f'}">${esc(haals[i])}</text>`; });
+    // Ustad sahib (19 Dec): do ya zyada naniyan/dadiyan (ya akhyafi) — un ke neeche lakeer, phir «سدس (1/6)» aur «ایک ہی سدس ان سب میں تقسیم کیا جائے گا»
+    if (grpAK) {
+      const ii = cols.map((g, i) => isAK(g) ? i : -1).filter(i => i >= 0);
+      const gL = Math.min(...ii.map(i => cx(i) - cw[i] / 2)) + 10, gR = Math.max(...ii.map(i => cx(i) + cw[i] / 2)) - 10, gC = (gL + gR) / 2;
+      o += `<line x1="${gL}" y1="${yNames + 10}" x2="${gR}" y2="${yNames + 10}" stroke="#2e7d4f" stroke-width="2"/>`;
+      o += `<text x="${gC}" y="${y}" font-size="${rtl ? 18 : 16}" text-anchor="middle" fill="#2e7d4f">${esc(FN[akFrac][lang] + ' (\u2066' + akFrac + '\u2069)')}</text>`;
+      const sx = Math.min(Math.max(gC, 150), Wd - 150);
+      y += 24; o += `<text x="${sx}" y="${y}" font-size="15" text-anchor="middle" fill="#2e7d4f">${esc(fill(W[akhLive ? 'akOneEq' : 'akOne'][lang], { n: FN[akFrac][lang] }))}</text>`;
+    }
     if (fracs.some(Boolean)) { y += 24; cols.forEach((g, i) => { if (fracs[i]) o += frac(cx(i), y, fracs[i], '#2e7d4f'); }); y += 26; }
     const sideX = rtl ? 40 : Wd - 40;
+    function tasRow() {
+      y += 42;
+      o += `<text x="${rtl ? Wd - 30 : 26}" y="${y - 4}" font-size="${rtl ? 19 : 16}" font-weight="700" text-anchor="${rtl ? 'end' : 'start'}" fill="${TC}" direction="ltr">${esc(W.tas[lang])}</text>`;
+      o += `<line x1="${rtl ? 40 : labW}" y1="${y - 32}" x2="${rtl ? Wd - labW : Wd - 40}" y2="${y - 32}" stroke="#e6dcef" stroke-width="1.2" stroke-dasharray="4 4"/>`;
+      cols.forEach((g, i) => o += `<text x="${cx(i)}" y="${y}" font-size="26" font-weight="700" text-anchor="middle" direction="ltr" fill="${TC}">${esc(g.kind === 'blocked' ? '—' : String(finalVal(g)))}</text>`);
+    }
     const numRow = (vals, base) => {
       y += 44;
       vals.forEach(v => { if (v.t !== null) o += `<text x="${v.x}" y="${y}" font-size="28" font-weight="700" text-anchor="middle" direction="ltr">${esc(v.t)}</text>`; });
@@ -326,8 +356,8 @@
       y += 10; o += `<line x1="${mixL}" y1="${y}" x2="${mixR}" y2="${y}" stroke="#2e7d4f" stroke-width="2"/>`;
       y -= 8;
     }
-    const indivRow = () => { if (!mixIdx.length || awl) return; y += 40; mixIdx.forEach(i => o += `<text x="${cx(i)}" y="${y}" font-size="24" font-weight="700" text-anchor="middle" direction="ltr">${esc(String(finalVal(cols[i])))}</text>`); };
-    if (!asabaOnly && !multiStep) {
+    const indivRow = () => { if (!mixIdx.length || awl || hasTas) return; y += 40; mixIdx.forEach(i => o += `<text x="${cx(i)}" y="${y}" font-size="24" font-weight="700" text-anchor="middle" direction="ltr">${esc(String(finalVal(cols[i])))}</text>`); };
+    if (!asabaOnly && (!multiStep || hasTas) && !tasSp) {
       const row1 = [];
       cols.forEach((g, i) => {
         if (g.kind === 'asaba' || isAK(g)) return;
@@ -340,6 +370,14 @@
       if (AS.length) { const idx = cols.map((g, i) => g.kind === 'asaba' ? i : -1).filter(i => i >= 0); const xs = idx.map(cx); row1.push({ x: (Math.min(...xs) + Math.max(...xs)) / 2, t: awl ? '—' : String(remB) }); }
       numRow(row1, awl ? r.awlBase : C);
       indivRow();
+      if (hasTas) tasRow();
+    } else if (tasSp) {
+      // miyan/biwi ke saath radd: pehle un ka masla (4 ya 8) — miyan/biwi ka hissa, baqi sab ka ikattha; phir tasheeh
+      const oth = cols.map((g, i) => (g === spG || g.kind === 'blocked') ? -1 : i).filter(i => i >= 0), oxs = oth.map(cx);
+      const row = [{ x: cx(cols.indexOf(spG)), t: String(spV) }];
+      if (oth.length) row.push({ x: (Math.min(...oxs) + Math.max(...oxs)) / 2, t: String(spB - spV) });
+      cols.forEach((g, i) => { if (g.kind === 'blocked') row.push({ x: cx(i), t: '—' }); });
+      numRow(row, spB); tasRow();
     } else if (mixIdx.length) {
       const row = cols.map((g, i) => mixIdx.includes(i) ? null : { x: cx(i), t: g.kind === 'blocked' ? '—' : String(finalVal(g)) }).filter(Boolean);
       row.push({ x: (Math.min(...mixXs) + Math.max(...mixXs)) / 2, t: String(mixIdx.reduce((a, i) => a + finalVal(cols[i]), 0)) });
