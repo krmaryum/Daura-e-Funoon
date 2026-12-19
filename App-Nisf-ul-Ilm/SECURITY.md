@@ -10,8 +10,14 @@
 - Bahar ke links par `rel="noopener"` laga hai.
 
 ## Masla report karein
-Agar aap ko app mein koi security ki kamzori nazar aaye, to baraye meharbani public issue mein na likhein. Seedha email karein:
-**nisfulilm.app [at] gmail.com**
+Agar aap ko app mein koi security ki kamzori nazar aaye, to baraye meharbani public issue mein na likhein. Do mein se koi bhi raasta chunein:
+1. **GitHub par chupke se:** [Report a vulnerability](https://github.com/krmaryum/Daura-e-Funoon/security/advisories/new). Yeh report sirf repo ke maalik ko nazar aati hai.
+2. **Email:** nisfulilm.app [at] gmail.com
+
+## GitHub repo ki hifazat
+- Maalik ke account par 2FA hai, aur site par HTTPS lazmi hai.
+- `main` branch ki hifazat chalu hai: na mitaya ja sakta hai, na force push ho sakta hai.
+- Secret scanning aur push protection chalu hain, aur private vulnerability reporting bhi.
 
 ---
 Prepared by: Muhammad Khalid Khan
