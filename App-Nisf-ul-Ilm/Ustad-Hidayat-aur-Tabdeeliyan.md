@@ -5,8 +5,8 @@
 🏫 **جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026** · Jamia Muhammad Musa Ruhani Bazi, Raiwind, Lahore · [www.jamiaruhanibazi.org](https://www.jamiaruhanibazi.org)
 
 **Asatiza-e-kiram, jin ke asbaq ki roshni mein:**
-- مولانا محمد زہیر روحانی بازی حفظہ اللہ
-- مولانا ڈاکٹر عابد جمشید حفظہ اللہ
+- مولانا محمد زہیر روحانی بازی حفظہ اللہ تعالیٰ
+- مولانا ڈاکٹر عابد جمشید حفظہ اللہ تعالیٰ
 
 Yeh file app ki **tareekh** hai. Is mein yeh likha hai:
 - Ustaz sahib ne kab kya hidayat di.
@@ -180,6 +180,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - Ustaz sahib ne ek aur kitab di: «دروس علم میراث (السراجی) — مکمل، v10». Saari kitabon ki ijazat mil gayi.
 - Meeraas ki saari kitabein ab ek folder [Wirasat/Kutub](../Wirasat/Kutub/) mein hain, us ki apni fehrist (README) ke saath. Do jagah wali faltu copiyan hata di gayin, aur links naye raste par theek kar diye.
 - Kitab ke 103 masail ka hal (PDF) naye fonts aur nayi takhti ke saath dobara banaya.
+- App mein kitabon ka link: home page par «📖 Meeraas ki kitabein» card, aur hisaab wale safhe aur ahwal mein «📖 Kitabein».
+- Asatiza-e-kiram ke naamon ke saath «حفظہ اللہ تعالیٰ» (Arabi: «حفظه الله تعالى», Roman/English: hafizahullah ta’ala) — app mein har jagah.
 
 ### Agli hidayat
 - *(yahan darj hongi)*

@@ -3,7 +3,7 @@
 **© 2026 Muhammad Khalid Khan (محمد خالد خان). All rights reserved.**
 
 Nisf-ul-Ilm is an educational app for Islamic inheritance (Al-Sirajiyyah, Hanafi). It is based on the lessons of our respected teachers, with their permission:
-**Maulana Muhammad Zuhair Rohani Bazi** (hafizahullah) and **Maulana Dr. Abid Jamshed** (hafizahullah) — Jamia Muhammad Musa Rohani Bazi, Daura-e-Funoon.
+**Maulana Muhammad Zuhair Rohani Bazi** (hafizahullah ta’ala) and **Maulana Dr. Abid Jamshed** (hafizahullah ta’ala) — Jamia Muhammad Musa Rohani Bazi, Daura-e-Funoon.
 
 ## ✅ You may (free of charge)
 

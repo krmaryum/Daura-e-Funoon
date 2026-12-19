@@ -1,7 +1,7 @@
 /*!
  * Nisf-ul-Ilm (نصف العلم) — Meeraas Aasan
  * © 2026 Muhammad Khalid Khan (محمد خالد خان). All rights reserved.
- * Asatiza-e-kiram (ijazat ke saath): Maulana Muhammad Zuhair Rohani Bazi · Maulana Dr. Abid Jamshed (hafizahumallah)
+ * Asatiza-e-kiram (ijazat ke saath): Maulana Muhammad Zuhair Rohani Bazi · Maulana Dr. Abid Jamshed (hafizahumallah ta’ala)
  * Is code ki naqal, tabdeeli, ya kisi aur naam se chalana bagair likhit ijazat mana hai. Dekhein: App-Nisf-ul-Ilm/LICENSE.md
  * Copying, modifying or republishing this code without written permission is not allowed. See App-Nisf-ul-Ilm/LICENSE.md
  */
@@ -19,12 +19,13 @@
     imWho:     { ro: 'Mahroom waris ki wajah se {x} ka hissa kam hua (hajb-e-nuqsan).', ur: 'محروم وارث کی وجہ سے {x} کا حصہ کم ہوا (حجبِ نقصان)۔', en: 'Because of the excluded heir, the share of {x} is reduced.', ar: 'نقص نصيب {x} بسبب المحروم (حجب نقصان).' },
     imNote:    { ro: 'Yeh sirf maloomat ke liye hai. Hanafi mazhab (jis par fatwa hai) ka jawab oopar wali takhti hai.', ur: 'یہ صرف معلومات کے لیے ہے۔ حنفی مذہب (جس پر فتویٰ ہے) کا جواب اوپر والی تختی ہے۔', en: 'For information only. The Hanafi answer (the one followed for fatwa) is the board above.', ar: 'للعلم فقط؛ والجواب على المذهب الحنفي (المفتى به) هو اللوح أعلاه.' },
     hsub:      { ro: 'Waris chunein → hisaab, takhti, jawab aur ahwal · Hanafi / Al-Siraji · Day 1–15', ur: 'وارث چنیں ← حساب، تختی، جواب اور احوال · حنفی / السراجی · سبق 1–15', en: 'Choose the heirs → calculation, board, answer and cases · Hanafi / Al-Sirajiyyah · Lessons 1–15', ar: 'اختر الورثة ← الحساب واللوح والجواب والأحوال · الحنفية / السراجية · الدروس 1–15' },
+    kutubLnk:  { ro: '📖 Kitabein', ur: '📖 کتابیں', en: '📖 Books', ar: '📖 الكتب' },
     homeLnk:   { ro: '🏠 App ka safha', ur: '🏠 ایپ کا صفحہ', en: '🏠 App home page', ar: '🏠 صفحة التطبيق' },
     jamia:     { ro: 'Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026', ur: 'جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026', en: 'Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026', ar: 'جامعة محمد موسى روحاني بازي — دورة الفنون 2026' },
-    asatiza:   { ro: 'Asatiza-e-kiram, jin ke asbaq ki roshni mein: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah) · Maulana Dr. Abid Jamshed (hafizahullah)', ur: 'اساتذۂ کرام، جن کے اسباق کی روشنی میں: مولانا محمد زہیر روحانی بازی حفظہ اللہ · مولانا ڈاکٹر عابد جمشید حفظہ اللہ', en: 'Based on the lessons of: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah) · Maulana Dr. Abid Jamshed (hafizahullah)', ar: 'في ضوء دروس: الشيخ محمد زهير روحاني بازي حفظه الله · الشيخ الدكتور عابد جمشيد حفظه الله' },
+    asatiza:   { ro: 'Asatiza-e-kiram, jin ke asbaq ki roshni mein: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · Maulana Dr. Abid Jamshed (hafizahullah ta’ala)', ur: 'اساتذۂ کرام، جن کے اسباق کی روشنی میں: مولانا محمد زہیر روحانی بازی حفظہ اللہ تعالیٰ · مولانا ڈاکٹر عابد جمشید حفظہ اللہ تعالیٰ', en: 'Based on the lessons of: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · Maulana Dr. Abid Jamshed (hafizahullah ta’ala)', ar: 'في ضوء دروس: الشيخ محمد زهير روحاني بازي حفظه الله تعالى · الشيخ الدكتور عابد جمشيد حفظه الله تعالى' },
     asaLbl:    { ro: 'Asatiza-e-kiram — jin ke asbaq ki roshni mein', ur: 'اساتذۂ کرام — جن کے اسباق کی روشنی میں', en: 'Based on the lessons of our respected teachers', ar: 'في ضوء دروس أساتذتنا الكرام' },
-    asaN1:     { ro: 'Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', ur: 'مولانا محمد زہیر روحانی بازی حفظہ اللہ', en: 'Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', ar: 'الشيخ محمد زهير روحاني بازي حفظه الله' },
-    asaN2:     { ro: 'Maulana Dr. Abid Jamshed (hafizahullah)', ur: 'مولانا ڈاکٹر عابد جمشید حفظہ اللہ', en: 'Maulana Dr. Abid Jamshed (hafizahullah)', ar: 'الشيخ الدكتور عابد جمشيد حفظه الله' },
+    asaN1:     { ro: 'Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala)', ur: 'مولانا محمد زہیر روحانی بازی حفظہ اللہ تعالیٰ', en: 'Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala)', ar: 'الشيخ محمد زهير روحاني بازي حفظه الله تعالى' },
+    asaN2:     { ro: 'Maulana Dr. Abid Jamshed (hafizahullah ta’ala)', ur: 'مولانا ڈاکٹر عابد جمشید حفظہ اللہ تعالیٰ', en: 'Maulana Dr. Abid Jamshed (hafizahullah ta’ala)', ar: 'الشيخ الدكتور عابد جمشيد حفظه الله تعالى' },
     contact:   { ro: 'App ki behtari ke liye apni raye dijiye', ur: 'ایپ کی بہتری کے لیے اپنی رائے دیجیے', en: 'Share your feedback to improve the app', ar: 'شاركنا رأيك لتحسين التطبيق' },
     fbNote:    { ro: 'App mein mazeed behtari ke liye, ya kisi bhi qism ki ghalti ki nishandahi ke silsile mein, aap ki raye hamare liye nihayat qeemti aur ahem hai.', ur: 'ایپ میں مزید بہتری کے لیے، یا کسی بھی قسم کی غلطی کی نشاندہی کے سلسلے میں، آپ کی رائے ہمارے لیے نہایت قیمتی اور اہم ہے۔', en: 'Your feedback — to improve the app further, or to point out any kind of mistake — is very valuable and important to us.', ar: 'رأيكم — لمزيد من التحسين أو للتنبيه على أي خطأ — قيّم ومهم جداً لنا.' },
     contactTo: { ro: 'Email', ur: 'ای میل', en: 'Email', ar: 'البريد' },

@@ -160,7 +160,7 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
 <div class="jamia"><div class="jm1" dir="rtl" lang="ur">جامعہ محمد موسیٰ روحانی بازی <span class="jy">— دورۂ فنون 2026</span></div><div class="jm2">Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026</div><div class="jm3"><span dir="rtl" lang="ur">رائیونڈ، لاہور، پاکستان</span> · Raiwind, Lahore, Pakistan · <a href="https://www.jamiaruhanibazi.org" target="_blank" rel="noopener" dir="ltr">www.jamiaruhanibazi.org</a></div></div>
   <h1>📱 Nisf-ul-Ilm — Meeraas Aasan <span id="ver"></span></h1>
   <div class="gold-band"><div class="gl">✦ <span data-t="asaLbl"></span> ✦</div><div class="gn"><span class="nw"><span class="star">★</span>&nbsp;<span class="gold" data-t="asaN1"></span></span><span class="sep">✦</span><span class="nw"><span class="gold" data-t="asaN2"></span>&nbsp;<span class="star s2">★</span></span></div></div>
-  <p id="hsub"><span data-t="hsub"></span> · <a href="../index.html" class="hl" data-t="homeLnk"></a></p>
+  <p id="hsub"><span data-t="hsub"></span> · <a href="../index.html" class="hl" data-t="homeLnk"></a> · <a href="https://github.com/krmaryum/Daura-e-Funoon/tree/main/Wirasat/Kutub" class="hl" target="_blank" rel="noopener" data-t="kutubLnk"></a></p>
   <p class="by"><span class="byb">✍️ <b data-t="by"></b></span></p>
 </header>
 <main>
@@ -202,11 +202,11 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
   <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
 </main>
 
-<script src="engine.js?v=0.9.14"></script>
-<script src="masail-tests.js?v=0.9.14"></script>
-<script src="i18n.js?v=0.9.14"></script>
-<script src="takhti.js?v=0.9.14"></script>
-<script src="ahwal.js?v=0.9.14"></script>
+<script src="engine.js?v=0.9.15"></script>
+<script src="masail-tests.js?v=0.9.15"></script>
+<script src="i18n.js?v=0.9.15"></script>
+<script src="takhti.js?v=0.9.15"></script>
+<script src="ahwal.js?v=0.9.15"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 document.getElementById('ver').textContent = 'v' + E.version.split(' ')[0];
@@ -240,7 +240,7 @@ document.getElementById('sum').innerHTML =
 // 2. Calculator — 4 zabanein
 const I = window.MeeraasI18n;
 const L = () => document.getElementById('lang').value;
-const ASA_FB = { asaLbl: 'Asatiza-e-kiram — jin ke asbaq ki roshni mein', asaN1: 'Maulana Muhammad Zuhair Rohani Bazi (hafizahullah)', asaN2: 'Maulana Dr. Abid Jamshed (hafizahullah)', asatiza: 'Asatiza-e-kiram, jin ke asbaq ki roshni mein: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah) · Maulana Dr. Abid Jamshed (hafizahullah)' };
+const ASA_FB = { asaLbl: 'Asatiza-e-kiram — jin ke asbaq ki roshni mein', asaN1: 'Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala)', asaN2: 'Maulana Dr. Abid Jamshed (hafizahullah ta’ala)', asatiza: 'Asatiza-e-kiram, jin ke asbaq ki roshni mein: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · Maulana Dr. Abid Jamshed (hafizahullah ta’ala)' };
 const tr = (k, lang) => { const e = I.UI[k]; return e ? (e[lang || L()] || e.ro) : (ASA_FB[k] || k); };
 const fr = f => '<span class="ltr">' + E.str(f) + '</span>';
 const form = document.getElementById('form');
