@@ -103,6 +103,7 @@ details.more{margin-top:12px}details.more summary{cursor:pointer;color:#2f5597;f
 
 /* Bismillah */
 .bism{text-align:center;margin:0 0 6px;line-height:1.5}
+.bism .b4{display:block;font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',system-ui,sans-serif;font-size:15px;color:#fff3c9;opacity:.9;margin-top:2px}.bism .b4[hidden]{display:none}@media print{.bism .b4{display:none!important}}
 .bism .b3{display:block;font-family:'Al Qalam Quran Majeed Web','Amiri','Noto Naskh Arabic',serif;font-size:19px;color:#ffe9a3;opacity:.92;margin-top:2px}.bism .b3 small{font-size:12px;opacity:.85}
 @media print{.bism .b3{color:#6b5410}}
 .bism .b1{display:block;font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif;font-size:26px;color:#fff6c4;text-shadow:0 0 8px rgba(255,215,0,.35)}
@@ -131,7 +132,7 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
 </head>
 <body>
 <header>
-  <div class="bism" dir="rtl" lang="ar"><span class="b1">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span><span class="b2">نَحْمَدُهٗ وَنُصَلِّيْ عَلٰى رَسُوْلِهِ الْكَرِيْمِ ﷺ</span><span class="b3" title="My Lord, have mercy upon them as they brought me up when I was small — Rabbir-hamhuma kama rabbayani sagheera">﴿ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا ﴾ <small>(الإسراء: ٢٤)</small></span></div>
+  <div class="bism" dir="rtl" lang="ar"><span class="b1">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span><span class="b2">نَحْمَدُهٗ وَنُصَلِّيْ عَلٰى رَسُوْلِهِ الْكَرِيْمِ ﷺ</span><span class="b3">﴿ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا ﴾ <small>(الإسراء: ٢٤)</small></span></div>
   <h1>📱 Nisf-ul-Ilm — Meeraas Aasan <span id="ver"></span></h1>
   <div class="gold-band"><div class="gl">✦ <span data-t="asaLbl"></span> ✦</div><div class="gn"><span class="nw"><span class="star">★</span>&nbsp;<span class="gold" data-t="asaN1"></span></span><span class="sep">✦</span><span class="nw"><span class="gold" data-t="asaN2"></span>&nbsp;<span class="star s2">★</span></span></div></div>
   <p>Waris chunein → hisaab, takhti, jawab aur ahwal · Hanafi / Al-Siraji · Day 1–15 · <a href="../index.html" class="mail">🏠 App ka safha</a></p>
@@ -146,7 +147,7 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
       <button type="button" data-lang="ro">Roman Urdu</button><button type="button" data-lang="ur">اردو</button><button type="button" data-lang="en">English</button><button type="button" data-lang="ar">العربية</button>
     </div>
     <h2 class="noprint">🧮 <span data-t="title"></span></h2>
-    <div id="printHead"><div class="bism" dir="rtl" lang="ar"><span class="b1">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span><span class="b2">نَحْمَدُهٗ وَنُصَلِّيْ عَلٰى رَسُوْلِهِ الْكَرِيْمِ ﷺ</span><span class="b3" title="My Lord, have mercy upon them as they brought me up when I was small — Rabbir-hamhuma kama rabbayani sagheera">﴿ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا ﴾ <small>(الإسراء: ٢٤)</small></span></div><h1 data-t="printTitle"></h1><p class="mut" data-t="asatiza"></p><p style="font-size:12px"><span data-t="by"></span></p><p id="printMeta"></p><p class="mut">✉️ <span class="mailtxt"></span></p></div>
+    <div id="printHead"><div class="bism" dir="rtl" lang="ar"><span class="b1">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span><span class="b2">نَحْمَدُهٗ وَنُصَلِّيْ عَلٰى رَسُوْلِهِ الْكَرِيْمِ ﷺ</span><span class="b3">﴿ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا ﴾ <small>(الإسراء: ٢٤)</small></span></div><h1 data-t="printTitle"></h1><p class="mut" data-t="asatiza"></p><p style="font-size:12px"><span data-t="by"></span></p><p id="printMeta"></p><p class="mut">✉️ <span class="mailtxt"></span></p></div>
     <p class="hint" data-t="relHint"></p>
     <div class="grid" id="form"></div>
     <div class="row">
@@ -366,5 +367,11 @@ document.querySelectorAll('a.mail').forEach(a => a.onclick = openMail);
 document.querySelectorAll('.mailtxt').forEach(s => s.textContent = MAIL);
 document.getElementById('fb').onclick = openMail;
 </script>
+<script>/* Walidain ki dua: tarjuma zaban ke mutabiq (mouse par tooltip, tap par neeche chhoti satar) */
+(function(){var T={ro:'Aye mere Rabb! In dono par rahm farma, jaisa inhon ne mujhe bachpan mein pala. (Surah Bani Israeel 17:24)',ur:'اے میرے رب! ان دونوں پر رحم فرما، جیسا کہ انہوں نے مجھے بچپن میں پالا۔ (سورۂ بنی اسرائیل: ۲۴)',en:'My Lord, have mercy on them as they raised me when I was small. (Surah Al-Isra 17:24)',ar:'سورة الإسراء، الآية ٢٤'};
+function lg(){var l=document.documentElement.getAttribute('data-ul');return T[l]?l:'ur';}
+function up(){document.querySelectorAll('.bism .b3').forEach(function(b){var t=T[lg()];b.title=t;var n=b.nextElementSibling;if(n&&n.classList.contains('b4')){n.textContent=t;n.dir=(lg()==='ur'||lg()==='ar')?'rtl':'ltr';}});}
+document.querySelectorAll('.bism .b3').forEach(function(b){var n=document.createElement('span');n.className='b4';n.hidden=true;b.after(n);b.style.cursor='pointer';b.addEventListener('click',function(){n.hidden=!n.hidden;});});
+up();new MutationObserver(up).observe(document.documentElement,{attributes:true,attributeFilter:['data-ul']});})();</script>
 </body>
 </html>
