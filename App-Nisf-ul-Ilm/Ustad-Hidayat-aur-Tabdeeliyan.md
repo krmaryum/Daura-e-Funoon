@@ -167,6 +167,7 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 ### 19 Dec: App ka nishan (favicon)
 - Muhar-e-nabuwwat wali tasveer ke bajaye (woh design ek dehshatgard tanzeem ke jhande se mashhoor hai, ghalat-fehmi ka khatra tha) app ka apna nishan banaya gaya.
 - **Faisla (namoona C):** kali background, ek satar mein «نصف العلم», sunehri harf aur harfon ke gird satrangi lakeer, bahar koi kinara nahi.
+- **Aakhri faisla (namoona 2):** tab ke chhote size par «نصف العلم» saaf nahi parha jata tha, is liye nishan «الله» kar diya: kali background, Al Qalam (Quran wala) font, sirf sunehri.
 - Yeh nishan teeno safhon ke tab par aata hai, aur mobile home screen ka icon bhi yahi hai (`media/icon/`).
 
 ### Agli hidayat
