@@ -164,6 +164,11 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
   - «App ka safha» ka link pehle ghalti se email kholta tha, woh theek kar diya.
 - **Report:** [19 Dec (doosri)](Nisf-ul-Ilm-Ustad-Hidayat-19Dec-Report-2.pdf) · [19 Dec (pehli)](Nisf-ul-Ilm-Ustad-Hidayat-19Dec-Report.pdf)
 
+### 19 Dec: App ka nishan (favicon)
+- Muhar-e-nabuwwat wali tasveer ke bajaye (woh design ek dehshatgard tanzeem ke jhande se mashhoor hai, ghalat-fehmi ka khatra tha) app ka apna nishan banaya gaya.
+- **Faisla (namoona C):** kali background, ek satar mein «نصف العلم», sunehri harf aur harfon ke gird satrangi lakeer, bahar koi kinara nahi.
+- Yeh nishan teeno safhon ke tab par aata hai, aur mobile home screen ka icon bhi yahi hai (`media/icon/`).
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
