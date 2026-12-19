@@ -36,7 +36,7 @@ Daura-e-Funoon/
 ├── Arabic-Grammar/
 │   ├── Sarf/          Sarf ke notes (day-01 … day-07) + Shajre
 │   └── Nahaw/         Nahw ke notes (day-01 … day-06) + Shajre
-├── Wirasat/           Ilm-ul-Mirath ke notes (day-01 … day-07), Shajre, Mushtabihat, Ustad sahib ki PDF
+├── Wirasat/           Ilm-ul-Mirath ke notes (day-01 … day-15), Shajre, Mushtabihat, Kutub (saari kitabein)
 ├── Quizzes/
 │   ├── Sarf/          Sarf-Day01 … Day07 flashcards
 │   ├── Nahaw/         Nahaw-Day01 … Day06 flashcards
@@ -50,7 +50,8 @@ Daura-e-Funoon/
 
 | Kitab | Kya hai |
 |---|---|
-| [Siraji — Tamaam Sawalaat (PDF)](Wirasat/Siraji-Tamaam-Sawalaat.pdf) | Ustaz sahib ki tayyar karda: har sabaq ke naqshe aur masail, takhti ke saath (ijazat se shamil) |
+| [Siraji — Tamaam Sawalaat (PDF)](Wirasat/Kutub/Siraji-Tamaam-Sawalaat.pdf) | Ustaz sahib ki tayyar karda: har sabaq ke naqshe aur masail, takhti ke saath (ijazat se shamil) |
+| [📚 Saari kitabein — Wirasat/Kutub](Wirasat/Kutub/) | Siraji ki saari kitabein ek jagah: mukammal kitab, matn, tarjuma, naqshe, «دروس علم میراث» v10 waghera |
 
 ## 📱 App Project: Nisf-ul-Ilm — Meeraas Aasan
 

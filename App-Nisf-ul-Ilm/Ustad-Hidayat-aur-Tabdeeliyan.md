@@ -121,7 +121,7 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
   - Urdu ki islah: «2 حقیقی بہنوں کا حصہ».
   - Tarka mein ashariya (7.5) bhi likha ja sakta hai.
 - **Note:** takhti par «12 عول 15 تصحیح 45» jaise poore adad laga kar dekhe gaye, lekin pakke faisle #2 ki wajah se yeh tabdeeli **wapas** le li gayi.
-- **Files:** [Janch ki report](Siraji-Kitab-App-Janch-Report.pdf) · [103 masail ka app wala hal](Siraji-Kitab-Masail-App-Hal.pdf) · [kitab](../Wirasat/Siraji-Tamaam-Sawalaat.pdf) · test: `engine/kitab-check.js`
+- **Files:** [Janch ki report](Siraji-Kitab-App-Janch-Report.pdf) · [103 masail ka app wala hal](Siraji-Kitab-Masail-App-Hal.pdf) · [kitab](../Wirasat/Kutub/Siraji-Tamaam-Sawalaat.pdf) · test: `engine/kitab-check.js`
 - **Dost ki raye:** ek doosri app (Sahm) se muqable ke liye sheet banai gayi. Us app ka code nahi dekha gaya, sirf us ke jawab milaye jate hain.
 - **Walidain ki dua** lagayi: ﴿ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا ﴾ (الإسراء: ٢٤). Yeh bismillah aur durood ke neeche hai, aur tarjuma chuni hui zaban mein aata hai.
 
@@ -175,6 +175,11 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - Khulasa satar mein ayat ab toot kar do satron mein nahi jati.
 - Janch mein ek purani kami bhi mili aur theek ki: jab akhyafi bhai behan aur 2+ jaddat dono hon, to jaddat ki satar mein kasr (0.666…) aa jati thi. Ab dono giroh alag alag lakeer ke saath, aur jaddat ka ikattha hissa (maslan kitab ki misal 57: 2 → tasheeh 40، 40، 40).
 - Takhti ki **JPG** tasveer mein bhi yahi fonts aate hain (font tasveer ke andar shamil kiya jata hai). Neeche ki satar lambi ho to chhoti ho jati hai, kat'ti nahi.
+
+### 19 Dec: Saari kitabein ek folder mein
+- Ustaz sahib ne ek aur kitab di: «دروس علم میراث (السراجی) — مکمل، v10». Saari kitabon ki ijazat mil gayi.
+- Meeraas ki saari kitabein ab ek folder [Wirasat/Kutub](../Wirasat/Kutub/) mein hain, us ki apni fehrist (README) ke saath. Do jagah wali faltu copiyan hata di gayin, aur links naye raste par theek kar diye.
+- Kitab ke 103 masail ka hal (PDF) naye fonts aur nayi takhti ke saath dobara banaya.
 
 ### Agli hidayat
 - *(yahan darj hongi)*
