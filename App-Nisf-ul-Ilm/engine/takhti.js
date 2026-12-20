@@ -56,6 +56,10 @@
   // «میــت» ka lamba khat — Sirajee Tamaam Sawalaat (kitab) se, 536 × 20
   const MAYYIT_D = 'M 509.79 7.27 C 509.73 7.61 509.66 7.93 509.57 8.25 C 509.59 8.32 509.59 8.40 509.57 8.49 C 509.55 8.63 509.47 8.77 509.37 8.91 C 509.06 9.81 508.63 10.65 508.09 11.40 C 509.49 11.43 511.26 11.57 512.64 11.27 C 514.28 10.92 515.73 10.30 517.07 9.47 C 517.62 9.10 518.13 8.67 518.56 8.14 C 519.00 7.61 519.45 7.22 520.03 6.91 C 521.04 6.39 521.94 6.61 522.79 7.63 C 523.24 8.24 523.68 8.42 524.06 8.16 C 524.46 7.85 524.80 7.54 525.11 7.17 C 525.89 6.33 526.71 5.49 527.49 4.64 C 528.27 3.80 529.26 3.13 530.39 2.69 C 530.75 2.28 531.11 1.88 531.43 1.47 C 531.75 1.05 532.11 0.65 532.52 0.25 C 532.70 0.05 532.95 -0.04 533.18 0.00 C 533.41 0.04 533.67 0.19 533.94 0.48 C 534.38 0.94 534.81 1.41 535.19 1.91 C 535.52 2.40 535.79 2.97 535.90 3.61 C 535.98 3.96 535.95 4.33 535.89 4.65 C 535.84 4.93 535.74 5.19 535.60 5.45 C 535.25 6.00 534.92 6.50 534.54 7.00 C 534.10 7.53 533.65 7.92 533.20 8.26 C 532.76 8.60 532.29 8.56 531.75 8.17 C 531.02 7.75 530.37 7.48 529.69 7.30 C 529.01 7.12 528.18 7.24 527.30 7.60 C 526.62 7.94 525.90 8.47 525.16 9.13 C 524.41 9.79 523.70 10.32 523.00 10.71 C 521.85 11.29 520.88 11.15 520.11 10.20 C 519.75 9.84 519.43 9.78 519.05 10.04 C 518.68 10.25 518.40 10.48 518.12 10.67 C 517.23 11.35 516.33 12.08 515.38 12.84 C 514.42 13.61 513.39 14.03 512.34 14.11 L 512.34 14.11 C 511.47 14.18 510.58 14.10 509.73 13.84 C 508.96 13.57 507.74 13.01 506.89 12.76 C 506.43 13.18 505.93 13.58 505.37 13.94 C 502.90 15.52 500.38 16.64 497.87 17.29 C 492.32 18.74 486.54 19.62 480.53 19.95 C 474.52 20.23 27.82 20.32 22.36 20.27 C 18.96 20.27 15.66 20.13 12.44 19.85 C 9.23 19.57 6.29 19.11 3.68 18.41 C 1.02 17.71 -0.23 16.03 0.00 13.33 C 0.19 12.07 0.51 11.47 1.02 11.61 C 1.49 11.70 2.38 11.89 3.63 12.17 C 8.39 13.33 13.23 14.03 18.12 14.36 C 23.02 14.68 468.93 14.82 473.78 14.87 C 478.72 14.92 483.70 14.73 488.78 14.31 C 493.86 13.89 498.70 12.91 503.32 11.47 C 504.57 11.09 505.69 10.58 506.72 9.98 C 507.74 9.32 508.58 8.39 509.23 7.18 C 509.42 6.81 509.56 6.67 509.70 6.76 C 509.84 6.81 509.84 6.99 509.79 7.27 Z';
   const W = {
+    mhKal:    { ro: 'Mahroom (kaladum)', ur: 'محروم (کالعدم)', en: 'excluded (as if absent)', ar: 'محروم (كالمعدوم)' },
+    mhM:      { ro: 'Mahroom', ur: 'محروم', en: 'excluded', ar: 'محروم' },
+    sMhK:     { ro: ' {x}: mahroom (kafir ya mooris ka qatil) — kaladum shumar huay.', ur: ' {x}: محروم (کافر یا مورث کا قاتل) — کالعدم شمار ہوئے۔', en: ' {x}: excluded (non-Muslim or killer) — treated as absent.', ar: ' {x}: محروم (كافر أو قاتل المورث) — عُدّ كالمعدوم.' },
+    sMhM:     { ro: ' {x}: mahroom — hissa nahi mila, magar Ibn Mas\'ud (RA) ke nazdeek doosron ka hissa kam kiya.', ur: ' {x}: محروم — حصہ نہیں ملا، مگر ابن مسعودؓ کے نزدیک دوسروں کا حصہ کم کیا۔', en: ' {x}: excluded — no share, but per Ibn Mas\'ud it reduces others\' shares.', ar: ' {x}: محروم — لا نصيب له، لكنه عند ابن مسعود يحجب غيره حجب نقصان.' },
     blocked:  { ro: 'Mahjoob', ur: 'محجوب', en: 'excluded', ar: 'محجوب' },
     arham:    { ro: 'Zawil arham', ur: 'ذوی الارحام', en: 'distant kindred', ar: 'ذوو الأرحام' },
     asaba:    { ro: 'Asaba', ur: 'عصبہ', en: 'residuary', ar: 'عصبة' },
@@ -83,6 +87,7 @@
     sAllN:    { ro: 'Saara maal {n} {h} mein barabar taqseem hoga.', ur: 'سارا مال {n} {h} میں برابر تقسیم ہوگا۔', en: 'The whole estate is divided equally among the {n} {h}.', ar: 'المال كله بين {n} {h} بالسوية.' },
     sAllMF:   { ro: 'Saara maal asabat ({h}) mein «lidh-dhakari mithlu hazzil unthayayn» ke mutabiq taqseem hoga — larke ko larki ka dugna.', ur: 'سارا مال عصبات ({h}) میں «لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ» کے مطابق تقسیم ہوگا — لڑکے کو لڑکی کا دُگنا۔', en: 'The whole estate goes to the residuaries ({h}), a male getting twice a female.', ar: 'المال كله للعصبة ({h}) للذكر مثل حظ الأنثيين.' },
     sRest:    { ro: 'Ashab-ul-furooz ko un ke hisse dene ke baad baqi {r} {hs} asaba ({h}) ko {mil}.', ur: 'اصحابِ فروض کو ان کے حصے دینے کے بعد باقی {r} {hs} عصبہ ({h}) کو {mil}۔', en: 'After the sharers get their shares, the remaining {r} parts go to the residuary ({h}).', ar: 'بعد أصحاب الفروض، الباقي {r} أسهم للعصبة ({h}).' },
+    sBoth:    { ro: 'Mazkoora surat mein {h} ko muqarrara hissa bhi milega aur woh asaba bhi hai. Lihaza pehle {h} ko ba-taur-e-zawil furooz suddus yani {a} mila, aur phir zawil furooz se baqi bachne wala hissa {b} bhi {h} ko asaba hone ki wajah se mil gaya, to {h} ka kul hissa {t} ho gaya.', ur: 'مذکورہ صورت میں {h} کو مقررہ حصہ بھی ملے گا اور وہ عصبہ بھی ہے۔ لہٰذا پہلے {h} کو بطورِ ذوی الفروض سدس یعنی {a} ملا، اور پھر ذوی الفروض سے باقی بچنے والا حصہ {b} بھی {h} کو مل گیا عصبہ ہونے کی وجہ سے، تو {h} کا کُل حصہ {t} ہو گیا۔', en: 'Here {h} gets a fixed share and is also a residuary. So first {h} took one-sixth as a sharer, i.e. {a}; then the {b} left over by the sharers also went to {h} as residuary — so {h}’s total share became {t}.', ar: 'في هذه الصورة يأخذ {h} فرضًا مقدّرًا وهو عصبة أيضًا؛ فأخذ أولًا السدس فرضًا وهو {a}، ثم أخذ الباقي بعد أصحاب الفروض وهو {b} تعصيبًا، فصار مجموع نصيبه {t}.' },
     sExact:   { ro: 'Tamam hisse ashab-ul-furooz mein poore poore taqseem ho gaye, kuch baqi nahi bacha.', ur: 'تمام حصے اصحابِ فروض میں پورے پورے تقسیم ہو گئے، کچھ باقی نہیں بچا۔', en: 'All the parts were taken by the sharers exactly; nothing is left over.', ar: 'استغرقت الفروض التركة، فلم يبق شيء.' },
     sBlk:     { ro: ' {x} mahjoob hain.', ur: ' {x} محجوب ہیں۔', en: ' {x} excluded.', ar: ' {x} محجوب.' },
     sArh:     { ro: ' {x} zawil arham mein se hain, is liye hissa nahi.', ur: ' {x} ذوی الارحام میں سے ہیں، اس لیے حصہ نہیں۔', en: ' {x}: distant kindred, no share.', ar: ' {x} من ذوي الأرحام فلا شيء له.' },
@@ -90,7 +95,7 @@
     awl:      { ro: 'awl', ur: 'عول', en: 'ʿawl', ar: 'عول' },
     takhti:   { ro: "Soorat-e-mas'ala", ur: 'صورتِ مسئلہ', en: 'The problem (board)', ar: 'صورة المسألة' },
     easy:     { ro: 'Masla kaise hal kiya gaya — mukammal tafseel dekhiye', ur: 'مسئلہ کیسے حل کیا گیا — مکمل تفصیل دیکھیے', en: 'How the problem was solved — see the full details', ar: 'كيف حُلّت المسألة — التفصيل الكامل' },
-    png:      { ro: '🖼️ Takhti tasveer (JPG)', ur: '🖼️ تختی تصویر (JPG)', en: '🖼️ Board image (JPG)', ar: '🖼️ صورة السبورة (JPG)' },
+    png:      { ro: '🖼️ Surat-e-masla ki JPG tasveer banaiye', ur: '🖼️ صورت مسئلہ کی jpg تصویر بنائیے', en: '🖼️ Make a JPG image of the case', ar: '🖼️ إنشاء صورة JPG للمسألة' },
     thKul:    { ro: 'Sulus-ul-kul', ur: 'ثلث الکل', en: 'third of the whole', ar: 'ثلث الكل' },
     thBaqi:   { ro: 'Sulus-e-baqi', ur: 'ثلثِ باقی', en: 'third of the rest', ar: 'ثلث الباقي' },
     together: { ro: '', ur: '', en: '', ar: '' },   // Ustad sahib (19 Dec): «(مل کر)» ki zaroorat nahi
@@ -100,13 +105,15 @@
     jawab:    { ro: 'Jawab — fatwa ke andaaz mein masle ki mukammal tafseelat (mufti hazraat ke liye)', ur: 'جواب — فتویٰ کے انداز میں مسئلے کی مکمل تفصیلات (مفتی حضرات کے لیے)', en: 'Answer — full details in fatwa style (for muftis)', ar: 'الجواب — تفاصيل المسألة كاملة على طريقة الفتوى (للسادة المفتين)' },
     copyJ:    { ro: '📋 Jawab copy karein', ur: '📋 جواب کاپی کریں', en: '📋 Copy answer', ar: '📋 نسخ الجواب' },
     copied:   { ro: '✓ Copy ho gaya', ur: '✓ کاپی ہو گیا', en: '✓ Copied', ar: '✓ تم النسخ' },
-    pctOn:    { ro: '٪ Feesad mein dekhein', ur: '٪ فیصد میں دیکھیں', en: '% Show percentages', ar: '٪ عرض النسب المئوية' },
-    pctOff:   { ro: '٪ Feesad chhupayen', ur: '٪ فیصد چھپائیں', en: '% Hide percentages', ar: '٪ إخفاء النسب' },
-    printT:   { ro: '🖨️ Sirf takhti print / PDF', ur: '🖨️ صرف تختی پرنٹ / PDF', en: '🖨️ Print board only / PDF', ar: '🖨️ طباعة السبورة فقط / PDF' }
+    pctOn:    { ro: '٪ Warison ke hisse feesad mein dekhiye', ur: '٪ وارثوں کے حصے فیصد میں دیکھئے', en: '% Show the heirs’ shares in percent', ar: '٪ عرض أنصبة الورثة بالنسبة المئوية' },
+    pctOff:   { ro: '٪ Feesad chhupaiye', ur: '٪ فیصد چھپائیے', en: '% Hide percentages', ar: '٪ إخفاء النسب' },
+    printT:   { ro: '🖨️ Surat-e-masla ki PDF banaiye', ur: '🖨️ صورت مسئلہ کی پی ڈی ایف بنائیے', en: '🖨️ Make a PDF of the case', ar: '🖨️ إنشاء PDF للمسألة' }
   };
   const S = {
     heirs:   { ro: 'Waris: {x}', ur: 'وارث: {x}', en: 'Heirs: {x}', ar: 'الورثة: {x}' },
     blockedA: { ro: '{h} ko kuch nahi milega (zawil arham) — {why}', ur: '{h} کو کچھ نہیں ملے گا (ذوی الارحام) — {why}', en: '{h} gets nothing (distant kindred) — {why}', ar: '{h} لا يرث (من ذوي الأرحام) — {why}' },
+    mhStepK: { ro: '{h}: mahroom (kafir ya mooris ka qatil) — Ahnaf ke nazdeek kaladum, yani goya maujood hi nahi; na hissa mila, na kisi ka hissa kam kiya.', ur: '{h}: محروم (کافر یا مورث کا قاتل) — احناف کے نزدیک کالعدم، یعنی گویا موجود ہی نہیں؛ نہ حصہ ملا، نہ کسی کا حصہ کم کیا۔', en: '{h}: excluded (non-Muslim or killer) — for the Hanafis treated as absent: no share, and no effect on others.', ar: '{h}: محروم (كافر أو قاتل المورث) — عند الأحناف كالمعدوم: لا يرث ولا يحجب.' },
+    mhStepM: { ro: '{h}: mahroom — use hissa nahi mila, lekin Hazrat Abdullah ibn Mas\'ud (RA) ke nazdeek is ne doosre warison ka hissa kam kiya (hajb-e-nuqsan).', ur: '{h}: محروم — اسے حصہ نہیں ملا، لیکن حضرت عبد اللہ بن مسعودؓ کے نزدیک اس نے دوسرے وارثوں کا حصہ کم کیا (حجبِ نقصان)۔', en: '{h}: excluded — no share, but per Ibn Mas\'ud (RA) it reduces the other heirs\' shares.', ar: '{h}: محروم — لا نصيب له، لكنه عند ابن مسعود رضي الله عنه يحجب غيره حجب نقصان.' },
     blocked: { ro: '{h} ko kuch nahi milega (mahjoob) — {why}', ur: '{h} کو کچھ نہیں ملے گا (محجوب) — {why}', en: '{h} gets nothing (excluded) — {why}', ar: '{h} لا يرث (محجوب) — {why}' },
     furz:    { ro: '{h} ka hissa: {n} ({f})', ur: '{h} کا حصہ: {n} ({f})', en: "{h}'s share: {n} ({f})", ar: 'نصيب {h}: {n} ({f})' },
     akh:     { ro: '{h}: {n} ({f}) — ek hi {n} in sab mein barabar taqseem hoga', ur: '{h}: {n} ({f}) — ایک ہی {n} ان سب میں برابر تقسیم ہوگا', en: '{h}: {n} ({f}) together — all equally', ar: '{h}: {n} ({f}) بالتساوي — الذكر كالأنثى' },
@@ -144,6 +151,8 @@
     jAll1:   { ro: 'Mazkoora warison mein se sirf {h} waris hai, is liye saara maal usi ko milega.', ur: 'مذکورہ وارثوں میں سے صرف {h} وارث ہے، اس لیے سارا مال اسی کو ملے گا۔', en: 'Of the heirs listed, only the {h} inherits, so the whole estate goes to them.', ar: 'الوارث من المذكورين هو {h} وحده، فله المال كله.' },
     jAllN:   { ro: 'Mazkoora warison mein se sirf {h} waris hain, is liye saara maal unhi mein barabar taqseem hoga — har ek ko {f}.', ur: 'مذکورہ وارثوں میں سے صرف {h} وارث ہیں، اس لیے سارا مال انہی میں برابر تقسیم ہوگا — ہر ایک کو {f}۔', en: 'Of the heirs listed, only the {h} inherit, so the whole estate is divided equally among them — {f} each.', ar: 'الوارثون من المذكورين هم {h} وحدهم، فالمال كله بينهم بالسوية — لكلٍّ {f}.' },
     jArham:  { ro: '{h} ko kuch nahi milega (zawil arham).', ur: '{h} کو کچھ نہیں ملے گا (ذوی الارحام)۔', en: '{h} receives nothing (distant kindred).', ar: 'لا شيء لـ{h} (من ذوي الأرحام).' },
+    jMhK:    { ro: '{h} mahroom hai (kafir ya mooris ka qatil) aur kaladum shumar hoga — use kuch nahi milega.', ur: '{h} محروم ہے (کافر یا مورث کا قاتل) اور کالعدم شمار ہوگا — اسے کچھ نہیں ملے گا۔', en: '{h} is excluded (non-Muslim or killer) and treated as absent — receives nothing.', ar: '{h} محروم (كافر أو قاتل المورث) ويُعدّ كالمعدوم — لا شيء له.' },
+    jMhM:    { ro: '{h} mahroom hai — use kuch nahi milega (Ibn Mas\'ud ke mazhab mein doosron ka hissa kam karta hai).', ur: '{h} محروم ہے — اسے کچھ نہیں ملے گا (ابن مسعودؓ کے مذہب میں دوسروں کا حصہ کم کرتا ہے)۔', en: '{h} is excluded — receives nothing (per Ibn Mas\'ud it reduces others).', ar: '{h} محروم — لا شيء له (ويحجب غيره حجب نقصان عند ابن مسعود).' },
     jNone:   { ro: '{h} ko kuch nahi milega (mahjoob).', ur: '{h} کو کچھ نہیں ملے گا (محجوب)۔', en: '{h} receives nothing (excluded).', ar: 'لا شيء لـ{h} (محجوب).' },
     jPct1:   { ro: '(Feesad: {p})', ur: '(فیصد: {p})', en: '(Percent: {p})', ar: '(النسبة: {p})' },
     jPctN:   { ro: '(Feesad: kul {p}, har ek {e})', ur: '(فیصد: کل {p}، ہر ایک {e})', en: '(Percent: {p} together, {e} each)', ar: '(النسبة: {p} مجتمعين، لكلٍّ {e})' },
@@ -190,7 +199,7 @@
     const poolOf = g => shareKind(g) ? POOLS.findIndex(P0 => P0.includes(g.key)) : -1;
     const isAK = g => poolOf(g) >= 0;
     const order = { furz: 0, radd: 0, fallback: 0, both: 1, blocked: 2, asaba: 3 };
-    const rank = g => order[g.kind] + (isAK(g) ? 0.5 + poolOf(g) * 0.01 : 0) + (g.kind === 'asaba' && E.HEIRS[g.key].sex === 'm' ? 0.1 : 0);   // asaba mein larki pehle (takhti ki tarah)
+    const rank = g => (g.mahroom ? 9 : 0) + order[g.kind] + (isAK(g) ? 0.5 + poolOf(g) * 0.01 : 0) + (g.kind === 'asaba' && E.HEIRS[g.key].sex === 'm' ? 0.1 : 0);   // asaba mein larki pehle (takhti ki tarah)
     const cols = r.groups.slice().sort((a, b) => rank(a) - rank(b));
     const GR = POOLS.map((P0, pi) => { const cs = cols.filter(g => poolOf(g) === pi), hd = cs.reduce((s, g) => s + g.count, 0); return { pi, cols: cs, heads: hd, frac: (pi === 1 || hd === 1) ? '1/6' : '1/3' }; }).filter(G => G.cols.length);
     const grpOf = g => GR.find(G => G.pi === poolOf(g));
@@ -244,6 +253,7 @@
     const fracOf = g => { if (g.kind === 'blocked' || g.kind === 'asaba') return null; if (isAK(g)) return grpOf(g).frac; return E.str(g.furz); };
     const haal = (g, plain) => {
       const num = f => plain ? '' : ' (\u2066' + f + '\u2069)';
+      if (g.mahroom) return W[g.mzhH ? 'mhKal' : 'mhM'][lang];
       if (g.kind === 'blocked') return g.why.some(w => w.endsWith('_zawil_arham')) ? W.arham[lang] : W.blocked[lang];
       if (isAK(g)) { const G = grpOf(g); return FN[G.frac][lang] + num(G.frac) + (g.kind === 'radd' ? W.plusRadd[lang] : ''); }
       if (g.why.includes('mother_third_of_rest')) return W.thBaqi[lang] + num(E.str(g.furz));
@@ -403,7 +413,8 @@
     }
     // Ustad sahib (18 Dec): takhti ke andar neeche ek mukammal satar — radd/awl/zarb ya ahem baat
     const liveT = cols.filter(g => g.kind !== 'blocked');
-    const blk = cols.filter(g => g.kind === 'blocked' && !g.why.some(w => w.endsWith('_zawil_arham'))).map(g => shortName(g.key, lang));
+    const mhL = cols.filter(g => g.mahroom), mzhH = mhL.length && mhL[0].mzhH;
+    const blk = cols.filter(g => g.kind === 'blocked' && !g.mahroom && !g.why.some(w => w.endsWith('_zawil_arham'))).map(g => shortName(g.key, lang));
     const arh = cols.filter(g => g.kind === 'blocked' && g.why.some(w => w.endsWith('_zawil_arham'))).map(g => shortName(g.key, lang));
     const jn = a => a.join(sep);
     let sum = '';
@@ -417,8 +428,11 @@
     else if (multiStep) sum = fill(W.sTas[lang], { a: B0, F });
     else if (remB > 0) sum = fill(W.sRest[lang], { r: remB, hs: lang === 'ur' ? (remB === 1 ? 'حصہ' : 'حصے') : (remB === 1 ? 'hissa' : 'hisse'), mil: lang === 'ur' ? (remB === 1 ? 'ملا' : 'ملے') : (remB === 1 ? 'mila' : 'mile'), h: jn(cols.filter(g => g.kind === 'asaba' || g.kind === 'both').map(g => shortName(g.key, lang))) });
     else sum = W.sExact[lang];
+    // Ustad sahib (20 Dec): farz ma'a ta'seeb (baap/dada) ki wazahat
+    if (remB > 0 && !showZarb && !multiStep && !awl) units.filter(u => u.b && u.cols.length === 1 && ['ab', 'jadd', 'ab_ab_ab'].includes(u.cols[0].key)).forEach(u => { sum += ' ' + fill(W.sBoth[lang], { h: shortName(u.cols[0].key, lang), a: u.a, b: u.b, t: u.a + u.b }); });
     if (showZarb && (awl || raddPlain)) sum += ' ' + fill(W.sZarb2[lang], { a: C, k, F });
     if (!(liveT.length === 1 && (liveT[0].kind === 'asaba' || liveT[0].kind === 'both'))) { if (blk.length) sum += fill(W.sBlk[lang], { x: jn(blk) }); if (arh.length) sum += fill(W.sArh[lang], { x: jn(arh) }); }
+    if (mhL.length) sum += fill(W[mzhH ? 'sMhK' : 'sMhM'][lang], { x: jn(mhL.map(g => nm(g, true))) });
     const maxC = Math.max(30, Math.floor((Wd - 70) / (UR ? 6.6 : rtl ? 8.2 : 7.6)));
     const lines = []; let cur = '';
     (sum.match(/«[^»]*»\S*|\S+/g) || []).forEach(w => { if ((cur + ' ' + w).trim().length > maxC && cur) { lines.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); });
@@ -426,17 +440,22 @@
     if (lines.length > 1 && lines[lines.length - 1].length < 12) { const last = lines.pop(); lines[lines.length - 1] += ' ' + last; }   // akela chhota tukra pichli line mein
     y += 18; o += `<line x1="40" y1="${y}" x2="${Wd - 40}" y2="${y}" stroke="#e3e8f1" stroke-width="1.5"/>`;
     const qt = t => esc(t).replace(/«([^»]*[\u064B-\u0652][^»]*)»/g, (m0, a) => `«<tspan${QF}>${a}</tspan>»`);   // ayat/Arabic ibarat Al Qalam mein
-    lines.forEach(l => { y += zU(26, 32, 32); o += `<text x="${Wd / 2}" y="${y}" font-size="${zU(16, 21, 19)}" text-anchor="middle" fill="#3b4660"${/^[\x00-\x7F]*$/.test(l) && UR ? NF : ''}>${qt(l)}</text>`; });
+    // Ustad sahib (20 Dec): ibarat mein har adad khoob numayan, dono taraf faasla
+    const nfs = Math.round(zU(16, 21, 19) * 1.35), numHL = t => t.replace(/\d+(?:[\/+]\d+)*/g, d => `<tspan${NF} font-size="${nfs}" font-weight="700" fill="#b5541b">\u00A0${d}\u00A0</tspan>`);
+    lines.forEach(l => { y += zU(30, 36, 36); o += `<text x="${Wd / 2}" y="${y}" font-size="${zU(16, 21, 19)}" text-anchor="middle" fill="#3b4660"${/^[\x00-\x7F]*$/.test(l) && UR ? NF : ''}>${numHL(qt(l))}</text>`; });
     y += 22;
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${Wd}" height="${y}" viewBox="0 0 ${Wd} ${y}" font-family="${font}" fill="#1f4fa8" direction="${rtl ? 'rtl' : 'ltr'}">` +
+    let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${Wd}" height="${y}" viewBox="0 0 ${Wd} ${y}" font-family="${font}" fill="#1f4fa8" direction="${rtl ? 'rtl' : 'ltr'}">` +
       `<rect x="2" y="2" width="${Wd - 4}" height="${y - 4}" rx="14" fill="#fff" stroke="#c9d3e3" stroke-width="2"/>` +
       `<line x1="${rtl ? Wd - 18 : 18}" y1="14" x2="${rtl ? Wd - 18 : 18}" y2="${y - 14}" stroke="#2e7d4f" stroke-width="3"/>` + o + `</svg>`;
+    // Ustad sahib (20 Dec): Urdu/Arabi khat mein bold nahi — sirf adad (Segoe/Noto Sans) bold rahein
+    if (rtl) svg = svg.replace(/<text([^>]*)>/g, m => /Segoe UI/.test(m) ? m : m.replace(' font-weight="700"', ''))
+                      .replace(/<tspan([^>]*Segoe UI[^>]*)>/g, m => /font-weight/.test(m) ? m : m.replace('<tspan', '<tspan font-weight="700"'));
 
     // 6. Aasaan qadam
     const st = [], P = (key, p) => st.push(fill(S[key][lang], p));
     const whyTxt = g => g.why.map(w => ((WHY || {})[w] || {})[lang] || w).join(' · ');
     P('heirs', { x: r.groups.map(g => nm(g, true)).join(sep) });
-    cols.filter(g => g.kind === 'blocked').forEach(g => P(g.why.some(w => w.endsWith('_zawil_arham')) ? 'blockedA' : 'blocked', { h: nm(g), why: whyTxt(g) }));
+    cols.filter(g => g.kind === 'blocked').forEach(g => g.mahroom ? P(g.mzhH ? 'mhStepK' : 'mhStepM', { h: nm(g, true) }) : P(g.why.some(w => w.endsWith('_zawil_arham')) ? 'blockedA' : 'blocked', { h: nm(g), why: whyTxt(g) }));
     cols.forEach(g => {
       const f = E.str(g.furz), fn = g.why.includes('mother_third_of_rest') ? W.thBaqi[lang] : ((FN[f] || {})[lang] || f);
       if (isAK(g)) { const G = grpOf(g); if (g === G.cols[0]) P('akh', { h: G.cols.map(x => nm(x, true)).join(' + '), n: FN[G.frac][lang], f: ltr(G.frac) }); return; }
@@ -492,6 +511,7 @@
       const hN = g.count > 1 ? g.count + '\u2002' + plN : full(g.key);
       const h = g.count > 1 ? g.count + '\u2002' + (lang === 'ur' && OBL_UR[g.key] ? OBL_UR[g.key] : plN) : full(g.key);
       const w = fill(S.jWhy[lang], { w: whyTxt(g) });
+      if (g.mahroom) { jP.push(fill(S[g.mzhH ? 'jMhK' : 'jMhM'][lang], { h })); return; }
       if (g.kind === 'blocked' || isZ(g.share)) { jP.push(fill((g.why.some(w => w.endsWith('_zawil_arham')) ? S.jArham : S.jNone)[lang], { h }) + ' ' + w); return; }
       const tot = finalVal(g), each = tot / g.count;
       const solo = liveT.length === 1 && (g.kind === 'asaba' || g.kind === 'both');

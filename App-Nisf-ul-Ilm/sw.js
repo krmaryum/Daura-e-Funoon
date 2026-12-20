@@ -1,7 +1,7 @@
 /* Nisf-ul-Ilm — service worker (offline)
    Pehli baar internet ke saath kholne par app ki saari files phone/computer mein mehfooz.
    Internet ho to hamesha nayi file (aur cache update); na ho to mehfooz file. */
-const CACHE = 'nisf-ul-ilm-v0.9.21';
+const CACHE = 'nisf-ul-ilm-v0.9.22';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest',
   'engine/test.html', 'engine/ahwal.html',

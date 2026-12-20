@@ -162,7 +162,7 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - **Doosri durusti (khud dekhi):**
   - Header ki zeli satar «Waris chunein → …» ab chuni hui zaban mein aati hai.
   - «App ka safha» ka link pehle ghalti se email kholta tha, woh theek kar diya.
-- **Report:** [19 Dec (doosri)](Nisf-ul-Ilm-Ustad-Hidayat-19Dec-Report-2.pdf) · [19 Dec (pehli)](Nisf-ul-Ilm-Ustad-Hidayat-19Dec-Report.pdf)
+- **Report:** [19 Dec (doosri) — v2](Reports/Purane-Version/Nisf-ul-Ilm-Ustad-Report-v2.pdf) · [19 Dec (pehli) — v1](Reports/Purane-Version/Nisf-ul-Ilm-Ustad-Report-v1.pdf)
 
 ### 19 Dec: App ka nishan (favicon)
 - Muhar-e-nabuwwat wali tasveer ke bajaye (woh design ek dehshatgard tanzeem ke jhande se mashhoor hai, ghalat-fehmi ka khatra tha) app ka apna nishan banaya gaya.
@@ -194,6 +194,17 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Install wali app ka naam aur ikon:** naam «نصف العلم — میراث آسان» (phone par chhota: «نصف العلم»); ikon: neela dabba, sunehri «الله» (namoona B) — har wallpaper par wazeh. Browser ke tab ka ikon pehle jaisa.
 - «📲 App install karein» ab hamesha nazar aata hai; browser ijazat na de to install ka tareeqa (Android, iPhone, computer) dikhata hai.
+
+### 20 Dec: Ustaz sahib ki hidayat (doosra hissa)
+- **Bunyadi usool:** app had se zyada aasan ho — mubtadi talib-e-ilm ya aalim bhi mobile par aaram se surat-e-masla nikale, share kare, tasveer le. Jo cheez kholti hai woh **button** ki shakal mein ho (sirf likhai par click nahi). Mobile par aala darje ki app jaisi lage — har tabdeeli mobile par bhi dekhi jaye.
+- **Unwan:** «خود حساب لگائیں» ki jagah «وراثت کی تقسیم کیلئے وارث درج کریں»; us ke neeche chhota unwan «ایپ استعمال کرنے کا طریقہ» aur 3 hidayat.
+- **Bara button:** «منتخب وارثوں کیلئے تقسیم میراث کا حساب لگائیں».
+- **Takhti ke button:** «وارثوں کے حصے فیصد میں دیکھئے» · «صورت مسئلہ کی پی ڈی ایف بنائیے» · «صورت مسئلہ کی jpg تصویر بنائیے». Do PDF button ek jaisi PDF banate thay — ab sirf ek.
+- **Adad numayan:** surat-e-masla ke neeche Urdu ibarat mein har adad bara, rangeen, dono taraf faasla. Farz ma'a ta'seeb (baap/dada) mein wazahat: pehle suddus bataur zawil furooz, phir baqi bataur asaba, kul hissa.
+- **Urdu mein bold nahi** — sirf size bara.
+- **Mahroom waris:** naya unwan «محروم وارث (کافر یا مورث کا قاتل) — حضرت عبد اللہ بن مسعود رضی اللہ تعالی عنہ کے مذہب کے مطابق», andar wazahat; natije ke saath do button «احناف کا مذہب» / «حضرت عبد اللہ بن مسعودؓ کا مذہب», har ek ki apni surat-e-masla; mahroom waris takhti mein darj — Ahnaf: «محروم (کالعدم)».
+- **GitHub par version:** public jagah sirf aakhri version; purane `Purane-Version/` folder mein, naam ek jaise, aakhir mein sirf version number. Kutub (Duroos v5) aur Ustaz reports (v1, v2 → `Reports/Purane-Version/`, aakhri `Reports/Nisf-ul-Ilm-Ustad-Report-v3.pdf`).
+- Developer wala «Ustad sahib ke masail ka test» ab aam logon ko nazar nahi aata (sirf `?dev=1`).
 
 ### Agli hidayat
 - *(yahan darj hongi)*

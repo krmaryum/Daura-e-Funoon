@@ -66,6 +66,8 @@ html[data-ul=ur] .gold-band .gn{font-size:clamp(15px,1.7vw,20px)}
 .copyline{display:block!important}}
 .copyline{font:12px system-ui,'Segoe UI',sans-serif;color:#6b7280;text-align:center;margin:6px 0 14px;direction:ltr}
 .copyline a{color:#6b7280}
+/* Ustad sahib (20 Dec): Urdu/Arabi khat mein bold nahi */
+html[data-ul=ur] *:not(text):not(tspan),html[data-ul=ar] *:not(text):not(tspan),.jm1,.nq,.ur,[lang=ur],[dir=rtl]{font-weight:normal!important}
 </style>
 <style id="ahcss"></style>
 </head>
@@ -85,9 +87,9 @@ html[data-ul=ur] .gold-band .gn{font-size:clamp(15px,1.7vw,20px)}
 </main>
 <footer dir="ltr">🏫 Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026<br><span dir="rtl" style="font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;font-size:1.25em">جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026</span> · <a href="https://www.jamiaruhanibazi.org" target="_blank" rel="noopener" dir="ltr">www.jamiaruhanibazi.org</a><br>Tayyar karda: Muhammad Khalid Khan · Yeh taleemi madad hai, fatwa nahi.</footer>
 <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
-<script src="engine.js?v=0.9.19"></script>
-<script src="i18n.js?v=0.9.19"></script>
-<script src="ahwal.js?v=0.9.19"></script>
+<script src="engine.js?v=0.9.20"></script>
+<script src="i18n.js?v=0.9.20"></script>
+<script src="ahwal.js?v=0.9.20"></script>
 <script>
 const A = window.MeeraasAhwal, E = window.MeeraasEngine || window.Meeraas;
 document.getElementById('ahcss').textContent = A.CSS;
