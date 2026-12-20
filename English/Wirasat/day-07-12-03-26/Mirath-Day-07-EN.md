@@ -9,7 +9,7 @@
 | **Madrasa** | Jamia Muhammad Musa Rohani Bazi |
 | **WhatsApp** | [+92-321-844-1681](https://wa.me/923218441681) |
 | **YouTube (lecture recording)** | <https://youtu.be/m5QwAYVjGn8?si=8Is_5-a5NGxqJsTf> |
-| **Teacher's Urdu material** | `Meeras-duroos-Urdu-material-2.pdf` (37 pages, in this folder) — today's lesson is on **pages 22–24** |
+| **Teacher's Urdu material** | `Meeras-duroos-Urdu-material-2-v1.pdf` (37 pages, in this folder) — today's lesson is on **pages 22–24** |
 | **Urdu original** | `Wirasat\day-07-12-03-26\Mirath-Satwan-Sabaq.pdf` |
 
 > ⚠️ **Disclaimer:** This file was prepared with the help of AI from the lecture recording, and is an English rendering of the Urdu notes, so it may contain mistakes or gaps. If you are unsure about any ruling or text, check the original book and the teacher's recording. These notes are **not a fatwa** — for a real case, consult a qualified Mufti.

@@ -203,7 +203,9 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - **Adad numayan:** surat-e-masla ke neeche Urdu ibarat mein har adad bara, rangeen, dono taraf faasla. Farz ma'a ta'seeb (baap/dada) mein wazahat: pehle suddus bataur zawil furooz, phir baqi bataur asaba, kul hissa.
 - **Urdu mein bold nahi** — sirf size bara.
 - **Mahroom waris:** naya unwan «محروم وارث (کافر یا مورث کا قاتل) — حضرت عبد اللہ بن مسعود رضی اللہ تعالی عنہ کے مذہب کے مطابق», andar wazahat; natije ke saath do button «احناف کا مذہب» / «حضرت عبد اللہ بن مسعودؓ کا مذہب», har ek ki apni surat-e-masla; mahroom waris takhti mein darj — Ahnaf: «محروم (کالعدم)».
-- **GitHub par version:** public jagah sirf aakhri version; purane `Purane-Version/` folder mein, naam ek jaise, aakhir mein sirf version number. Kutub (Duroos v5) aur Ustaz reports (v1, v2 → `Reports/Purane-Version/`, aakhri `Reports/Nisf-ul-Ilm-Ustad-Report-v3.pdf`).
+- **GitHub par version:** public jagah sirf aakhri version; purane `Purane-Version/` folder mein, naam ek jaise, aakhir mein sirf version number. Kutub (Duroos v5) aur Ustaz reports (v1, v2 → `Reports/Purane-Version/`, aakhri `Reports/Nisf-ul-Ilm-Ustad-Report-v4.pdf` (20 Dec, doosri), v3 bhi ab Purane-Version mein).
+- Sabaq ke folder (day-07) mein Ustaz sahib ki notes ka purana version ab `Meeras-duroos-Urdu-material-2-v1.pdf` (naya `-v2` day-09/day-11 mein) — naam ka ek usool. Takhti ke neeche ki wazahat takhti ke andar hi rahegi (phone par scroll), taake PDF/JPG mein bhi aaye.
+- **Ahwal ki satar:** «✅ = اس سوال میں یہی حال لاگو ہوا…» ki jagah «مذکورہ بالا سوال میں آنے والے وارثوں کے تمام احوال ذیل میں درج کیے گئے ہیں۔ سوال میں آنے والی حالت کے سامنے ✅ کا نشان لگایا گیا ہے۔»
 - Developer wala «Ustad sahib ke masail ka test» ab aam logon ko nazar nahi aata (sirf `?dev=1`).
 
 ### Agli hidayat

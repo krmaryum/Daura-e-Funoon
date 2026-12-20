@@ -109,7 +109,7 @@
 
   const W = {
     title: T('Is sawal ke warison ke ahwal', 'اس سوال کے وارثوں کے احوال', 'Cases of the heirs in this question', 'أحوال الورثة في هذه المسألة'),
-    hint: T('✅ = is sawal mein yahi haal laagu hua · baqi ahwal yaad karne ke liye', '✅ = اس سوال میں یہی حال لاگو ہوا · باقی احوال یاد کرنے کے لیے', '✅ = the case that applies here · the others are for revision', '✅ = الحال المنطبقة في هذه المسألة · والباقي للمراجعة والحفظ'),
+    hint: T('Mazkoora bala sawal mein aane wale warison ke tamam ahwal zail mein darj kiye gaye hain. Sawal mein aane wali halat ke saamne ✅ ka nishan lagaya gaya hai.', 'مذکورہ بالا سوال میں آنے والے وارثوں کے تمام احوال ذیل میں درج کیے گئے ہیں۔ سوال میں آنے والی حالت کے سامنے ✅ کا نشان لگایا گیا ہے۔', 'All the cases (ahwal) of the heirs in the above question are listed below. The case that occurs in this question is marked with ✅.', 'جميع أحوال الورثة الواردين في المسألة أعلاه مذكورة أدناه، ووُضعت علامة ✅ أمام الحال الواردة في المسألة.'),
     day: T('Sabaq', 'سبق', 'Lesson', 'الدرس'),
     kab: T('Kab', 'کب', 'When', 'متى'),
     open: T('Ahwal alag safhe par (print)', 'احوال الگ صفحے پر (پرنٹ)', 'Cases on a separate page (print)', 'الأحوال في صفحة مستقلة (طباعة)'),
