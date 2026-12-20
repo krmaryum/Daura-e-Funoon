@@ -1,7 +1,7 @@
 /* Nisf-ul-Ilm — service worker (offline)
    Pehli baar internet ke saath kholne par app ki saari files phone/computer mein mehfooz.
    Internet ho to hamesha nayi file (aur cache update); na ho to mehfooz file. */
-const CACHE = 'nisf-ul-ilm-v0.9.19';
+const CACHE = 'nisf-ul-ilm-v0.9.21';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest',
   'engine/test.html', 'engine/ahwal.html',
@@ -9,6 +9,7 @@ const FILES = [
   'media/video-poster.jpg',
   'media/icon/favicon.ico', 'media/icon/icon-16.png', 'media/icon/icon-32.png', 'media/icon/icon-48.png',
   'media/icon/icon-64.png', 'media/icon/icon-180.png', 'media/icon/icon-192.png', 'media/icon/icon-512.png',
+  'media/icon/app-180.png', 'media/icon/app-192.png', 'media/icon/app-512.png', 'media/icon/app-maskable-192.png', 'media/icon/app-maskable-512.png',
   '../fonts/JameelNooriNastaleeq.woff', '../fonts/AlQalamQuranMajeedWeb.woff'
 ];
 self.addEventListener('install', e => {

@@ -192,6 +192,9 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Nayi video «App kaise chalayen» (2 minute, Urdu captions):** <https://youtu.be/r92v_-JDpGw> — home page, README mein purani 40 second wali video ki jagah. Purana «MP4 download» link (jo GitHub par tha hi nahi) hata diya. Video ki script: [media/video/Video-Script-Awaaz.md](media/video/Video-Script-Awaaz.md).
 
+- **Install wali app ka naam aur ikon:** naam «نصف العلم — میراث آسان» (phone par chhota: «نصف العلم»); ikon: neela dabba, sunehri «الله» (namoona B) — har wallpaper par wazeh. Browser ke tab ka ikon pehle jaisa.
+- «📲 App install karein» ab hamesha nazar aata hai; browser ijazat na de to install ka tareeqa (Android, iPhone, computer) dikhata hai.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
