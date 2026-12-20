@@ -190,7 +190,7 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - **PWA:** ek baar internet ke saath app kholein, phir «📲 App install karein» (ya browser ka «Add to Home screen») — phone/computer par ikon aa jata hai aur app bina internet chalti hai (hisaab, takhti, JPG, ahwal). Internet milne par khud naya version. Files: `manifest.webmanifest`, `sw.js`.
 - **Offline ZIP:** `Nisf-ul-Ilm-Offline.zip` — kisi ko WhatsApp/USB se dein; «Extract» karke `Shuru-Karein.html` kholein (Chrome/Edge). App mein tabdeeli ke baad `python scripts/build_offline_zip.py` se ZIP dobara banayein (ZIP GitHub par nahi jati).
 
-- **Nayi video «App kaise chalayen» (2 minute, Urdu captions):** <https://youtu.be/r92v_-JDpGw> — home page, README mein purani 40 second wali video ki jagah. Purana «MP4 download» link (jo GitHub par tha hi nahi) hata diya. Video ki script: [media/video/Purane-Version/Video-Script-Awaaz-v1.md](media/video/Purane-Version/Video-Script-Awaaz-v1.md).
+- **Nayi video «App kaise chalayen» (2 minute, Urdu captions):** <https://youtu.be/mhnei6BHzks> — home page, README mein purani 40 second wali video ki jagah. Purana «MP4 download» link (jo GitHub par tha hi nahi) hata diya. Video ki script: [media/video/Purane-Version/Video-Script-Awaaz-v1.md](media/video/Purane-Version/Video-Script-Awaaz-v1.md).
 
 - **Install wali app ka naam aur ikon:** naam «نصف العلم — میراث آسان» (phone par chhota: «نصف العلم»); ikon: neela dabba, sunehri «الله» (namoona B) — har wallpaper par wazeh. Browser ke tab ka ikon pehle jaisa.
 - «📲 App install karein» ab hamesha nazar aata hai; browser ijazat na de to install ka tareeqa (Android, iPhone, computer) dikhata hai.
@@ -207,6 +207,7 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - Sabaq ke folder (day-07) mein Ustaz sahib ki notes ka purana version ab `Meeras-duroos-Urdu-material-2-v1.pdf` (naya `-v2` day-09/day-11 mein) — naam ka ek usool. Takhti ke neeche ki wazahat takhti ke andar hi rahegi (phone par scroll), taake PDF/JPG mein bhi aaye.
 - **Ahwal ki satar:** «✅ = اس سوال میں یہی حال لاگو ہوا…» ki jagah «مذکورہ بالا سوال میں آنے والے وارثوں کے تمام احوال ذیل میں درج کیے گئے ہیں۔ سوال میں آنے والی حالت کے سامنے ✅ کا نشان لگایا گیا ہے۔»
 - Hisaab wale safhe par sab se pehla laal button «▶️ ویڈیو: ایپ کیسے چلائیں» (YouTube); upar ke buttons ab beech ke nuqton (·) ke baghair, alag qatar mein — taake bilkul naya aadmi bhi samajh le.
+- **Video v2** (nayi app ke mutabiq, sirf bunyadi istemal, Urdu captions): <https://youtu.be/mhnei6BHzks> — app ke laal button, home page aur README mein. Purani video aur script `media/video/Purane-Version/` mein (`-v1`).
 - Developer wala «Ustad sahib ke masail ka test» ab aam logon ko nazar nahi aata (sirf `?dev=1`).
 
 ### Agli hidayat
