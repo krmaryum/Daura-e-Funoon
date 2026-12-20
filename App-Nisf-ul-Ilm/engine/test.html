@@ -80,7 +80,7 @@ header p.by{opacity:1!important;text-align:center}
 .fbbox{margin:18px auto 6px;max-width:760px;text-align:center;background:#f2f7ff;border:1.5px solid #b9cdf0;border-radius:14px;padding:12px 16px}.fbbox p{margin:0 0 10px;color:#24365e;font-size:15px;line-height:1.8}
 .fbbox button{background:#1f4fa8;color:#fff;border:0;border-radius:12px;padding:11px 22px;font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 2px 6px rgba(31,79,168,.3)}.fbbox button:hover{background:#173d84}
 .byb2{display:inline-block;margin-top:4px;font-weight:700;color:#1f3c7a}
-html[data-ul=ur] .fbbox,html[data-ul=ur] .byb{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif}html[data-ul=ur] .fbbox p{font-size:20px;line-height:2}html[data-ul=ur] .fbbox button{font-size:22px;font-family:inherit}html[data-ul=ur] .byb{font-size:21px}
+html[data-ul=ur] #inWarn{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;font-size:19px!important;line-height:2.1}html[data-ul=ur] .fbbox,html[data-ul=ur] .byb{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif}html[data-ul=ur] .fbbox p{font-size:20px;line-height:2}html[data-ul=ur] .fbbox button{font-size:22px;font-family:inherit}html[data-ul=ur] .byb{font-size:21px}
 .jamiaP{display:none}@media print{#printHead .jamiaP{display:block;text-align:center;font-weight:700;color:#14306b;margin:2px 0 4px}}
 .mahroom{margin:10px 0 4px;border:1px dashed #c9b27a;border-radius:10px;padding:4px 12px;background:#fffdf5}.mahroom summary{cursor:pointer;color:#7a5a00;font-weight:700;padding:4px 0}.mahroom .grid{margin-top:6px}
 .tktools .imbtn{background:#eef8f6;color:#14675c;border:1.5px solid #14675c;border-radius:8px;font-weight:700}.tktools .imbtn.on{background:#14675c;color:#fff}
@@ -206,11 +206,11 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
   <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
 </main>
 
-<script src="engine.js?v=0.9.18"></script>
-<script src="masail-tests.js?v=0.9.18"></script>
-<script src="i18n.js?v=0.9.18"></script>
-<script src="takhti.js?v=0.9.18"></script>
-<script src="ahwal.js?v=0.9.18"></script>
+<script src="engine.js?v=0.9.19"></script>
+<script src="masail-tests.js?v=0.9.19"></script>
+<script src="i18n.js?v=0.9.19"></script>
+<script src="takhti.js?v=0.9.19"></script>
+<script src="ahwal.js?v=0.9.19"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 document.getElementById('ver').textContent = 'v' + E.version.split(' ')[0];
@@ -499,11 +499,16 @@ function lg(){var l=document.documentElement.getAttribute('data-ul');return T[l]
 function up(){document.querySelectorAll('.bism .b3').forEach(function(b){var t=T[lg()];b.title=t;var n=b.nextElementSibling;if(n&&n.classList.contains('b4')){n.textContent=t;n.dir=(lg()==='ur'||lg()==='ar')?'rtl':'ltr';}});}
 document.querySelectorAll('.bism .b3').forEach(function(b){var n=document.createElement('span');n.className='b4';n.hidden=true;b.after(n);b.style.cursor='pointer';b.addEventListener('click',function(){n.hidden=!n.hidden;});});
 up();new MutationObserver(up).observe(document.documentElement,{attributes:true,attributeFilter:['data-ul']});})();</script>
-<script>/* "App install karein" — sirf jab browser install ki ijazat de (Chrome/Edge/Android) */
+<script>/* "App install karein" — hamesha nazar aaye (install ho chuki ho to nahi); browser ijazat de to seedha install, warna tareeqa */
 (function () { let ev = null; const w = document.getElementById('instWrap'), b = document.getElementById('instBtn');
-  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); ev = e; w.hidden = false; });
+  const installed = () => (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  if (!installed()) w.hidden = false;
+  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); ev = e; });
   window.addEventListener('appinstalled', () => { w.hidden = true; ev = null; });
-  b.addEventListener('click', async e => { e.preventDefault(); if (!ev) return; ev.prompt(); try { await ev.userChoice; } catch (x) {} ev = null; w.hidden = true; });
+  b.addEventListener('click', async e => { e.preventDefault();
+    if (ev) { ev.prompt(); try { const c = await ev.userChoice; if (c && c.outcome === 'accepted') w.hidden = true; } catch (x) {} ev = null; return; }
+    const box = document.getElementById('inWarn'); box.textContent = tr('instHow'); box.style.display = 'block'; box.dir = (L() === 'ur' || L() === 'ar') ? 'rtl' : 'ltr';
+    clearTimeout(warn.t); warn.t = setTimeout(() => box.style.display = 'none', 20000); box.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
 })();
 </script>
 <script>/* Offline (PWA): service worker — sirf website par, file:// par nahi */
