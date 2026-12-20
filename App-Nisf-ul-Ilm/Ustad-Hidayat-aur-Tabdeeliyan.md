@@ -190,6 +190,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - **PWA:** ek baar internet ke saath app kholein, phir «📲 App install karein» (ya browser ka «Add to Home screen») — phone/computer par ikon aa jata hai aur app bina internet chalti hai (hisaab, takhti, JPG, ahwal). Internet milne par khud naya version. Files: `manifest.webmanifest`, `sw.js`.
 - **Offline ZIP:** `Nisf-ul-Ilm-Offline.zip` — kisi ko WhatsApp/USB se dein; «Extract» karke `Shuru-Karein.html` kholein (Chrome/Edge). App mein tabdeeli ke baad `python scripts/build_offline_zip.py` se ZIP dobara banayein (ZIP GitHub par nahi jati).
 
+- **Nayi video «App kaise chalayen» (2 minute, Urdu captions):** <https://youtu.be/r92v_-JDpGw> — home page, README mein purani 40 second wali video ki jagah. Purana «MP4 download» link (jo GitHub par tha hi nahi) hata diya. Video ki script: [media/video/Video-Script-Awaaz.md](media/video/Video-Script-Awaaz.md).
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
