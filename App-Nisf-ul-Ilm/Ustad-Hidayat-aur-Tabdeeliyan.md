@@ -206,6 +206,7 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - **GitHub par version:** public jagah sirf aakhri version; purane `Purane-Version/` folder mein, naam ek jaise, aakhir mein sirf version number. Kutub (Duroos v5) aur Ustaz reports (v1, v2 → `Reports/Purane-Version/`, aakhri `Reports/Nisf-ul-Ilm-Ustad-Report-v4.pdf` (20 Dec, doosri), v3 bhi ab Purane-Version mein).
 - Sabaq ke folder (day-07) mein Ustaz sahib ki notes ka purana version ab `Meeras-duroos-Urdu-material-2-v1.pdf` (naya `-v2` day-09/day-11 mein) — naam ka ek usool. Takhti ke neeche ki wazahat takhti ke andar hi rahegi (phone par scroll), taake PDF/JPG mein bhi aaye.
 - **Ahwal ki satar:** «✅ = اس سوال میں یہی حال لاگو ہوا…» ki jagah «مذکورہ بالا سوال میں آنے والے وارثوں کے تمام احوال ذیل میں درج کیے گئے ہیں۔ سوال میں آنے والی حالت کے سامنے ✅ کا نشان لگایا گیا ہے۔»
+- Hisaab wale safhe par sab se pehla laal button «▶️ ویڈیو: ایپ کیسے چلائیں» (YouTube); upar ke buttons ab beech ke nuqton (·) ke baghair, alag qatar mein — taake bilkul naya aadmi bhi samajh le.
 - Developer wala «Ustad sahib ke masail ka test» ab aam logon ko nazar nahi aata (sirf `?dev=1`).
 
 ### Agli hidayat
