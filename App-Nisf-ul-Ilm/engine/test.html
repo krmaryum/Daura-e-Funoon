@@ -9,6 +9,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../media/icon/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../media/icon/icon-192.png">
 <link rel="apple-touch-icon" href="../media/icon/icon-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#24406e">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nisf-ul-Ilm — Meeraas Aasan</title>
 <style>
@@ -162,7 +164,7 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
 <div class="jamia"><div class="jm1" dir="rtl" lang="ur">جامعہ محمد موسیٰ روحانی بازی <span class="jy">— دورۂ فنون 2026</span></div><div class="jm2">Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026</div><div class="jm3"><span dir="rtl" lang="ur">رائیونڈ، لاہور، پاکستان</span> · Raiwind, Lahore, Pakistan · <a href="https://www.jamiaruhanibazi.org" target="_blank" rel="noopener" dir="ltr">www.jamiaruhanibazi.org</a></div></div>
   <h1>📱 Nisf-ul-Ilm — Meeraas Aasan <span id="ver"></span></h1>
   <div class="gold-band"><div class="gl">✦ <span data-t="asaLbl"></span> ✦</div><div class="gn"><span class="nw"><span class="star">★</span>&nbsp;<span class="gold" data-t="asaN1"></span></span><span class="sep">✦</span><span class="nw"><span class="gold" data-t="asaN2"></span>&nbsp;<span class="star s2">★</span></span></div></div>
-  <p id="hsub"><span data-t="hsub"></span> · <a href="../index.html" class="hl" data-t="homeLnk"></a> · <a href="https://github.com/krmaryum/Daura-e-Funoon/tree/main/Wirasat/Kutub" class="hl" target="_blank" rel="noopener" data-t="kutubLnk"></a></p>
+  <p id="hsub"><span data-t="hsub"></span> · <a href="../index.html" class="hl" data-t="homeLnk"></a> · <a href="https://github.com/krmaryum/Daura-e-Funoon/tree/main/Wirasat/Kutub" class="hl" target="_blank" rel="noopener" data-t="kutubLnk"></a><span id="instWrap" hidden> · <a href="#" class="hl" id="instBtn" data-t="instLnk"></a></span></p>
   <p class="by"><span class="byb">✍️ <b data-t="by"></b></span></p>
 </header>
 <main>
@@ -204,11 +206,11 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
   <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
 </main>
 
-<script src="engine.js?v=0.9.17"></script>
-<script src="masail-tests.js?v=0.9.17"></script>
-<script src="i18n.js?v=0.9.17"></script>
-<script src="takhti.js?v=0.9.17"></script>
-<script src="ahwal.js?v=0.9.17"></script>
+<script src="engine.js?v=0.9.18"></script>
+<script src="masail-tests.js?v=0.9.18"></script>
+<script src="i18n.js?v=0.9.18"></script>
+<script src="takhti.js?v=0.9.18"></script>
+<script src="ahwal.js?v=0.9.18"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 document.getElementById('ver').textContent = 'v' + E.version.split(' ')[0];
@@ -376,6 +378,10 @@ async function svgWithFonts(svg) {
   let css = '';
   for (const [n, u] of need) {
     try {
+      if (!FONT_CACHE[u] && location.protocol === 'file:') {   // ZIP (offline) wali copy: browser file:// par fetch nahi karta — fonts-data.js se
+        if (!window.NISF_FONTS) await new Promise(ok => { const sc = document.createElement('script'); sc.src = '../../fonts/fonts-data.js'; sc.onload = sc.onerror = ok; document.head.appendChild(sc); });
+        const f = u.split('/').pop(); if (window.NISF_FONTS && window.NISF_FONTS[f]) FONT_CACHE[u] = 'data:font/woff;base64,' + window.NISF_FONTS[f];
+      }
       if (!FONT_CACHE[u]) { const b = await (await fetch(u)).blob(); FONT_CACHE[u] = await new Promise((ok, no) => { const fr = new FileReader(); fr.onload = () => ok(fr.result); fr.onerror = no; fr.readAsDataURL(b); }); }
       css += `@font-face{font-family:'${n}';src:url(${FONT_CACHE[u]}) format('woff')}`;
     } catch (e) { /* font na mila to aam font */ }
@@ -493,5 +499,15 @@ function lg(){var l=document.documentElement.getAttribute('data-ul');return T[l]
 function up(){document.querySelectorAll('.bism .b3').forEach(function(b){var t=T[lg()];b.title=t;var n=b.nextElementSibling;if(n&&n.classList.contains('b4')){n.textContent=t;n.dir=(lg()==='ur'||lg()==='ar')?'rtl':'ltr';}});}
 document.querySelectorAll('.bism .b3').forEach(function(b){var n=document.createElement('span');n.className='b4';n.hidden=true;b.after(n);b.style.cursor='pointer';b.addEventListener('click',function(){n.hidden=!n.hidden;});});
 up();new MutationObserver(up).observe(document.documentElement,{attributes:true,attributeFilter:['data-ul']});})();</script>
+<script>/* "App install karein" — sirf jab browser install ki ijazat de (Chrome/Edge/Android) */
+(function () { let ev = null; const w = document.getElementById('instWrap'), b = document.getElementById('instBtn');
+  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); ev = e; w.hidden = false; });
+  window.addEventListener('appinstalled', () => { w.hidden = true; ev = null; });
+  b.addEventListener('click', async e => { e.preventDefault(); if (!ev) return; ev.prompt(); try { await ev.userChoice; } catch (x) {} ev = null; w.hidden = true; });
+})();
+</script>
+<script>/* Offline (PWA): service worker — sirf website par, file:// par nahi */
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) window.addEventListener('load', () => navigator.serviceWorker.register('../sw.js').catch(() => {}));
+</script>
 </body>
 </html>

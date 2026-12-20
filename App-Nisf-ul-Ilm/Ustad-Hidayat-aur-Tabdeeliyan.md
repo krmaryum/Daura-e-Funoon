@@ -186,6 +186,10 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - Naya button «🔗 Masle ka link»: masla link mein (maslan `?m=zauja.1-ibn.2-bint.1`), WhatsApp par bhejein — kholne wale ke paas wahi masla hal ke saath khulta hai.
 - App ki hifazat: har safhe par Content-Security-Policy (sirf app ki apni files chalti hain); link aur mehfooz data ki jaanch (sirf pehchane hue waris); ahwal ke ghalat link par error ki jagah poori fehrist; [SECURITY.md](SECURITY.md).
 
+### 20 Dec: App bina internet (offline)
+- **PWA:** ek baar internet ke saath app kholein, phir «📲 App install karein» (ya browser ka «Add to Home screen») — phone/computer par ikon aa jata hai aur app bina internet chalti hai (hisaab, takhti, JPG, ahwal). Internet milne par khud naya version. Files: `manifest.webmanifest`, `sw.js`.
+- **Offline ZIP:** `Nisf-ul-Ilm-Offline.zip` — kisi ko WhatsApp/USB se dein; «Extract» karke `Shuru-Karein.html` kholein (Chrome/Edge). App mein tabdeeli ke baad `python scripts/build_offline_zip.py` se ZIP dobara banayein (ZIP GitHub par nahi jati).
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 

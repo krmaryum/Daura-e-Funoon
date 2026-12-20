@@ -9,6 +9,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="media/icon/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="media/icon/icon-192.png">
 <link rel="apple-touch-icon" href="media/icon/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#24406e">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nisf-ul-Ilm — Meeraas Aasan</title>
 <style>
@@ -107,5 +109,8 @@ function lg(){var l=document.documentElement.getAttribute('data-ul');return T[l]
 function up(){document.querySelectorAll('.bism .b3').forEach(function(b){var t=T[lg()];b.title=t;var n=b.nextElementSibling;if(n&&n.classList.contains('b4')){n.textContent=t;n.dir=(lg()==='ur'||lg()==='ar')?'rtl':'ltr';}});}
 document.querySelectorAll('.bism .b3').forEach(function(b){var n=document.createElement('span');n.className='b4';n.hidden=true;b.after(n);b.style.cursor='pointer';b.addEventListener('click',function(){n.hidden=!n.hidden;});});
 up();new MutationObserver(up).observe(document.documentElement,{attributes:true,attributeFilter:['data-ul']});})();</script>
+<script>/* Offline (PWA): service worker — sirf website par, file:// par nahi */
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+</script>
 </body>
 </html>
