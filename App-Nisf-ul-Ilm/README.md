@@ -14,6 +14,7 @@
 | 📚 Saare warison ke ahwal (print) | <https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/ahwal.html> |
 | 🎬 **Video — app kaise chalayen (2 min)** | **<https://youtu.be/mhnei6BHzks>** (YouTube) |
 | 🎬 **Video — English** | **<https://youtu.be/bP_tNfMOvi0>** (YouTube) |
+| 🎬 **Video — العربية (Arabic)** | **<https://youtu.be/KZO2cL5tfW8>** (YouTube) |
 
 [![App kaise chalayen — video](https://img.youtube.com/vi/mhnei6BHzks/hqdefault.jpg)](https://youtu.be/mhnei6BHzks)
 

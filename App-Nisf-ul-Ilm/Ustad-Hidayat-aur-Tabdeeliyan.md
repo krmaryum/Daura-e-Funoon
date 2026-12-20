@@ -209,6 +209,7 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - Hisaab wale safhe par sab se pehla laal button «▶️ ویڈیو: ایپ کیسے چلائیں» (YouTube); upar ke buttons ab beech ke nuqton (·) ke baghair, alag qatar mein — taake bilkul naya aadmi bhi samajh le.
 - **Video v2** (nayi app ke mutabiq, sirf bunyadi istemal, Urdu captions): <https://youtu.be/mhnei6BHzks> — app ke laal button, home page aur README mein. Purani video aur script `media/video/Purane-Version/` mein (`-v1`).
 - **English video** (EN-v1): <https://youtu.be/bP_tNfMOvi0> — app mein English zaban chunne par laal video button yahi kholta hai; home page par «YouTube (English)» button.
+- **Arabi video** (AR-v1): <https://youtu.be/KZO2cL5tfW8> — app mein Arabi zaban par laal video button yahi kholta hai; home page par «YouTube — العربية».
 - Developer wala «Ustad sahib ke masail ka test» ab aam logon ko nazar nahi aata (sirf `?dev=1`).
 
 ### Agli hidayat
