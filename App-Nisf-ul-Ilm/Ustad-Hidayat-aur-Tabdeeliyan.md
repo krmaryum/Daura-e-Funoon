@@ -221,6 +221,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Ustad sahib ki hidayat (20 Dec, raat):** «احوال» aur «جواب — مفتی حضرات کے لیے» ki tamam ibaratein ek jagah text ki soorat mein — taake ek hi martaba sab theek ho jayein. Bheja gaya: `Reports/Ahwal-aur-Jawab-Ibaratein-Islah-v1.pdf` aur `.docx` (har ibarat ka number: ahwal 1–98, jawab 201–226, wajah 301–361). Islah aane par app mein lagayi jayegi.
 
+- **Ustad sahib ki hidayat (20 Dec, raat):** PDF mein idare ka naam Urdu aur English ek hi satar mein tha — lambi satar khoobsurat nahi lagti. Ab Urdu alag satar (Jameel, bada) aur English alag satar (chhoti) — app ki PDF aur ahwal ke safhe dono mein. Version 0.9.28.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
