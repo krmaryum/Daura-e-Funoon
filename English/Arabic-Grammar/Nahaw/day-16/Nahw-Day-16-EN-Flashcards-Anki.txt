@@ -1,0 +1,42 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+How many cases does a noun have?	Three — nominative, accusative, genitive.
+How many kinds of declinable noun by case-marking?	Sixteen — to be memorised by heart.
+Kind 1?	Singular, fully declined, sound — zaydun.
+What does 'singular' (mufrad) mean here?	Indicates one — neither dual nor plural.
+What does 'fully declined' (munṣarif) mean?	Not a diptote — masājidu is excluded.
+'Sound' for grammarians?	No weak letter at the end — at the start or middle doesn't matter.
+zaydun for morphologists?	Hollow (ajwaf) — sound for grammarians.
+waʿdun for morphologists?	First-wāw (mithāl) — sound for grammarians.
+akhdhun for morphologists?	First-hamza (mahmūz al-fāʾ) — sound for grammarians.
+Kind 2?	Like-sound (jārī majrā ṣaḥīḥ) — weak last letter after sukūn.
+Examples of like-sound?	dalwun · ẓabyun · ʿumyun (ṣummun bukmun ʿumyun).
+Why does like-sound count as sound?	Like a sound noun it accepts no change — no heaviness after sukūn.
+Kind 3?	Broken plural, fully declined — rijālun.
+Marking of kinds 1–3?	Nominative ḍamma, accusative fatḥa, genitive kasra — all visible.
+Nominative example for kinds 1–3?	jāʾanī zaydun wa-dalwun wa-rijālun.
+Accusative and genitive examples for kinds 1–3?	raʾaytu zaydan wa-dalwan wa-rijālan · marartu bi-zaydin wa-dalwin wa-rijālin.
+Kind 4?	Sound feminine plural — ends in alif + tāʾ, muslimātun.
+Marking of the sound feminine plural?	Nominative ḍamma, accusative and genitive kasra.
+Examples for the sound feminine plural?	hunna muslimātun · raʾaytu muslimātin · marartu bi-muslimātin.
+How are these four marked?	By vowels — tomorrow the diptote (also vowels), then marking by letters.
+The 3 broken-plural patterns dictated?	afʿāl (aḍrāb) · fuʿūl (ḍurūb) · fiʿāl (ḍirāb).
+Are grammar rules universal?	No — mostly true; sometimes not.
+Order of questions in the drill?	Broken or sound → (3/4/5 letters or masc./fem.) → paucity or abundance → singular.
+Paucity patterns?	afʿul · afʿāl · afʿila · fiʿla + both sound plurals without al-.
+muṣṭafawna — kind and singular?	Sound masculine plural — muṣṭafan, a passive participle (chosen).
+Why is maḍājiʿ a three-letter plural?	The mīm of maḍjaʿ is extra — root ḍ-j-ʿ.
+ʿaqārib — which noun type?	Four-letter — ʿaqrab (fāʾ, ʿayn, two lāms), pattern faʿālil.
+safārij?	Plural of safarjal (quince) — five-letter, the lām dropped.
+Is barāthin paucity or abundance?	Abundance — no paucity pattern; singular burthun (claw).
+Original form of ābāl?	aʾbāl — the second hamza must become alif; singular ibil.
+Singular of abyāt?	bayt — also buyūt; verses of poetry are abyāt.
+jafanāt?	Sound feminine plural — singular jafna (large bowl).
+aghriba?	Broken plural of ghurāb (crow) — afʿila, paucity.
+Original of muttaqūna and the rules?	mawtaqiyūna — wāw → tāʾ and merge, then yaqūlu, yūsiru and two-sukūn rules.
+Rules for defective wāw vs yāʾ forms?	Defective wāw 4, defective yāʾ 3.
+afwāj and abwāb?	Broken plurals on afʿāl — fawj (fawjāni/fawjayni) · bāb (bābāni/bābayni).
+Who is ash-shayṭān in dhālikumu sh-shayṭān?	Abū Sufyān and his army — not Iblīs (al-Rāzī); addressed to the Muslims.
+Two parsings of dhālikumu sh-shayṭānu yukhawwifu awliyāʾah?	(1) described + adjective = subject, clause = predicate · (2) dhālikum first subject, ash-shayṭān second, clause predicate.

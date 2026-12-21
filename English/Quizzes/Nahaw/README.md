@@ -27,6 +27,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 13 | kam (interrogative/declarative), kadhā, kayta wa-dhayta, compound numbers, 7 kinds of definite noun, 5 kinds of name, tarkīb, no annexation to a vocative, exercise | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day13-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day13-EN-Flashcards.html) |
 | Day 14 | Feminine markers, proof of the implied tāʾ, real/verbal feminine, singular/dual/plural, fulk, definite/indefinite exercise, naming pronouns, kanaztum, mā relative/indefinite, -kum particle of address | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day14-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day14-EN-Flashcards.html) |
 | Day 15 | Broken/sound plurals, broken patterns (heard, faʿālil), paucity/abundance, al- of genus/totality, demonstrative + al- rule, 18-sentence exercise, 12-plural drill, how to study | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day15-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day15-EN-Flashcards.html) |
+| Day 16 | 16 kinds of declinable noun (first 4: sound singular, like-sound, broken plural, sound feminine plural) and their case-marking, sound for grammarians vs morphologists, 3 broken patterns (afʿāl, fuʿūl, fiʿāl), order of questions, 44-plural drill, morphological changes, dhālikumu sh-shayṭān | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day16-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day16-EN-Flashcards.html) |
 
 ## How it works
 
@@ -35,7 +36,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day16-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day17-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---
