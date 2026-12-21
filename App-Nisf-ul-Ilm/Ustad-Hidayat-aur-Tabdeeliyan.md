@@ -241,6 +241,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Purana sawal (21 Dec):** app kholne par pichhla sawal bhara aata tha. Ab (1) unwan ke saath «↺ نیا سوال — سب خانے صاف کریں» ka button (4 zabanein), aur (2) app naye sirey se khule to khane khali; usi tab mein refresh par sawal wahi rahe; link wala sawal aur chuni hui zaban pehle ki tarah. Version 0.9.37. Ustad sahib ki raye ka intezar.
 
+- **Zauj / zauja (21 Dec):** dono ek saath likhe ja sakte the. Ab khawand likhein to biwi ka khana band (grey, «خاوند درج ہے — بیوی نہیں ہو سکتی») aur biwi likhein to khawand ka; biwi ki tadad 1–4 badal sakte hain; ghalat link mein dono hon to sirf khawand. Version 0.9.38.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 

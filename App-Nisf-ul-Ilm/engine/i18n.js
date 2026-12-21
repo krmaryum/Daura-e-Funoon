@@ -62,6 +62,8 @@
     onlyOne:   { ro: '{h} sirf 1 ho {v} hai — 1 kar diya.', ur: '{h} صرف 1 ہو {vu} ہے — 1 کر دیا۔', en: 'There can be only one {h} — set to 1.', ar: 'لا يكون {h} إلا واحدًا — جُعل 1.' },
     maxN:      { ro: '{h} zyada se zyada {n} — {n} kar diya.', ur: '{h} زیادہ سے زیادہ {n} — {n} کر دیا۔', en: '{h}: at most {n} — set to {n}.', ar: '{h}: {n} على الأكثر — جُعل {n}.' },
     pick:      { ro: 'Koi waris chunein.', ur: 'کوئی وارث چنیں۔', en: 'Choose at least one heir.', ar: 'اختر وارثاً واحداً على الأقل.' },
+    lockZauj:  { ro: 'Khawand darj hai — biwi nahi ho sakti', ur: 'خاوند درج ہے — بیوی نہیں ہو سکتی', en: 'Husband entered — no wife', ar: 'أُدخل الزوج — فلا زوجة' },
+    lockZauja: { ro: 'Biwi darj hai — khawand nahi ho sakta', ur: 'بیوی درج ہے — خاوند نہیں ہو سکتا', en: 'Wife entered — no husband', ar: 'أُدخلت الزوجة — فلا زوج' },
     bothSpouse:{ ro: 'Zauj aur zauja dono ek saath nahi ho sakte.', ur: 'زوج اور زوجہ دونوں ایک ساتھ نہیں ہو سکتے۔', en: 'Husband and wife cannot both be heirs.', ar: 'لا يجتمع الزوج والزوجة.' },
     result:    { ro: 'Natija', ur: 'نتیجہ', en: 'Result', ar: 'النتيجة' },
     asl:       { ro: 'asl-e-masla', ur: 'اصلِ مسئلہ', en: 'base', ar: 'أصل المسألة' },
