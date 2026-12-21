@@ -219,6 +219,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Print / PDF ka footer:** app se bani PDF ke har safhe ke neeche report jaisa footer — «تیار کردہ: محمد خالد خان · جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026 · صفحہ 1/5» (zaban ke mutabiq), browser ki URL/tareekh wali satar ki jagah.
 
+- **Ustad sahib ki hidayat (20 Dec, raat):** «احوال» aur «جواب — مفتی حضرات کے لیے» ki tamam ibaratein ek jagah text ki soorat mein — taake ek hi martaba sab theek ho jayein. Bheja gaya: `Reports/Ahwal-aur-Jawab-Ibaratein-Islah-v1.pdf` aur `.docx` (har ibarat ka number: ahwal 1–98, jawab 201–226, wajah 301–361). Islah aane par app mein lagayi jayegi.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
