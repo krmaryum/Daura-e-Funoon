@@ -239,6 +239,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Arabi ke fonts (21 Dec):** header mein Ustad sahib aur aap ka naam, subtitle, upar ke buttons, asatiza ki satar, neeche jamia/naam aur raye wala khana Arabi mein system font mein the — ab sab Al Qalam mein, bare aur bold ke baghair. Ahwal ke alag safhe par bhi Arabi bari. (Yahan ek purani ghalti bhi pakdi: ahwal ke safhe ka 20 Dec wala bara size JS ki wajah se lag hi nahi raha tha — ab theek.) Version 0.9.36.
 
+- **Purana sawal (21 Dec):** app kholne par pichhla sawal bhara aata tha. Ab (1) unwan ke saath «↺ نیا سوال — سب خانے صاف کریں» ka button (4 zabanein), aur (2) app naye sirey se khule to khane khali; usi tab mein refresh par sawal wahi rahe; link wala sawal aur chuni hui zaban pehle ki tarah. Version 0.9.37. Ustad sahib ki raye ka intezar.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 

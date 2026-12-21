@@ -278,6 +278,13 @@ html[data-ul=ar] #hsub{font-size:20px!important}html[data-ul=ar] #topbtns .hl,ht
 html[data-ul=ar] .byb{font-size:19px!important;line-height:1.9}html[data-ul=ar] .gold-band .gl{font-size:17px!important}html[data-ul=ar] .gold-band .gn,html[data-ul=ar] .gold-band .gold{font-size:22px!important}
 html[data-ul=ar] #inWarn{font-size:18px!important}html[data-ul=ar] #sig,html[data-ul=ar] .jsig,html[data-ul=ar] .byb2{font-size:20px!important;line-height:2}html[data-ul=ar] .fbbox p{font-size:20px!important;line-height:2}html[data-ul=ar] .fbbox .fb{font-size:20px!important}
 html[data-ul=ar] #printHead .mut,html[data-ul=ar] #printHead p[style]{font-size:16px!important}html[data-ul=ur] #printHead p[style]{font-size:16px!important}
+/* 21 Dec: unwan ke saath «نیا سوال» — har waqt nazar aaye */
+#calc h2.ttl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+#calc h2.ttl #reset2{margin-inline-start:auto;font-size:15px!important;font-weight:normal!important;padding:4px 16px;border:2px solid #c0392b!important;color:#c0392b!important;background:#fff5f3!important;border-radius:999px;cursor:pointer;line-height:1.6}
+#calc h2.ttl #reset2:hover{background:#c0392b!important;color:#fff!important}
+html[data-ul=ur] #calc h2.ttl #reset2{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;font-size:19px!important}
+html[data-ul=ar] #calc h2.ttl #reset2{font-family:'Al Qalam Quran Majeed Web','Noto Naskh Arabic',serif;font-size:19px!important}
+@media (max-width:560px){#calc h2.ttl #reset2{width:100%;margin-inline-start:0}}
 </style>
 </head>
 <body>
@@ -298,7 +305,7 @@ html[data-ul=ar] #printHead .mut,html[data-ul=ar] #printHead p[style]{font-size:
       <span class="lb-t">🌐 Zaban · زبان · Language · اللغة</span>
       <button type="button" data-lang="ro">Roman Urdu</button><button type="button" data-lang="ur">اردو</button><button type="button" data-lang="en">English</button><button type="button" data-lang="ar">العربية</button>
     </div>
-    <h2 class="noprint">🧮 <span data-t="title"></span></h2>
+    <h2 class="noprint ttl"><span class="ttxt">🧮 <span data-t="title"></span></span> <button type="button" class="sec" id="reset2" data-t="reset2"></button></h2>
     <div id="printHead"><div class="bism" dir="rtl" lang="ar"><span class="b1">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span><span class="b2">نَحْمَدُهٗ وَنُصَلِّيْ عَلٰى رَسُوْلِهِ الْكَرِيْمِ ﷺ</span><span class="b3">﴿ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا ﴾ <small>(الإسراء: ٢٤)</small></span></div><div class="jamiaP"><div class="jpU" dir="rtl" lang="ur">جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026</div><div class="jpE" dir="ltr" lang="en">Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026</div></div><h1 data-t="printTitle"></h1><p class="mut" data-t="asatiza"></p><p style="font-size:12px"><span data-t="guide"></span> · <span data-t="by"></span></p><p id="printMeta"></p><p class="mut">✉️ <span class="mailtxt"></span></p></div>
     <div class="how"><div class="howT">📘 <span data-t="howTitle"></span></div><ol><li data-t="how1"></li><li data-t="how2"></li><li data-th="how3"></li></ol></div>
     <div class="grid" id="form"></div>
@@ -329,11 +336,11 @@ html[data-ul=ar] #printHead .mut,html[data-ul=ar] #printHead p[style]{font-size:
   <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
 </main>
 
-<script src="engine.js?v=0.9.36"></script>
-<script src="masail-tests.js?v=0.9.36"></script>
-<script src="i18n.js?v=0.9.36"></script>
-<script src="takhti.js?v=0.9.36"></script>
-<script src="ahwal.js?v=0.9.36"></script>
+<script src="engine.js?v=0.9.37"></script>
+<script src="masail-tests.js?v=0.9.37"></script>
+<script src="i18n.js?v=0.9.37"></script>
+<script src="takhti.js?v=0.9.37"></script>
+<script src="ahwal.js?v=0.9.37"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 // App ka version: engine.js?v=… se (har update par yahi badalta hai) — engine ka apna number alag hai
@@ -589,6 +596,7 @@ document.getElementById('lang').onchange = applyLang;
 function markLang() { document.querySelectorAll('.langbar button').forEach(b => b.classList.toggle('on', b.dataset.lang === L())); }
 document.querySelectorAll('.langbar button').forEach(b => b.addEventListener('click', () => { const s = document.getElementById('lang'); s.value = b.dataset.lang; s.dispatchEvent(new Event('change')); markLang(); }));
 document.getElementById('lang').addEventListener('change', markLang); markLang();
+document.getElementById('reset2').onclick = () => document.getElementById('reset').click();   // upar wala «نیا سوال» button
 document.getElementById('reset').onclick = () => {
   Object.keys(E.HEIRS).forEach(k => document.getElementById('h_' + k).value = 0);
   document.getElementById('tarka').value = '';
@@ -680,8 +688,10 @@ document.getElementById('fb').onclick = openMail;
 // Sab kuch sirf isi phone/computer ke browser mein — koi id, login ya server nahi.
 (function () {
   const KEY = 'nisfulilm.v1', $ = id => document.getElementById(id), HK = Object.keys(E.HEIRS);
-  const ls = { get() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } },
-               set(o) { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} },
+  // 21 Dec: sawal sirf isi tab tak yaad (sessionStorage) — app naye sirey se khule to khane khali; refresh par sawal wahi rahe. Zaban hamesha yaad.
+  try { localStorage.removeItem(KEY); } catch (e) {}   // purana mehfooz sawal mita do
+  const ls = { get() { try { return JSON.parse(sessionStorage.getItem(KEY) || 'null'); } catch (e) { return null; } },
+               set(o) { try { sessionStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} },
                lang(l) { try { localStorage.setItem('nisfulilm.lang', l); } catch (e) {} } };
   const num = (v, max) => { v = Math.floor(+v || 0); return v < 0 ? 0 : (v > max ? max : v); };
   function read() {

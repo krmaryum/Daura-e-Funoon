@@ -56,6 +56,7 @@
     shareDone: { ro: '✓ Link copy ho gaya — WhatsApp par bhej dein', ur: '✓ لنک کاپی ہو گیا — واٹس ایپ پر بھیج دیں', en: '✓ Link copied — paste it in WhatsApp', ar: '✓ تم نسخ الرابط — أرسله عبر واتساب' },
     shareFail: { ro: 'Yeh link copy kar lein:', ur: 'یہ لنک کاپی کر لیں:', en: 'Copy this link:', ar: 'انسخ هذا الرابط:' },
     linkLoaded:{ ro: '🔗 Link wala masla khul gaya', ur: '🔗 لنک والا مسئلہ کھل گیا', en: '🔗 Case opened from link', ar: '🔗 فُتحت المسألة من الرابط' },
+    reset2:    { ro: '↺ Naya sawal — sab khane saaf karein', ur: '↺ نیا سوال — سب خانے صاف کریں', en: '↺ New question — clear all', ar: '↺ مسألة جديدة — مسح كل الخانات' },
     reset:     { ro: '↺ Naya sawal (Reset)', ur: '↺ نیا سوال', en: '↺ New question (Reset)', ar: '↺ مسألة جديدة' },
     print:     { ro: '🖨️ Print / PDF', ur: '🖨️ پرنٹ / PDF', en: '🖨️ Print / PDF', ar: '🖨️ طباعة / PDF' },
     onlyOne:   { ro: '{h} sirf 1 ho {v} hai — 1 kar diya.', ur: '{h} صرف 1 ہو {vu} ہے — 1 کر دیا۔', en: 'There can be only one {h} — set to 1.', ar: 'لا يكون {h} إلا واحدًا — جُعل 1.' },
