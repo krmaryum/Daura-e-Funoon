@@ -212,6 +212,11 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - **Arabi video** (AR-v1): <https://youtu.be/KZO2cL5tfW8> — app mein Arabi zaban par laal video button yahi kholta hai; home page par «YouTube — العربية».
 - Developer wala «Ustad sahib ke masail ka test» ab aam logon ko nazar nahi aata (sirf `?dev=1`).
 
+### 20 Dec (shaam): «مسئلہ کیسے بنا؟» ka button
+- **Ustaz sahib:** «مسئلہ یا ذو اضعاف اقل یا LCM کیسے نکالتے ہیں یا تصحیح کیسے کی — اس کا حل ایک بٹن بنا کر اس میں دکھا دیا جائے» (naya talib-e-ilm yahin atakta hai).
+- **Amal:** takhti ke neeche button «🧮 مسئلہ کیسے بنا؟ (مخارج، ذو اضعاف اقل اور تصحیح)» — band rehta hai; kholne par isi sawal ke adad ke saath: (1) makharij, (2) ذو اضعاف اقل — taqseem ki seedhi + kitab ka tareeqa (nisbat-e-arba'a: tamasul, tadakhul, tawafuq, tabayun) → asl masla; awl / radd ho to us ka qadam, (3) tasheeh — har giroh ke hisse aur ruoos, nisbat, zarb ka adad, aakhri masla.
+- Jaanch: 5,000 masail mein LCM hamesha engine ke asl masle ke barabar; 1,678 tasheeh wale masail mein zarb ka adad bhi barabar. Jahan engine se na mile wahan button nahi dikhta (ghalat hal se behtar).
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 

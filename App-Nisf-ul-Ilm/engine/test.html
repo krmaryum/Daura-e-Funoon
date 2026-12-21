@@ -140,6 +140,12 @@ a.ahlink{display:inline-block;text-decoration:none;background:#1f4fa8;color:#fff
 /* Ustad sahib: app aasan rahe — developer test card sirf ?dev=1 par */
 html[data-ul=ur] #ahwalBox>p.mut{font-size:19px;line-height:2;color:#3b4660}
 #testsCard{display:none}html.dev #testsCard{display:block}
+.hwbox{margin:10px 0}.hwbox ol.hwl{margin:8px 0;padding-inline-start:22px}.hwbox li{margin:4px 0;line-height:1.8}
+.hwh{color:#1f4fa8}.hwm{color:#4a5568;margin:4px 0}.hwr{background:#eef6ff;border-radius:8px;padding:4px 10px;margin:6px 0}
+table.ladder{border-collapse:collapse;margin:6px auto 6px 0;font-family:'Segoe UI','Noto Sans',sans-serif;direction:ltr!important;width:auto!important;display:inline-table}
+table.ladder td{padding:2px 12px;text-align:center;font-size:17px}table.ladder td.lp{border-right:2px solid #1f4fa8;color:#b5541b;font-weight:700}
+table.ladder tr:not(:last-child) td:not(.lp){border-bottom:1px solid #cfd8e8}
+html[data-ul=ur] .hwbox{font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif}html[data-ul=ur] .hwbox li,html[data-ul=ur] .hwbox p,html[data-ul=ur] .hwbox p.mut{font-size:20px!important;line-height:2.1}html[data-ul=ur] .hwh{font-size:21px}
 #print{display:none!important}
 #go{white-space:normal;max-width:100%;line-height:1.5}
 .hint{background:#eef6ff;border-left:4px solid #3b82f6;padding:8px 12px;border-radius:6px;margin:6px 0 10px;font-size:14px}
@@ -248,11 +254,11 @@ html[data-ul=ur] #calc.rtl input,html[data-ul=ur] #calc.rtl button,html[data-ul=
   <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
 </main>
 
-<script src="engine.js?v=0.9.25"></script>
-<script src="masail-tests.js?v=0.9.25"></script>
-<script src="i18n.js?v=0.9.25"></script>
-<script src="takhti.js?v=0.9.25"></script>
-<script src="ahwal.js?v=0.9.25"></script>
+<script src="engine.js?v=0.9.26"></script>
+<script src="masail-tests.js?v=0.9.26"></script>
+<script src="i18n.js?v=0.9.26"></script>
+<script src="takhti.js?v=0.9.26"></script>
+<script src="ahwal.js?v=0.9.26"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 document.getElementById('ver').textContent = 'v' + E.version.split(' ')[0];
@@ -331,6 +337,100 @@ function stamp(lang) {
 // Ustad sahib (20 Dec): Urdu ibarat mein adad numayan (sirf text mein, tags ke andar nahi)
 const numHi = h => { const nn = t => t.replace(/\d+(?:[\/+]\d+)*/g, d => '<span class="numhi">' + d + '</span>');
   return h.split(/(<[^>]+>)/).map(t => t.startsWith('<') ? t : t.replace(/\u2066([^\u2069]*)\u2069|([^\u2066]+)/g, (m, inLtr, rest) => inLtr != null ? '<span class="ltrrun" dir="ltr">' + nn(inLtr) + '</span>' : nn(rest))).join(''); };
+
+// Ustad sahib (20 Dec): «مسئلہ / ذو اضعاف اقل (LCM) / تصحیح کیسے نکالی» — ek button (band rehta hai), andar isi sawal ka hal
+const HW = {
+  title: { ro: '🧮 Masla kaise bana? (makharij, zu-az\'af-e-aqal / LCM aur tasheeh)', ur: '🧮 مسئلہ کیسے بنا؟ (مخارج، ذو اضعاف اقل اور تصحیح)', en: '🧮 How was the base found? (denominators, LCM and correction)', ar: '🧮 كيف استُخرج أصل المسألة؟ (المخارج، والمضاعف المشترك الأصغر، والتصحيح)' },
+  s1: { ro: 'Makharij — har muqarrar hisse ka neeche wala adad', ur: 'مخارج — ہر مقررہ حصے کا نیچے والا عدد', en: 'Denominators of each fixed share', ar: 'مخارج الفروض' },
+  mk: { ro: 'makhraj', ur: 'مخرج', en: 'denominator', ar: 'مخرجه' },
+  s2: { ro: 'Zu-az\'af-e-aqal (LCM) — taqseem ka tareeqa', ur: 'ذو اضعاف اقل (LCM) — تقسیم کا طریقہ', en: 'Least common multiple (LCM) — division method', ar: 'المضاعف المشترك الأصغر — طريقة القسمة' },
+  lcm: { ro: 'Zu-az\'af-e-aqal', ur: 'ذو اضعاف اقل', en: 'LCM', ar: 'المضاعف المشترك الأصغر' },
+  nis: { ro: 'Kitab ka tareeqa (nisbat-e-arba\'a):', ur: 'کتاب کا طریقہ (نسبتِ اربعہ):', en: 'The book’s method (the four relations):', ar: 'طريقة الكتاب (النسب الأربع):' },
+  tam: { ro: 'tamasul — dono barabar → {r}', ur: 'تماثل — دونوں برابر ← {r}', en: 'equal → {r}', ar: 'تماثل ← {r}' },
+  tad: { ro: 'tadakhul — chhota bare mein poora aata hai → bara lein: {r}', ur: 'تداخل — چھوٹا بڑے میں پورا آتا ہے ← بڑا لیں: {r}', en: 'one divides the other → take the larger: {r}', ar: 'تداخل ← يؤخذ الأكبر: {r}' },
+  taw: { ro: 'tawafuq ({g} par) → {a} ka wafq {w} × {b} = {r}', ur: 'توافق ({g} پر) ← {a} کا وفق {w} × {b} = {r}', en: 'common factor {g} → {w} × {b} = {r}', ar: 'توافق بـ{g} ← وفق {a} هو {w} × {b} = {r}' },
+  tab: { ro: 'tabayun → {a} × {b} = {r}', ur: 'تباین ← {a} × {b} = {r}', en: 'coprime → {a} × {b} = {r}', ar: 'تباين ← {a} × {b} = {r}' },
+  asl: { ro: 'Asl masla = {a}', ur: 'اصل مسئلہ = {a}', en: 'Base of the case = {a}', ar: 'أصل المسألة = {a}' },
+  each: { ro: 'Har hissa: {a} ÷ makhraj × upar wala adad — maslan {x}', ur: 'ہر حصہ: {a} ÷ مخرج × اوپر والا عدد — مثلاً {x}', en: 'Each share: {a} ÷ denominator × numerator — e.g. {x}', ar: 'كل نصيب: {a} ÷ المخرج × البسط — مثلًا {x}' },
+  onlyA: { ro: 'Yahan koi muqarrar hissa nahi — sirf asaba hain, is liye masla un ke ruoos (sar) se bana: {a}', ur: 'یہاں کوئی مقررہ حصہ نہیں — صرف عصبہ ہیں، اس لیے مسئلہ ان کے رؤوس سے بنا: {a}', en: 'No fixed shares — only residuaries, so the base is their head-count: {a}', ar: 'لا فروض هنا — عصبة فقط، فأصل المسألة عدد رؤوسهم: {a}' },
+  awl: { ro: 'Hisson ka majmoo\'a {s} hai jo {a} se zyada hai → awl: masla {s}', ur: 'حصوں کا مجموعہ {s} ہے جو {a} سے زیادہ ہے ← عول: مسئلہ {s}', en: 'The shares add up to {s}, more than {a} → ‘awl: base {s}', ar: 'مجموع السهام {s} أكثر من {a} ← عول: المسألة {s}' },
+  radd: { ro: 'Hisson ka majmoo\'a {s} hai jo {a} se kam hai aur koi asaba nahi → radd: masla {c}', ur: 'حصوں کا مجموعہ {s} ہے جو {a} سے کم ہے اور کوئی عصبہ نہیں ← رد: مسئلہ {c}', en: 'The shares add up to {s}, less than {a}, and no residuary → radd: base {c}', ar: 'مجموع السهام {s} أقل من {a} ولا عصبة ← رد: المسألة {c}' },
+  s3: { ro: 'Tasheeh', ur: 'تصحیح', en: 'Correction (tasheeh)', ar: 'التصحيح' },
+  noT: { ro: 'Tasheeh ki zaroorat nahi — har giroh ke hisse un ki tadad par poore taqseem ho gaye.', ur: 'تصحیح کی ضرورت نہیں — ہر گروہ کے حصے ان کی تعداد پر پورے تقسیم ہو گئے۔', en: 'No correction needed — every group’s parts divide evenly among its members.', ar: 'لا حاجة إلى التصحيح — سهام كل فريق تنقسم عليهم.' },
+  grp: { ro: '{h}: {s} hisse, {n} ruoos — {rel} → zarb ke liye {m}', ur: '{h}: {s} حصے، {n} رؤوس — {rel} ← ضرب کے لیے {m}', en: '{h}: {s} parts, {n} heads — {rel} → multiplier {m}', ar: '{h}: {s} سهام على {n} رؤوس — {rel} ← المضروب {m}' },
+  rTaw: { ro: 'tawafuq ({g} par)', ur: 'توافق ({g} پر)', en: 'common factor {g}', ar: 'توافق بـ{g}' },
+  rTab: { ro: 'tabayun', ur: 'تباین', en: 'coprime', ar: 'تباين' },
+  comb: { ro: 'Zarb ke adad mila kar:', ur: 'ضرب کے اعداد ملا کر:', en: 'Combining the multipliers:', ar: 'الجمع بين المضروبات:' },
+  fin: { ro: 'Masla {a} × {k} = {f} — yahi tasheeh hai', ur: 'مسئلہ {a} × {k} = {f} — یہی تصحیح ہے', en: 'Base {a} × {k} = {f} — this is the corrected base', ar: 'المسألة {a} × {k} = {f} — وهذا هو التصحيح' }
+};
+const FRN = { '1/2': { ro: 'nisf', ur: 'نصف', en: 'half', ar: 'النصف' }, '1/4': { ro: 'rub\'', ur: 'ربع', en: 'quarter', ar: 'الربع' }, '1/8': { ro: 'sumun', ur: 'ثمن', en: 'eighth', ar: 'الثمن' }, '2/3': { ro: 'sulusan', ur: 'ثلثان', en: 'two-thirds', ar: 'الثلثان' }, '1/3': { ro: 'sulus', ur: 'ثلث', en: 'third', ar: 'الثلث' }, '1/6': { ro: 'suddus', ur: 'سدس', en: 'sixth', ar: 'السدس' } };
+function howBuilt(r, h, tk, lang) {
+  try {
+    const t = (k, p) => { let x = (HW[k] || {})[lang] || HW[k].ro; for (const [a, v] of Object.entries(p || {})) x = x.split('{' + a + '}').join(v); return x; };
+    const N = v => '<span class="numhi">' + v + '</span>';
+    const gcd = (a, b) => b ? gcd(b, a % b) : a, lcm = (a, b) => a / gcd(a, b) * b;
+    const live = r.groups.filter(g => !g.blocked && !g.mahroom && E.cmp(g.share, E.F(0)) !== 0);
+    const POOL = [['akh_umm', 'ukht_umm'], ['jadda_ab', 'jadda_umm', 'jadda_jadd', 'jadda_umm_ab', 'jadda_umm_umm']];
+    const fz = g => E.cmp(g.furz, E.F(0)) !== 0;
+    // 1. makharij (pool = ek hissa)
+    const items = [], seenPool = {};
+    live.filter(fz).forEach(g => {
+      const pi = POOL.findIndex(P => P.includes(g.key));
+      if (pi >= 0) { if (seenPool[pi]) return; seenPool[pi] = 1; const gs = live.filter(x => POOL[pi].includes(x.key) && fz(x)); const heads = gs.reduce((a, x) => a + x.count, 0);
+        const f = pi === 1 ? '1/6' : (heads === 1 ? '1/6' : '1/3'); items.push({ name: gs.map(x => (x.count > 1 ? x.count + ' ' : '') + nm(x.key, lang)).join(' + '), f }); }
+      else items.push({ name: (g.count > 1 ? g.count + ' × ' : '') + nm(g.key, lang), f: E.str(g.furz) });
+    });
+    const B0 = tk.B0, C = tk.C, F = tk.F;
+    let o = `<ol class="hwl">`;
+    if (!items.length) { o += `<li>${t('onlyA', { a: N(B0) })}</li>`; }
+    else {
+      const ds = items.map(x => +x.f.split('/')[1]);
+      o += `<li><b class="hwh">${t('s1')}</b><ul>` + items.map(x => `<li>${x.name}: ${(FRN[x.f] || {})[lang] || ''} (<span class="ltr">${x.f}</span>) ← ${t('mk')} ${N(x.f.split('/')[1])}</li>`).join('') + `</ul></li>`;
+      const uniq = [...new Set(ds)].sort((a, b) => b - a), L = uniq.reduce(lcm, 1);
+      if (L !== B0) return '';   // engine se na mile to kuch na dikhao (ghalat hal se behtar)
+      // taqseem ki seedhi
+      let cur = uniq.slice(), rows = [], prod = [];
+      while (cur.some(v => v > 1)) { let p = 2; while (!cur.some(v => v % p === 0)) p++; rows.push({ p, v: cur.slice() }); prod.push(p); cur = cur.map(v => v % p === 0 ? v / p : v); }
+      rows.push({ p: '', v: cur.slice() });
+      o += `<li><b class="hwh">${t('s2')}</b><table class="ladder" dir="ltr">` + rows.map(rw => `<tr><td class="lp">${rw.p}</td>${rw.v.map(v => `<td>${v}</td>`).join('')}</tr>`).join('') + `</table>`;
+      o += `<p>${t('lcm')} = <span class="ltr">${prod.join(' × ') || uniq[0]} = ${N(L)}</span></p>`;
+      if (uniq.length > 1) { let acc = uniq[0], ls = []; for (const d of uniq.slice(1)) { const g = gcd(acc, d); let line, nx;
+          if (acc === d) { nx = acc; line = t('tam', { r: N(nx) }); } else if (acc % d === 0 || d % acc === 0) { nx = Math.max(acc, d); line = t('tad', { r: N(nx) }); }
+          else if (g > 1) { nx = acc / g * d; line = t('taw', { g, a: acc, w: acc / g, b: d, r: N(nx) }); } else { nx = acc * d; line = t('tab', { a: acc, b: d, r: N(nx) }); }
+          ls.push(`<li><span class="ltr">${acc}</span> ${lang === 'en' ? 'and' : lang === 'ar' ? 'و' : lang === 'ro' ? 'aur' : 'اور'} <span class="ltr">${d}</span>: ${line}</li>`); acc = nx; }
+        o += `<p class="hwm">${t('nis')}</p><ul>${ls.join('')}</ul>`; }
+      o += `<p class="hwr">${t('asl', { a: N(B0) })}</p>`;
+      const ex = items[0]; o += `<p class="hwm">${t('each', { a: B0, x: '<span class="ltr">' + B0 + ' ÷ ' + ex.f.split('/')[1] + ' × ' + ex.f.split('/')[0] + ' = ' + (B0 / +ex.f.split('/')[1] * +ex.f.split('/')[0]) + '</span>' })}</p>`;
+      if (r.awlBase) o += `<p class="hwr">${t('awl', { s: N(r.awlBase), a: N(B0) })}</p>`;
+      else if (C !== B0 && tk.k) { const sumF = live.filter(fz).reduce((a, g) => a, 0); o += `<p class="hwr">${t('radd', { s: N(C), a: N(B0), c: N(C) })}</p>`; }
+      o += `</li>`;
+    }
+    // 3. tasheeh
+    if (tk.mode === 'engine' || !tk.k) { o += `</ol>`; return o; }
+    const k = F / C; const units = [];
+    const asab = live.filter(g => g.extraKind === 'asaba' && !fz(g));
+    const used = new Set();
+    POOL.forEach(P => { const gs = live.filter(g => P.includes(g.key) && fz(g)); if (gs.length) { gs.forEach(g => used.add(g)); units.push({ name: gs.map(x => nm(x.key, lang)).join(' + '), s: gs.reduce((a, g) => a + g.share.n * C / g.share.d, 0), n: gs.reduce((a, g) => a + g.count, 0) }); } });
+    if (asab.length) { const mf = asab.some(g => E.HEIRS[g.key].sex === 'm') && asab.some(g => E.HEIRS[g.key].sex === 'f'); asab.forEach(g => used.add(g));
+      units.push({ name: asab.map(x => nm(x.key, lang)).join(' + '), s: asab.reduce((a, g) => a + g.share.n * C / g.share.d, 0), n: asab.reduce((a, g) => a + g.count * (mf && E.HEIRS[g.key].sex === 'm' ? 2 : 1), 0) }); }
+    live.filter(g => !used.has(g)).forEach(g => units.push({ name: nm(g.key, lang), s: g.share.n * C / g.share.d, n: g.count }));
+    if (units.some(u => !Number.isInteger(Math.round(u.s * 1e9) / 1e9))) { o += `</ol>`; return o; }
+    units.forEach(u => u.s = Math.round(u.s));
+    const need = units.filter(u => u.s % u.n !== 0).map(u => { const g = gcd(u.s, u.n); return Object.assign(u, { m: u.n / g, rel: g > 1 ? t('rTaw', { g }) : t('rTab') }); });
+    o += `<li><b class="hwh">${t('s3')}</b>`;
+    if (!need.length || k === 1) { o += `<p>${t('noT')}</p></li></ol>`; return o; }
+    o += `<ul>` + need.map(u => `<li>${t('grp', { h: u.name, s: N(u.s), n: N(u.n), rel: u.rel, m: N(u.m) })}</li>`).join('') + `</ul>`;
+    const ms = [...new Set(need.map(u => u.m))].sort((a, b) => b - a), K = ms.reduce(lcm, 1);
+    if (K !== k) { o += `</li></ol>`; return o; }
+    if (ms.length > 1) { let acc = ms[0], ls = []; for (const d of ms.slice(1)) { const g = gcd(acc, d); let line, nx;
+        if (acc === d) { nx = acc; line = t('tam', { r: N(nx) }); } else if (acc % d === 0 || d % acc === 0) { nx = Math.max(acc, d); line = t('tad', { r: N(nx) }); }
+        else if (g > 1) { nx = acc / g * d; line = t('taw', { g, a: acc, w: acc / g, b: d, r: N(nx) }); } else { nx = acc * d; line = t('tab', { a: acc, b: d, r: N(nx) }); }
+        ls.push(`<li><span class="ltr">${acc}</span> ${lang === 'en' ? 'and' : lang === 'ar' ? 'و' : lang === 'ro' ? 'aur' : 'اور'} <span class="ltr">${d}</span>: ${line}</li>`); acc = nx; }
+      o += `<p class="hwm">${t('comb')}</p><ul>${ls.join('')}</ul>`; }
+    o += `<p class="hwr">${t('fin', { a: N(C), k: N(k), f: N(F) })}</p></li></ol>`;
+    return o;
+  } catch (e) { return ''; }
+}
 function calc() {
   const lang = L(), h = {};
   Object.keys(E.HEIRS).forEach(k => { const i = document.getElementById('h_' + k); fixInput(k, i); const v = Math.floor(+i.value || 0); if (v > 0) h[k] = v; });
@@ -368,7 +468,7 @@ function calc() {
   const mzhHtml = !mhKeys.length ? '' : `<div class="mzhbox noprint"><div class="mzhL">⚖️ ${tr('mzhLbl', lang)}</div><div class="mzhB"><button type="button" class="mzhbtn${mzh === 'h' ? ' on' : ''}" onclick="mzh = 'h'; calc()">${tr('mzhH', lang)}</button><button type="button" class="mzhbtn${mzh === 'm' ? ' on' : ''}" onclick="mzh = 'm'; calc()">${tr('mzhM', lang)}</button></div>` +
     `<p class="mzhN">${!imDiff ? tr('mhSame', lang) : mzh === 'm' ? imWho + ' ' + tr('imNote', lang) : tr('mzhHnote', lang)}</p></div>`;
   const imHtml = '';
-  const tkHtml = tk.ok ? `<div class="tk"><div class="tkhead"><h3>📝 ${TK.W.takhti[lang]}</h3><span class="tktools"><button class="pctbtn${pctOn ? ' on' : ''}" onclick="pctOn = !pctOn; calc()">${pctOn ? TK.W.pctOff[lang] : TK.W.pctOn[lang]}</button> <button class="sec" onclick="document.getElementById('printTk').click()">${TK.W.printT[lang]}</button> <button class="sec" onclick="document.getElementById('png').click()">${TK.W.png[lang]}</button></span></div>${mzhHtml}<div class="tkbox" id="tkbox">${tk.svg}</div><input type="range" class="tkrange" id="tkrange" min="0" value="0" aria-label="scroll"><p class="tkscroll" id="tkscroll">${{ro:"↔ Takhti ko dayen bayen scroll karein",ur:"↔ تختی کو دائیں بائیں سکرول کریں",en:"↔ Scroll the board left and right",ar:"↔ اسحب اللوح يميناً ويساراً"}[lang]}</p><p class="tkdate">${st.text}</p>${imHtml}
+  const tkHtml = tk.ok ? `<div class="tk"><div class="tkhead"><h3>📝 ${TK.W.takhti[lang]}</h3><span class="tktools"><button class="pctbtn${pctOn ? ' on' : ''}" onclick="pctOn = !pctOn; calc()">${pctOn ? TK.W.pctOff[lang] : TK.W.pctOn[lang]}</button> <button class="sec" onclick="document.getElementById('printTk').click()">${TK.W.printT[lang]}</button> <button class="sec" onclick="document.getElementById('png').click()">${TK.W.png[lang]}</button></span></div>${mzhHtml}<div class="tkbox" id="tkbox">${tk.svg}</div><input type="range" class="tkrange" id="tkrange" min="0" value="0" aria-label="scroll"><p class="tkscroll" id="tkscroll">${{ro:"↔ Takhti ko dayen bayen scroll karein",ur:"↔ تختی کو دائیں بائیں سکرول کریں",en:"↔ Scroll the board left and right",ar:"↔ اسحب اللوح يميناً ويساراً"}[lang]}</p><p class="tkdate">${st.text}</p>${imHtml}${(() => { const hb = howBuilt(mhKeys.length ? rSel : r, h, tk, lang); return hb ? `<details class="more hwbox" id="hwBox"><summary>${HW.title[lang] || HW.title.ro}</summary>${hb}</details>` : ''; })()}
     <h3>🪜 ${TK.W.easy[lang]}</h3><ol class="easy">${tk.steps.map(s => '<li>' + numHi(s) + '</li>').join('')}</ol>
     <h3>📜 ${TK.W.jawab[lang]}</h3><div class="jawab"><p class="jhead">${tk.answer.head}</p>${st.html}<p>${tk.answer.lead}</p><ul class="huq">${tk.answer.huq.map((s, i) => '<li' + (i === tk.answer.huq.length - 1 ? ' class="last"' : '') + '>' + s + '</li>').join('')}</ul>${tk.answer.note ? '<p class="mut">(' + tk.answer.note + ')</p>' : ''}
     <ol>${tk.answer.points.map(s => '<li>' + ((lang === 'ur' || lang === 'ar') ? s : s.replace(/«([^»]*[\u0600-\u06FF][^»]*)»/g, '«<bdi dir="rtl" style="white-space:nowrap">$1</bdi>»\u200E')) + '</li>').join('')}</ol>${tk.answer.detail ? '<p class="mut">' + tk.answer.detail + '</p>' : ''}<p><b>${tk.answer.close}</b></p><p class="mut asa-j">🏫 ${tr('jamia', lang)}<br>📖 ${tr('asatiza', lang)}</p>
