@@ -20,4 +20,4 @@ Agar aap ko app mein koi security ki kamzori nazar aaye, to baraye meharbani pub
 - Secret scanning aur push protection chalu hain, aur private vulnerability reporting bhi.
 
 ---
-Prepared by: Muhammad Khalid Khan
+Academic supervision: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · Prepared by: Muhammad Khalid Khan

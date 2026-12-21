@@ -341,4 +341,4 @@ masail.forEach(m => {
 
 > 🎓 **A final word from your mentor:** A little every day, like reciting the gardans from the start each day. One hour daily with consistency, and in two months, in sha Allah, your own app will be in people's hands. *"Learn the fara'id, for it is half of knowledge."* Spreading this knowledge is itself a sadaqah jariyah.
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Academic supervision: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · Prepared by: Muhammad Khalid Khan</div>

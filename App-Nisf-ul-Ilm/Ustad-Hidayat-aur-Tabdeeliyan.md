@@ -235,6 +235,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Natije ki PDF (21 Dec):** «نتیجہ — تفصیلی جدول» ke neeche do button — «🖨️ نتیجے کی پی ڈی ایف بنائیے» (sirf natija, 1 safha) aur «🖨️ جواب اور نتیجے کی پی ڈی ایف بنائیے» (pehle jawab, phir naye safhe se natija). 4 zabanein. Version 0.9.34.
 
+- **Ustad sahib ka naam (21 Dec):** app Ustad sahib ki nigrani mein ban rahi hai, is liye har jagah jahan «تیار کردہ: محمد خالد خان» tha, ab: «علمی سرپرستی و نگرانی: استاذِ محترم مولانا محمد زہیر روحانی بازی حفظہ اللہ تعالیٰ» aur «ترتیب و تیاری: محمد خالد خان» — header, print ka sar-nama, jawab ke neeche, har PDF ka footer (do satrein), watermark, JPG, index/ahwal ke footer, README/GUIDE/SECURITY (4 zabanein). © aur LICENSE Muhammad Khalid Khan ke naam. Version 0.9.35.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 

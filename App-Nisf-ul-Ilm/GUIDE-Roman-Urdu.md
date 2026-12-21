@@ -341,4 +341,4 @@ masail.forEach(m => {
 
 > 🎓 **Mentor ki aakhri baat:** Har din thoda, jaise gardanen roz shuru se dohrai jaati hain. Roz 1 ghanta, mustaqil mizaji ke saath, aur in sha Allah 2 mahinon mein aapki apni app logon ke haath mein hogi. *"Tallamul faraid fa innaha nisful ilm" — fara'iz seekho, kyunke yeh aadha ilm hai.* Is ilm ko aam karna khud ek sadqa-e-jariya hai.
 
-<div class="kk-md-footer" align="right">Tayyar karda: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Zer-e-nigrani: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · Tarteeb o tayyari: Muhammad Khalid Khan</div>

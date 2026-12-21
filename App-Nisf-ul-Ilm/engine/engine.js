@@ -11,7 +11,7 @@
  * Output: { status, groups[], aslMasla, mukhtasar, tasheeh, steps[], flags[] }
  * Abhi nahi (⏳): allati bhai behan, jadda, chacha waghera, awl ke poore qawaid,
  *   munasakha, zawil arham, hamal, mafqood.  (umariyyatain D14 se shamil)
- * Tayyar karda: Muhammad Khalid Khan — taleemi madad, fatwa nahi.
+ * Zer-e-nigrani: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · Tayyar karda: Muhammad Khalid Khan — taleemi madad, fatwa nahi.
  */
 (function (root) {
   'use strict';

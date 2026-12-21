@@ -7,7 +7,7 @@
  */
 /* Nisf-ul-Ilm — Takhti (ustad sahib ke andaaz ka rough work) + aasaan qadam
  * build(r, heirs, lang, tarka) → { ok, svg, steps[], F, rows } ;  r = MeeraasEngine.solve(heirs)
- * Tayyar karda: Muhammad Khalid Khan
+ * Zer-e-nigrani: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · Tayyar karda: Muhammad Khalid Khan
  */
 (function (root) {
   const E = (typeof module !== 'undefined' && module.exports) ? require('./engine.js') : root.MeeraasEngine;

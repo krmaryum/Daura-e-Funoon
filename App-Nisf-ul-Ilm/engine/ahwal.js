@@ -8,7 +8,7 @@
 /* ahwal.js — Warison ke ahwal (Siraji · Daura-e-Funoon, Day 1–15)
  * Har waris ke saare ahwal, aur kaunsa haal is sawal mein laagu hua (engine ki `why` keys se).
  * Istemaal: MeeraasAhwal.render(heirKeys, groups, lang) → HTML · test.html aur ahwal.html dono mein.
- * Tayyar karda: Muhammad Khalid Khan
+ * Zer-e-nigrani: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · Tayyar karda: Muhammad Khalid Khan
  */
 (function (root) {
   const T = (ro, ur, en, ar) => ({ ro, ur, en, ar });
