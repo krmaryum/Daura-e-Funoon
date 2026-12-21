@@ -343,11 +343,11 @@ html[data-ul=ar] .grid label.lock::after{font-family:'Al Qalam Quran Majeed Web'
   <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
 </main>
 
-<script src="engine.js?v=0.9.38"></script>
-<script src="masail-tests.js?v=0.9.38"></script>
-<script src="i18n.js?v=0.9.38"></script>
-<script src="takhti.js?v=0.9.38"></script>
-<script src="ahwal.js?v=0.9.38"></script>
+<script src="engine.js?v=0.9.39"></script>
+<script src="masail-tests.js?v=0.9.39"></script>
+<script src="i18n.js?v=0.9.39"></script>
+<script src="takhti.js?v=0.9.39"></script>
+<script src="ahwal.js?v=0.9.39"></script>
 <script>
 const E = window.MeeraasEngine, T = window.MASAIL_TESTS;
 // App ka version: engine.js?v=… se (har update par yahi badalta hai) — engine ka apna number alag hai
@@ -391,6 +391,7 @@ Object.keys(E.HEIRS).forEach(k => {
   const max = E.maxOf(k);
   form.insertAdjacentHTML('beforeend', `<label><span data-k="${k}"></span><input type="number" min="0" max="${max}" value="0" id="h_${k}"></label>`);
 });
+const TMAX = 1e12;   // tarka ki zyada se zyada raqam (1 kharab)
 const MKEYS = ['ibn', 'bint', 'ibn_ibn', 'bint_ibn', 'akh', 'ukht', 'akh_ab', 'ukht_ab', 'akh_umm', 'ukht_umm'];
 MKEYS.forEach(k => document.getElementById('mform').insertAdjacentHTML('beforeend', `<label><span data-k="${k}"></span><input type="number" min="0" max="20" value="0" id="m_${k}"></label>`));
 function mahroomOf() { const m = {}; MKEYS.forEach(k => { const i = document.getElementById('m_' + k); let v = Math.floor(+i.value || 0); if (v < 0) { v = 0; i.value = 0; } if (v > 0) m[k] = v; }); return m; }
@@ -538,7 +539,7 @@ function calc() {
   lastH = h;
   const r = E.solve(h);
   if (r.status !== 'ok') { out.innerHTML = '<p class="mut">' + (r.reason ? tr(r.reason) : (r.steps || []).join(' ')) + '</p>'; return; }
-  const tarka = +document.getElementById('tarka').value || 0;
+  const tv = +document.getElementById('tarka').value, tarka = tv > 0 && tv <= TMAX ? tv : 0;   // manfi ya behad bari raqam par hisaab-e-raqam nahi
   const st = stamp(lang);
   const money = f => '<span class="ltr">' + window.MeeraasTakhti.mny(tarka, f.n, f.d) + '</span>';
   const heirList = Object.entries(h).map(([k, n]) => (n > 1 ? n + ' × ' : '') + nm(k, lang)).join('، ');
@@ -679,6 +680,9 @@ function warn(msg) { const w = document.getElementById('inWarn'); w.textContent 
 Object.keys(E.HEIRS).forEach(k => { const i = document.getElementById('h_' + k); i.addEventListener('input', () => { fixInput(k, i); markOn.last = k; markOn(); }); i.addEventListener('blur', () => { if (i.value.trim() === '') i.value = 0; }); });
 document.getElementById('reset').addEventListener('click', markOn);
 document.getElementById('lang').addEventListener('change', () => setTimeout(markOn));
+// 21 Dec: tarka ki raqam — manfi nahi, aur hadd se bari nahi (warna raqam ghalat chhapti thi)
+document.getElementById('tarka').addEventListener('input', e => { const i = e.target, raw = i.value.trim(); if (raw === '') return; const v = Number(raw);
+  if (!isFinite(v) || v < 0) { i.value = ''; warn(tr('tarkaNeg')); } else if (v > TMAX) { i.value = TMAX; warn(tr('tarkaMax')); } });
 markOn();
 
 // Raye / ghalti — email (bots se bachane ke liye tukdon mein)
@@ -735,13 +739,18 @@ document.getElementById('fb').onclick = openMail;
   const q = new URLSearchParams(location.search), saved = ls.get();
   let fromLink = false, st = null;
   if (q.get('m')) { st = { h: dec(q.get('m'), HK), m: dec(q.get('mh'), MKEYS), t: +q.get('t') || 0, lang: q.get('lang'), shown: true }; fromLink = Object.keys(st.h).length > 0; if (!fromLink) st = null; }
-  if (!st) st = saved || (() => { try { const l = localStorage.getItem('nisfulilm.lang'); return l ? { lang: l } : null; } catch (e) { return null; } })();
+  const badLink = !!q.get('m') && !fromLink;   // ghalat link: purana sawal na dikhayein
+  if (!st && !badLink) st = saved || (() => { try { const l = localStorage.getItem('nisfulilm.lang'); return l ? { lang: l } : null; } catch (e) { return null; } })();
   if (st && st.h && st.h.zauj && st.h.zauja) delete st.h.zauja;   // dono nahi ho sakte
+  { const ql = q.get('lang'), okL = l => ['ro', 'ur', 'en', 'ar'].includes(l);   // ?lang=ur akela bhi chale; ghalat link par bhi yaad wali zaban
+    let l = okL(ql) ? ql : null; if (!l && !st) { try { l = localStorage.getItem('nisfulilm.lang'); } catch (e) {} }
+    if (l && okL(l)) st = Object.assign(st || {}, { lang: l }); }
   if (st) {
     if (st.lang && ['ro', 'ur', 'en', 'ar'].includes(st.lang) && st.lang !== L()) { $('lang').value = st.lang; $('lang').dispatchEvent(new Event('change')); }
     if (st.h) fill(st);
     if (st.shown && st.h && Object.keys(st.h).length) { calc(); shown = !!lastH; }
   }
+  if (badLink) { const w = $('inWarn'); w.textContent = '⚠️ ' + tr('badLink'); w.style.display = 'block'; }
   if (q.get('m')) { try { history.replaceState(null, '', location.pathname); } catch (e) {} if (fromLink) { save(); { const w = $('inWarn'); w.textContent = tr('linkLoaded'); w.style.display = 'block'; clearTimeout(warn.t); warn.t = setTimeout(() => w.style.display = 'none', 5000); } setTimeout(() => { try { $('inWarn').scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} }, 300); } }
   if (typeof markOn === 'function') markOn();
   const shareBtn = $('share'); shareBtn.disabled = !lastH;

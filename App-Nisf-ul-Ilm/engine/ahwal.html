@@ -93,9 +93,9 @@ html[data-ul=ar] header h1{font-size:25px!important;font-weight:normal!important
 </main>
 <footer dir="ltr"><span dir="rtl" style="font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;font-size:1.25em">🏫 جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026</span><br>Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026<br><a href="https://www.jamiaruhanibazi.org" target="_blank" rel="noopener" dir="ltr">www.jamiaruhanibazi.org</a><br><span dir="rtl" style="font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;font-size:1.15em">علمی سرپرستی و نگرانی: استاذِ محترم مولانا محمد زہیر روحانی بازی حفظہ اللہ تعالیٰ · ترتیب و تیاری: محمد خالد خان</span><br>Academic supervision: Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · Prepared by: Muhammad Khalid Khan · Yeh taleemi madad hai, fatwa nahi.</footer>
 <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
-<script src="engine.js?v=0.9.38"></script>
-<script src="i18n.js?v=0.9.38"></script>
-<script src="ahwal.js?v=0.9.38"></script>
+<script src="engine.js?v=0.9.39"></script>
+<script src="i18n.js?v=0.9.39"></script>
+<script src="ahwal.js?v=0.9.39"></script>
 <script>
 const A = window.MeeraasAhwal, E = window.MeeraasEngine || window.Meeraas;
 document.getElementById('ahcss').textContent = A.CSS;
@@ -107,6 +107,7 @@ langSel.addEventListener('change', () => { try { localStorage.setItem('nisfulilm
 // ?w=bint:1,ukht:1 → sirf yeh waris, engine se laagu haal highlight
 // Hifazat: sirf engine ke pehchane hue waris, tadad hadd ke andar (ghalat link se kuch na bigde)
 const heirs = {}; (q.get('w') || '').split(',').filter(Boolean).forEach(p => { const [k, n] = p.split(':'); if (E && E.HEIRS && Object.prototype.hasOwnProperty.call(E.HEIRS, k)) { const mx = E.maxOf ? E.maxOf(k) : 50; heirs[k] = Math.min(mx, Math.max(1, Math.floor(+n) || 1)); } });
+if (heirs.zauj && heirs.zauja) delete heirs.zauja;   // 21 Dec: zauj aur zauja ek saath nahi — sirf zauj
 function draw() {
   const lang = langSel.value, rtl = lang === 'ur' || lang === 'ar';
   document.getElementById('main').classList.toggle('rtl', rtl); document.documentElement.dir = rtl ? 'rtl' : 'ltr'; document.documentElement.setAttribute('data-ul', lang);

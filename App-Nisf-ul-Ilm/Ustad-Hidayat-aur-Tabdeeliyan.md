@@ -243,6 +243,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Zauj / zauja (21 Dec):** dono ek saath likhe ja sakte the. Ab khawand likhein to biwi ka khana band (grey, «خاوند درج ہے — بیوی نہیں ہو سکتی») aur biwi likhein to khawand ka; biwi ki tadad 1–4 badal sakte hain; ghalat link mein dono hon to sirf khawand. Version 0.9.38.
 
+- **Aisi aur ghaltiyon ki jaanch (21 Dec):** poori app mein ghalat input dhoonde. Theek kiye: (1) tarke ki manfi raqam (minus) par raqam ulti chhapti thi — ab manfi nahi likh sakte; (2) behad bari raqam (1e20) — ab 1,000,000,000,000 tak; (3) ghalat link par pichhla sawal khul jata tha — ab khali safha aur «یہ لنک درست نہیں»; (4) `?lang=ur` akela kaam nahi karta tha; (5) ahwal ke safhe par zauj+zauja ke link par sab 24 waris aa jate the — ab sirf zauj. Pehle se theek: baap/maa/dada/zauj sirf 1, zauja 4, baqi 50 tak, minus/aadha adad nahi, mahroom 20 tak. Version 0.9.39.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
