@@ -217,6 +217,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 - **Amal:** takhti ke neeche button «🧮 مسئلہ کیسے بنا؟ (مخارج، ذو اضعاف اقل اور تصحیح)» — band rehta hai; kholne par isi sawal ke adad ke saath: (1) makharij, (2) ذو اضعاف اقل — taqseem ki seedhi + kitab ka tareeqa (nisbat-e-arba'a: tamasul, tadakhul, tawafuq, tabayun) → asl masla; awl / radd ho to us ka qadam, (3) tasheeh — har giroh ke hisse aur ruoos, nisbat, zarb ka adad, aakhri masla.
 - Jaanch: 5,000 masail mein LCM hamesha engine ke asl masle ke barabar; 1,678 tasheeh wale masail mein zarb ka adad bhi barabar. Jahan engine se na mile wahan button nahi dikhta (ghalat hal se behtar).
 
+- **Print / PDF ka footer:** app se bani PDF ke har safhe ke neeche report jaisa footer — «تیار کردہ: محمد خالد خان · جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026 · صفحہ 1/5» (zaban ke mutabiq), browser ki URL/tareekh wali satar ki jagah.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
