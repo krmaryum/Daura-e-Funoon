@@ -237,6 +237,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Ustad sahib ka naam (21 Dec):** app Ustad sahib ki nigrani mein ban rahi hai, is liye har jagah jahan «تیار کردہ: محمد خالد خان» tha, ab: «علمی سرپرستی و نگرانی: استاذِ محترم مولانا محمد زہیر روحانی بازی حفظہ اللہ تعالیٰ» aur «ترتیب و تیاری: محمد خالد خان» — header, print ka sar-nama, jawab ke neeche, har PDF ka footer (do satrein), watermark, JPG, index/ahwal ke footer, README/GUIDE/SECURITY (4 zabanein). © aur LICENSE Muhammad Khalid Khan ke naam. Version 0.9.35.
 
+- **Arabi ke fonts (21 Dec):** header mein Ustad sahib aur aap ka naam, subtitle, upar ke buttons, asatiza ki satar, neeche jamia/naam aur raye wala khana Arabi mein system font mein the — ab sab Al Qalam mein, bare aur bold ke baghair. Ahwal ke alag safhe par bhi Arabi bari. (Yahan ek purani ghalti bhi pakdi: ahwal ke safhe ka 20 Dec wala bara size JS ki wajah se lag hi nahi raha tha — ab theek.) Version 0.9.36.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
