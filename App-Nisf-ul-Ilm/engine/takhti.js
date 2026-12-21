@@ -109,6 +109,8 @@
     pctOff:   { ro: '٪ Feesad chhupaiye', ur: '٪ فیصد چھپائیے', en: '% Hide percentages', ar: '٪ إخفاء النسب' },
     prJ:      { ro: '🖨️ Jawab ki PDF banaiye', ur: '🖨️ جواب کی پی ڈی ایف بنائیے', en: '🖨️ Make a PDF of the answer', ar: '🖨️ إنشاء PDF للجواب' },
     prJA:     { ro: '🖨️ Jawab aur ahwal ki PDF banaiye', ur: '🖨️ جواب اور احوال کی پی ڈی ایف بنائیے', en: '🖨️ Make a PDF of the answer and the cases', ar: '🖨️ إنشاء PDF للجواب والأحوال' },
+    prR:      { ro: '🖨️ Natije ki PDF banaiye', ur: '🖨️ نتیجے کی پی ڈی ایف بنائیے', en: '🖨️ Make a PDF of the result', ar: '🖨️ إنشاء PDF للنتيجة' },
+    prJR:     { ro: '🖨️ Jawab aur natije ki PDF banaiye', ur: '🖨️ جواب اور نتیجے کی پی ڈی ایف بنائیے', en: '🖨️ Make a PDF of the answer and the result', ar: '🖨️ إنشاء PDF للجواب والنتيجة' },
     printT:   { ro: '🖨️ Surat-e-masla ki PDF banaiye', ur: '🖨️ صورت مسئلہ کی پی ڈی ایف بنائیے', en: '🖨️ Make a PDF of the case', ar: '🖨️ إنشاء PDF للمسألة' }
   };
   const S = {

@@ -233,6 +233,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Version ka number:** header mein hamesha «v0.9.0» (engine ka purana number) dikhta tha. Ab app ka asal version dikhta hai, jo har update par khud badalta hai (v0.9.33).
 
+- **Natije ki PDF (21 Dec):** «نتیجہ — تفصیلی جدول» ke neeche do button — «🖨️ نتیجے کی پی ڈی ایف بنائیے» (sirf natija, 1 safha) aur «🖨️ جواب اور نتیجے کی پی ڈی ایف بنائیے» (pehle jawab, phir naye safhe se natija). 4 zabanein. Version 0.9.34.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
