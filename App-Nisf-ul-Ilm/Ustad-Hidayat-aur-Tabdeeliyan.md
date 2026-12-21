@@ -223,6 +223,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Ustad sahib ki hidayat (20 Dec, raat):** PDF mein idare ka naam Urdu aur English ek hi satar mein tha — lambi satar khoobsurat nahi lagti. Ab Urdu alag satar (Jameel, bada) aur English alag satar (chhoti) — app ki PDF aur ahwal ke safhe dono mein. Version 0.9.28.
 
+- **Header:** jamia ka Urdu naam bhi English ki tarah sunehri (golden) — v0.9.29.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
