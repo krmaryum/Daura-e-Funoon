@@ -107,6 +107,8 @@
     copied:   { ro: '✓ Copy ho gaya', ur: '✓ کاپی ہو گیا', en: '✓ Copied', ar: '✓ تم النسخ' },
     pctOn:    { ro: '٪ Warison ke hisse feesad mein dekhiye', ur: '٪ وارثوں کے حصے فیصد میں دیکھئے', en: '% Show the heirs’ shares in percent', ar: '٪ عرض أنصبة الورثة بالنسبة المئوية' },
     pctOff:   { ro: '٪ Feesad chhupaiye', ur: '٪ فیصد چھپائیے', en: '% Hide percentages', ar: '٪ إخفاء النسب' },
+    prJ:      { ro: '🖨️ Jawab ki PDF banaiye', ur: '🖨️ جواب کی پی ڈی ایف بنائیے', en: '🖨️ Make a PDF of the answer', ar: '🖨️ إنشاء PDF للجواب' },
+    prJA:     { ro: '🖨️ Jawab aur ahwal ki PDF banaiye', ur: '🖨️ جواب اور احوال کی پی ڈی ایف بنائیے', en: '🖨️ Make a PDF of the answer and the cases', ar: '🖨️ إنشاء PDF للجواب والأحوال' },
     printT:   { ro: '🖨️ Surat-e-masla ki PDF banaiye', ur: '🖨️ صورت مسئلہ کی پی ڈی ایف بنائیے', en: '🖨️ Make a PDF of the case', ar: '🖨️ إنشاء PDF للمسألة' }
   };
   const S = {

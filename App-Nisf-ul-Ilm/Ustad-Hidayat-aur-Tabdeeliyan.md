@@ -227,6 +227,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Tamam PDF ka footer:** «تیار کردہ … · صفحہ 1/2» wala footer ab ahwal ke safhe (4 zabanein) aur app ke pehle safhe (index) ki PDF mein bhi; ahwal ki PDF ab 3 ki jagah 2 safhe (© ki satar alag khali safhe par nahi jati) — v0.9.30.
 
+- **Jawab ki PDF (20 Dec, raat):** jawab ke khane mein «📋 جواب کاپی کریں» ke saath do naye button — «🖨️ جواب کی پی ڈی ایف بنائیے» (sirf jawab) aur «🖨️ جواب اور احوال کی پی ڈی ایف بنائیے» (jawab, phir naye safhe se ahwal); doosra button ahwal ke khane mein bhi. 4 zabanein, offline bhi. Version 0.9.31.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
