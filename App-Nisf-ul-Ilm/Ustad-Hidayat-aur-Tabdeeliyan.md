@@ -229,6 +229,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Jawab ki PDF (20 Dec, raat):** jawab ke khane mein «📋 جواب کاپی کریں» ke saath do naye button — «🖨️ جواب کی پی ڈی ایف بنائیے» (sirf jawab) aur «🖨️ جواب اور احوال کی پی ڈی ایف بنائیے» (jawab, phir naye safhe se ahwal); doosra button ahwal ke khane mein bhi. 4 zabanein, offline bhi. Version 0.9.31.
 
+- **Baqi zabanon ke fonts/size (20 Dec, raat):** sirf Urdu bari aur saaf thi. Ab English aur Roman Urdu (Segoe UI, waris ke naam 16px, tareeqa, jawab, qadam, ahwal, «مسئلہ کیسے بنا؟», mahroom, buttons sab bare) aur Arabi (Al Qalam, Urdu jaisa size, bold nahi). Urdu ke «ایپ استعمال کرنے کا طریقہ» ki satrein bhi 13.5 se 19px. Version 0.9.32.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 

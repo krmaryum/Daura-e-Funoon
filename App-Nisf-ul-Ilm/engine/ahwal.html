@@ -70,7 +70,10 @@ html[data-ul=ur] .gold-band .gn{font-size:clamp(15px,1.7vw,20px)}
 /* Ustad sahib (20 Dec): Urdu/Arabi khat mein bold nahi */
 html[data-ul=ur] *:not(text):not(tspan),html[data-ul=ar] *:not(text):not(tspan),.jm1,.nq,.ur,[lang=ur],[dir=rtl]{font-weight:normal!important}
 </style>
-<style id="ahcss"></style>
+<style id="ahcss">/* Ustad sahib (20 Dec): English, Roman Urdu aur Arabi bhi bari aur saaf */
+html[data-ul=en] .ah-t td,html[data-ul=ro] .ah-t td{font-size:15.5px!important;line-height:1.7}html[data-ul=en] .ah-h,html[data-ul=ro] .ah-h{font-size:17.5px!important}html[data-ul=en] main p,html[data-ul=ro] main p{font-size:15px}
+html[data-ul=ar] .ah-t td{font-size:18px!important;line-height:2}html[data-ul=ar] .ah-h{font-size:21px!important}html[data-ul=ar] main p{font-size:18px}
+</style>
 </head>
 <body>
 <header><div class="bism" dir="rtl" lang="ar"><span class="b1">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span><span class="b2">نَحْمَدُهٗ وَنُصَلِّيْ عَلٰى رَسُوْلِهِ الْكَرِيْمِ ﷺ</span><span class="b3">﴿ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا ﴾ <small>(الإسراء: ٢٤)</small></span></div><div class="jamia"><div class="jm1" dir="rtl" lang="ur">جامعہ محمد موسیٰ روحانی بازی <span class="jy">— دورۂ فنون 2026</span></div><div class="jm2">Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026</div><div class="jm3"><span dir="rtl" lang="ur">رائیونڈ، لاہور، پاکستان</span> · Raiwind, Lahore, Pakistan · <a href="https://www.jamiaruhanibazi.org" target="_blank" rel="noopener" dir="ltr">www.jamiaruhanibazi.org</a></div></div>
@@ -88,9 +91,9 @@ html[data-ul=ur] *:not(text):not(tspan),html[data-ul=ar] *:not(text):not(tspan),
 </main>
 <footer dir="ltr"><span dir="rtl" style="font-family:'Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;font-size:1.25em">🏫 جامعہ محمد موسیٰ روحانی بازی — دورۂ فنون 2026</span><br>Jamia Muhammad Musa Ruhani Bazi — Daura-e-Funoon 2026<br><a href="https://www.jamiaruhanibazi.org" target="_blank" rel="noopener" dir="ltr">www.jamiaruhanibazi.org</a><br>Tayyar karda: Muhammad Khalid Khan · Yeh taleemi madad hai, fatwa nahi.</footer>
 <p class="copyline">© 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · All rights reserved · <a href="https://github.com/krmaryum/Daura-e-Funoon/blob/main/App-Nisf-ul-Ilm/LICENSE.md" target="_blank" rel="noopener">License</a></p>
-<script src="engine.js?v=0.9.31"></script>
-<script src="i18n.js?v=0.9.31"></script>
-<script src="ahwal.js?v=0.9.31"></script>
+<script src="engine.js?v=0.9.32"></script>
+<script src="i18n.js?v=0.9.32"></script>
+<script src="ahwal.js?v=0.9.32"></script>
 <script>
 const A = window.MeeraasAhwal, E = window.MeeraasEngine || window.Meeraas;
 document.getElementById('ahcss').textContent = A.CSS;
