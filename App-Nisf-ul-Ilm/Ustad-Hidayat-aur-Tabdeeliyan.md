@@ -225,6 +225,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Header:** jamia ka Urdu naam bhi English ki tarah sunehri (golden) — v0.9.29.
 
+- **Tamam PDF ka footer:** «تیار کردہ … · صفحہ 1/2» wala footer ab ahwal ke safhe (4 zabanein) aur app ke pehle safhe (index) ki PDF mein bhi; ahwal ki PDF ab 3 ki jagah 2 safhe (© ki satar alag khali safhe par nahi jati) — v0.9.30.
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
