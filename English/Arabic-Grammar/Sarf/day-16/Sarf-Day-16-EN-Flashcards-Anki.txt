@@ -1,0 +1,42 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+How to read 'wa-l-jamʿ'?	wa-l-jamʿu — not with i.
+Pronounce 'chahārum'?	rāʾ with u — chahārum.
+What must go with the Persian meaning?	The Urdu meaning too — kushādan: to open.
+Urdu meaning of 'sharīf shudan'?	To be honoured, respected — not 'to be decent'.
+Common mistake in the sharufa table?	a on the rāʾ — correct: sharufā, sharufat (u).
+Repeated mistakes mean?	It was memorised wrongly — one slip is allowed.
+The 3 groups?	Kinds of word: noun, verb, particle.
+The 6 groups?	3-, 4-, 5-letter — each bare and augmented.
+The 7-groups couplet?	ṣaḥīḥ ast u mithāl ast u muḍāʿaf · lafīf u nāqiṣ u mahmūz u ajwaf.
+The place-noun couplet?	From yafʿil: mafʿil (except defective) · from the rest: mafʿal (except mithāl).
+Why is Bab samiʿa also Bab ʿalima?	Some teachers teach the ʿalima table in it.
+Other name of Bab fataḥa?	Bab manaʿa — some teachers dictate manaʿa.
+Prefix vowel in the bare triliteral?	a — yaḍribu, yanṣuru, yasmaʿu.
+In how many abwab does the prefix take u?	Four.
+Sign of those four abwab?	Four letters in the first past form.
+Why look only at the first past form?	The other forms carry pronoun endings.
+If there are 4 letters?	Ḍamma on the prefix in the whole bab — never fatḥa.
+Letters in akrama?	Four — ʾ k r m.
+How does karrama have 4 letters?	The rāʾ is doubled — a doubled letter counts as two.
+The present-prefix letters?	ATAYNA — hamza, tā, yā, nūn.
+Past to present?	Prefix at the start, bab vowel on ʿayn, ḍamma at the end — ḍaraba → yaḍribu.
+Original form of yukrimu?	yuʾakrimu — akrama's hamza was there.
+Why was the hamza dropped?	1st sg. ʾuʾakrimu has two hamzas — heavy to say.
+Which hamza was dropped?	The second (the bab's) — ukrimu.
+Why drop it in the whole bab?	To keep the bab uniform.
+When is hamzat al-waṣl added?	When the letter after the dropped prefix has sukūn.
+Vowel of hamzat al-waṣl?	ʿayn a/i → i; ʿayn u → u — never a.
+Why does akrim's hamza take a?	It is hamzat al-qaṭʿ — the bab's own, not waṣl.
+How is akrim formed?	tuʾakrimu → drop tā → akrimu → jazm → akrim.
+Augmented Bab 2?	Bab tafʿīl — faʿʿala yufaʿʿilu tafʿīlan.
+Example of Bab tafʿīl?	karrama yukarrimu takrīman — to honour.
+Participles of karrama?	mukarrim · mukarram.
+Command of Bab tafʿīl?	karrim — passive: li-tukarram.
+How to know a verb's bab?	From a dictionary — well-known ones become familiar.
+Why give the place noun in augmented abwab?	To show it shares the passive-participle pattern — mukram.
+What is missing in augmented tables?	Elative (and instrument).
+Today's homework?	Bab tafʿīl — short and full; revise all abwab daily.
+When does the effort pay off?	15–20 days — a clear difference in Quran, hadith and book translation.

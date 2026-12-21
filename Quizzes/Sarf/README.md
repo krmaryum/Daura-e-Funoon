@@ -27,6 +27,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 13 | Gardanein sunna, ibarat ki ghaltiyan (ra shash abwab, minhu, duwwum), do she'r, Bab 4 fataha yaftahu (bab mana'a), huroof-e-halqi, sarf-e-kabeer, haziri | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day13-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day13-Flashcards.html) |
 | Day 14 | Gardanein, talaffuz ki islah (shinidan, ba-wazn-e, manasiru), abwab ke doosre naam, Bab 5 hasiba yahsibu, amr ka qanoon (hamza-e-wasl, zer/pesh, jazm, noon-e-i'rabi), waw-e-jama ke baad alif | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day14-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day14-Flashcards.html) |
 | Day 15 | Pehli satar, talaffuz, bab shashum sharufa (lazim), sifat mushabbaha, abwab ke doosre naam, thulathi mazeed: bab if'al, qanoon yarmaloon | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day15-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day15-Flashcards.html) |
+| Day 16 | Gardanen, islahen (wal-jam'u, chaharum, sharufa), sih/shash/haft aqsam, 4 harf wala zabita (alamat-e-muzare par pesh), ataina, yukrimu ki asl yu'akrimu, amr akrim (hamza qat'i), bab taf'eel karrama yukarrimu, sawalat | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day16-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day16-Flashcards.html) |
 
 ## How it works
 
@@ -39,12 +40,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day16-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day17-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day16-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day17-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---

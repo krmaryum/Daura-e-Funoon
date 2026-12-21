@@ -27,6 +27,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 13 | Reciting, repeated intro mistakes, two couplets, Bab 4 fataḥa yaftaḥu (bāb manaʿa), throat letters, full conjugation, attendance | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day13-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day13-EN-Flashcards.html) |
 | Day 14 | Reciting, pronunciation fixes, other names of the abwāb, Bab 5 ḥasiba yaḥsibu, how to form the command, the alif after the plural wāw | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day14-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day14-EN-Flashcards.html) |
 | Day 15 | First line, pronunciation, Bab 6 sharufa (intransitive), ṣifa mushabbaha, other names of abwab, augmented: Bab ifʿāl, YaRMaLūN rule | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day15-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day15-EN-Flashcards.html) |
+| Day 16 | Corrections (wa-l-jamʿu, chahārum, sharufa), 3/6/7 groups, four-letter rule (prefix takes u), ATAYNA, yukrimu from yuʾakrimu, command akrim (hamzat al-qaṭʿ), Bab tafʿīl karrama yukarrimu, questions | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day16-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day16-EN-Flashcards.html) |
 
 ## How it works
 
@@ -35,7 +36,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day16-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day17-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---
