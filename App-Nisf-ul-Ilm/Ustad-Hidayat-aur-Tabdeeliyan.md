@@ -231,6 +231,8 @@ Har hidayat aur us par kiye gaye kaam ki tasveeri report Ustaz sahib ko bheji ga
 
 - **Baqi zabanon ke fonts/size (20 Dec, raat):** sirf Urdu bari aur saaf thi. Ab English aur Roman Urdu (Segoe UI, waris ke naam 16px, tareeqa, jawab, qadam, ahwal, «مسئلہ کیسے بنا؟», mahroom, buttons sab bare) aur Arabi (Al Qalam, Urdu jaisa size, bold nahi). Urdu ke «ایپ استعمال کرنے کا طریقہ» ki satrein bhi 13.5 se 19px. Version 0.9.32.
 
+- **Version ka number:** header mein hamesha «v0.9.0» (engine ka purana number) dikhta tha. Ab app ka asal version dikhta hai, jo har update par khud badalta hai (v0.9.33).
+
 ### Agli hidayat
 - *(yahan darj hongi)*
 
