@@ -43,7 +43,7 @@ Daura-e-Funoon/
 │   └── Wirasat/       Wirasat-Day01 … Day07 flashcards
 ├── English/           English edition: notes, trees, flashcards (Sarf, Nahw, Mirath) + English/Quizzes
 ├── App-Nisf-ul-Ilm/   Meeraas app (Nisf-ul-Ilm) — online chalti hai (github.io link upar)
-└── How-to-Create/     Guides: notes, flashcards aur app kaise banayein
+└── How-to-Create/     Guides: notes aur flashcards kaise banayein
 ```
 
 ## 📚 Ustaz sahib ki kitab
