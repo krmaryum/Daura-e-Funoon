@@ -38,3 +38,6 @@ ehthumbs.db
 # ── Editors ──
 .vscode/
 Wirasat/outside-metarial/
+
+# Word (.docx) files private repo (Nisf-ul-Ilm-Source/Notes-Docx) mein rehti hain — public mein nahi
+*.docx
