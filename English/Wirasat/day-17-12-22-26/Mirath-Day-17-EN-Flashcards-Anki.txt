@@ -1,0 +1,46 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Daughter, mother, both grandmothers, mother's grandmother, father's grandmother?	6 → radd 4: daughter 3, mother 1; all grandmothers excluded by the mother.
+Who is umm al-jadd?	The grandfather's mother — great-grandmother.
+Father and great-grandmother (umm al-jadd)?	Father takes all — she is excluded by her link, the father.
+Grandfather, both grandmothers, great-grandmother, mother's grandmother?	6 → 12: grandfather 10, each grandmother 1; the farther ones excluded.
+Do the two grandmothers get 1/6 each?	No — one 1/6 shared.
+Why 'al-jadd, i.e. abu al-ab'?	Jadd also means the maternal grandfather in Arabic — here the true grandfather.
+Why 'male or female' under residuaries in their own right?	A general rule: two ties beat one — among men or women (full sister > half sister).
+How does banūn become banī?	Accusative/genitive banīn; the nūn drops in iḍāfa → banī al-umm.
+Who are aʿyān banī al-umm?	Full siblings — aʿyān is the plural of ʿayn, 'the best'.
+Are paternal half-brothers among banū al-umm?	No — their mother is different; full and maternal ones are.
+Do the residuary classes stop at 4?	No — then the great-grandfather's line, and so on.
+Paternal uncle and paternal aunt?	Uncle takes all — the aunt is not a sharer, so not bi-ghairihi.
+Last of the residuaries?	The emancipator (mawlā al-ʿatāqa).
+Meaning of ḥajb?	To block, prevent.
+Ḥajb al-nuqṣān?	Reduction from one share to a smaller one (husband ½ → ¼).
+Ḥajb al-ḥirmān?	Total exclusion (mother → grandmothers).
+Which 5 can be reduced?	Husband, wife, mother, son's daughter, paternal half-sister.
+Is an heir whose share is reduced called maḥjūb?	No — maḥjūb is used only for the fully excluded.
+The 6 never excluded?	Son, daughter, father, mother, husband, wife.
+Two bases of total exclusion?	(1) the link excludes the linked (2) the nearer excludes the farther.
+When does a link exclude?	When the link could take the whole estate.
+Why do maternal siblings inherit with the mother?	The mother never takes the whole estate.
+Who is barred (maḥrūm)?	One with a personal defect: non-Muslim, killer, slave.
+Does a barred heir block others (Hanafi)?	No — treated as absent.
+Ibn Masʿud on the barred heir?	Reduces others' shares, never excludes.
+Husband, 2 maternal brothers, non-Muslim son — Hanafi?	Husband ½, maternal brothers ⅓.
+Same case — Ibn Masʿud?	Husband ¼; maternal brothers still inherit.
+Does an excluded heir still block?	Yes, by agreement.
+Father, paternal grandmother, mother's grandmother?	Father takes all — the grandmother, though excluded, excludes the farther one.
+Mother, father, 2 brothers?	Mother ⅙, father the rest — the excluded brothers reduce her from ⅓.
+4 sons? 3 brothers?	4 — 1 each · 3 — 1 each.
+4 sisters, 3 brothers?	10 — brothers 6, sisters 4.
+Son, daughter, grandson, 2 full brothers?	3 — son 2, daughter 1.
+Great-grandson, full brother, half-brother, uncle?	Great-grandson takes all.
+Full nephew, full niece, half-brother, half-sister?	3 — half-brother 2, half-sister 1; nephew excluded by nearness.
+Half-brother's grandson, uncle, aunt?	The grandson (class 3) takes all — 'look at the classes!'
+Mother, 2 daughters, 3 full sisters?	6 → 18: mother 3, daughters 12, sisters 3.
+Husband, daughter, uncle, aunt?	4 — husband 1, daughter 2, uncle 1.
+Wife, father, half-sister, full uncle?	4 — wife 1, father 3 (residuary only).
+Daughter, both grandmothers, maternal sister?	6 → radd 4 → 8: daughter 6, each grandmother 1.
+When is the father sharer + residuary?	Only with female children and no male child.
+What grows in taṣḥīḥ?	Only the pieces, not the shares.
