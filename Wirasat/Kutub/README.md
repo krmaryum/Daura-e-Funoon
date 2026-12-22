@@ -14,7 +14,7 @@ Daura-e-Funoon ke meeraas (Siraji) ke sabaq ki saari kitabein ek jagah. Sab kita
 | [Siraji — Urdu tarjuma](Siraji-Urdu-Tarjuma.pdf) | Siraji ka Urdu tarjuma |
 | [Siraji — nasab ke naqshe](Siraji-Nasab-Naqshe.pdf) | Warison ke rishton ke naqshe |
 
-**Saath mein:** kitab «Siraji — Tamaam Sawalaat» ke 103 masail ka app se hal → [App-Nisf-ul-Ilm/Siraji-Kitab-Masail-App-Hal.pdf](../../App-Nisf-ul-Ilm/Siraji-Kitab-Masail-App-Hal.pdf) · app ki janch ki report → [App-Nisf-ul-Ilm/Siraji-Kitab-App-Janch-Report.pdf](../../App-Nisf-ul-Ilm/Siraji-Kitab-App-Janch-Report.pdf)
+**Saath mein:** kitab «Siraji — Tamaam Sawalaat» ke masail app mein bhi hal hote hain → [App kholein](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/)
 
 > Yeh taleemi madad hai, fatwa nahi — amli masail mein mufti hazraat se rujoo karein.
 

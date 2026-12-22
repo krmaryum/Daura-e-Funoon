@@ -55,16 +55,12 @@ Daura-e-Funoon/
 
 ## 📱 App Project: Nisf-ul-Ilm — Meeraas Aasan
 
-Urdu mein Islami wirasat (Siraji, Hanafi) ki app — **Seekho · Mashq · Hisaab · Shajra**. Abhi **planning** marhale mein hai; course ke saath qawaid aur masail jama ho rahe hain, course ke baad app banegi.
+Urdu mein Islami wirasat (Siraji, Hanafi) ka hisaab — waris chunein → hisse, takhti, jawab aur ahwal (4 zabanein).
 
-| File | Kya hai |
+| | |
 |---|---|
-| [README](App-Nisf-ul-Ilm/README.md) | Project ka taaruf aur status |
-| [PLAN](App-Nisf-ul-Ilm/PLAN.md) | 5 marahil |
-| [Qawaid Register](App-Nisf-ul-Ilm/Qawaid-Register.md) | Hisaab engine ke qawaid |
-| [Masail Bank](App-Nisf-ul-Ilm/Masail-Bank.md) | Test ke masail (Ustad sahib ke hal ke saath) |
-| [Apps Muqabla](App-Nisf-ul-Ilm/Apps-Muqabla.md) | Maujooda apps ka jaiza |
-| [Guide — English](App-Nisf-ul-Ilm/GUIDE-English.md) · [Guide — Roman Urdu](App-Nisf-ul-Ilm/GUIDE-Roman-Urdu.md) | App banane ka safar, qadam ba qadam |
+| ▶️ **App kholein** | <https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/> |
+| 📂 **Folder** | [App-Nisf-ul-Ilm](App-Nisf-ul-Ilm/README.md) — sirf chalne wali app (minify) · asal code private hai · [LICENSE](App-Nisf-ul-Ilm/LICENSE.md) |
 
 > ⚠️ **Zaroori baat:** Yeh notes aur flashcards AI ki madad se lecture recordings se tayyar kiye gaye hain, is liye in mein ghalatiyan ho sakti hain. Koi masla ho to asal kitab aur ustad sahab ki recording se tasdeeq kar lein; amali masail mein mufti hazraat se rehnumai lein.
 
