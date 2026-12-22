@@ -20,6 +20,10 @@
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
 
+## v0.10.1 — Hifazat: «App ka safha» button hataya · 21 Dec 2026
+- App ke oopar se **«🏠 ایپ کا صفحہ»** button hata diya; home page (index.html) se **«📜 App ka safar»** aur **«📂 Project files (GitHub)»** ke links bhi hata diye — talaba ko sirf kaam ki cheezein (hisaab, video, ahwal, kitabein, quiz)
+- Header aur disclaimer mein «sabaq 1–15» → **«sabaq 1–16»**
+
 ## v0.10 — Asabat ke 4 darje · 21 Dec 2026 (Day 16)
 - **Asaba bi-nafsihi ke 4 darje (kitab + class):** (1) **jaz-ul-mayyit** — beta, pota, parpota · (2) **asl-ul-mayyit** — baap, dada, pardada · (3) **jaz-ul-ab** — haqiqi/allati bhai aur un ki muzakkar aulad · (4) **jaz-ul-jadd** — haqiqi/allati chacha aur un ki muzakkar aulad
 - **Tarjeeh ki 3 wujooh:** pehle **darja** · phir **qurb** (waaste kam) · phir **quwwat-e-qarabat** (haqiqi = baap + maa, allati = sirf baap) — mahjoob ki wajah bhi isi tarah: «tarjeeh: darja / qurb / quwwat»
