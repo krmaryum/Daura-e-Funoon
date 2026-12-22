@@ -167,6 +167,20 @@ Rule: `mahroom = qisas || kaffara` → types 1-4. Kaffara: ghulam azad ya 60 mus
 | 66 | **Zabita 4:** **qareeb** jadda — **chahe khud mahjoob** — door wali ko mahjoob (dadi baap se mahjoob, phir bhi maa ki nani mahjoob) | ✅ v0.9 |
 | 67 | **Zabita 5:** ek hi darje (pusht) ki jaddat — **ek hi suddus** barabar (nani + dadi) | ✅ v0.9 |
 | 68 | **Jadda ke 2 ahwal:** (1) mahjoob — maa, waasta ya qareeb jadda (2) **suddus** — warna, ek ho ya zyada | ✅ v0.9 |
+| 69 | **Dadi + dada (D16, Siraji):** «إلا أم الأب وإن علت فإنها ترث مع الجد لأنها ليست من قبله» — dada dadi ka waasta nahi, is liye dadi (aur us ke oopar wali) dada ke saath warisa · dada ki maa dada se mahjoob | ✅ v0.10 |
+| 70 | **Ikhtilafi masla (chhoda):** ek jadda do taraf se rishtedar (pardadi bhi, parnani bhi) — «hamare paas din thode hain … fatwa par farq nahi padta» | ⏭️ |
+| 71 | **Asabat ki 2 qismein:** nasabi aur **sababi** (mu'tiq — «maula-al-'atāqa», ain par fatha) · tarteeb: zawil furooz → asaba nasabi → asaba sababi · aaj ghulam nahi, is liye sababi bhi nahi | ✅ |
+| 72 | **Asaba nasabi ki 3 qismein:** bi-nafsihi · bi-ghairihi (= bil-ghair) · ma'a ghairihi (= ma'al-ghair) — «ه» zameer usi mu'annas ki taraf, **shakhs / waris ki taaweel** mein | ✅ |
+| 73 | **Asaba bi-nafsihi:** woh mard jis ke aur mayyit ke darmiyan **aurat ka waasta** na ho · **4 darje:** jaz-ul-mayyit · asl-ul-mayyit · jaz-ul-ab · jaz-ul-jadd (aage jaz-e-pardada waghaira) | ✅ v0.10 |
+| 74 | **Tarjeeh:** (1) **darja** — pehle darje wala ho to agle sab mahroom (2) ek darje mein **qurb** — waaste kam (3) qurb barabar ho to **quwwat-e-qarabat** — haqiqi (do qarabatein) allati (ek) par | ✅ v0.10 |
+| 75 | **Qurb quwwat se pehle:** allati bhai (1 waasta) haqiqi bhateeje (2 waaste) par muqaddam | ✅ v0.10 (E-5) |
+| 76 | **Barabar asabat:** darja, qurb, quwwat sab barabar (kai bete, 4 haqiqi bhai) → sab asaba, baqi barabar | ✅ |
+| 77 | **Beton mein haqiqi/allati nahi:** baap ki do biwiyon se aulad — dono bete hi hain | ✅ |
+| 78 | **Akhyafi asabat mein nahi** — rishta maa (aurat) ke waaste se | ✅ |
+| 79 | **Quwwat aurton mein bhi:** do qarabaton wali (haqiqi behan) ek wali (allati) par muqaddam | ✅ |
+| 80 | **Asaba bi-ghairihi:** sirf **4 auratein** — beti, poti (neeche tak), haqiqi behan, allati behan — jo **zawil furooz** mein hain; bhateeji, **phuphi** waghaira bhai ke saath bhi asaba **nahi** (zawil arham) | ✅ v0.10 |
+| 81 | **Asaba ma'a ghairihi:** sirf **haqiqi ya allati behan** — betiyon/potiyon ke saath («اجعلوا الأخوات مع البنات عصبة») · akhyafi behan nahi | ✅ |
+| 82 | **Har ek ka asaba hota hai** (Farooqi / Siddiqi nasab misaal) — magar ilm na ho to «adam-e-ilm ko adam-e-wujood ke darje mein» — goya asaba nahi, agle darje (radd waghaira) ki taraf | ✅ |
 
 ## 9. ⏳ Abhi aana hai
 Asl-e-masla ke poore qawaid, awl, radd ka tareeqa, tasheeh ke qawaid, takhrij, munasikha, zawil arham ki tarteeb, maa / jadda / behnon ke ahwal (akhyafi ✅ D9, zauj/zauja/bint ✅ D10, poti ✅ D11, haqiqi behan ✅ D12), awl (Z-11 mein zaroorat) (D8 mein sirf hukm suna: biwi aulad ke saath 1/8, maa 1/3), hamal / mafqood / ghareeq waghera.

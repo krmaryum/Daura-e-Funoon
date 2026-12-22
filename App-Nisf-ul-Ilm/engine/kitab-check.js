@@ -7,7 +7,7 @@ const eq=(a,b)=>a[0]*b[1]===b[0]*a[1];
 const out=[];
 for(const m of M){
   const o={...m};
-  if(m.heirs.amm){o.status='unsupported';o.why='چچا (عم) ابھی ایپ میں نہیں';out.push(o);continue;}
+  // D16 (v0.10): chacha (amm) ab app mein hai — pehle yahan 'unsupported' tha
   const H={...m.heirs};let jn=H.jadda_umm||0;o.jaddaN=jn;
   if(jn===2&&!H.ab&&!H.jadda_ab){delete H.jadda_umm;H.jadda_ab=1;H.jadda_umm=1;o.jmap='دادی + نانی'}
   else if(jn===3&&!H.ab){delete H.jadda_umm;H.jadda_jadd=1;H.jadda_umm_ab=1;H.jadda_umm_umm=1;o.jmap='پردادی، دادی کی ماں، پرنانی'}

@@ -7,9 +7,9 @@
 
 | # | Marhala | Kab | Status |
 |---|---|---|---|
-| 1 | Har sabaq ke **qawaid** (rules) aur **masail** jama karna | Course ke dauran | Jari (Day 1-15 done) |
+| 1 | Har sabaq ke **qawaid** (rules) aur **masail** jama karna | Course ke dauran | Jari (Day 1-16 done) |
 | 2 | Course mukammal hone par **maujooda apps se muqabla** | Course ke baad | Baqi |
-| 3 | **Hisaab engine** (Hanafi / Siraji): hajb, furooz, asaba, asl-e-masla, awl, radd, tasheeh | Course ke saath (9 Dec 2026 se) | 🔄 v0.9 — 79/79 ✅ · jaddat ke 5 zawabit ✅ · takhti + aasaan qadam + jawab · allati bhai/behan · **umariyyatain ✅** |
+| 3 | **Hisaab engine** (Hanafi / Siraji): hajb, furooz, asaba, asl-e-masla, awl, radd, tasheeh | Course ke saath (9 Dec 2026 se) | 🔄 v0.10 — 89/89 ✅ · **asabat ke 4 darje ✅** · jaddat ke 5 zawabit ✅ · takhti + aasaan qadam + jawab · allati bhai/behan · **umariyyatain ✅** |
 | 4 | **Test:** Ustad sahib ke hal kiye hue masail app se hal karwa kar milana — 100% match zaroori | Engine ke baad | Baqi |
 | 5 | Ustad sahib / mufti sahib se jaanch, phir release (pehle web app, phir Android) | Test ke baad | Baqi |
 

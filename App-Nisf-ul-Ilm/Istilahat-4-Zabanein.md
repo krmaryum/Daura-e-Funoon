@@ -253,4 +253,24 @@
 | `farz_taseeb` | فرض مع التعصیب | Farz ma'a al-ta'seeb | Share with residue | الفرض مع التعصيب |
 | `suls_ma_baqi` | ثلث ما بقی بعد فرض احد الزوجین | Sulus ma baqiya ba'd farz ahad-iz-zaujain | One-third of the rest after one spouse's share | ثلث ما بقي بعد فرض أحد الزوجين |
 
+### Day 16 (21 Dec 2026) — asabat
+
+| Key | Urdu | Roman Urdu | English | Arabic |
+|---|---|---|---|---|
+| `asaba_nasabi` | عصبہ نسبی | Asaba nasabi | Residuary by blood | العصبة النسبية |
+| `asaba_sababi` | عصبہ سببی | Asaba sababi | Residuary by cause (emancipator) | العصبة السببية |
+| `maula_ataqa` | مولیٰ العتاقہ | Maula-al-'atāqa | Patron of emancipation | مولى العتاقة |
+| `asaba_binafsihi` | عصبہ بنفسہ | Asaba bi-nafsihi | Residuary in his own right | العصبة بنفسه |
+| `asaba_bighairihi` | عصبہ بغیرہ | Asaba bi-ghairihi (bil-ghair) | Residuary through another | العصبة بغيره |
+| `asaba_maaghairihi` | عصبہ مع غیرہ | Asaba ma'a ghairihi (ma'al-ghair) | Residuary with another | العصبة مع غيره |
+| `jaz_mayyit` | جزءِ میت | Jaz-ul-mayyit | Descendants of the deceased | جزء الميت |
+| `asl_mayyit` | اصلِ میت | Asl-ul-mayyit | Ascendants of the deceased | أصل الميت |
+| `jaz_ab` | جزءِ اب | Jaz-ul-ab | Father's descendants (brothers' line) | جزء الأب |
+| `jaz_jadd` | جزءِ جد | Jaz-ul-jadd | Grandfather's descendants (uncles' line) | جزء الجد |
+| `qurb` | قرب | Qurb | Nearness (fewer links) | قرب الدرجة |
+| `quwwat_qarabat` | قوتِ قرابت | Quwwat-e-qarabat | Strength of kinship | قوة القرابة |
+| `mutahaziyat` | متحاذیات | Mutahaziyat | Equal in level | متحاذيات في الدرجة |
+| `amm` | عم (چچا) | Amm (chacha) | Paternal uncle | العم |
+| `amma` | عمہ (پھوپھی) | Amma (phuphi) | Paternal aunt | العمة |
+
 > Yeh list har Meeraas sabaq ke saath barhti rahegi.

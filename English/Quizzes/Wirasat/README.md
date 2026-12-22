@@ -27,6 +27,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 13 | Why the full sister's conditions, two differences, nine board problems, husband/wife first, more pieces not bigger shares, paternal sister's 7 cases, benefit, Q&A | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day13-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day13-EN-Flashcards.html) |
 | Day 14 | Paternal sister review, second rank, mahjub vs mahrum, twelve board problems, avoiding fractions, residuary order, maternal sister separate, mother's 3 cases (Umariyyatan), Sirajiyyah text | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day14-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day14-EN-Flashcards.html) |
 | Day 15 | Farḍ maʿa al-taʿṣīb, mother's cases review, twelve board problems, radd, partial exclusion, true/false grandmother, five rules, two cases, exercise | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day15-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day15-EN-Flashcards.html) |
+| Day 16 | Author of the Sirajiyyah, grandmother text (maʿa al-jadd), residuaries by blood/cause, 4 classes, class-nearness-strength, bi-ghairihi (4 women), maʿa ghairihi (2), the pronoun hā, unknown residuary, exercise | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day16-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day16-EN-Flashcards.html) |
 
 ## How it works
 
@@ -35,7 +36,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day16-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day17-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---

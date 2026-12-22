@@ -1,0 +1,43 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+What is known about the Sirajiyyah's author?	Nothing beyond his name — not even his century; yet the book has unmatched acceptance.
+Which grandmother gets 1/6?	Maternal or paternal, one or more — true and equal in level.
+Both grandmothers, no parents?	One 1/6 shared — half each.
+Meaning of mutaḥādhiyāt fī al-daraja?	Equal in level — e.g. both grandmothers (one link each).
+Why does the mother exclude all grandmothers?	They are all 'mothers' of the deceased — the nearest one excludes the rest.
+Why does the father exclude the paternal grandmother?	He is her link — the one linked through him is excluded.
+Paternal grandmother with the grandfather?	She inherits — 'except the father's mother'; her link is the father.
+Grandfather's mother with the grandfather?	Excluded — he is her link.
+Scribal error in 'tarithu maʿa al-jadda'?	Should be 'maʿa al-jadd' (the grandfather).
+Nearer grandmother who is herself excluded?	Still excludes the farther one.
+Grandmother related through two lines?	A disputed point — skipped; no difference for the fatwa.
+Who are residuaries?	They take what the sharers leave, or everything if there is no sharer.
+Residuary by cause?	The emancipator (mawlā al-ʿatāqa) — 3rd in order; none today.
+Three kinds of residuary by blood?	bi-nafsihi · bi-ghairihi · maʿa ghairihi.
+bi-ghairihi vs bil-ghair?	Same meaning — with a pronoun or with al-.
+Whom does 'hi' in bi-ghairihi refer to?	The woman herself — read as 'person' or 'heir'.
+Translation of ʿaṣaba bi-ghairihi?	A residuary because of someone other than herself.
+'hū pronoun' or 'hā pronoun'?	hā — a one-letter word takes its alphabet name (like 'bā' in Bismillāh).
+Residuary in his own right?	A male with no woman in his link to the deceased.
+Four classes?	Descendants · ascendants · father's line · grandfather's line.
+Father's line?	Full and half brothers and their male descendants.
+Grandfather's line?	Full and half paternal uncles and their male descendants.
+Only four classes?	No — further up the line, but someone is usually found in these four.
+Three ways of preference?	Class → nearness → strength of kinship.
+Son, grandson, great-grandson?	The son — no link (nearness).
+Full and half brother?	Full — equal class and nearness, stronger kinship.
+Half-brother and full nephew?	Half-brother — nearness first: 1 link vs 2.
+Why is the maternal brother not a residuary?	His link is through a woman (the mother).
+Several sons or 4 full brothers?	All are residuaries — equal shares.
+Full/half among sons?	None — a man's children by two wives are all sons.
+Order in the 3rd class?	Full brother, half-brother, full nephew, half-nephew, full brother's grandson, half-brother's grandson.
+Order in the 4th class?	Full uncle, half-uncle, full cousin, half-cousin, full uncle's grandson, half-uncle's grandson.
+How many women become bi-ghairihi?	Only 4 — daughter, son's daughter, full and half sister (the sharers).
+Paternal uncle and paternal aunt?	The uncle takes all — the aunt is distant kindred.
+How many become maʿa ghairihi?	Only 2 — full and half sister, with daughters.
+Proof for maʿa ghairihi?	Hadith: 'Make the sisters residuaries with the daughters.'
+Can someone have no residuary?	No — but if unknown, treated as none.
+Exercise: 4 sisters, 3 brothers?	10 — each brother 2, each sister 1 (proposal).
+Exercise: great-grandson, full brother, half-brother, uncle?	Great-grandson takes all (proposal).

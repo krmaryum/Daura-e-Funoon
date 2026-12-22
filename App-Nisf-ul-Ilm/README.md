@@ -35,9 +35,9 @@ Yeh app in asatiza ke asbaq ki roshni mein tayyar ki gayi hai (ijazat ke saath) 
 
 | Phase | Kya | Status |
 |---|---|---|
-| 1 | Qawaid aur masail jama karna (har Meeraas sabaq ke saath) | 🔄 Jari — Day 1-15 done (Masail Bank: 79 hal / 111) |
+| 1 | Qawaid aur masail jama karna (har Meeraas sabaq ke saath) | 🔄 Jari — Day 1-16 done (Masail Bank: 89 hal / 125) |
 | 2 | Maujooda apps se muqabla | ⏳ Course ke baad |
-| 3 | Hisaab engine (hajb, furooz, asaba, awl, radd, tasheeh) | 🔄 Shuru — v0.9: Ustad ke 79/79 masail ✅ · **jaddat (dadi, nani, pardadi, parnani) — D15 zawabit** · poti ke 6 ahwal · haqiqi aur **allati** bhai/behan · **maa ke 3 ahwal (umariyyatain)** · **takhti (rough work) + aasaan qadam + PNG/PDF** ([engine/](engine/README.md)) |
+| 3 | Hisaab engine (hajb, furooz, asaba, awl, radd, tasheeh) | 🔄 Shuru — v0.10: Ustad ke 89/89 masail ✅ · **asabat ke 4 darje (bhateeje, chacha, chacha zad — D16)** · **jaddat (dadi, nani, pardadi, parnani) — D15 zawabit** · poti ke 6 ahwal · haqiqi aur **allati** bhai/behan · **maa ke 3 ahwal (umariyyatain)** · **takhti (rough work) + aasaan qadam + PNG/PDF** ([engine/](engine/README.md)) |
 | 4 | Test: Ustad sahib ke masail — 100% match | ⏳ |
 | 5 | Ulama ki jaanch → release (web app, phir Android) | ⏳ |
 
@@ -69,7 +69,7 @@ One language switch for the whole app; the engine returns keys, so every result 
 | [Masail-Bank.md](Masail-Bank.md) | Test problems + teacher's answers | Test ke masail + Ustad sahib ka hal |
 | [Apps-Muqabla.md](Apps-Muqabla.md) | Survey of existing apps | Maujooda apps ka jaiza |
 | [Istilahat-4-Zabanein.md](Istilahat-4-Zabanein.md) | Term list in 4 languages | Istilahat 4 zabanon mein |
-| [engine/](engine/README.md) | Calculation engine v0.9 + board-style working + tests (`test.html`) | Hisaab engine v0.9 (takhti, allati, umariyyatain, jaddat) + test page |
+| [engine/](engine/README.md) | Calculation engine v0.10 + board-style working + tests (`test.html`) | Hisaab engine v0.10 (takhti, allati, umariyyatain, jaddat, asabat) + test page |
 | [engine/ahwal.html](engine/ahwal.html) | Each heir's cases — study sheet (✅ = case that applies) | Warison ke ahwal — talaba ke liye yaad karne ki sheet |
 | [GUIDE-English.md](GUIDE-English.md) | Step-by-step build guide (English) | App banane ki guide (English) |
 | [GUIDE-Roman-Urdu.md](GUIDE-Roman-Urdu.md) | Step-by-step build guide (Roman Urdu) | App banane ki guide (Roman Urdu) |

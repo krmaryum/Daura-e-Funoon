@@ -30,13 +30,24 @@
     ukht: { ur: 'حقیقی بہنیں', ro: 'haqiqi behnein', ar: 'أخوات شقيقات', en: "full sisters" },
     akh_ab: { ur: 'علاتی بھائی', ro: 'allati bhai', ar: 'إخوة لأب', en: "paternal half-brothers" },
     ukht_ab: { ur: 'علاتی بہنیں', ro: 'allati behnein', ar: 'أخوات لأب', en: "paternal half-sisters" },
-    ibn_akh: { ur: 'بھتیجے', ro: 'bhateeje', ar: 'أبناء الأخ', en: "brother's sons" },
+    ibn_akh: { ur: 'حقیقی بھتیجے', ro: 'haqiqi bhateeje', ar: 'أبناء الأخ الشقيق', en: "full brother's sons" },
+    ibn_akh_ab: { ur: 'علاتی بھتیجے', ro: 'allati bhateeje', ar: 'أبناء الأخ لأب', en: "half-brother's sons" },
+    ibn_ibn_akh: { ur: 'حقیقی بھائی کے پوتے', ro: 'haqiqi bhai ke pote', ar: 'أبناء ابن الأخ الشقيق', en: "full brother's grandsons" },
+    ibn_ibn_akh_ab: { ur: 'علاتی بھائی کے پوتے', ro: 'allati bhai ke pote', ar: 'أبناء ابن الأخ لأب', en: "half-brother's grandsons" },
+    amm: { ur: 'حقیقی چچا', ro: 'haqiqi chacha', ar: 'أعمام أشقاء', en: "full paternal uncles" },
+    amm_ab: { ur: 'علاتی چچا', ro: 'allati chacha', ar: 'أعمام لأب', en: "paternal half-uncles" },
+    ibn_amm: { ur: 'حقیقی چچا زاد بھائی', ro: 'haqiqi chacha zad bhai', ar: 'أبناء العم الشقيق', en: "full uncle's sons" },
+    ibn_amm_ab: { ur: 'علاتی چچا زاد بھائی', ro: 'allati chacha zad bhai', ar: 'أبناء العم لأب', en: "half-uncle's sons" },
+    ibn_ibn_amm: { ur: 'حقیقی چچا کے پوتے', ro: 'haqiqi chacha ke pote', ar: 'أبناء ابن العم الشقيق', en: "full uncle's grandsons" },
+    ibn_ibn_amm_ab: { ur: 'علاتی چچا کے پوتے', ro: 'allati chacha ke pote', ar: 'أبناء ابن العم لأب', en: "half-uncle's grandsons" },
+    bint_akh: { ur: 'بھتیجیاں', ro: 'bhateejiyan', ar: 'بنات الأخ', en: "brother's daughters" },
+    amma: { ur: 'پھوپھیاں', ro: 'phuphiyan', ar: 'عمات', en: "paternal aunts" },
     bint_ukht: { ur: 'بھانجیاں', ro: 'bhanjiyan', ar: 'بنات الأخت', en: "sister's daughters" },
     akh_umm: { ur: 'اخیافی بھائی', ro: 'akhyafi bhai', ar: 'إخوة لأم', en: "maternal brothers" },
     ukht_umm: { ur: 'اخیافی بہنیں', ro: 'akhyafi behnein', ar: 'أخوات لأم', en: "maternal sisters" }
   };
   // Urdu jawab: «کو / میں» se pehle jama ki muhavaraati shakal (2 حقیقی بھائیوں کو)
-  const OBL_UR = { zauja: 'بیویوں', ibn: 'بیٹوں', bint: 'بیٹیوں', ibn_ibn: 'پوتوں', bint_ibn: 'پوتیوں', ibn_ibn_ibn: 'پڑپوتوں', akh: 'حقیقی بھائیوں', ukht: 'حقیقی بہنوں', akh_ab: 'علاتی بھائیوں', ukht_ab: 'علاتی بہنوں', ibn_akh: 'بھتیجوں', bint_ukht: 'بھانجیوں', akh_umm: 'اخیافی بھائیوں', ukht_umm: 'اخیافی بہنوں', jadda_ab: 'دادیوں' };
+  const OBL_UR = { zauja: 'بیویوں', ibn: 'بیٹوں', bint: 'بیٹیوں', ibn_ibn: 'پوتوں', bint_ibn: 'پوتیوں', ibn_ibn_ibn: 'پڑپوتوں', akh: 'حقیقی بھائیوں', ukht: 'حقیقی بہنوں', akh_ab: 'علاتی بھائیوں', ukht_ab: 'علاتی بہنوں', ibn_akh: 'حقیقی بھتیجوں', ibn_akh_ab: 'علاتی بھتیجوں', ibn_ibn_akh: 'حقیقی بھائی کے پوتوں', ibn_ibn_akh_ab: 'علاتی بھائی کے پوتوں', amm: 'حقیقی چچاؤں', amm_ab: 'علاتی چچاؤں', ibn_amm: 'حقیقی چچا زاد بھائیوں', ibn_amm_ab: 'علاتی چچا زاد بھائیوں', ibn_ibn_amm: 'حقیقی چچا کے پوتوں', ibn_ibn_amm_ab: 'علاتی چچا کے پوتوں', bint_ukht: 'بھانجیوں', bint_akh: 'بھتیجیوں', amma: 'پھوپھیوں', akh_umm: 'اخیافی بھائیوں', ukht_umm: 'اخیافی بہنوں', jadda_ab: 'دادیوں' };
   function shortName(k, lang) {
     const s = E.HEIRS[k][lang];
     if (lang === 'ar' || lang === 'en') return s;

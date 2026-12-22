@@ -27,6 +27,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 13 | Haqiqi behan ki qaidein kyun, bil-ghair/ma'al-ghair ke 2 farq, 9 takhti masail, zauj/zauja pehle, tukde barhe hisse nahi, allati behan ke 7 ahwal, fa'ida, sawalat, khwab | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day13-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day13-Flashcards.html) |
 | Day 14 | Allati behan ke ahwal ka i'aada, doosra darja, mahjoob vs mahroom, 12 takhti masail, kasr se bachna, asabat ki tarteeb, akhyafi alag, maa ke 3 ahwal (umariyyatain), Siraji ibarat | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day14-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day14-Flashcards.html) |
 | Day 15 | Farz ma'at-ta'seeb, maa ke ahwal ka i'aada, 12 takhti masail, radd, hajb-e-nuqsan, jadda saheeha/fasida, jaddat ke 5 zawabit, 2 ahwal, mashq | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day15-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day15-Flashcards.html) |
+| Day 16 | Siraji ke musannif, jaddat ki ibarat (lil-jaddati as-suddus, ma'al-jadd), asabat: nasabi/sababi, binafsihi ke 4 darje, darja-qurb-quwwat, bighairihi (4 auratein), ma'a ghairihi (2), ha zameer, adam-e-ilm, mashq | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day16-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day16-Flashcards.html) |
 
 ## How it works
 
@@ -39,12 +40,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day16-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day17-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Wirasat-Day16-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Wirasat-Day17-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---

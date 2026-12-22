@@ -1,4 +1,4 @@
-# Hisaab Engine — v0.9 (Day 1–15, takhti · allati · umariyyatain · jaddat)
+# Hisaab Engine — v0.10 (Day 1–16, takhti · allati · umariyyatain · jaddat · asabat)
 
 **Roman Urdu:** Meeraas ka hisaab lagane wala engine (Hanafi / Al-Siraji). Hisse **fraction** mein — decimal nahi.
 **English:** The inheritance calculation engine. Shares are kept as exact fractions.
@@ -13,12 +13,22 @@
 | `run-tests.js` | Terminal se: `node run-tests.js` |
 
 ## Abhi kya karta hai
-- **Waris (16):** zauj, zauja, ibn, bint, ibn-ul-ibn, bint-ul-ibn, ibn ibn-il-ibn (parpota, v0.2), ab, umm, jadd-e-saheeh, haqiqi bhai, haqiqi behan (v0.3), **allati bhai, allati behan (v0.5)**, akhyafi bhai, akhyafi behan
+- **Waris (37):** zauj, zauja, ibn, bint, ibn-ul-ibn, bint-ul-ibn, ibn ibn-il-ibn (parpota, v0.2), ab, umm, jadd-e-saheeh, haqiqi bhai, haqiqi behan (v0.3), **allati bhai, allati behan (v0.5)**, akhyafi bhai, akhyafi behan, pardada, jaddat (5), nana, bhanji · **v0.10:** bhateeje, bhai ke pote, chacha, chacha zad, chacha ke pote (haqiqi/allati), bhateeji, phuphi
 - **Hajb:** jadd baap se · akhyafi usool (baap/jadd) ya furoo se · pota/poti bete se · parpota bete/pote se · poti 2 betiyon se (barabar ya neeche muzakkar na ho) · haqiqi bhai behan baap/dada ya muzakkar furoo se (v0.3)
 - **Furooz:** zauj 1/2–1/4 · zauja 1/4–1/8 (kai biwiyan ek hi hissa) · baap/jadd 3 ahwal · bint 1/2–2/3 · poti ke 6 ahwal (beti ki jagah, takmila 1/6, neeche wala ladka asaba banaye — v0.2) · haqiqi behan 1/2–2/3 (v0.3) · akhyafi 1/6–1/3 barabar · maa 1/6–1/3 (2+ bhai behan — har qism)
 - **Asaba:** darja 1 furoo (bete/pote/parpote, behnon ke saath 2:1) · darja 2 usool (baap/jadd) · darja 3 haqiqi bhai (behan ke saath 2:1) · haqiqi behan **asaba ma'al-ghair** betiyon/potiyon ke saath (v0.3)
 - **Radd:** asaba na ho to nasabi zawil furooz par, hisson ke tanasub se — zaujain par nahi
 - **Natija:** asl-e-masla · mukhtasar (sail ko) · tasheeh (fi kas) · har hisse ki **wajah** (key)
+
+## v0.10 — Asabat ke 4 darje · 21 Dec 2026 (Day 16)
+- **Asaba bi-nafsihi ke 4 darje (kitab + class):** (1) **jaz-ul-mayyit** — beta, pota, parpota · (2) **asl-ul-mayyit** — baap, dada, pardada · (3) **jaz-ul-ab** — haqiqi/allati bhai aur un ki muzakkar aulad · (4) **jaz-ul-jadd** — haqiqi/allati chacha aur un ki muzakkar aulad
+- **Tarjeeh ki 3 wujooh:** pehle **darja** · phir **qurb** (waaste kam) · phir **quwwat-e-qarabat** (haqiqi = baap + maa, allati = sirf baap) — mahjoob ki wajah bhi isi tarah: «tarjeeh: darja / qurb / quwwat»
+- **10 naye waris (asaba):** allati bhateeja · haqiqi aur allati bhai ka pota · haqiqi aur allati chacha · haqiqi aur allati chacha zad bhai · haqiqi aur allati chacha ka pota — «Ibn-ul-akh» ab «haqiqi bhateeja» (⏳ tajweez khatam ✅)
+- **2 nayi zawil arham:** **bhateeji** aur **phuphi** — bhai ke saath bhi **asaba bil-ghair nahi** (yeh sirf beti, poti, haqiqi aur allati behan ka haq hai) — class ki misaal: chacha + phuphi → sara maal chacha ka
+- **Dadi + dada (G-5):** Siraji «إلا أم الأب وإن علت فإنها ترث مع الجد» class mein parha → tajweez se **ustad ✅** (dada dadi ka waasta nahi)
+- Kitab «Siraji Tamaam Sawalaat» ke **21 chacha wale masail** ab app mein → sab kitab se match (normal **106/106**)
+- Kitab ki mashq (safha 63–64) **E-10…E-14** tajweez · class ki misalein **E-1…E-9** ustad
+- **Test:** ustad **89/89 ✅** · takhti **125/125 ✅**
 
 ## v0.9 — Jaddat ke 5 zawabit · maa ke ahwal ki takhti · 17 Dec 2026 (Day 15)
 - **Ustad sahib ne khud class mein farmaya:** baap/dada ke liye «**فرض مع التعصیب**» — App mein v0.8 se yahi hai ✅ (PDF mein bhi «فرض مع التعصیب (سدس و عصبہ)»)

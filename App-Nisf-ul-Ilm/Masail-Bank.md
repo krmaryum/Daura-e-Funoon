@@ -201,7 +201,7 @@ Total: **44 masail** (+6 extra). **79 hal ho chuke (B-1…B-4, J-1…J-5, A-1…
 | U-4 | Zauj, umm, ab, 2 akh | **Pehle bhai behan dekho** — 2 bhai (khud mahjoob) → maa **suddus** | 1/2 · 1/6 · 1/3 · 0 | 📝 |
 | U-5 | Umm, akh_ab, ukht_umm | 2 bhai behan **mukhtalif qism** ke → maa suddus · akhyafi suddus · allati bhai baqi | 1/6 · 2/3 · 1/6 | 📝 |
 
-### Jaddat — dadi aur nani (v0.7 tajweez → **D15 kitab ke zawabit se G-1…G-4 ✅**; G-5 dada + dadi abhi tajweez)
+### Jaddat — dadi aur nani (v0.7 tajweez → **D15 kitab ke zawabit se G-1…G-4 ✅** · **D16 Siraji ibarat se G-5 ✅**)
 
 | ID | Waris | Tajweez (Siraji ki ibarat se) | App | Match? |
 |---|---|---|---|---|
@@ -209,7 +209,7 @@ Total: **44 masail** (+6 extra). **79 hal ho chuke (B-1…B-4, J-1…J-5, A-1…
 | G-2 | Dadi, ab | Dadi baap se mahjoob («والأبويات أيضاً بالأب») | 0 · 1 | ✅ D15 |
 | G-3 | Dadi, nani, umm, ab | Maa se saari jaddat mahjoob («ويسقطن كلهن بالأم») | 0 · 0 · 1/3 · 2/3 | ✅ D15 |
 | G-4 | Dadi, nani, ibn | Ek suddus mein barabar → 6 × 2 = 12: 1 · 1 · 10 | 1/12 · 1/12 · 5/6 | ✅ D15 |
-| G-5 | Dadi, jadd | Dadi dada ke saath warisa («إلا أم الأب … ترث مع الجد») | 1/6 · 5/6 | 📝 |
+| G-5 | Dadi, jadd | Dadi dada ke saath warisa («إلا أم الأب وإن علت فإنها ترث مع الجد» — dada waasta nahi) | 1/6 · 5/6 | ✅ D16 |
 
 > **Nana (ab-ul-umm / اب الام)** jadd-e-fasid hai — ashab-ul-furooz mein nahi, **zawil arham** mein; is liye app mein shamil nahi.
 
@@ -270,4 +270,32 @@ Total: **44 masail** (+6 extra). **79 hal ho chuke (B-1…B-4, J-1…J-5, A-1…
 | Q-2 | Ab, umm, umm-ul-jadd (pardadi) | Pardadi mahjoob · 3: maa 1 · baap 2 |
 | Q-3 | Jadd, nani, dadi, pardadi, maa ki nani | Nani + dadi **ek suddus** · pardadi (dada waasta) aur parnani (nani waasta) mahjoob · 6 × 2 = 12: 1 · 1 · dada 10 |
 | Q-4 | Ab, dadi, parnani, ibn | **Zabita 4:** dadi khud mahjoob (baap), phir bhi parnani ko mahjoob karti hai · 6: baap 1 · beta 5 |
+
+### Day 16 (21 Dec 2026) — asabat bi-nafsihi: darja · qurb · quwwat
+
+> Ustad sahib ne takhti par naqsha banaya (mayyit → beta, pota, parpota · baap, dada, pardada · bhai, bhateeja, bhai ka pota · chacha, chacha zad, chacha ka pota) aur misalon se samjhaya. App **v0.10** mein sab shamil.
+
+| # | Waris | Ustad sahib ka hal (class) | Hisse | Status |
+|---|---|---|---|---|
+| E-1 | Beta, pota, parpota | Pehla darja — beta qareeb (waasta nahi) → asaba; pota, parpota mahroom | 1 · 0 · 0 | ✅ D16 |
+| E-2 | Baap, dada | Doosra darja — baap qareeb | 1 · 0 | ✅ D16 |
+| E-3 | Bhai, bhateeja, bhai ka pota | Teesra darja — bhai (1 waasta) · bhateeja (2) · pota (3) → bhai | 1 · 0 · 0 | ✅ D16 |
+| E-4 | Haqiqi bhai, allati bhai | Darja aur qurb barabar → **quwwat**: haqiqi (baap + maa) | 1 · 0 | ✅ D16 |
+| E-5 | Allati bhai, haqiqi bhateeja | Pehle **qurb**: allati bhai (1 waasta) muqaddam — quwwat baad mein | 1 · 0 | ✅ D16 |
+| E-6 | Haqiqi bhateeja, allati bhateeja | Quwwat — haqiqi | 1 · 0 | ✅ D16 |
+| E-7 | Haqiqi chacha, allati chacha | Chautha darja — quwwat: haqiqi chacha | 1 · 0 | ✅ D16 |
+| E-8 | 4 haqiqi bhai | Darja, qurb, quwwat barabar → chaaron asaba, barabar | 1/4 har ek | ✅ D16 |
+| E-9 | Chacha, phuphi | Chacha asaba · phuphi zawil furooz mein nahi → asaba bil-ghair **nahi** (zawil arham) | 1 · 0 | ✅ D16 |
+
+**Kitab ki mashq (safha 63–64) — 📝 tajweez (ustad sahib ke hal ka intezar):**
+
+| # | Surat-e-masla | App ka hal | Hisse |
+|---|---|---|---|
+| E-10 | Ibn, ibn, ibn, ibn | 4 bete — sab asaba barabar → 4 | 1 · 1 · 1 · 1 |
+| E-11 | Akh, akh, akh | 3 bhai — sab asaba → 3 | 1 · 1 · 1 |
+| E-12 | 4 behnein, 3 bhai (haqiqi maane) | Asaba bil-ghair 2:1 → 10: har bhai 2 · har behan 1 | 6 · 4 |
+| E-13 | Beta, beti, pota, 2 haqiqi bhai | 3 = beta 2 · beti 1 · pota aur bhai mahroom | 2 · 1 · 0 · 0 |
+| E-14 | Parpota, haqiqi bhai, allati bhai, chacha | Parpota (pehla darja) sara maal · baqi mahroom | 1 · 0 · 0 · 0 |
+
+> **Kitab «Siraji Tamaam Sawalaat»:** chacha (عم) wale **21 masail** pehle «app mein nahi» the — ab sab app mein hal hote hain aur **kitab se match** (normal 106/106).
 

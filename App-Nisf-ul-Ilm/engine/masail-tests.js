@@ -115,7 +115,7 @@
     { id: 'G-2', day: 15, status: 'ustad', heirs: { jadda_ab: 1, ab: 1 }, expect: { jadda_ab: '0', ab: '1' }, ustad: "📘 D15 zabita 2: waasta (baap) ke hote zul-waasta (dadi) mahjoob" },
     { id: 'G-3', day: 15, status: 'ustad', heirs: { jadda_ab: 1, jadda_umm: 1, umm: 1, ab: 1 }, expect: { jadda_ab: '0', jadda_umm: '0', umm: '1/3', ab: '2/3' }, ustad: "📘 D15 zabita 3 (ittihad-e-sabab): maa ke hote saari jaddat mahjoob" },
     { id: 'G-4', day: 15, status: 'ustad', heirs: { jadda_ab: 1, jadda_umm: 1, ibn: 1 }, expect: { jadda_ab: '1/12', jadda_umm: '1/12', ibn: '5/6' }, ustad: "📘 D15 zabita 5: ek darje ki jaddat — ek hi suddus barabar" },
-    { id: 'G-5', day: 15, status: 'tajweez', heirs: { jadda_ab: 1, jadd: 1 }, expect: { jadda_ab: '1/6', jadd: '5/6' }, ustad: '📝 Dadi dada ke saath warisa («إلا أم الأب … ترث مع الجد»)' },
+    { id: 'G-5', day: 16, status: 'ustad', heirs: { jadda_ab: 1, jadd: 1 }, expect: { jadda_ab: '1/6', jadd: '5/6' }, ustad: '📘 D16 Siraji: «إلا أم الأب وإن علت فإنها ترث مع الجد» — dada dadi ka waasta nahi, is liye dadi warisa' },
     // ── Nana (ab-ul-umm) — zawil arham (talib-e-ilm ka sawal, 16 Dec) ──
     { id: 'R-1', day: 14, status: 'tajweez', heirs: { ab: 1, ibn: 1, ab_umm: 1 }, expect: { ab: '1/6', ibn: '5/6', ab_umm: '0' }, ustad: '📝 Kitab ka sawal 3: baap suddus 1 · beta asaba 5 · nana zawil arham (jadd-e-fasid) — kuch nahi' },
     { id: 'R-2', day: 14, status: 'tajweez', heirs: { umm: 1, ab_umm: 1 }, expect: { umm: '1', ab_umm: '0' }, ustad: '📝 Maa sulus + radd → sara maal · nana zawil arham' },
@@ -137,7 +137,23 @@
     { id: 'Q-1', day: 15, status: 'tajweez', heirs: { bint: 1, umm: 1, jadda_ab: 1, jadda_umm: 1, jadda_umm_umm: 1, jadda_jadd: 1 }, expect: { bint: '3/4', umm: '1/4', jadda_ab: '0', jadda_umm: '0', jadda_umm_umm: '0', jadda_jadd: '0' }, ustad: '📝 Mashq 1: maa ke hote saari jaddat mahjoob · 6 radd 4: beti 3 · maa 1' },
     { id: 'Q-2', day: 15, status: 'tajweez', heirs: { ab: 1, umm: 1, jadda_jadd: 1 }, expect: { ab: '2/3', umm: '1/3', jadda_jadd: '0' }, ustad: '📝 Mashq 2: pardadi mahjoob (maa bhi, baap bhi) · 3: maa 1 · baap 2' },
     { id: 'Q-3', day: 15, status: 'tajweez', heirs: { jadd: 1, jadda_umm: 1, jadda_ab: 1, jadda_jadd: 1, jadda_umm_umm: 1 }, expect: { jadd: '5/6', jadda_umm: '1/12', jadda_ab: '1/12', jadda_jadd: '0', jadda_umm_umm: '0' }, ustad: '📝 Mashq 3: nani + dadi ek suddus (6 × 2 = 12: 1 · 1) · pardadi (dada waasta) aur parnani (nani waasta) mahjoob · dada 10' },
-    { id: 'Q-4', day: 15, status: 'tajweez', heirs: { ab: 1, jadda_ab: 1, jadda_umm_umm: 1, ibn: 1 }, expect: { ab: '1/6', jadda_ab: '0', jadda_umm_umm: '0', ibn: '5/6' }, ustad: '📝 Zabita 4: dadi khud mahjoob (baap) — phir bhi parnani ko mahjoob karti hai' }
+    { id: 'Q-4', day: 15, status: 'tajweez', heirs: { ab: 1, jadda_ab: 1, jadda_umm_umm: 1, ibn: 1 }, expect: { ab: '1/6', jadda_ab: '0', jadda_umm_umm: '0', ibn: '5/6' }, ustad: '📝 Zabita 4: dadi khud mahjoob (baap) — phir bhi parnani ko mahjoob karti hai' },
+    // ── Day 16 — asabat bi-nafsihi: darja · qurb · quwwat (ustad sahib ki class ki misalein) ──
+    { id: 'E-1', day: 16, status: 'ustad', heirs: { ibn: 1, ibn_ibn: 1, ibn_ibn_ibn: 1 }, expect: { ibn: '1', ibn_ibn: '0', ibn_ibn_ibn: '0' }, ustad: '📘 D16: pehla darja — beta qareeb (koi waasta nahi) → asaba; pota, parpota mahroom' },
+    { id: 'E-2', day: 16, status: 'ustad', heirs: { ab: 1, jadd: 1 }, expect: { ab: '1', jadd: '0' }, ustad: '📘 D16: doosra darja — baap qareeb → asaba; dada mahroom' },
+    { id: 'E-3', day: 16, status: 'ustad', heirs: { akh: 1, ibn_akh: 1, ibn_ibn_akh: 1 }, expect: { akh: '1', ibn_akh: '0', ibn_ibn_akh: '0' }, ustad: '📘 D16: teesra darja — bhai (1 waasta) · bhateeja (2) · bhai ka pota (3) → bhai asaba' },
+    { id: 'E-4', day: 16, status: 'ustad', heirs: { akh: 1, akh_ab: 1 }, expect: { akh: '1', akh_ab: '0' }, ustad: '📘 D16: darja aur qurb barabar → quwwat-e-qarabat: haqiqi bhai (baap + maa) asaba, allati mahroom' },
+    { id: 'E-5', day: 16, status: 'ustad', heirs: { akh_ab: 1, ibn_akh: 1 }, expect: { akh_ab: '1', ibn_akh: '0' }, ustad: '📘 D16: allati bhai (1 waasta) haqiqi bhateeje (2 waaste) par muqaddam — pehle qurb, quwwat baad mein' },
+    { id: 'E-6', day: 16, status: 'ustad', heirs: { ibn_akh: 1, ibn_akh_ab: 1 }, expect: { ibn_akh: '1', ibn_akh_ab: '0' }, ustad: '📘 D16: haqiqi bhateeja allati bhateeje par muqaddam (quwwat)' },
+    { id: 'E-7', day: 16, status: 'ustad', heirs: { amm: 1, amm_ab: 1 }, expect: { amm: '1', amm_ab: '0' }, ustad: '📘 D16: chautha darja — haqiqi chacha allati chacha par muqaddam' },
+    { id: 'E-8', day: 16, status: 'ustad', heirs: { akh: 4 }, expect: { akh: '1' }, ustad: '📘 D16: 4 haqiqi bhai — darja, qurb, quwwat sab barabar → chaaron asaba, maal barabar' },
+    { id: 'E-9', day: 16, status: 'ustad', heirs: { amm: 1, amma: 1 }, expect: { amm: '1', amma: '0' }, ustad: '📘 D16: chacha asaba · phuphi asaba bil-ghair NAHI (zawil furooz mein nahi) — zawil arham' },
+    // ── Day 16 — kitab (safha 63–64) ki mashq — tajweez (ustad sahib ke hal ka intezar) ──
+    { id: 'E-10', day: 16, status: 'tajweez', heirs: { ibn: 4 }, expect: { ibn: '1' }, ustad: '📝 Mashq 1: 4 bete — sab asaba, 4 hisse (har ek 1)' },
+    { id: 'E-11', day: 16, status: 'tajweez', heirs: { akh: 3 }, expect: { akh: '1' }, ustad: '📝 Mashq 2: 3 bhai — sab asaba, 3 hisse' },
+    { id: 'E-12', day: 16, status: 'tajweez', heirs: { ukht: 4, akh: 3 }, expect: { ukht: '2/5', akh: '3/5' }, ustad: '📝 Mashq 3: 4 behnein, 3 bhai (haqiqi maana) — asaba bil-ghair 2:1 → 10: har bhai 2 · har behan 1' },
+    { id: 'E-13', day: 16, status: 'tajweez', heirs: { ibn: 1, bint: 1, ibn_ibn: 1, akh: 2 }, expect: { ibn: '2/3', bint: '1/3', ibn_ibn: '0', akh: '0' }, ustad: '📝 Mashq 4: 3 = beta 2 · beti 1 (bil-ghair) · pota aur 2 bhai mahroom' },
+    { id: 'E-14', day: 16, status: 'tajweez', heirs: { ibn_ibn_ibn: 1, akh: 1, akh_ab: 1, amm: 1 }, expect: { ibn_ibn_ibn: '1', akh: '0', akh_ab: '0', amm: '0' }, ustad: '📝 Mashq 5: parpota (pehla darja) sara maal · bhai, allati bhai, chacha mahroom' },
   ];
   if (typeof module !== 'undefined' && module.exports) module.exports = T; else root.MASAIL_TESTS = T;
 })(typeof self !== 'undefined' ? self : this);
