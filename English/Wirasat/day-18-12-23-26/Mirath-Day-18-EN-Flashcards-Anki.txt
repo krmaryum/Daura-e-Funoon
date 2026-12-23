@@ -1,0 +1,50 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+How many shares in the Quran?	Six — ½, ¼, ⅛, ⅔, ⅓, ⅙.
+Shares of the first kind?	½, ¼, ⅛.
+Shares of the second kind?	⅔, ⅓, ⅙.
+Taḍʿīf?	Doubling — ⅛ doubled is ¼, ¼ doubled is ½.
+Tanṣīf?	Halving — ½ halved is ¼, ¼ halved is ⅛.
+½, ¼, ⅛ of 8?	4 · 2 · 1.
+⅔, ⅓, ⅙ of 6?	4 · 2 · 1.
+How many sharers?	12 — 4 men, 8 women.
+Base when there are only residuaries of one class?	The number of heads.
+3 sons and 3 daughters?	9 — a son counts as 2 daughters: sons 6, daughters 3.
+'To the male the like of two females' means?	A male gets a share equal to two females.
+Base for a single share?	Its namesake number (samiyy).
+Namesakes of ¼, ⅛, ⅓, ⅙?	4 · 8 · 3 · 6 (⅔ also 3).
+Base for ½?	2 — it has no namesake.
+Several shares of the same kind?	The base of the smallest — it serves the double and double's double.
+½ with the second kind?	6.
+¼ with the second kind?	12.
+⅛ with the second kind?	24.
+½ + ¼ + second kind?	12 — the smallest is ¼.
+Why take the smallest share?	⅛ does not come out of 12; whatever yields the smallest yields all.
+Makhraj?	'Place of coming out' — the number every share comes from.
+Shares equal the base?	ʿĀdila.
+Shares exceed the base?	ʿAwl — the problem is ʿāʾila.
+Shares fall short of the base?	Radd — nāqiṣa (no special name).
+Effect of ʿawl?	Every share shrinks.
+Effect of taṣḥīḥ?	Shares unchanged — only the pieces grow.
+ʿAlī's answer in al-Minbariyya?	Her eighth has become a ninth (24 → 27).
+How far does 6 rise?	7, 8, 9, 10 — odd and even.
+Husband, son?	4 — husband 1, son 3.
+Daughter, uncle?	2 — 1 each.
+Wife, son?	8 — wife 1, son 7.
+Father, son?	6 — father 1 (⅙ only), son 5.
+Husband, daughter, uncle?	4 — 1, 2, 1.
+Wife, daughter, uncle?	8 — 1, 4, 3.
+Daughter, mother, uncle?	6 — 3, 1, 2.
+Husband, 2 daughters?	12 — husband 3, daughters 8 + 1 radd (none to the husband).
+Wife, mother, uncle?	12 — wife 3, mother 4 (⅓ of the whole), uncle 5.
+Wife, mother, son?	24 — 3, 4, 17.
+Wife, 2 daughters, uncle?	24 — 3, 16, 5.
+Wife, mother, father?	4 — ⅓ of the rest not counted: 1, 1, 2.
+Husband, mother, father?	2 → 6 (taṣḥīḥ): husband 3, mother 1, father 2.
+How to remove a fraction?	Multiply the whole problem by the bottom number — no fractions in inheritance.
+Husband, 2 full sisters, mother?	6 → ʿawl 8: 3, 4, 1.
+Husband, 2 paternal half-sisters?	6 → ʿawl 7: 3, 4.
+Husband, 2 half-sisters, 2 maternal sisters?	6 → ʿawl 9: 3, 4, 2.
+…and the mother as well?	6 → ʿawl 10: 3, 4, 2, 1.
