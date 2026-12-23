@@ -28,6 +28,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 14 | Muzakkar/muannas, 4 alamaat-e-tanees, ta-e-muqaddara ki daleel, muannas haqiqi/lafzi, wahid/tasniya/jama, fulk taqdeeran, marifa/nakira mashq, zameer ka poora naam, kanaztum, ma mausula/mausoofa, kum harf-e-khitab | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day14-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day14-Flashcards.html) |
 | Day 15 | Jama taksir/tasheeh, taksir ke awzan (sama'i, fa'alil), jama qillat/kasrat, alif laam jins/istighraq, ishara + al qaida, 18 jumlon ki mashq, 12 jama ki tamreen, mutala ka tareeqa | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day15-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day15-Flashcards.html) |
 | Day 16 | Ism-e-mutamakkin ki 16 aqsam (pehli 4: mufrad munsarif sahih, jari majra sahih, jama mukassar munsarif, jama muannas salim) aur un ka i'rab, sahih nahvi/sarfi, taksir ke 3 awzan (af'al, fu'ul, fi'al), sawal ki tarteeb, 44 jama ki tamreen, ta'leel, zalikumush-shaitan | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day16-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day16-Flashcards.html) |
+| Day 17 | Ghair munsarif: 9 asbab, 7 munsarif anbiya, 6 ghair munsarif mahine, adl farz; asma-e-sitta mukabbara: asl, 4 shartein, ek lafz 3 qismein; ijra: qulub, absar, ghishawa, jari majra, jama muannas salim (Nisa), aswaf/awbar/ash'ar; tamreen qufzan..jubana' | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day17-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day17-Flashcards.html) |
 
 ## How it works
 
@@ -40,12 +41,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day17-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day18-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Nahaw-Day17-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Nahaw-Day18-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---
