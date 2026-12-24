@@ -29,6 +29,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 15 | First line, pronunciation, Bab 6 sharufa (intransitive), ṣifa mushabbaha, other names of abwab, augmented: Bab ifʿāl, YaRMaLūN rule | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day15-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day15-EN-Flashcards.html) |
 | Day 16 | Corrections (wa-l-jamʿu, chahārum, sharufa), 3/6/7 groups, four-letter rule (prefix takes u), ATAYNA, yukrimu from yuʾakrimu, command akrim (hamzat al-qaṭʿ), Bab tafʿīl karrama yukarrimu, questions | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day16-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day16-EN-Flashcards.html) |
 | Day 17 | Recite from the start daily, corrections, naḥt: kabbara sabbaḥa hallala, ḥawqala, istarjaʿa, Bab mufāʿala: both sides, qitāl/jihād, mukram = passive participle + place noun + mīm verbal noun | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day17-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day17-EN-Flashcards.html) |
+| Day 18 | Recite the Persian heading, corrections, place noun = passive participle = mīm verbal noun, how the abwab get their names, Bab tafaʿʿul, Bab tafāʿul, action from both sides | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day18-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day18-EN-Flashcards.html) |
 
 ## How it works
 
@@ -37,7 +38,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day18-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day19-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---

@@ -29,6 +29,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 15 | Pehli satar, talaffuz, bab shashum sharufa (lazim), sifat mushabbaha, abwab ke doosre naam, thulathi mazeed: bab if'al, qanoon yarmaloon | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day15-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day15-Flashcards.html) |
 | Day 16 | Gardanen, islahen (wal-jam'u, chaharum, sharufa), sih/shash/haft aqsam, 4 harf wala zabita (alamat-e-muzare par pesh), ataina, yukrimu ki asl yu'akrimu, amr akrim (hamza qat'i), bab taf'eel karrama yukarrimu, sawalat | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day16-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day16-Flashcards.html) |
 | Day 17 | Gardanen roz shuru se (sagheer, 20-25 bab), islahen (madarib wa madarib, wan-nahyu, fih par waqf), naht: kabbara sabbaha hallala, hawqala, istarja'a, bab siwum, bab mufa'ala: janibain, qitaal/jihaad, mukram = maf'ul + zarf + masdar mimi | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day17-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day17-Flashcards.html) |
+| Day 18 | Upar ki Farsi poori sunani hai, islahen (wan-nahyu, mafatihu wa mafatihu, wal-muannathu), zarf = maf'ul = masdar mimi, abwab ke naam: mujarrad gardan se, mazid masdar ke wazn se, bab tafa''ul: tasarrafa, bab tafa'ul: tadaraba, janibain | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day18-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day18-Flashcards.html) |
 
 ## How it works
 
@@ -41,12 +42,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day18-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day19-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day18-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day19-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---
