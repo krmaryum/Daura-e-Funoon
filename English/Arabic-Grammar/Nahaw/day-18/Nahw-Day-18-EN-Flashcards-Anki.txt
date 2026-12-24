@@ -1,0 +1,50 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Kind 7?	The dual — rajulāni, rajulayni.
+Case of the dual?	Nom. with alif · acc. & gen. with yāʾ after fatḥa.
+Kind 8?	kilā and kiltā.
+When do kilā/kiltā take dual case?	When annexed to a pronoun — kilāhumā, kilayhimā.
+kilā annexed to a noun?	Implied case — jāʾanī kilā l-rajulayni.
+Kind 9?	ithnāni and ithnatāni — attached to the dual.
+Kinds 7–9 nominative example?	jāʾa rajulāni wa-kilāhumā wa-thnāni.
+Kind 10?	Sound masculine plural — muslimūna, muslimīna.
+Kind 11?	ulū — plural of dhū, not from its own root.
+Kind 12?	ʿishrūna to tisʿūna — the tens.
+Case of kinds 10–12?	Nom. wāw after ḍamma · acc. & gen. yāʾ after kasra · nūn with fatḥa.
+Kinds 10–12 genitive example?	marartu bi-muslimīna wa-ulī mālin wa-ʿishrīna rajulan.
+Dual acc./gen. sign?	Silent yāʾ, fatḥa before, nūn with kasra — rajulayni.
+Plural acc./gen. sign?	Silent yāʾ, kasra before, nūn with fatḥa — muslimīna.
+The plural nūn?	Always fatḥa.
+Wāw-nūn plural is for?	Rational beings.
+Dual of masjid?	masjidāni · masjidayni — two mosques.
+Meaning of masjid?	Place of prostration.
+Origin of ab, akh, ḥam, han?	abawun, akhawun, ḥamawun, hanawun — final wāw dropped irregularly.
+Origin of fam?	fawhun — hāʾ dropped, wāw → mīm.
+Origin of dhū?	dhawayun or dhawawun — weak letter dropped, ḍamma on the first radical.
+Why 'dhū māl'?	dhū is annexed to a generic noun.
+4 conditions of the six nouns?	Singular · not diminutive · annexed · not to 'my'.
+Six noun annexed to 'my'?	Kind 14.
+li-abīhi?	Six nouns — annexed to a pronoun.
+Why is abawayka not a six noun?	It is a dual — condition 1 fails.
+Where is abawayka's nūn?	Dropped because of annexation.
+ikhwatihi?	Broken plural — not a six noun; singular akh.
+bi-akhin lakum?	Kind 1 — not annexed.
+rabbī?	Kind 14 — annexed to 'my'.
+Why is makīnun not a plural?	Its nūn is tanwīn; a plural nūn has fatḥa — pattern faʿīl.
+Why is al-nafs not a diptote?	No blocking cause.
+Why is Yūsuf a diptote?	Foreign + proper name.
+ḍāribāni annexed?	ḍāribā Zaydin — nūn dropped.
+khuffayhi?	khuffayni with the nūn dropped — khuff = leather sock.
+Origin of qāʾil?	qāwil — middle wāw becomes hamza in the active participle.
+Why did tadhhabū lose its nūn?	Because of subjunctive an.
+Origin of akhāfu?	akhwafu — vowel passed back, wāw → alif.
+Root of naktal?	k-y-l (to measure) — from naktayil.
+First step in study?	Literal meaning — then governor and governed.
+Urdu book on Quranic forms?	Lughāt al-Qurʾān — Maulana ʿAbd al-Rashīd Nuʿmānī.
+al-Mufradāt is by?	Imām al-Rāghib al-Iṣfahānī — in Arabic.
+Singular of raqabāt?	raqaba — neck.
+Singular and meaning of kunuz?	kināz — fleshy she-camel (kanz → kunūz).
+Singular of arjul?	rijl (foot) — not rajul.
+Singular and meaning of qudhul?	qadhāl — nape.
