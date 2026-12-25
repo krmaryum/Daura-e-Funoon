@@ -1,0 +1,49 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Shares equal the base — name?	ʿĀdila — 'equal'; nothing to do.
+Shares less than the base?	Radd (nāqiṣa) — rules come later.
+Shares more than the base?	ʿAwl — the base rises to the total (ʿāʾila).
+Meaning of makhraj?	The place shares come out of — the base number.
+Wife, 2 full sisters, mother?	12 ʿawl 13 — wife 3 · sisters 8 · mother 2.
+In 12 ʿawl 13, is the wife's 3 a quarter?	No — 'the quarter is gone'; it was ¼ only of 12, now 3 of 13.
+Wife, 2 full, 2 maternal sisters?	12 ʿawl 15 — 3 · 8 · 4.
+Wife's share in 12 ʿawl 15?	3 of 15 — a fifth.
+Wife, 2 full, 2 maternal sisters, mother?	12 ʿawl 17 — 3 · 8 · 4 · 2.
+Effect of ʿawl on shares?	Everyone's share goes down.
+Definition of ʿawl?	Adding to the base some of its own parts when it is too narrow for the shares.
+'From its parts' — what is added in 12 → 13?	1 — a twelfth of 12.
+In 12 → 15, what is the addition of 12?	3 — a quarter.
+How many bases?	Seven — 2, 3, 4, 8, 6, 12, 24.
+Which bases never have ʿawl?	2, 3, 4, 8.
+ʿAwl in 2, 3, 4 or 8?	Then you have made a mistake.
+Which bases can have ʿawl?	6, 12, 24.
+ʿAwl of 6?	7, 8, 9, 10 — odd and even.
+ʿAwl of 12?	13, 15, 17 — odd only.
+Can 12 rise to 14 or 16?	No — no even number.
+ʿAwl of 24?	Only 27 — a single ʿawl.
+Ibn Masʿūd on 24?	27 and also 31.
+witr and shafʿ?	witr = odd · shafʿ = even.
+When is the base 6?	⅙ alone, or ½ + second kind.
+When 12 and 24?	¼ + second kind → 12 · ⅛ + second kind → 24.
+Heirs of al-Minbariyya?	Wife, 2 daughters, mother, father.
+Solution of al-Minbariyya?	24 ʿawl 27 — 3 · 16 · 4 · 4.
+Why 'Minbariyya'?	ʿAlī was asked on the minbar in Kufa and answered at once.
+ʿAlī's answer?	Her eighth has now become a ninth (3 of 27).
+Father in al-Minbariyya?	Farḍ maʿa al-taʿṣīb — ⅙ = 4; nothing as residuary.
+Residuary in an ʿawl case?	Nothing — the shares are not even covered.
+Term instead of 'sudus and ʿaṣaba'?	Farḍ maʿa al-taʿṣīb — current among scholars.
+Hanafi: effect of an excluded heir?	None — as if absent.
+Ibn Masʿūd: excluded heir?	Reduces shares, excludes no one.
+Wife, mother, 2 paternal, 2 maternal + non-Muslim son (Hanafi)?	12 ʿawl 17 — 3 · 2 · 8 · 4.
+Same case, Ibn Masʿūd?	24 ʿawl 31 — wife ⅛ = 3 · 4 · 16 · 8.
+Why ⅛ for the wife (Ibn Masʿūd)?	The non-Muslim son reduces her share.
+Why aren't paternal sisters excluded (Ibn Masʿūd)?	The non-Muslim son does not exclude.
+Who excludes paternal sisters?	A son, male ascendants or male descendants.
+Why ⅙ for the mother (Hanafi)?	Two sisters present — of any kind.
+Muslim children of a non-Muslim or killer son?	Heirs — provided no other son is present.
+Next section on p. 23?	Equality, inclusion, agreement, divergence of two numbers.
+Commentary on Sharḥ al-ʿAqāʾid?	Al-Nibrās (Arabic) — the best.
+Teacher's plan for next year?	Recording Hidāya III.
+How to do religious work (his father)?	Quietly — more barakah.

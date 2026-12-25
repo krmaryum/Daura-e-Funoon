@@ -30,6 +30,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 16 | Author of the Sirajiyyah, grandmother text (maʿa al-jadd), residuaries by blood/cause, 4 classes, class-nearness-strength, bi-ghairihi (4 women), maʿa ghairihi (2), the pronoun hā, unknown residuary, exercise | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day16-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day16-EN-Flashcards.html) |
 | Day 17 | Three grandmother cases, residuaries text revised (abu al-ab, strength among women, aʿyān banī al-umm), ḥajb: reduction vs total exclusion, ḥājib/maḥjūb, the 6 never excluded, 2 principles, barred vs excluded, Ibn Masʿud, 11 board cases | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day17-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day17-EN-Flashcards.html) |
 | Day 18 | Two kinds of shares, doubling/halving, number of heads, namesake numbers, 6/12/24, ʿUmariyyatān, ʿādila/ʿāʾila/nāqiṣa, ʿawl, Minbariyya, 17 board cases | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day18-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day18-EN-Flashcards.html) |
+| Day 19 | Definition of ʿawl, the seven bases, limits of ʿawl, al-Minbariyya, residuary in ʿawl, farḍ maʿa al-taʿṣīb, non-Muslim son: Hanafi vs Ibn Masʿūd | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day19-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day19-EN-Flashcards.html) |
 
 ## How it works
 
@@ -38,7 +39,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day19-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day20-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---

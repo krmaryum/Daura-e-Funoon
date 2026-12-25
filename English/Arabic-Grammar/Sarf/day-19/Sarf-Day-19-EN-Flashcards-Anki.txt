@@ -1,0 +1,54 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Which three abwab today?	Augmented Babs 6 (iftiʿāl), 7 (infiʿāl), 8 (istifʿāl).
+Bab 6 pattern and example?	iftaʿala yaftaʿilu iftiʿālan — iktasaba yaktasibu iktisāban.
+Meaning of al-iktisāb?	To earn; to do something oneself.
+Bab 7 pattern and example?	infaʿala yanfaʿilu infiʿālan — inṣarafa yanṣarifu inṣirāfan.
+Meaning of al-inṣirāf?	To turn, turn back, return.
+Bab 8 pattern and example?	istafʿala yastafʿilu istifʿālan — istakhraja yastakhriju istikhrājan.
+Meaning of al-istikhrāj?	To ask someone/something to come out.
+Participles of iktasaba?	muktasib (active) · muktasab (passive).
+Participles of inṣarafa?	munṣarif · munṣaraf.
+Participles of istakhraja?	mustakhrij · mustakhraj.
+Place noun in augmented abwab?	Same as the passive participle — muktasab, munṣaraf, mustakhraj.
+Instrument and elative in augmented abwab?	None — not used in Arabic.
+What is iktasib?	Active 2nd-person command (iftiʿāl).
+What is li-yustakhraj?	Passive 3rd-person command (istifʿāl).
+What is lā tanṣarif?	Active 2nd-person prohibition (infiʿāl).
+Correct opening heading?	abwāb-i ṣaḥīḥ — kasra under the bā (annexation).
+Command of taṣarrafa?	taṣarraf — one tā, not tataṣarraf.
+How to begin an augmented table?	With the heading: 'Bab 2 on the pattern faʿʿala yufaʿʿilu tafʿīlan…'
+Gist of the place-noun verse?	yafʿilu abwab → mafʿil; others → mafʿal — with some exceptions.
+The yarmalūn rule?	Sākin nūn before y r m l w n merges — into l and r without ghunna, the rest with ghunna.
+Method to memorise the abwab?	Recite all abwab from the start daily — they become fluent like Qul huwa Allāh.
+Problem with the usual way?	One lesson a day, old ones dropped — forgotten after a month.
+Without ṣarf?	You will only ever get by.
+How are unaugmented abwab named?	By the perfect verb of the table — Bab ḍaraba, naṣara.
+How are augmented abwab named?	By the masdar pattern — ifʿāl, tafʿīl, iftiʿāl.
+Why huwa in fa-huwa muktasibun?	A noun needs a governor for nominative — huwa subject, muktasib predicate.
+How does the imperfect get nominative?	Without a governor — when no subjunctive or jussive particle comes.
+Why huwa for the agent, dhāka for the patient?	Strong agent → pronoun (more definite); weak patient → demonstrative.
+Why is the passive participle weak?	It is attributed to the deputy agent — really the object.
+Are all definite nouns equal?	No — a pronoun is more definite than a demonstrative.
+Why is iktisāban accusative?	Absolute object — masdar in the meaning of the verb before it.
+Why are muktasib / muktasab nominative?	Predicates of huwa and dhāka.
+ḍarban or ḍarbun in the table?	ḍarban — absolute object.
+Why 'short table'?	Only the first form of each paradigm is taken.
+What is the full table?	Each paradigm in full — 14 forms.
+Why is the masdar given twice?	To show the passive masdar has the same pattern as the active.
+Two meanings of ḍarb?	Active: beating · passive: being beaten.
+Passive meanings of akl and shurb?	Being eaten · being drunk.
+mabnī li-l-fāʿil?	Built for the agent — active (ḍaraba).
+mabnī li-l-mafʿūl?	Built for the object — passive (ḍuriba).
+Where are these terms used?	For both masdars and verbs.
+Teacher's saying about the elders?	Every act has wisdom and benefit — nothing is pointless.
+Misprint on p. 58?	Not yatafaʿʿala but yatafaʿʿalu — ḍamma on the imperfect.
+When a misprint appears?	Ask.
+Which hamza in these three abwab?	Hamzat al-waṣl — drops in the imperfect. 🤖
+taṣarrafa and inṣarafa?	Same root ṣ-r-f in two abwab. 🤖
+Homework?	All three tables — over the three holidays: 'don't rest, a little daily'.
+Nervous when reciting?	Don't worry — you are learning very well.
+Missing class for exams?	Listen to the recording later — the madrasa will make allowance if attendance is otherwise fine.
+How to mark attendance?	Tap More (three dots) → Poll · check on the student portal.
