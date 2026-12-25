@@ -2,7 +2,7 @@
 
 **Mazmoon:** Ilm-ul-Mirath (Al-Siraji) · **Sabaq:** Unneeswan (24 December 2026) · **Ustaz:** Maulana Muhammad Zuhair Rohani Bazi hafizahullah
 
-> Yeh waraq sabaq ka **nichod** hai — woh baatein jo Ustaz sahib ne zor de kar samjhayin aur jin ka yaad rehna masla hal karne ke liye zaroori hai. Tafseeli notes isi folder mein «Mirath-Unneeswan-Sabaq» ke naam se maujood hain.
+> Yeh waraq sabaq ka **nichod** hai — woh baatein jo Ustaz sahib ne zor de kar samjhayin aur jin ka yaad rehna masla hal karne ke liye zaroori hai. Tafseeli notes: English — isi folder mein «Mirath-Day-19-EN» · Urdu — `Wirasat/day-19-12-24-26/Mirath-Unneeswan-Sabaq`.
 
 ---
 
