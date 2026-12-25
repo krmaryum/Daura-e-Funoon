@@ -20,7 +20,7 @@ Each subject has its own folder. Click **Open list**, then **Open quiz** next to
 | Subject | Days | Open online | Folder |
 |---|---|---|---|
 | Al-Sarf (Arabic Morphology) | Day 01 – 18 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/) | [English/Quizzes/Sarf](Quizzes/Sarf) |
-| Al-Nahw — Nahw Mir (Arabic Syntax) | Day 01 – 18 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/) | [English/Quizzes/Nahaw](Quizzes/Nahaw) |
+| Al-Nahw — Nahw Mir (Arabic Syntax) | Day 01 – 19 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/) | [English/Quizzes/Nahaw](Quizzes/Nahaw) |
 | Ilm-ul-Mirath — Siraji (Islamic Inheritance) | Day 01 – 18 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/) | [English/Quizzes/Wirasat](Quizzes/Wirasat) |
 <!-- QUIZZES:END -->
 
@@ -49,6 +49,7 @@ Each day's folder has the notes as **PDF, Word (DOCX) and Markdown**, the lesson
 | Day 16 | [📄 Notes](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Arabic-Grammar/Sarf/day-16/Sarf-Day-16-EN.pdf) · [📁 Folder](https://github.com/krmaryum/Daura-e-Funoon/tree/main/English/Arabic-Grammar/Sarf/day-16) | [📄 Notes](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Arabic-Grammar/Nahaw/day-16/Nahw-Day-16-EN.pdf) · [📁 Folder](https://github.com/krmaryum/Daura-e-Funoon/tree/main/English/Arabic-Grammar/Nahaw/day-16) | [📄 Notes](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Wirasat/day-16-12-21-26/Mirath-Day-16-EN.pdf) · [📁 Folder](https://github.com/krmaryum/Daura-e-Funoon/tree/main/English/Wirasat/day-16-12-21-26) |
 | Day 17 | [📄 Notes](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Arabic-Grammar/Sarf/day-17/Sarf-Day-17-EN.pdf) · [📁 Folder](https://github.com/krmaryum/Daura-e-Funoon/tree/main/English/Arabic-Grammar/Sarf/day-17) | [📄 Notes](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Arabic-Grammar/Nahaw/day-17/Nahw-Day-17-EN.pdf) · [📁 Folder](https://github.com/krmaryum/Daura-e-Funoon/tree/main/English/Arabic-Grammar/Nahaw/day-17) | [📄 Notes](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Wirasat/day-17-12-22-26/Mirath-Day-17-EN.pdf) · [📁 Folder](https://github.com/krmaryum/Daura-e-Funoon/tree/main/English/Wirasat/day-17-12-22-26) |
 | Day 18 | [📄 Notes](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Arabic-Grammar/Sarf/day-18/Sarf-Day-18-EN.pdf) · [📁 Folder](https://github.com/krmaryum/Daura-e-Funoon/tree/main/English/Arabic-Grammar/Sarf/day-18) | [📄 Notes](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Arabic-Grammar/Nahaw/day-18/Nahw-Day-18-EN.pdf) · [📁 Folder](https://github.com/krmaryum/Daura-e-Funoon/tree/main/English/Arabic-Grammar/Nahaw/day-18) | [📄 Notes](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Wirasat/day-18-12-23-26/Mirath-Day-18-EN.pdf) · [📁 Folder](https://github.com/krmaryum/Daura-e-Funoon/tree/main/English/Wirasat/day-18-12-23-26) |
+| Day 19 | — | [📄 Notes](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Arabic-Grammar/Nahaw/day-19/Nahw-Day-19-EN.pdf) · [📁 Folder](https://github.com/krmaryum/Daura-e-Funoon/tree/main/English/Arabic-Grammar/Nahaw/day-19) | — |
 <!-- NOTES:END -->
 
 ## How to use the flashcards

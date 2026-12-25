@@ -1,0 +1,52 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+How often should a lesson be revised?	At least 3 times — Sunnah; the Prophet ﷺ repeated a point three times.
+Kind 13?	The maqṣūr noun — ending in alif maqṣūra: مُوْسٰی، عِیْسٰی، یَحْیٰی.
+Kind 14?	A non-sound-masculine-plural noun annexed to the 'my'-yā — غُلَامِیْ.
+Case marks of kinds 13 and 14?	All implied: ḍamma, fatḥa, kasra.
+Example for kinds 13–14?	جَاءَ مُوْسٰی وَغُلَامِیْ · رَأَیْتُ مُوْسٰی وَغُلَامِیْ · مَرَرْتُ بِمُوْسٰی وَغُلَامِیْ
+Kind 15?	The manqūṣ noun — yā after kasra: قَاضِیْ.
+Case marks of kind 15?	Nom. implied ḍamma · acc. visible fatḥa · gen. implied kasra.
+Example for kind 15?	جَاءَ الْقَاضِیْ · رَأَیْتُ الْقَاضِیَ · مَرَرْتُ بِالْقَاضِیْ
+Kind 16?	A sound masculine plural annexed to the 'my'-yā — مُسْلِمِيَّ.
+Original of مُسْلِمِيَّ?	مُسْلِمُوْنَ — the nūn drops on annexation → مُسْلِمُوْيَ.
+مُسْلِمُوْيَ → مُسْلِمُيَّ?	Wāw and yā met in one word — wāw became yā and merged.
+مُسْلِمُيَّ → مُسْلِمِيَّ?	The ḍamma of the mīm became kasra to suit the yā.
+Which rule applies in مُسْلِمِيَّ?	The sayyid rule — سَیِّدٌ from سَیْوِدٌ.
+Case marks of kind 16?	Nom. implied wāw · acc./gen. yā after kasra.
+Is the dropped nūn the nūn al-wiqāya?	No — that is in verbs, e.g. ضَرَبَنِیْ.
+ghulāmī's yā vs qāḍī's yā?	By meaning — ghulāmī's yā means 'my'; qāḍī's yā is original.
+Which kind: اَبِیْ، اَخِیْ، كِتَابِیْ?	Kind 14 — my father, my brother, my book.
+Which kind: ثَانِیْ?	Kind 15 (manqūṣ) — means 'second', not 'my'.
+Derivation of قَاضٍ?	قَاضِیٌ — heavy ḍamma dropped; two sākins met, yā dropped → قَاضٍ.
+The teacher's order of study?	One rule, then its analysis — cramming has no benefit.
+Kind of الْمُتَّقِيْنَ?	Sound masculine plural.
+Singular, declinable, sound — the three words?	Not dual/plural · not diptote · no final weak letter.
+Kind of الْاَرْضَ?	Singular, declinable, sound — not a diptote; plural اَرَاضِیْ.
+dhū in ذُو الْعَصْفِ?	One of the six nouns — annexed to a generic noun ('with chaff').
+dhū meaning alladhī?	Indeclinable — not this one.
+الْمَشْرِقَيْنِ، الْبَحْرَيْنِ?	Duals.
+Kind of الْاَعْلَامِ?	Broken plural — 'like mountains'.
+Why did the nūn drop in اَنْ تَنْفُذُوْا?	The subjunctive an.
+قٰصِرٰتُ، خَيْرٰتٌ، الْمُنْشَئٰتُ?	Sound feminine plurals.
+Kind of اِنْسٌ?	Singular, declinable, sound.
+'Mostly' vs 'universal'?	Universal: always · mostly: usually, with rare exceptions.
+Grammar rules and the Qurʾān?	Rules were drawn from the Qurʾān — not the Qurʾān from them.
+When does a diptote plural like مَسَاجِدُ take kasra?	When annexed or with al-.
+Plural of ضَارِبٌ?	ضَارِبُوْنَ · 🤖 broken plural ضُرَّابٌ.
+Plurals: مَشْرِقٌ، رَأْسٌ، كَأْسٌ، مِصْبَاحٌ?	مَشَارِقُ · رُءُوْسٌ · كُؤُوْسٌ · مَصَابِیْحُ
+Relative vs conditional mā — effect?	Relative: none · conditional: governs (jussive).
+Another sign of conditional mā?	Two clauses — condition and answer; fa on the answer.
+Why no nūn in وَمَا تُنْفِقُوْا?	Conditional mā — originally تُنْفِقُوْنَ.
+Imperfect in the answer?	Jussive — final weak letter drops: يَاْتِ، يُوَفَّ.
+Why the dropped letter in قُلْ تَعَالَوْا اَتْلُ?	Reply to a command — jussive; originally اَتْلُوْ.
+Reasons a weak letter drops?	Jussive particle · command · answer · reply to command · pause.
+Why did نَبْغِ and يَسْرِ drop their yā?	Pause — originally نَبْغِیْ، يَسْرِیْ.
+A sentence never to say to a student?	'You are so useless' — full of poison.
+Lesson not recited — what first?	Ask why — hard? too long? then shorten it.
+Weaker students?	Own group, small lesson, finger on the line, repeat 3–5 times.
+Hearing lessons?	Never stop — every child leaves as a teacher.
+Not understood?	No anger — 'I'll explain tomorrow'.
+The ḥadīth of Anas?	Ten years of service; never asked 'why?'.
