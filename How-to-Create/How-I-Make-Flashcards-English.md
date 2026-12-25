@@ -112,7 +112,7 @@ For every lecture Claude returns one folder (and a zip of it):
 - Unzip into your subject folder, e.g. `Daura-e-Funoon\Sarf\Day-04\`.
 - **Double-click** the `…-Flashcards.html` file — it opens in your browser, no internet needed.
 
-**Flashcard mode 🃏**
+**Flashcard mode 🗂️**
 
 - Tap the card (or press **Space**) to see the answer.
 - **✓ I know it** / **✗ Again** — mark each card; the counter keeps score.

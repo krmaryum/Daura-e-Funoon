@@ -112,7 +112,7 @@ Har lecture ke liye Claude ek folder (aur us ki zip) deta hai:
 - Zip ko subject folder mein unzip karein, maslan `Daura-e-Funoon\Sarf\Day-04\`.
 - `…-Flashcards.html` par **double-click** karein — browser mein khul jayegi, internet ki zaroorat nahi.
 
-**Flashcard mode 🃏**
+**Flashcard mode 🗂️**
 
 - Card par tap karein (ya **Space** dabayein) to jawab palat jata hai.
 - **✓ Yaad hai** / **✗ Dobara** — har card mark karein; counter hisaab rakhta hai.
