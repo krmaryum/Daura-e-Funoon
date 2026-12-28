@@ -1,0 +1,44 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+How many case marks does the imperfect have?	Three: nominative, subjunctive, jussive.
+How many kinds by case marks?	Four.
+How many forms does the imperfect have?	14.
+Which two forms are indeclinable?	yaḍribna, taḍribna — feminine plurals.
+How many forms have the nūn of case?	7 — 4 duals, 2 masculine plurals, 1 feminine singular 2nd.
+Which forms belong to kinds 1–3?	The five: yaḍribu, taḍribu, taḍribu, aḍribu, naḍribu.
+In taḍribīna, what are the yā and the nūn?	yā = visible pronoun · nūn = nūn of case.
+Kind 1?	Sound — no visible pronoun and no weak final letter.
+Marks of kind 1?	Visible ḍamma · visible fatḥa · sukūn.
+Example of kind 1?	هُوَ يَضْرِبُ · لَنْ يَضْرِبَ · لَمْ يَضْرِبْ
+The four subjunctive particles?	an, lan, kay, idhan.
+The jussive particles?	lam, lammā, lām of command, lā of prohibition, conditional in.
+Kind 2?	Singular, weak in wāw or yā — yaghzū, yarmī.
+muʿtal vs nāqiṣ?	Only terminology — Sarf says nāqiṣ, Nahw says muʿtal.
+Marks of kind 2?	Implied ḍamma · visible fatḥa · drop the final letter.
+Three cases of yaghzū / yarmī?	هُوَ يَغْزُوْ · لَنْ يَغْزُوَ · لَمْ يَغْزُ — هُوَ يَرْمِيْ · لَنْ يَرْمِيَ · لَمْ يَرْمِ
+Kind 3?	Singular, weak in alif — yarḍā, yudʿā.
+Marks of kind 3?	Implied ḍamma · implied fatḥa · drop the final letter.
+Three cases of yarḍā?	هُوَ يَرْضٰى · لَنْ يَرْضٰى · لَمْ يَرْضَ
+Derivation of yarḍā?	yarḍawu → (yudʿā rule) yarḍayu → (voweled yā after fatḥa) yarḍā.
+Whose category is 'weak in alif'?	The grammarians' — Sarf looks at the original (yarḍā is nāqiṣ wāwī).
+Marks of kind 4?	Nominative: nūn kept · subjunctive and jussive: nūn dropped.
+Example of kind 4?	هُمَا يَضْرِبَانِ · لَنْ يَضْرِبَا · لَمْ يَضْرِبَا
+Imperfect ending in nūn — which case?	Nominative.
+Nūn dropped — how to tell the case?	Look at the start: subjunctive particle → subjunctive; jussive particle → jussive.
+Dual of yarḍā?	yarḍayāni — not yarḍiyāni.
+Correct: 'an yanwī l-ṭahārata' (al-Qudūrī)	اَنْ يَنْوِيَ الطَّهَارَةَ — visible fatḥa.
+Why is 'lam yarmī' wrong?	Jussive drops the final — lam yarmi.
+Pattern of baqiya yabqā?	samiʿa yasmaʿu — jussive lam yabqa (not lam yabqī).
+The ḥadīth with lam yabqa?	لَمْ يَبْقَ مِنَ النُّبُوَّةِ اِلَّا الْمُبَشِّرَاتُ — true dreams.
+Imperfect of lazima?	yalzamu — not yalzimu.
+A name ending in round tā?	Always diptote — grammarians look at form (Ḥamza).
+A word ending in alif mamdūda?	Always diptote — khulafāʾ, shuhadāʾ.
+Causes of afʿalu diptotes?	Name: proper name + verb pattern · not a name: adjective + verb pattern.
+Why kasra in thālithu l-khulafāʾi?	Because of al- / annexation; genitive.
+Kind of nabiyyun?	Singular, declinable, treated as sound — doubled yā after a silent letter.
+Why is baldatun declinable?	It is nobody's name — any town.
+Causes in ʿUthmān?	Added alif-nūn + proper name.
+awtād, azwāj?	Broken plurals — pattern afʿāl.
+Why Sharḥ Miʾat ʿĀmil first?	So the tongue gets going and rules are ready — then Juzʾ 30 with parsing.
