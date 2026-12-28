@@ -1,0 +1,44 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Any two numbers always have one of how many relations?	Four — tamāthul, tadākhul, tawāfuq, tabāyun.
+What is tamāthul?	Both numbers the same — e.g. 5 and 5.
+Name of two numbers in tamāthul?	Mutamāthilān (mutamāthilayn in the accusative/genitive).
+Tamāthul comes from which word?	Mithl — being like one another.
+What is tadākhul?	One smaller, one larger — the smaller divides the larger exactly.
+Examples of tadākhul (board)?	3 & 9 · 6 & 36 · 10 & 40 · 125 & 250.
+Subtract 3 from 9 repeatedly?	6, then 3, then 0 — used up, so tadākhul.
+50 and 100 — which relation?	Tadākhul, not tawāfuq — 50 itself divides 100.
+What is tawāfuq?	Not equal, smaller does not divide larger — but a third number divides both.
+8 and 20 — which number counts?	4 — the greatest, not 2.
+Name for 8 and 20?	Mutawāfiqān bil-rubuʿ (by a quarter).
+Why not 'bil-arbaʿa'?	The name is of the fraction, not the number — 1 is a quarter of 4.
+Name for 35 and 45?	Mutawāfiqān bil-khumus (by 5).
+Name for 4 and 10?	Mutawāfiqān bin-niṣf (by 2).
+Name for 21 and 30?	Mutawāfiqān bith-thuluth (by 3).
+Name for 36 and 42?	Mutawāfiqān bis-sudus (by 6).
+Meaning of 'bil-khumus' (25 and 40)?	Both split into five equal parts — ⅕ of 25 is 5, of 40 is 8.
+25 and 40 — why not sudus?	Neither splits into six equal parts.
+25 and 40 — why not thumun?	It comes out of 40 (5) but not 25.
+What is tabāyun?	No number divides both — e.g. 7 and 10.
+Name of two numbers in tabāyun?	Mutabāyinān (mutabāyinayn).
+A student said 'mutawāfiqayn' — the teacher?	'Where is this accusative from? Mutawāfiqān.'
+Order of checking?	① same? ② smaller divides larger? ③ a third number? — else tabāyun.
+Al-Sirājī's definition of tamāthul?	One of them being equal to the other.
+Meaning of 'the smaller counts the larger'?	The smaller measures the larger exactly — 'i.e. uses it up'.
+Four wordings of tadākhul?	counts/uses up · divides exactly · add itself or multiples · is a part of it.
+'Itself or multiples' — 3 and 15?	Add 3 to 3 four times to reach 15.
+Al-Sirājī's example of tawāfuq?	8 and 20 — 'four measures both: they agree by a quarter'.
+Meaning of 'the base of the agreeing fraction'?	4 is the base of ¼ — the fraction in which both agree.
+Al-Sirājī's example of tabāyun?	9 and 10.
+Method to find agreement?	Keep subtracting the smaller from the larger, both sides, until they meet.
+20 and 8 by the method?	12, 4, 4 → meet at 4 → by ¼.
+36 and 21 by the method?	15, 6, 9, 3, 3 → meet at 3 → by ⅓.
+9 and 7 by the method?	2, 5, 3, 1, 1 → meet at 1 → tabāyun.
+If they meet at 1?	'No agreement between them' — tabāyun.
+Agreement at 10 — name?	Mutawāfiqān bil-ʿushr.
+Agreement at 11 — name?	Bi-juzʾin min aḥada ʿashar (e.g. 66 and 77).
+Why 'bi-juzʾin min' above 10?	Arabic has no single word for an eleventh.
+This section prepares for which chapter?	The chapter of taṣḥīḥ (correction).
+Teacher's closing summary?	same tamāthul · smaller divides tadākhul · third number tawāfuq · none tabāyun.
