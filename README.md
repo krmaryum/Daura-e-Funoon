@@ -17,7 +17,7 @@ Har mazmoon ke flashcards alag folder mein hain. **Open list** par click karein,
 <!-- QUIZZES:START -->
 | Mazmoon | Din | Open online | Folder |
 |---|---|---|---|
-| Al-Sarf (علم الصرف) | Day 01 – 19 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/) | [Quizzes/Sarf](Quizzes/Sarf) |
+| Al-Sarf (علم الصرف) | Day 01 – 20 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/) | [Quizzes/Sarf](Quizzes/Sarf) |
 | Al-Nahw — Nahw Mir (علم النحو) | Day 01 – 20 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/) | [Quizzes/Nahaw](Quizzes/Nahaw) |
 | Ilm-ul-Mirath — Siraji (علم میراث) | Day 01 – 20 | [▶️ Open list](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/) | [Quizzes/Wirasat](Quizzes/Wirasat) |
 <!-- QUIZZES:END -->
@@ -34,7 +34,7 @@ Har mazmoon ke flashcards alag folder mein hain. **Open list** par click karein,
 ```
 Daura-e-Funoon/
 ├── Arabic-Grammar/
-│   ├── Sarf/          Sarf ke notes (day-01 … day-19) + Shajre
+│   ├── Sarf/          Sarf ke notes (day-01 … day-20) + Shajre
 │   └── Nahaw/         Nahw ke notes (day-01 … day-20) + Shajre
 ├── Wirasat/           Ilm-ul-Mirath ke notes (day-01 … day-20), Shajre, Mushtabihat, Kutub (saari kitabein)
 ├── Quizzes/
