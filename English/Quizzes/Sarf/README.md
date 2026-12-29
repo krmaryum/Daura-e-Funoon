@@ -31,7 +31,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 17 | Recite from the start daily, corrections, naḥt: kabbara sabbaḥa hallala, ḥawqala, istarjaʿa, Bab mufāʿala: both sides, qitāl/jihād, mukram = passive participle + place noun + mīm verbal noun | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day17-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day17-EN-Flashcards.html) |
 | Day 18 | Recite the Persian heading, corrections, place noun = passive participle = mīm verbal noun, how the abwab get their names, Bab tafaʿʿul, Bab tafāʿul, action from both sides | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day18-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day18-EN-Flashcards.html) |
 | Day 19 | Abwab iftiʿāl, infiʿāl, istifʿāl; fa-huwa/fa-dhāka; absolute object; short/full table; two masdars; mabnī li-l-fāʿil/li-l-mafʿūl | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day19-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day19-EN-Flashcards.html) |
-| Day 20 | Reciting from the start, full tables of iktasaba/inṣarafa/istakhraja, pattern 9 ifʿilāl (iḥmarra), three ways in the jussive, muḥmarrun as agent and patient | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day20-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day20-EN-Flashcards.html) |
+| Day 20 | Reciting from the start, full tables of iktasaba/inṣarafa/istakhraja, pattern 9 ifʿilāl, three ways in the jussive, muḥmarrun as agent and patient | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day20-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day20-EN-Flashcards.html) |
 
 ## How it works
 
@@ -40,7 +40,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day20-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day21-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---
