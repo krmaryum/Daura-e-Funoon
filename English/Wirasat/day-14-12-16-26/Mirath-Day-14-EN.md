@@ -350,4 +350,12 @@
 | Maḥrūm (technical) | محروم | barred — slave, killer, other religion |
 | Radd | الرد | returning the surplus to blood sharers |
 
+## 13. Appendix — al-ʿUmariyyatān: extra information (beyond Ustaz sahib's lesson)
+
+> These three points are not Ustaz sahib's words. The compiler added them from standard books of farāʾiḍ — Ustaz sahib's confirmation is pending. For the lesson itself, see section 7, "The mother's 3 cases".
+
+1. **Another name, *al-Gharrāwān*:** the two problems are also called *al-Gharrāwān*, "the two bright ones" — because they became as famous as a bright star.
+2. **Basis in the Qur'an — Sūrat al-Nisāʾ 4:11:** «وَوَرِثَهُ أَبَوَاهُ فَلِأُمِّهِ الثُّلُثُ» ("and his parents inherit from him, then for his mother is one-third"). The Companions understood this third to be of what the two parents inherit together. After the husband's or wife's share is taken out, the rest belongs to the parents, so the mother takes one-third of that rest.
+3. **The dissent of Ibn ʿAbbās (may Allah be pleased with them both):** he gave the mother one-third of the whole estate even here — e.g. husband + both parents (problem of 6): husband 3, mother 2, father 1. The majority of the Companions (ʿUmar, ʿUthmān, Zayd ibn Thābit, may Allah be pleased with them) held "one-third of the rest", and the Hanafi fatwa follows them.
+
 <div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
