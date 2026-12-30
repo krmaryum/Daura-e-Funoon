@@ -32,7 +32,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 18 | Kinds 7–12, dual vs plural, six nouns in Sūrat Yūsuf, annexation drops the nūn, qāʾil/akhāfu/naktal, drill | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day18-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day18-EN-Flashcards.html) |
 | Day 19 | Kinds 13–16, my-yā vs original yā, Sūrat al-Raḥmān analysis, relative vs conditional mā, why the weak letter drops, manners of teaching | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day19-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day19-EN-Flashcards.html) |
 | Day 20 | Four kinds of imperfect case marks, the 14 forms, subjunctive and jussive particles, derivation of yarḍā, common reading mistakes, diptote rules, Sūrat al-Nabaʾ analysis | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day20-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day20-EN-Flashcards.html) |
-| Day 21 | Governing particles (Chapter 1): 17 prepositions, 6 like-verb particles and their three likenesses, mā/lā like laysa; derivation of a-lam tara (the yasalu rule), arinā is a command; analysis of the four kinds of imperfect | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day21-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day21-EN-Flashcards.html) |
+| Day 21 | Governing particles: 17 prepositions, 6 like-verb particles, mā/lā like laysa; derivation of a-lam tara, arinā as a command; analysis of the four kinds of imperfect | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day21-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day21-EN-Flashcards.html) |
 
 ## How it works
 
@@ -41,7 +41,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day21-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day22-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---
