@@ -33,7 +33,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 19 | Abwab iftiaal, infiaal, istifaal; fa-huwa/fa-dhaka; maf'ul mutlaq; sarf saghir/kabir; do masdar; mabni lil-fa'il/lil-maf'ul | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day19-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day19-Flashcards.html) |
 | Day 20 | Gardanen roz shuru se; iktasaba, insarafa, istakhraja ki kabeer; bab nahum iftilal (ihmarra); jazm mein teen tarah (5 seeghe); muhmarr fail aur maful | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day20-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day20-Flashcards.html) |
 | Day 21 | Bab dahum ifeelal (ihmirar), sarf-e-kabeer mein ek hi shakl, mazi/mudari mein zabar ya zer, ijtima-e-sakinain ala hadd o ala ghair hadd | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day21-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day21-Flashcards.html) |
-| Day 22 | Bab yazdahum ifeeal (ihdidab, ikhshishan), bab dahum mein alif wazeh, idgham toote to mudari maroof mein zer / majhool mein zabar, lam ke saath noon girna, rozana dohrai, Sarf ki ahmiyat | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day22-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day22-Flashcards.html) |
+| Day 22 | Gardanein shuru se; bab dahum mein alif wazeh, idgham toote to zer/zabar, lam ke saath noon; bab yazdahum ifeeal (ihdidab, ikhshishan); rozana dohrai; Sarf ki ahmiyat; imtihan 9–14 January | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Sarf/Sarf-Day22-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Sarf/Sarf-Day22-Flashcards.html) |
 
 ## How it works
 
@@ -46,12 +46,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day22-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day23-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day22-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Sarf-Day23-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---
