@@ -32,7 +32,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 18 | Two kinds of shares, doubling/halving, number of heads, namesake numbers, 6/12/24, ʿUmariyyatān, ʿādila/ʿāʾila/nāqiṣa, ʿawl, Minbariyya, 17 board cases | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day18-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day18-EN-Flashcards.html) |
 | Day 19 | Definition of ʿawl, the seven bases, limits of ʿawl, al-Minbariyya, residuary in ʿawl, farḍ maʿa al-taʿṣīb, non-Muslim son: Hanafi vs Ibn Masʿūd | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day19-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day19-EN-Flashcards.html) |
 | Day 20 | The four relations between two numbers, naming tawafuq, the subtraction method | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day20-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day20-EN-Flashcards.html) |
-| Day 21 | Start of taṣḥīḥ: number of heads and parts, the first three rules (istiqāma, muwāfaqa, mubāyana), how to write it | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day21-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day21-EN-Flashcards.html) |
+| Day 21 | Start of taṣḥīḥ: number of heads and parts, the first three rules, how to write it, nine problems | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day21-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day21-EN-Flashcards.html) |
 
 ## How it works
 
@@ -41,7 +41,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day21-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day22-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---

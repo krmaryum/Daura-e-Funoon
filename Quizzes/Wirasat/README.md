@@ -32,7 +32,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 18 | Do nau' · tazeef/tanseef · adad-e-ru'oos · hum-naam adad · 6/12/24 · umariyyatain · aadila/aa'ila/naqisa · awl · minbariyya · takhti ke 17 masail | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day18-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day18-Flashcards.html) |
 | Day 19 | Awl ki tareef, saat makharij, awl ki had, minbariyya, awl mein asaba, farz ma'al-ta'seeb, kafir beta: Hanafi vs Ibn Mas'ud | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day19-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day19-Flashcards.html) |
 | Day 20 | Tamathul, tadakhul, tawafuq, tabayun; wafq ka naam; Siraji ka kam karne ka tareeqa | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day20-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day20-Flashcards.html) |
-| Day 21 | Tasheeh ka aaghaz: adad-e-ru'oos aur siham; pehle teen qawaneen — istiqamat, muwafaqat, mubayanat; 6 awl 7 tasheeh 21 | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day21-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day21-Flashcards.html) |
+| Day 21 | Tasheeh ka aaghaz: adad-e-ruoos aur siham, pehle teen qawaneen (istiqamat, muwafaqat, mubayanat), likhne ka tareeqa, nau masail | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day21-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day21-Flashcards.html) |
 
 ## How it works
 
@@ -45,12 +45,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day21-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day22-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Wirasat-Day21-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Wirasat-Day22-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---
