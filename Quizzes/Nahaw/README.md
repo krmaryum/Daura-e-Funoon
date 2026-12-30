@@ -32,7 +32,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 18 | Qism 7-12: musanna, kila/kilta, ithnan/ithnatan, jama muzakkar salim, ulu, ishrun; tasniya vs jama ka farq; asma-e-sitta ijra (Yusuf); nun idafat se girta; qa'il, akhafu, naktal; tamreen | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day18-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day18-Flashcards.html) |
 | Day 19 | Qism 13-16: maqsur, ghulami, manqus, muslimiyya; ya-e-mutakallim vs asli ya; Surah Rahman ijra; ma mausula vs ma shartiya; harf-e-illat girne ki wujooh; tadrees ke aadab | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day19-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day19-Flashcards.html) |
 | Day 20 | Mudari ke aerab: 4 aqsam (sahih, mutal wawi/yai, mutal alifi, noon-e-aerabi), 14 seeghon ki taqseem, nawasib aur jawazim, yarda ki taleel, aam ghaltiyan, ghair munsarif ke qawaid, Surah Naba ijra | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day20-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day20-Flashcards.html) |
-| Day 21 | Huroof-e-amila (pehla bab): huroof-e-jarra 17 (shair, amal, al-malu li-Zaidin ki tarkeeb), huroof-e-mushabbah bil-fe'l 6 (3 mushabahatein, maani, amal), ma/la mushabbah bi-laisa; alam tara ki taleel (yasalu qanoon, do abwab mein wujoobi), arina amr hai; mudari ki 4 aqsam ka ijra (Nahw Meer s.17) | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day21-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day21-Flashcards.html) |
+| Day 21 | Huroof-e-amila: jarra 17, mushabbah bil-fe'l 6, ma/la mushabbah bi-laisa; alam tara ki taleel, arina amr; mudari ki 4 aqsam ka ijra | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day21-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day21-Flashcards.html) |
 
 ## How it works
 
@@ -45,12 +45,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day21-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day22-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Nahaw-Day21-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Nahaw-Day22-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---
