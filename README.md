@@ -6,7 +6,7 @@ Is repo mein **Daura-e-Funoon** course ke sabaq ke notes aur **flashcards** hain
 
 **Online page:** https://krmaryum.github.io/Daura-e-Funoon/
 
-📱 **Meeraas app (Nisf-ul-Ilm):** [▶️ Hisaab lagayen](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/test.html) · [📚 Warison ke ahwal](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/ahwal.html) · [App ka safha](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/) · [🎬 Video: app kaise chalayen](https://youtu.be/76Hw6CVn2rs) · [🎬 Video (English)](https://youtu.be/jD5eQJSELsA) · [🎬 Video (العربية)](https://youtu.be/ivzRmHI3kXo) · [📃 Playlist: Meeraas Aasan Guide](https://www.youtube.com/playlist?list=PLS0THZVi7u3g)
+📱 **Meeraas app (Nisf-ul-Ilm):** [▶️ Hisaab lagayen](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/test.html) · [📚 Warison ke ahwal](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/ahwal.html) · [App ka safha](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/) · [🎬 Video: app kaise chalayen](https://youtu.be/76Hw6CVn2rs) · [🎬 Video (English)](https://youtu.be/jD5eQJSELsA) · [🎬 Video (العربية)](https://youtu.be/29z4YQ-SjCk) · [📃 Playlist: Meeraas Aasan Guide](https://www.youtube.com/playlist?list=PLS0THZVi7u3g)
 
 🇬🇧 **English edition:** saare notes aur flashcards English mein bhi hain — [English folder](English) · [online page](https://krmaryum.github.io/Daura-e-Funoon/English/)
 
