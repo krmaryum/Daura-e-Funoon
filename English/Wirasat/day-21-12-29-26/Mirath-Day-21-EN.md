@@ -58,6 +58,8 @@
 
 > Student: "Is the iḍāfa of juzʾ to wafq **explanatory** (bayāniyya)?" — "No, no — where is it explanatory? **The part is one thing and the wafq another**; the wafq is that in which there is agreement."
 
+> ✅ **Update (30 December — Lesson 22):** the next day the teacher **revised his view himself**: "I thought about it afterwards — **it is an explanatory iḍāfa. You were right.**" — i.e. "li-juzʾin huwa al-wafq": the part **that is the wafq** (for 8 and 20 the wafq is 2 and 5 — both quarters). See Lesson 22, section 7.
+
 ## 3. Al-Sirajiyyah's method — subtract the smaller from the larger
 
 > "Tadākhul shows up quickly — divide, and if it doesn't divide you know. But **telling tawāfuq from tabāyun is the hardest**. The easiest way — even someone with **basic arithmetic** can do it: **subtract the smaller** from the larger."
@@ -309,7 +311,7 @@
 |---|---|---|
 | 1 | Arithmetic | **5–10 minutes** daily; Al-Sirajiyyah moves on |
 | 2 | "Agree by a quarter" | a **quarter can be taken** from both |
-| 3 | juzʾ al-wafq | the part **in which they agree** · not explanatory iḍāfa |
+| 3 | juzʾ al-wafq | the quarter — the part **that is the wafq** · **explanatory** iḍāfa (teacher's revision, 30 Dec) |
 | 4 | Method | 120 & 32 → **8** (an eighth) · 50 & 21 → **1** (coprime) |
 | 5 | Why taṣḥīḥ | **no fractions** in inheritance |
 | 6 | Heads / parts | number of **people** / the **parts** they got |

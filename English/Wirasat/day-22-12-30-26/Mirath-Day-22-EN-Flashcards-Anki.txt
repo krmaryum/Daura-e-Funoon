@@ -1,0 +1,44 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+How many rules of taṣḥīḥ?	7 — "yuḥtāju fī taṣḥīḥ al-masāʾil ilā sabʿati uṣūl"
+The first three rules are between…?	parts and heads — a fraction in one place only
+The next four rules are between…?	heads and heads — "wa-arbaʿatun bayna r-ruʾūsi wa-r-ruʾūs"
+When do the next four rules apply?	When fractions come in more than one place.
+Names of the four rules?	tamāthul · tadākhul · tawāfuq · tabāyun
+ʿAdad al-ruʾūs?	The number of people in the group.
+Sihām?	The group's parts (shares).
+Step 1 with several fractions?	For each broken group: coprime → all the heads; agreeing → the wafq.
+A group with no fraction?	Don't write it.
+Why write the heads separately?	"So there is no confusion and no mistake."
+Agreeing group 6 : 4 — what to write?	The wafq 3 — "don't write 6, write 3".
+Tamāthul?	Take one, drop the other — 3, 3 → 3
+Tadākhul?	Take the larger — "the smaller is inside it" — 3, 6 → 6
+Tawāfuq?	wafq of one × the other whole — 6, 8 → 3 × 8 = 24
+Tabāyun?	whole × whole — 4, 3 → 12
+Definition of tadākhul?	"When the larger number divides by the smaller."
+Which number to start with?	"Whichever you start with — no difference."
+4, 3, 12 — two orders?	4 × 3 = 12, then 12 = 12 · or 12 & 3 inside, 12 & 4 inside — 12 both ways.
+What to do with the last number?	Multiply the whole problem (the ʿawl number if any) and every share.
+Final check?	"Has the fraction gone or not?" — each group's share ÷ its people.
+6 daughters, 3 grandmothers, 3 uncles?	6 taṣḥīḥ 18 — 3, 3, 3 equal; each daughter 2, grandmother 1, uncle 1.
+Husband, 3 grandmothers, 6 full sisters?	6 ʿawl 8 taṣḥīḥ 24 — husband 9, grandmothers 3, sisters 12 (2 each).
+4 wives, 3 grandmothers, 12 uncles?	12 taṣḥīḥ 144 — wife 9, grandmother 8, uncle 7.
+Husband, 6 grandmothers, 3 full sisters?	6 ʿawl 8 taṣḥīḥ 48 — 6 & 3 inside → 6; husband 18, grandmother 1, sister 8.
+4 wives, 18 daughters, 15 grandmothers, 6 uncles — multiplier?	180 — 4, 9, 15, 6: (6, 15 → 30), (9, 30 → 90), (4, 90 → 180).
+Its taṣḥīḥ?	24 taṣḥīḥ 4320 — wife 135, daughter 160, grandmother 48, uncle 30.
+18 daughters with 16 parts — what was taken?	wafq 9 (both by 2) — "not the whole 18".
+Effect of ʿawl?	Everyone's share shrinks — husband 3 of 8 (less than half).
+Several shares of one type — base?	From the smallest — "don't go by guesswork".
+5 people, 10 parts — fraction?	No — 10 ÷ 5 = 2; so the teacher changed it to 15 : 10.
+3/4 · 15/10 · 11/8 · 15/7 — multiplier?	3, 3, 11, 15 → equal, inside → 15, then 15 × 11 = 165 (🤖).
+The iḍāfa in "li-juzʾ al-wafq"?	Explanatory — "I thought about it afterwards … you were right" (revised).
+8 and 20 — name of the relation?	agree by a quarter (bi-r-rubʿ) — "not bi-l-arbaʿ".
+What is the wafq?	The answer after dividing by the common number — 8 ÷ 4 = 2, 20 ÷ 4 = 5.
+Juzʾ and wafq in 8 & 20?	juzʾ = quarter; the wafq 2 and 5 are also quarters — "li-juzʾin huwa al-wafq".
+What did the teacher say of Maulana Fayazuddin?	"An excellent teacher, a great expert in Arabic" — attends regularly, even recites paradigms.
+The book's first rule?	Every group divides without a fraction → "no multiplying needed".
+How to write "3 akhawāt"?	With a space — otherwise it looks like 13.
+Relations in the Sirajiyyah are relative to…?	the deceased.
+"baʿda farḍi aḥad al-zawjayn"?	After the spouse's share, the mother gets a third of the rest.
