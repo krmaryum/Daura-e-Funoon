@@ -1,0 +1,44 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+The teacher on ṣarf and naḥw?	"If ṣarf is good, naḥw will be good — if not, naḥw can never be good."
+The benefit of these conjugation tables is like what?	Like a karāma — the student becomes a morphologist without noticing.
+Whose special method are these tables?	Ḥaḍrat al-Shaykh's (may Allah have mercy on him) — mention the chain when teaching.
+Benefit when teaching with them?	With little effort the whole class becomes excellent at ṣarf; other teachers will be amazed.
+How many forms of the command in the full table (ṣarf kabīr)?	One — "only one in the full table".
+Where are the three forms (iḥmarra, iḥmarri, iḥmarir) read?	In the short table (ṣarf ṣaghīr) — lam, command, prohibition.
+How many forms of the passive lām-command to recite?	Eight.
+Pattern 10?	ifʿālla yafʿāllu ifʿīlālan.
+Example and meaning of pattern 10?	al-iḥmīrār — to become very red.
+The vowel under bā in 'bisyār'?	Kasra — bisyār (very).
+How does pattern 10 differ from pattern 9?	Same table, just an alif between the mīm and the rā.
+Active short table of pattern 10?	iḥmārra yaḥmārru iḥmīrāran fa-huwa muḥmārrun.
+Passive short table of pattern 10?	wa-uḥmūrra yuḥmārru iḥmīrāran fa-dhāka muḥmārrun.
+Negated past (lam) of pattern 10?	lam yaḥmārra · lam yaḥmārri · lam yaḥmārir.
+Command (2nd) of pattern 10?	iḥmārra · iḥmārri · iḥmārir.
+Prohibition (2nd active) of pattern 10?	lā taḥmārra · lā taḥmārri · lā taḥmārir.
+Noun of place of pattern 10?	muḥmārrun, muḥmārrāni.
+Verbal noun of pattern 10?	iḥmīrāran (yā after the mīm).
+Past passive of pattern 10?	uḥmūrra.
+muḥmārrun is which forms?	Active participle, passive participle and noun of place — identify by context.
+Tomorrow's homework?	Memorise pattern 10 — "this table is enough for tomorrow".
+Where does confusion arise in past and imperfect?	Where the doubling breaks — iḥmararna / yaḥmarirna: fatḥa or kasra?
+How is the past passive formed?	Kasra on the letter before the last (ḍuriba).
+So in the active past when the doubling breaks?	Fatḥa: iḥmararna.
+How is the imperfect passive formed?	Fatḥa on the letter before the last (yuḍrabu).
+So in the active imperfect when the doubling breaks?	Kasra: yaḥmarirna.
+Past passive fem. plural (pattern 9)?	uḥmurirna.
+Imperfect passive fem. plural (pattern 9)?	yuḥmararna.
+Trick to remember fatḥa/kasra?	Look at ḍuriba and yuḍrabu — the active is the opposite of the passive.
+Two kinds of meeting of two silent letters?	On its proper terms (allowed) · not on its proper terms (not allowed).
+The long letters?	alif always · wāw silent after ḍamma · yā silent after kasra.
+Not proper: if the first silent letter is long?	Drop it.
+How is fī l-arḍi read?	fil-arḍi — the yā drops (first silent letter is long).
+Not proper: if the first is not long?	Give it kasra (sometimes fatḥa or ḍamma for a reason).
+How is iḍrib al-rajula read?	iḍribi r-rajula — kasra on the bā.
+Condition of the allowed kind (ʿalā ḥaddih)?	First long (or soft) · second doubled · one word.
+Famous example of the allowed kind?	fārrun — alif long + doubled rā.
+What is the yā in khuwayṣṣa?	Diminutive yā — not long (fatḥa before it), a soft letter; then doubled ṣād.
+Why is fī l-dār not the allowed kind?	Two separate words — one word is a condition.
+The teacher's intention for the future?	Some programme after this course and Dars-e-Nizami next year — decision before Ramaḍān.

@@ -34,7 +34,7 @@ Har mazmoon ke flashcards alag folder mein hain. **Open list** par click karein,
 ```
 Daura-e-Funoon/
 ├── Arabic-Grammar/
-│   ├── Sarf/          Sarf ke notes (day-01 … day-20) + Shajre
+│   ├── Sarf/          Sarf ke notes (day-01 … day-21) + Shajre
 │   └── Nahaw/         Nahw ke notes (day-01 … day-21) + Shajre
 ├── Wirasat/           Ilm-ul-Mirath ke notes (day-01 … day-20), Shajre, Mushtabihat, Kutub (saari kitabein)
 ├── Quizzes/
