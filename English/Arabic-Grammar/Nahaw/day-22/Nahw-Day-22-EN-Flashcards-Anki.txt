@@ -1,0 +1,44 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+The fourth kind of particles that govern nouns?	lā of generic negation (lā li-nafy al-jins).
+How many cases does it have?	Four.
+Case 1?	If its noun is in iḍāfa: the noun is accusative, the predicate nominative.
+Example of case 1?	lā ghulāma rajulin ẓarīfun fi-d-dār
+Case 2?	If its noun is a single indefinite: it is built on fatḥa.
+Example of case 2?	lā rajula fi-d-dār — there is no man at all in the house.
+Case 3?	If a definite noun follows: lā must be repeated with another definite noun; lā is cancelled; the noun is nominative as a subject.
+Example of case 3?	lā Zaydun ʿindī wa-lā ʿAmrun
+Case 4?	If a repeated single indefinite follows: five readings are allowed.
+lā ḥawla wa-lā quwwata — first two readings?	both fatḥa: ḥawla … quwwata · both nominative: ḥawlun … quwwatun
+The other three readings?	ḥawla … quwwatun · ḥawlun … quwwata · ḥawla … quwwatan
+Difference between inna and anna?	anna turns its clause into the meaning of a single noun; inna does not.
+What does that allow?	The anna-clause can be the subject, object or ḥāl of what comes before.
+In how many places is inna (with kasra) read?	Ten.
+After a relative clause (ṣila)?	jāʾa-lladhī inna abāhu qāʾimun
+After the wāw of ḥāl?	jāʾa Zaydun wa-inna-mraʾatahū qāʾimatun
+After a vocative?	yā baniyya inna-llāha-ṣṭafā
+After alā (opening particle)?	alā inna awliyāʾa-llāh
+After naʿam (confirmation)?	naʿam inna Zaydan fāḍilun — in reply to: a-Zaydun fāḍilun?
+Common mistake in composition?	Saying naʿam anna Zaydan — correct: naʿam inna Zaydan.
+After ḥattā starting a new clause?	mariḍa fulānun ḥattā innahum lā yarjūnahū
+After an oath?	wa-l-ʿaṣr — inna-l-insāna la-fī khusr
+After qāla / yaqūlu?	qāla innahū yaqūlu innahā baqaratun
+At the start / after a subject?	inna-llāha ghafūrun raḥīm · Zaydun inna abāhu qāʾimun
+Which come most often?	qāla yaqūlu, the vocative … 'only four or five come often'.
+After ʿalima and ẓanna?	anna (fatḥa): iʿlamū anna-llāha shadīdu-l-ʿiqāb · yaẓunnūna annahum mulāqū rabbihim
+lā tufsidū — kind and case?	Kind 4 · jussive — lā of prohibition, the nūn dropped.
+Why is it not lā of generic negation?	'A verb is never in iḍāfa' — that lā comes on nouns.
+yukhādiʿūna — kind and case?	Kind 4 · nominative — the nūn stays.
+Why is yastahziʾu kind 1?	It ends in hamza — not a weak letter, so it is treated as sound.
+lam tafʿalū and lan tafʿalū?	Both kind 4 · lam: jussive, lan: subjunctive — the nūn dropped.
+muṣliḥūna — which kind of present tense?	Not a verb at all — a noun, sound masculine plural.
+ṣummun bukmun ʿumyun — ʿumyun is?	Treated as sound (jārī majrā aṣ-ṣaḥīḥ).
+ʿalā hudan — where is the genitive?	hudan ends in alif maqṣūra — the genitive is implied (kasra muqaddara).
+bi-muʾminīna — dual or plural?	Sound masculine plural — yā after kasra, nūn with fatḥa. (Dual: yā after fatḥa, nūn with kasra.)
+How to teach?	'Tease them' — read it wrong on purpose (fi-l-arḍu?) and ask; the student becomes alert.
+alā means?	Beware!
+innamā means?	Only / nothing but — mā stopped inna from governing.
+lahum means?	For them (lām = 'for').
+adabu-l-marʾi — who made al-marʾ genitive?	The iḍāfa — the second term is always genitive.
