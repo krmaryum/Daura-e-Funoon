@@ -1,0 +1,44 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+How many kinds of governors of case?	Two: verbal (lafẓī) and abstract (maʿnawī).
+Kinds of verbal governors?	Three: particles, verbs, nouns — in three chapters.
+What is Chapter 1 about?	Governing particles — it has two sections.
+Section 1 covers which particles?	Those that govern nouns — five kinds.
+How many prepositions (ḥurūf jārra)?	17.
+The verse of the 17 prepositions?	bā wa-tā wa-kāf wa-lām wa-wāw wa-mundhu wa-mudh khalā … rubba ḥāshā min ʿadā fī ʿan ʿalā ḥattā ilā
+Effect of the prepositions?	They come before a noun and make its end genitive.
+Translate al-mālu li-Zaydin.	The wealth belongs (is established) to Zayd.
+Who made Zayd genitive in al-mālu li-Zaydin?	The preposition lām.
+li-Zaydin attaches to what?	It is a ẓarf mustaqarr attached to thābitun (verb-like).
+Full parsing of al-mālu li-Zaydin?	al-mālu subject · li + Zaydin → attached to thābitun · thābitun with its subject and attachment = predicate · nominal declarative sentence.
+The six like-verb particles?	inna, anna, kaʾanna, lākinna, layta, laʿalla.
+Why called like-verb (mushabbaha bil-fiʿl)?	They resemble the verb in three ways.
+First likeness to the verb?	Built on fatḥa — like the past verb.
+Second likeness?	Three, four or five letters — like verbs.
+Third likeness?	They carry a verb's meaning.
+Meaning of inna / anna?	Affirmation — ḥaqqaqtu.
+Meaning of kaʾanna?	Comparison — shabbahtu.
+Meaning of lākinna?	Correction (istidrāk) — istadraktu.
+Meanings of layta and laʿalla?	layta wish (tamannaytu) · laʿalla hope (tarajjaytu).
+Effect of the like-verb particles?	Noun accusative, predicate nominative — they enter subject + predicate.
+Translate inna Zaydan qāʾimun.	Indeed Zayd is standing (emphasis).
+Parse inna Zaydan qāʾimun.	inna like-verb particle · Zaydan its noun · qāʾimun its predicate · nominal declarative sentence.
+The third kind?	mā and lā that resemble laysa.
+How do mā and lā resemble laysa?	They negate and do what laysa does.
+Effect of mā and lā?	Noun nominative, predicate accusative.
+Parse mā Zaydun qāʾiman.	mā like laysa · Zaydun its noun · qāʾiman its predicate · nominal declarative sentence.
+Origin of tara in a-lam tara?	tarʾayu (from raʾā yarā, 2nd masc. sing.).
+How does tarʾayu become tarayu?	The yasalu rule: move the hamza's vowel to the rā, drop the hamza.
+From tarayu to lam tara?	lam enters — the final weak letter drops.
+Is the yasalu rule optional or required?	Usually optional (yasʾalu/yasalu) — but required in two verbs.
+Which two verbs require it?	raʾā yarā and arā yurī (Form IV).
+Command (2nd person) of raʾā yarā?	ra, rayā, raw, ray, rayā, rayna.
+What form is arinā?	Command of Form IV (ari) + nā object — 'show us'; not 1st-person plural.
+Kind and case of aʿbudu (lā aʿbudu)?	Kind 1 · nominative, visible ḍamma.
+Kind and case of taʿbudūna?	Kind 4 · nominative, nūn kept — 'don't say visible ḍamma'.
+Why is an yukhrijākum subjunctive?	The nūn dropped and an (subjunctive particle) is at the start.
+Kind and case of a-lam tara?	Kind 2 (yā) · jussive, final dropped.
+Why is yashāʾu 'sound'?	It ends in hamza, not a weak letter (wāw, alif, yā).
+Case of lā tukhzinī?	Jussive — lā of prohibition; the yā dropped (kind 2, yā).
