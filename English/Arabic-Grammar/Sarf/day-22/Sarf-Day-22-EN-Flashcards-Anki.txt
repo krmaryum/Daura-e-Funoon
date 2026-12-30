@@ -1,0 +1,40 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+The pattern of chapter 11?	ifʿawʿala yafʿawʿilu ifʿīʿālan
+Its two examples?	al-iḥdīdāb (becoming hunchbacked) · al-ikhshīshān (becoming rough, hard)
+How is 'durusht' read?	With ḍamma on the rā.
+Chapter 11 — active?	iḥdawdaba yaḥdawdibu iḥdīdāban fa-huwa muḥdawdibun
+Chapter 11 — passive?	wa-uḥdūdiba yuḥdawdabu iḥdīdāban fa-dhāka muḥdawdabun
+Chapter 11 — lam, lā, lan?	lam yaḥdawdib, lam yuḥdawdab · lā yaḥdawdibu, lā yuḥdawdabu · lan yaḥdawdiba, lan yuḥdawdaba
+Chapter 11 — command?	al-amru minhu iḥdawdib, li-tuḥdawdab, li-yaḥdawdib, li-yuḥdawdab
+Chapter 11 — prohibition?	wa-n-nahyu ʿanhu lā taḥdawdib, lā tuḥdawdab, lā yaḥdawdib, lā yuḥdawdab
+Chapter 11 — place noun?	wa-ẓ-ẓarfu minhu muḥdawdabun, muḥdawdabāni
+What to watch in chapter 10?	'Read the alif clearly' — yaḥmārru, to differ from chapter 9 (yaḥmarru).
+Assimilation broken — active present?	kasra, like yaḍribu: lam yaḥmārirna
+Assimilation broken — passive present?	fatḥa, like yuḍrabu: lam yuḥmārarna
+Where did the nūn go in lam yaḥmārrū?	'The nūn will drop' — lam is jussive; the nūn of iʿrāb drops.
+Why not in lam yaḥmārirna?	🤖 The feminine-plural nūn is a pronoun, not the nūn of iʿrāb.
+Correction in chapter 9 prohibition?	wa-n-nahyu ʿanhu … lā yuḥmarra
+Correction in chapter 4 command?	al-amru minhu iftaḥ, li-tuftaḥ
+Heading of the elative?	wa-afʿalu-t-tafḍīl — not 'al-fiʿl at-tafḍīlī'.
+Active participle of form II (chapter 2, augmented)?	fa-huwa mukarrimun
+Chapter 4 (bare) example?	fataḥa yaftaḥu — al-fatḥ: to open.
+Chapter 6 (bare) example?	sharufa yashrufu sharafan wa-sharāfatan — to be noble, honoured.
+Augmented chapter 1?	akrama yukrimu ikrāman — to honour.
+Augmented chapter 6?	iftiʿāl: iktasaba yaktasibu iktisāban — to earn.
+Augmented chapter 7?	infiʿāl: inṣarafa yanṣarifu inṣirāfan — to turn away.
+Augmented chapter 8?	istifʿāl: istakhraja yastakhriju istikhrājan — to seek to bring out.
+How to memorise the paradigms?	Revise from the first to the last chapter every day — several times a day.
+How much time?	One sitting of 15–20 minutes — round after round, three or four times.
+The result of daily revision?	'You will know them like Qul huwa-llāh' — your tongue moves as soon as the chapter is named.
+Where is the effort?	Only on the new chapter — revising takes little time.
+What else to memorise with the paradigm?	The heading text (chapter … on the pattern … like …).
+Why can't students read a text?	'Nahw is not weak — Sarf is weak' — only 5–10 of 100 can read.
+How great is teaching Sarf?	'Greater than teaching Bukhārī' — whoever knows Sarf will read Bukhārī himself.
+And someone without Sarf?	'He will never pick up Bukhārī all his life — only its translation.'
+Why is the teacher preparing us?	'You have to carry this Sarf forward' — in a madrasa or with a few students at home.
+When is the exam?	9 to 14 January.
+What did the teacher say about speed today?	'Many days have passed … if you had recited daily, your speed would be much higher.'
+🤖 How many jussive forms in chapter 11?	One (lam yaḥdawdib) — no assimilation, so not three as in chapters 9 and 10.
