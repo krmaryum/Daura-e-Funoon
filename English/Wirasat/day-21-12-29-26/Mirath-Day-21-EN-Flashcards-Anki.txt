@@ -1,0 +1,44 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+The teacher's plan for arithmetic?	Start taṣḥīḥ, and give 5–10 minutes of arithmetic daily where needed.
+Mutawāfiqān or mutawāfiqayn?	In Arabic by case (nominative/accusative); in Urdu either, as is easy.
+What does 'agree by a quarter' mean?	A quarter can be taken from both numbers — they agree in the quarter.
+al-ʿadad al-ʿādd lahumā?	The number that counts (divides) both, e.g. 4.
+juzʾ al-wafq?	The part in which they agree — e.g. the quarter.
+Is the iḍāfa of juzʾ to wafq explanatory (bayāniyya)?	No — 'the part is one thing, the wafq another'.
+120 and 32 by Al-Sirajiyyah's method meet where?	At 8 — they agree by an eighth.
+The steps for 120 and 32?	88, 56, 24 · 32−24=8 · 16, 8 — both 8.
+50 and 21 meet where?	At 1 — coprime (tabāyun).
+Meeting at 1 vs. above 1?	At 1: coprime · above 1: agreement, named by that number's part.
+Why are agreement and coprimality hard?	Tadākhul shows by quick division; telling tawāfuq from tabāyun is hardest.
+Why do taṣḥīḥ?	No room for fractions in inheritance — every heir gets whole parts.
+3 daughters with 4 parts (base 6)?	Multiply the whole problem by 3 → 18; daughters 12 — 4 each.
+ʿadad al-ruʾūs?	The number of people (heads) in the group — raʾs = head = the person.
+Sihām?	The parts that group received.
+How many rules of taṣḥīḥ?	Seven.
+What do the first three rules compare?	The number of heads and the parts.
+Names of the first three rules?	Istiqāma · muwāfaqa · mubāyana.
+When istiqāma?	No fraction on any heir — the problem is mustaqīm, no multiplying.
+What to do in muwāfaqa?	Take the wafq of the heads (divide by the common number) and multiply the whole problem.
+Heads 8, parts 6?	Agree by a half → 8 ÷ 2 = 4 → whole problem × 4.
+What to do in mubāyana?	Multiply the whole problem by all the heads.
+Why the whole number in tabāyun?	No number divides both.
+Condition for these three rules?	A fraction in one place only — two places (e.g. also 9/5) is a separate case.
+Best way to write a correction?	6 taṣḥīḥ 18 — write the word so everyone knows.
+Short sign?	ط without dots, with 18 above it.
+ʿAwl and taṣḥīḥ together?	6 ʿawl 7 taṣḥīḥ 21 — with spacing.
+After ʿawl, which number is multiplied?	The ʿawl number (7) — '6 is left behind'.
+Where is the husband / wife written?	First.
+2 daughters, mother, father?	6: 4, 1, 1 — mustaqīm.
+Husband, 4 full sisters?	6 ʿawl 7: 3, 4 — mustaqīm.
+6 daughters, mother, father?	6: 4,1,1 · 6:4 by a half → 3 → taṣḥīḥ 18: 12, 3, 3.
+Husband, 6 full sisters?	6 ʿawl 7 → wafq 3 → taṣḥīḥ 21: 9, 12.
+10 daughters, mother, father?	10:4 by a half → 5 → taṣḥīḥ 30: 20, 5, 5.
+Husband, 6 daughters, mother, father?	12 ʿawl 15 · 6:8 by a half → 3 → taṣḥīḥ 45: 9, 24, 6, 6.
+3 daughters, mother, father?	3:4 coprime → whole 3 → taṣḥīḥ 18: 12, 3, 3.
+Husband, 5 full sisters?	6 ʿawl 7 · 5:4 coprime → 5 → taṣḥīḥ 35: 15, 20.
+Husband, grandmother, 3 maternal half-sisters?	6: 3, 1, 2 · 3:2 coprime → taṣḥīḥ 18: 9, 3, 6.
+First and second types of shares?	First: ½, ¼, ⅛ · second: ⅔, ⅓, ⅙.
+Maternal half-sister's share?	One: ⅙; more than one: ⅓ — 'learn the cases, don't guess'.

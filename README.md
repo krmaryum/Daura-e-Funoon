@@ -36,7 +36,7 @@ Daura-e-Funoon/
 ├── Arabic-Grammar/
 │   ├── Sarf/          Sarf ke notes (day-01 … day-21) + Shajre
 │   └── Nahaw/         Nahw ke notes (day-01 … day-21) + Shajre
-├── Wirasat/           Ilm-ul-Mirath ke notes (day-01 … day-20), Shajre, Mushtabihat, Kutub (saari kitabein)
+├── Wirasat/           Ilm-ul-Mirath ke notes (day-01 … day-21), Shajre, Mushtabihat, Kutub (saari kitabein)
 ├── Quizzes/
 │   ├── Sarf/          Sarf-Day01 … Day07 flashcards
 │   ├── Nahaw/         Nahaw-Day01 … Day06 flashcards
