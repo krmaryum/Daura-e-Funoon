@@ -1,0 +1,30 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+How many rules of taṣḥīḥ?	7 — three between parts and heads (one fraction), four between heads and heads (several).
+When do the first three apply?	When a fraction falls on only one class of heirs.
+Names of the first three?	istiqāma · muwāfaqa · mubāyana
+We always multiply by…?	the number of heads — all of them (tabāyun) or their wafq (tawāfuq).
+Heads 8, parts 6 — multiplier?	tawāfuq (by 2): 8 ÷ 2 = 4
+Heads 5, parts 6 — multiplier?	tabāyun: all the heads, 5
+Tadākhul between parts and heads?	"Tadākhul works like tawāfuq" — take the wafq.
+Heads 4, parts 8?	No fraction — 2 each, no multiplying.
+Heads 8, parts 4 — multiplier?	like tawāfuq: greatest common factor 4 → 8 ÷ 4 = 2
+Heads 3, parts 5 — by 5 or by 3?	By 3 — always by the heads.
+What is the number of heads?	The count of one class of heirs (6 uncles → 6), not all heirs.
+Several fractions — how many jobs?	Two: parts vs heads, then heads vs heads.
+Heads 5, parts 15 — write it?	No — no fraction; leave it out of the working.
+Heads 12, parts 8?	tawāfuq by 4 (8 doesn't divide 12) → 3
+tamāthul?	keep one (3, 3 → 3)
+tadākhul between heads?	keep the larger (3, 6 → 6)
+tawāfuq between heads?	one's wafq × the other whole — 3 × 8 = 24 or 4 × 6 = 24
+tabāyun?	whole × whole — 3, 5 → 15
+Multiplier for 10, 7, 5?	5, 10 → 10 · 10, 7 → 70
+Multiplier for 3, 3, 6, 12, 16, 7?	→ 12 · → 48 · 48 × 7 = 336
+Each person's share?	parts ÷ heads after taṣḥīḥ (60 ÷ 6 = 10)
+4 wives, 9 grandmothers, 6 uncles?	12 → heads 4, 9, 6 → 36 → 432 · 27, 8, 42 each
+4 wives, 9 full sisters, 12 grandmothers?	12 ʿawl 13 → 4, 9, 6 → 36 → 468 · 27, 32, 6 each
+2 wives, 6 grandmothers, 10 daughters, 7 uncles?	24 → 2, 3, 5, 7 → 210 → 5040 · 315, 140, 336, 30
+4 wives, 3 grandmothers, 5 uncles?	12 → 4, 3, 5 → 60 → 720 · 45, 40, 84
+With ʿawl, multiply what?	the ʿawl number — 13 × 36 = 468
