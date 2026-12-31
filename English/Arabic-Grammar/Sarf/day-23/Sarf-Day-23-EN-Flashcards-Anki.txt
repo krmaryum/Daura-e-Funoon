@@ -1,0 +1,29 @@
+﻿#separator:tab
+#html:false
+#notetype:Basic
+Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Measure of pattern 12?	ifʿawwala yafʿawwilu ifʿiwwālan
+Pattern 12 example?	al-ijliwwādh — to walk fast
+How is 'dawāzdahum' said?	fatḥa on the dāl — the twelfth pattern
+Pattern 12 active line?	ijlawwadha yajlawwidhu ijliwwādhan fa-huwa mujlawwidhun
+Printing error in pattern 4's heading?	yatafaʿʿala should be yatafaʿʿalu — ḍamma on the lām.
+Passive of taṣarrafa?	tuṣurrifa — ḍamma on both.
+Third-person passive command of taṣarruf?	li-tutaṣarraf — two tāʾs.
+What is a quadriliteral?	A verb with four root letters.
+Root letters of the bare quadriliteral?	fāʾ, ʿayn and two lāms (faʿlala).
+Well-known patterns: bare / augmented quadriliteral?	one / three.
+Bare quadriliteral measure and example?	faʿlala yufaʿlilu faʿlalatan — ad-daḥraja: to roll something.
+daḥraja short table?	daḥraja yudaḥriju daḥrajatan fa-huwa mudaḥrijun; duḥrija yudaḥraju … mudaḥrajun
+Imperative of daḥraja?	daḥrij — no connecting hamza.
+The present-tense prefixes?	Four — atayna: a-, t-, y-, n-.
+Usual vowel on the prefix?	fatḥa: yaḍribu · yataṣarrafu
+Which four patterns take ḍamma?	ifʿāl · tafʿīl · mufāʿala · faʿlala
+Test for ḍamma?	Four letters in the first past form: daḥraja → yudaḥriju.
+What is naḥt?	'Carving' — a long sentence carved into one word, like sharpening a pencil.
+basmala means?	qāla bismi-llāhi-r-raḥmāni-r-raḥīm
+ḥawqala means?	qāla lā ḥawla wa-lā quwwata illā bi-llāh
+Augmented quadriliteral pattern 1?	tafaʿlala yatafaʿlalu tafaʿlulan — at-tadaḥruj: to roll (by itself).
+tadaḥraja short table?	tadaḥraja yatadaḥraju tadaḥrujan fa-huwa mutadaḥrijun; tudaḥrija yutadaḥraju … mutadaḥrajun
+daḥraja vs tadaḥraja?	daḥraja transitive (rolled the stone) · tadaḥraja intransitive (the stone rolled).
+Sarf and Nahw?	When Sarf is right, Nahw becomes right by itself; otherwise one is always afraid.
+Drop the last vowel when reciting?	No — 'we are learning the forms'; the form would change.
