@@ -9,7 +9,7 @@
 | **Madrasa** | Jamia Muhammad Musa Rohani Bazi |
 | **WhatsApp** | [+92-321-844-1681](https://wa.me/923218441681) |
 | **YouTube (lecture recording)** | <https://youtu.be/-cDVrZXopsA?si=48-9DwVuPBVc0oL8> |
-| **Notebook (handwritten)** | `Kapi-23-Huroof-e-Nida.png` (vocative particles · four cases of the *munādā* · near and far) |
+| **Notebook (handwritten)** | `Kapi-23-Huroof-e-Nida.png` and `Kapi-23-Huroof-e-Nida-2.png` (vocative particles · four cases of the *munādā* · near and far) · `Kapi-23-La-Nafi-Jins-Panch-Wujooh.png` (four cases of *lā* of generic negation · five readings) |
 | **Urdu original** | `Arabic-Grammar\Nahaw\day-23\Nahw-Teiswan-Din.pdf` |
 
 > ⚠️ **Disclaimer:** This file was prepared with the help of AI from the lecture recording and is an English rendering of the Urdu notes, so it may contain mistakes. Check against the book and the recording. Points marked 🤖 come from the AI, not from the class.
@@ -54,6 +54,10 @@
 ## 2. Kind 5: the vocative particles — five
 
 ![Notebook — vocative particles](Kapi-23-Huroof-e-Nida.png)
+
+![Notebook — vocative particles (page 2)](Kapi-23-Huroof-e-Nida-2.png)
+
+> ℹ️ **Notebook (page 2):** "the *munādā* has four cases: accusative in **three**, **built on *ḍamma*** in one" — so the transcript's "nominative" means **built on *ḍamma***. Among the fourth-case examples the notebook also has *yā rijālu* (broken plural).
 
 | # | Particle | Used for |
 |---|---|---|
@@ -145,6 +149,21 @@
 | 4 | **repeated single indefinite** | **five readings** allowed | <span class="ar">لَا حَوْلَ وَلَا قُوَّةَ اِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظِيْمِ</span> |
 
 > "Repeated single indefinite does not mean you **must** bring it — if such a sentence comes, or you make one, then we can read **five ways**." — "The five readings … we will do on **Monday** … two or three at a time — understanding them is **essential**."
+
+
+![Notebook — lā of generic negation and the five readings](Kapi-23-La-Nafi-Jins-Panch-Wujooh.png)
+
+> ℹ️ **Notebook:** in the third case "the definite noun is **nominative** as a **subject**"; in the fourth "if a single indefinite is **repeated** after *lā*, **five readings** are allowed":
+
+| # | Text (notebook) | 1st: *ḥawl* | 2nd: *quwwa* |
+|---|---|---|---|
+| 1 | <span class="ar">لَا حَوْلَ وَلَا قُوَّةَ اِلَّا بِاللّٰهِ</span> | fatḥa | fatḥa |
+| 2 | <span class="ar">لَا حَوْلَ وَلَا قُوَّةٌ اِلَّا بِاللّٰهِ</span> | fatḥa | nominative |
+| 3 | <span class="ar">لَا حَوْلَ وَلَا قُوَّةً اِلَّا بِاللّٰهِ</span> | fatḥa | accusative |
+| 4 | <span class="ar">لَا حَوْلٌ وَلَا قُوَّةَ اِلَّا بِاللّٰهِ</span> | nominative | fatḥa |
+| 5 | <span class="ar">لَا حَوْلٌ وَلَا قُوَّةٌ اِلَّا بِاللّٰهِ</span> | nominative | nominative |
+
+> ℹ️ Only the vowelling of the five readings (from the notebook). **Why** each is allowed and how to parse it, the teacher will explain on **Monday**, "two at a time" — so no reasons are added here.
 
 ## 10. Parsing *lā ghulāma rajulin ẓarīfun fi-d-dār*
 
