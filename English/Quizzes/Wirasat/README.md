@@ -34,6 +34,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 20 | The four relations between two numbers, naming tawafuq, the subtraction method | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day20-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day20-EN-Flashcards.html) |
 | Day 21 | Start of taṣḥīḥ: number of heads and parts, the first three rules, how to write it, nine problems | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day21-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day21-EN-Flashcards.html) |
 | Day 22 | Fractions in more than one place: the four rules between heads and heads; five problems; li-juzʾ al-wafq as an explanatory iḍāfa; Bāb al-Taṣḥīḥ begins | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day22-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day22-EN-Flashcards.html) |
+| Day 23 | Revision of the seven rules of taṣḥīḥ; tadākhul between parts and heads treated like tawāfuq; number of heads; fractions in several places; each person's share; four problems | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Wirasat/Wirasat-Day23-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Wirasat/Wirasat-Day23-EN-Flashcards.html) |
 
 ## How it works
 
@@ -42,7 +43,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day23-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day24-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---
