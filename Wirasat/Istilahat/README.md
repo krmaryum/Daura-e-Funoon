@@ -2,6 +2,8 @@
 
 **استاذ:** مولانا محمد زہیر روحانی بازی حفظہ اللہ تعالیٰ · **ترتیب:** محمد خالد خان
 
-- [Istilahat-e-Mirath.pdf](Istilahat-e-Mirath.pdf) — 128 istilahat (Day 1–22): matlab, Ustaz sahib ki misaal, kis din parha.
-- App mein talaash ke saath: [📖 Istilahat — Lughat](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/lughat.html)
-- Har naye sabaq ke saath naye alfaaz shamil hote rahenge. English aur Arabi edition jald.
+- [Istilahat-e-Mirath.pdf](Istilahat-e-Mirath.pdf) — اردو: 128 اصطلاحات (Day 1–22) — مطلب، استاد صاحب کی مثال، کس دن پڑھا
+- [Istilahat-e-Mirath-AR.pdf](Istilahat-e-Mirath-AR.pdf) — العربية: معجم مصطلحات علم الميراث
+- English: [English/Wirasat/Istilahat](../../English/Wirasat/Istilahat/)
+- App mein talaash ke saath (4 zabanein): [📖 Istilahat — Lughat](https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/lughat.html)
+- Har naye sabaq ke saath naye alfaaz shamil hote rahenge.
