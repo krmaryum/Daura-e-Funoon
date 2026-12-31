@@ -8,7 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP = os.path.join(ROOT, 'App-Nisf-ul-Ilm')
 OUT = os.path.join(ROOT, 'Nisf-ul-Ilm-Offline.zip')
 TOP = 'Nisf-ul-Ilm-Offline/'
-FILES = ['index.html', 'engine/test.html', 'engine/ahwal.html', 'engine/engine.js', 'engine/i18n.js', 'engine/takhti.js',
+FILES = ['index.html', 'engine/test.html', 'engine/ahwal.html', 'engine/lughat.html', 'engine/lughat-data.js', 'engine/engine.js', 'engine/i18n.js', 'engine/takhti.js',
          'engine/ahwal.js', 'engine/masail-tests.js', 'media/video-poster.jpg', 'media/video/Nisf-ul-Ilm-Video-v2.mp4',
          'LICENSE.md'] + ['media/icon/' + f for f in sorted(os.listdir(os.path.join(APP, 'media/icon')))]
 FONTS = ['JameelNooriNastaleeq.woff', 'AlQalamQuranMajeedWeb.woff']
