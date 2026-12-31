@@ -1,8 +1,8 @@
 # Glossary of Inheritance Terms (Al-Siraji)
 
-**Teacher:** Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · **Compiled by:** Muhammad Khalid Khan · **Source:** Daura-e-Funoon lessons, Day 1–22
+**Teacher:** Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · **Compiled by:** Muhammad Khalid Khan · **Source:** Daura-e-Funoon lessons, Day 1–23
 
-> 128 terms in 7 sections. Each term has: a simple meaning, the Ustaz's example, the day it was taught, and related terms. The same list is searchable in the Nisf-ul-Ilm app (page "Istilahat — Lughat"); new terms are added with every lesson.
+> 129 terms in 7 sections. Each term has: a simple meaning, the Ustaz's example, the day it was taught, and related terms. The same list is searchable in the Nisf-ul-Ilm app (page "Istilahat — Lughat"); new terms are added with every lesson.
 
 ## Contents
 
@@ -12,7 +12,7 @@
 - **Relations** (24): Jadd (grandfather) · Al-jadd al-sahih (true grandfather) · Al-jadd al-fasid (false grandfather) · Al-jaddah al-sahihah (true grandmother) · Al-jaddah al-fasidah (false grandmother) · Umm al-jadd (grandfather's mother) · Paternal grandmothers · Full (shaqiq) siblings · Consanguine (paternal) siblings · Uterine (maternal) siblings · 'Amm (paternal uncle) · Ab (father) · Umm (mother) · Ibn / walad · Bint (daughter) · Ibn al-ibn (son's son) · Bint al-ibn (son's daughter) · Zawj (husband) · Zawjah (wife) · Children (in inheritance) · Usul (ascendants) · Furu' (descendants) · Kalalah · Nafar
 - **Excluded and blocked** (21): Mahrum (disqualified) · Impediments to inheritance · Riqq (slavery) · Mudabbar · Qatl 'amd (intentional killing) · Shibh 'amd (quasi-intentional) · Qatl khata' (accidental killing) · Akin to accidental · Killing by causation · Kaffarah (expiation for killing) · Difference of religion · Difference of lands · Mafqud (missing person) · Mahjub (blocked) · Blocked by males / by females · Hajb (blocking) · Hajib (blocker) · Hajb al-hirman (total exclusion) · Hajb al-nuqsan (partial exclusion) · Intermediary / one linked through him · Al-aqrab fal-aqrab (the nearer first)
 - **Shares and cases** (27): The six fixed shares · Nisf (one half) · Rub' (one quarter) · Thumun (one eighth) · Thuluthan (two thirds) · Thuluth (one third) · Sudus (one sixth) · First type of shares · Second type of shares · Tad'if / tansif · Ahwal (cases) · Fixed share only / pure residue · Fard ma'a al-ta'sib (share with residue) · Residuary in his own right · Residuary through another (bil-ghayr) · Residuary with another (ma'a al-ghayr) · To the male, the share of two females · Completing two thirds (takmilah) · Tashbib · One third of the remainder · One third of the whole · Al-'Umariyyatan · One shared cause · The four levels of residuaries · Level (priority) · Nearness of kinship · Strength of kinship
-- **Calculation** (19): Masla (base of the problem) · Makhraj (denominator / source) · Namesake number (samiyy) · Mixing (ikhtilat) · 'Adilah / 'a'ilah / naqisah · 'Awl (proportional increase) · Al-Minbariyyah · Kasr (fraction / break) · Tashih (correction) · 'Adad al-ru'us (head-count) · Siham (portions) · Istiqamah / muwafaqah / mubayanah · Tamathul (equality) · Tadakhul (one inside the other) · Tawafuq (agreement) · Tabayun (disagreement) · Names of tawafuq · Wafq · Juz' al-wafq
+- **Calculation** (20): Masla (base of the problem) · Makhraj (denominator / source) · Namesake number (samiyy) · Mixing (ikhtilat) · 'Adilah / 'a'ilah / naqisah · 'Awl (proportional increase) · Al-Minbariyyah · Kasr (fraction / break) · Tashih (correction) · 'Adad al-ru'us (head-count) · Siham (portions) · Istiqamah / muwafaqah / mubayanah · Tamathul (equality) · Tadakhul (one inside the other) · Tawafuq (agreement) · Tabayun (disagreement) · Names of tawafuq · Wafq · Juz' al-wafq · Muḍrūb (the multiplier)
 
 ---
 
@@ -1218,19 +1218,19 @@
 
 **Meaning:** When shares do not divide among the heirs, the whole masla is multiplied by one number — only the pieces increase, not the shares.
 
-**Example:** Written: "6 tashih 18" · with 'awl: "6 'awl 7 tashih 21" (multiply 7). Tashih has 7 rules.
+**Example:** Written: "6 tashih 18" · with 'awl: "6 'awl 7 tashih 21" (multiply 7). Tashih has 7 rules. At the end each person = parts ÷ heads (60 ÷ 6 = 10).
 
-**Taught:** Day 7, Day 18, Day 21, Day 22 · **Related:** Kasr (fraction / break), 'Adad al-ru'us (head-count), Siham (portions)
+**Taught:** Day 7, Day 18, Day 21, Day 22, Day 23 · **Related:** Kasr (fraction / break), 'Adad al-ru'us (head-count), Siham (portions), Muḍrūb (the multiplier)
 
 ### 119. 'Adad al-ru'us (head-count)
 
 *عَدَدُ الرُّؤُوس · adad-ur-ru'oos*
 
-**Meaning:** The number of persons in one group of heirs (ra's = head = person).
+**Meaning:** The number of persons in one group of heirs (ra's = head = person) — "the heirs of one class", not the total of all heirs. Always multiply by the heads: all of them (tabayun) or the wafq (tawafuq).
 
 **Example:** 3 daughters → head-count 3. Residuaries only: masla by head-count: 3 sons + 3 daughters → 9.
 
-**Taught:** Day 18, Day 21, Day 22 · **Related:** Siham (portions), Tashih (correction), Kasr (fraction / break)
+**Taught:** Day 18, Day 21, Day 22, Day 23 · **Related:** Siham (portions), Tashih (correction), Kasr (fraction / break)
 
 ### 120. Siham (portions)
 
@@ -1268,9 +1268,9 @@
 
 **Meaning:** Two numbers, one smaller, and the larger divides evenly by the smaller. They are mutadakhilan.
 
-**Example:** 3 and 9 · 10 and 40. In tashih: take the larger — "the small one is inside it" (3, 6 → 6).
+**Example:** 3 and 9 · 10 and 40. Between heads: take the larger — "the small one is inside it" (3, 6 → 6). Between parts and heads: "tadakhul works like tawafuq" — take the wafq (heads 8, parts 4 → 8 ÷ 4 = 2); heads 4, parts 8 is no fraction at all.
 
-**Taught:** Day 20, Day 22 · **Related:** Tamathul (equality), Tawafuq (agreement)
+**Taught:** Day 20, Day 22, Day 23 · **Related:** Tamathul (equality), Tawafuq (agreement), Wafq
 
 ### 124. Tawafuq (agreement)
 
@@ -1321,5 +1321,15 @@
 **Example:** In "mutawafiqan bil-rub'" the juz' al-wafq is "a quarter"; its makhraj is 4.
 
 **Taught:** Day 20, Day 21, Day 22 · **Related:** Wafq, Names of tawafuq
+
+### 129. Muḍrūb (the multiplier)
+
+*مَضْرُوب · mazroob*
+
+**Meaning:** The final number found for tashih — the whole problem (the 'awl number if any) and every share are multiplied by it, and all fractions disappear.
+
+**Example:** 4 wives, 9 grandmothers, 6 uncles: heads 4, 9, 6 → 4 × 9 = 36, 36 and 6 tadakhul → multiplier 36 → "12 tashih 432" · with 'awl: 13 × 36 = 468.
+
+**Taught:** Day 22, Day 23 · **Related:** Tashih (correction), 'Adad al-ru'us (head-count), Tamathul (equality), Tadakhul (one inside the other)
 
 ---

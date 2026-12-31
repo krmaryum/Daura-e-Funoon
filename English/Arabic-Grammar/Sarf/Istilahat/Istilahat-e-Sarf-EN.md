@@ -1,8 +1,8 @@
 # Glossary of Sarf (Morphology) Terms — Abwab al-Sarf
 
-**Teacher:** Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · **Compiled by:** Muhammad Khalid Khan · **Source:** Daura-e-Funoon lessons, Day 1–22
+**Teacher:** Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · **Compiled by:** Muhammad Khalid Khan · **Source:** Daura-e-Funoon lessons, Day 1–23
 
-> 89 terms in 6 sections. Each term has: a simple meaning, the Ustaz's example, the day it was taught, and related terms. The same list is searchable in the Nisf-ul-Ilm app (page "Istilahat — Lughat"); new terms are added with every lesson.
+> 93 terms in 6 sections. Each term has: a simple meaning, the Ustaz's example, the day it was taught, and related terms. The same list is searchable in the Nisf-ul-Ilm app (page "Istilahat — Lughat"); new terms are added with every lesson.
 
 ## Contents
 
@@ -10,7 +10,7 @@
 - **Kinds of words** (17): The six kinds · Thulathi / ruba'i / khumasi · Mujarrad (bare) · Mazid fih (augmented) · The seven kinds · Weak letters (huruf al-'illah) · Sahih (sound) · Mahmuz (hamzated) · Muda'af (doubled) · Mithal (weak first letter) · Ajwaf (hollow) · Naqis (defective) · The "Maan" rule · Lafif (doubly weak) · Ism jamid (primitive noun) · Masdar (verbal noun) · Alif and hamzah
 - **Forms and conjugation** (10): The 14 forms · Speaker / addressee / absent · Mukhatab and mukhatib · Speaker with others · Singular / dual / plural · Verb, hadath, muhdith (subject) · Active (ma'lum) / passive (majhul) · Lazim (intransitive) · Tasghir (diminutive) · Ghayr munsarif (diptote)
 - **The twelve derivatives** (18): The twelve derivatives · Madi (past) · Mudari' (present-future) · Ism fa'il (active participle) · Ism maf'ul (passive participle) · Fi'l al-jahd (past negation) · Fi'l al-nafy (negation) · Emphatic negation with lan · Command to the addressee · Command to the absent · Nahy (prohibition) · Ism zarf (noun of time and place) · Ism alah (noun of instrument) · Ism tafdil (comparative) · Mubalaghah (intensive) · Fi'l al-ta'ajjub (wonder) · Sifah mushabbahah (adjective) · Masdar mimi
-- **Verb patterns (abwab)** (13): Bab (verb pattern) · Abwab al-Sarf (the book) · The six bare thulathi patterns · Throat letters (huruf halqiyyah) · Sixth bab — فَعُلَ يَفْعُلُ · Bab if'al · Bab taf'il · Bab mufa'alah · Bab tafa''ul / tafa'ul · Bab ifti'al / infi'al / istif'al · Bab if'ilal / if'ilal (long) · Bab if'i'al · Naht (blending)
+- **Verb patterns (abwab)** (17): Bab (verb pattern) · Abwab al-Sarf (the book) · The six bare thulathi patterns · Throat letters (huruf halqiyyah) · Sixth bab — فَعُلَ يَفْعُلُ · Bab if'al · Bab taf'il · Bab mufa'alah · Bab tafa''ul / tafa'ul · Bab ifti'al / infi'al / istif'al · Bab if'ilal / if'ilal (long) · Bab if'i'al · Pattern if'iwwal (twelfth) · Quadriliteral (bare / augmented) · Pattern dahraja (fa'lala) · Pattern tadahruj (tafa'lul) · Naht (blending)
 - **Rules** (14): Rule of the noun of place · Rule for making the command · Hamzat al-wasl (connecting hamzah) · Hamzat al-qat' (cutting hamzah) · Present prefixes (أَتَيْنَ) · Dammah on the present prefix (rule) · I'rab nun / pronoun nun · Alif after the plural waw · Lam (jussive) / lan (subjunctive) · Idgham (assimilation) · Fakk al-idgham (undoing assimilation) · Meeting of two silent letters · Long-vowel letters (huruf al-madd) · Siyaq wa sibaq (context)
 
 ---
@@ -773,21 +773,61 @@
 
 **Taught:** Day 22 · **Related:** Bab if'ilal / if'ilal (long)
 
-### 75. Naht (blending)
+### 75. Pattern if'iwwal (twelfth)
+
+*باب اِفعِوّال (دوازدہم) · baab-e-if'iwwaal*
+
+**Meaning:** The twelfth augmented triliteral pattern: ifʿawwala yafʿawwilu ifʿiwwālan — a doubled waw after the second radical, kept in the verbal noun. "Dawazdahum — fathah on the dal."
+
+**Example:** al-ijliwwādh — to walk fast: اِجْلَوَّذَ يَجْلَوِّذُ اِجْلِوَّاذًا فَهُوَ مُجْلَوِّذٌ.
+
+**Taught:** Day 23 · **Related:** Bab if'i'al, Quadriliteral (bare / augmented)
+
+### 76. Quadriliteral (bare / augmented)
+
+*رباعی (مجرد / مزید فیہ) · rubaa'i*
+
+**Meaning:** A word with four root letters (fa', 'ayn and two lams: faʿlala). The bare quadriliteral has one well-known pattern, the augmented three.
+
+**Example:** Bare: دَحْرَجَ (faʿlala) · augmented pattern 1: تَدَحْرَجَ (tafaʿlala).
+
+**Taught:** Day 23 · **Related:** Pattern dahraja (fa'lala), Pattern tadahruj (tafa'lul), The six bare thulathi patterns
+
+### 77. Pattern dahraja (fa'lala)
+
+*باب دَحْرَجَہ (فَعْلَلَہ) · baab-e-dahraja*
+
+**Meaning:** The only well-known bare quadriliteral pattern: faʿlala yufaʿlilu faʿlalatan — transitive. Four letters in the past, so the present prefix takes dammah; imperative dahrij (no connecting hamzah).
+
+**Example:** ad-daḥraja — to roll (something): دَحْرَجَ يُدَحْرِجُ دَحْرَجَةً فَهُوَ مُدَحْرِجٌ — like rolling a stone off a mountain.
+
+**Taught:** Day 23 · **Related:** Quadriliteral (bare / augmented), Pattern tadahruj (tafa'lul), Dammah on the present prefix (rule), Naht (blending)
+
+### 78. Pattern tadahruj (tafa'lul)
+
+*باب تَدَحْرُج (تَفَعْلُل) · baab-e-tadahruj*
+
+**Meaning:** The first augmented quadriliteral pattern: tafaʿlala yatafaʿlalu tafaʿlulan — intransitive. daḥraja is transitive (rolled the stone), tadaḥraja intransitive (the stone rolled).
+
+**Example:** at-tadaḥruj — to roll (by itself): تَدَحْرَجَ يَتَدَحْرَجُ تَدَحْرُجًا فَهُوَ مُتَدَحْرِجٌ · passive command: لِتُتَدَحْرَجْ (two ta's).
+
+**Taught:** Day 23 · **Related:** Quadriliteral (bare / augmented), Pattern dahraja (fa'lala)
+
+### 79. Naht (blending)
 
 *نَحْت · naht*
 
 **Meaning:** "Carving" — making one form out of a long phrase.
 
-**Example:** كَبَّرَ (Allahu akbar), سَبَّحَ (Subhanallah), هَلَّلَ (La ilaha illallah) · حَوْقَلَ، اِسْتَرْجَعَ.
+**Example:** كَبَّرَ (Allahu akbar), سَبَّحَ (Subhanallah), هَلَّلَ (La ilaha illallah) · from pattern dahraja: بَسْمَلَ (said Bismillahir-Rahmanir-Rahim), حَوْقَلَ (said La hawla wa la quwwata illa billah) — "like sharpening a pencil".
 
-**Taught:** Day 17 · **Related:** Bab taf'il
+**Taught:** Day 17, Day 23 · **Related:** Bab taf'il, Pattern dahraja (fa'lala)
 
 ---
 
 ## Rules
 
-### 76. Rule of the noun of place
+### 80. Rule of the noun of place
 
 *ظرف کا قانون · zarf ka qaanoon*
 
@@ -797,7 +837,7 @@
 
 **Taught:** Day 12, Day 13, Day 19 · **Related:** Ism zarf (noun of time and place), Naqis (defective), Mithal (weak first letter)
 
-### 77. Rule for making the command
+### 81. Rule for making the command
 
 *امر بنانے کا قانون · amr banaane ka qaanoon*
 
@@ -807,7 +847,7 @@
 
 **Taught:** Day 14 · **Related:** Hamzat al-wasl (connecting hamzah), I'rab nun / pronoun nun, Command to the addressee
 
-### 78. Hamzat al-wasl (connecting hamzah)
+### 82. Hamzat al-wasl (connecting hamzah)
 
 *ہمزۂ وصل · hamza-e-wasl*
 
@@ -817,7 +857,7 @@
 
 **Taught:** Day 14, Day 16 · **Related:** Hamzat al-qat' (cutting hamzah), Rule for making the command
 
-### 79. Hamzat al-qat' (cutting hamzah)
+### 83. Hamzat al-qat' (cutting hamzah)
 
 *ہمزۂ قطعی · hamza-e-qat'i*
 
@@ -827,7 +867,7 @@
 
 **Taught:** Day 16 · **Related:** Hamzat al-wasl (connecting hamzah), Bab if'al
 
-### 80. Present prefixes (أَتَيْنَ)
+### 84. Present prefixes (أَتَيْنَ)
 
 *علاماتِ مضارع (أَتَيْنَ) · alaamaat-e-muzaari'*
 
@@ -837,17 +877,17 @@
 
 **Taught:** Day 14, Day 16 · **Related:** Dammah on the present prefix (rule), Mudari' (present-future)
 
-### 81. Dammah on the present prefix (rule)
+### 85. Dammah on the present prefix (rule)
 
 *علامتِ مضارع پر پیش (ضابطہ) · alaamat-e-muzaari' par pesh*
 
 **Meaning:** If the first past form has 4 letters, the present prefix takes dammah — throughout the bab (a doubled letter counts as two).
 
-**Example:** أَكْرَمَ ← يُكْرِمُ · كَرَّمَ (4 letters) ← يُكَرِّمُ · قَاتَلَ ← يُقَاتِلُ.
+**Example:** أَكْرَمَ ← يُكْرِمُ · كَرَّمَ (4 letters) ← يُكَرِّمُ · قَاتَلَ ← يُقَاتِلُ · دَحْرَجَ ← يُدَحْرِجُ — four patterns: if'al, taf'il, mufa'alah, fa'lalah.
 
-**Taught:** Day 15, Day 16 · **Related:** Present prefixes (أَتَيْنَ), Bab if'al
+**Taught:** Day 15, Day 16, Day 23 · **Related:** Present prefixes (أَتَيْنَ), Bab if'al, Pattern dahraja (fa'lala)
 
-### 82. I'rab nun / pronoun nun
+### 86. I'rab nun / pronoun nun
 
 *نونِ اعرابی / نونِ ضمیر · noon-e-i'raabi / noon-e-zameer*
 
@@ -857,7 +897,7 @@
 
 **Taught:** Day 7, Day 14, Day 22 · **Related:** Emphatic negation with lan, Lam (jussive) / lan (subjunctive), Rule for making the command
 
-### 83. Alif after the plural waw
+### 87. Alif after the plural waw
 
 *واوِ جمع کے بعد الف · waaw-e-jama ke baad alif*
 
@@ -867,7 +907,7 @@
 
 **Taught:** Day 7, Day 14 · **Related:** Emphatic negation with lan, I'rab nun / pronoun nun
 
-### 84. Lam (jussive) / lan (subjunctive)
+### 88. Lam (jussive) / lan (subjunctive)
 
 *لَمْ (جازم) / لَنْ (ناصب) · lam / lan*
 
@@ -877,7 +917,7 @@
 
 **Taught:** Day 5, Day 7 · **Related:** Fi'l al-jahd (past negation), Emphatic negation with lan, I'rab nun / pronoun nun
 
-### 85. Idgham (assimilation)
+### 89. Idgham (assimilation)
 
 *اِدْغام · idghaam*
 
@@ -887,7 +927,7 @@
 
 **Taught:** Day 15, Day 20 · **Related:** Fakk al-idgham (undoing assimilation), Muda'af (doubled)
 
-### 86. Fakk al-idgham (undoing assimilation)
+### 90. Fakk al-idgham (undoing assimilation)
 
 *فکِّ ادغام · fakk-e-idghaam*
 
@@ -897,7 +937,7 @@
 
 **Taught:** Day 20, Day 21, Day 22 · **Related:** Idgham (assimilation), Bab if'ilal / if'ilal (long)
 
-### 87. Meeting of two silent letters
+### 91. Meeting of two silent letters
 
 *اجتماعِ ساکنین · ijtimaa'-e-saakinain*
 
@@ -907,7 +947,7 @@
 
 **Taught:** Day 21 · **Related:** Long-vowel letters (huruf al-madd), Idgham (assimilation)
 
-### 88. Long-vowel letters (huruf al-madd)
+### 92. Long-vowel letters (huruf al-madd)
 
 *حروفِ مدہ · huroof-e-madda*
 
@@ -917,7 +957,7 @@
 
 **Taught:** Day 21 · **Related:** Meeting of two silent letters, Weak letters (huruf al-'illah)
 
-### 89. Siyaq wa sibaq (context)
+### 93. Siyaq wa sibaq (context)
 
 *سیاق و سباق · siyaaq-o-sibaaq*
 

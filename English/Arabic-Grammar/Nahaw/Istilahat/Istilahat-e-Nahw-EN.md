@@ -1,8 +1,8 @@
 # Glossary of Nahw (Syntax) Terms — Nahw-e-Mir
 
-**Teacher:** Maulana Muhammad Yaqoob (hafizahullah) · **Compiled by:** Muhammad Khalid Khan · **Source:** Daura-e-Funoon lessons, Day 1–22
+**Teacher:** Maulana Muhammad Yaqoob (hafizahullah) · **Compiled by:** Muhammad Khalid Khan · **Source:** Daura-e-Funoon lessons, Day 1–23
 
-> 93 terms in 6 sections. Each term has: a simple meaning, the Ustaz's example, the day it was taught, and related terms. The same list is searchable in the Nisf-ul-Ilm app (page "Istilahat — Lughat"); new terms are added with every lesson.
+> 98 terms in 6 sections. Each term has: a simple meaning, the Ustaz's example, the day it was taught, and related terms. The same list is searchable in the Nisf-ul-Ilm app (page "Istilahat — Lughat"); new terms are added with every lesson.
 
 ## Contents
 
@@ -11,7 +11,7 @@
 - **Recognising noun, verb, particle** (13): Signs of the noun (11) · Signs of the verb (8) · Recognising the particle · Ma'rifah / nakirah (definite / indefinite) · The seven kinds of definite · Five kinds of names · Masculine / feminine (signs of the feminine) · Real / verbal feminine · Singular / dual / plural · Broken / sound plural · Plural of paucity / abundance · Al of genus / of all-inclusiveness · Diminutive / relative adjective
 - **Declinable and indeclinable** (23): Mu'rab (declinable) · Mabni (indeclinable) · 'Amil / ma'mul (governor / governed) · I'rab / place of i'rab · Six indeclinables and two declinables in Arabic · Originally indeclinable (mabni al-asl) · Mutamakkin / non-mutamakkin noun · The 8 kinds of non-mutamakkin · Damir (pronoun) · The five kinds of pronouns · Bariz / mustatir (visible / hidden) · Nun al-wiqayah (protective nun) · Damir al-fasl (separating pronoun) · Demonstratives · Relative noun / silah / 'a'id · Ma / man · The four states of ayyun / ayyatun · Dhu of Tayyi' / relative al · Verbal nouns (asma' al-af'al) · Sound-nouns (asma' al-aswat) · Adverbs (asma' al-zuruf) · Kinayat (كَمْ، كَذَا، كَيْتَ وَذَيْتَ) · Vowelling a silent letter — kasrah by default
 - **Kinds of i'rab** (15): The 16 kinds of mutamakkin noun · I'rab by vowel / by letter · visible / implied · Singular fully-declinable sound noun (1st kind) · Treated as sound (2nd kind) · Diptote (5th kind) · 'Adl (deviation) · The six nouns (6th kind) · Dual · kila/kilta · ithnan (7–9) · Sound masc. plural · ulu · 'ishrun (10–12) · Maqsur noun · with 1st-person ya' (13–14) · Manqus noun · muslimiyya (15–16) · The four kinds of present-tense i'rab · Mu'tall (Nahw) = naqis (Sarf) · Nawasib / jawazim · Why the weak letter drops
-- **Governors ('awamil)** (11): Governors of i'rab: verbal / abstract · Prepositions (17) · Zarf mustaqarr / muta'allaq · Maf'ul fih (adverbial object) · Particles resembling the verb (6) · Ma and la resembling laysa · La of absolute negation — four states · Difference between inna and anna · Governing of the active participle (support) · Condition and apodosis · fa' on the apodosis · Sharh Mi'at 'Amil
+- **Governors ('awamil)** (16): Governors of i'rab: verbal / abstract · Prepositions (17) · Zarf mustaqarr / muta'allaq · Maf'ul fih (adverbial object) · Particles resembling the verb (6) · Ma and la resembling laysa · La of absolute negation — four states · Vocative particles (five) · Munada — four states · Like-annexed (mushabah bil-mudaf) · Four opposites of mufrad · Accusative by position (mahallan mansub) · Difference between inna and anna · Governing of the active participle (support) · Condition and apodosis · fa' on the apodosis · Sharh Mi'at 'Amil
 
 ---
 
@@ -923,11 +923,61 @@
 
 **Meaning:** Annexed: noun nasb, predicate raf' · single indefinite: fixed on fathah · definite: repetition required, la cancelled, noun raf' · single indefinite repeated: five readings allowed.
 
-**Example:** لَا غُلَامَ رَجُلٍ ظَرِيْفٌ فِي الدَّارِ · لَا رَجُلَ فِي الدَّارِ · لَا زَيْدٌ عِنْدِيْ وَلَا عَمْرٌو · لَا حَوْلَ وَلَا قُوَّةَ اِلَّا بِاللّٰهِ (five readings).
+**Example:** لَا غُلَامَ رَجُلٍ ظَرِيْفٌ فِي الدَّارِ · لَا رَجُلَ فِي الدَّارِ · لَا زَيْدٌ عِنْدِيْ وَلَا عَمْرٌو · five readings: لَا حَوْلَ وَلَا قُوَّةَ · لَا حَوْلَ وَلَا قُوَّةٌ · لَا حَوْلَ وَلَا قُوَّةً · لَا حَوْلٌ وَلَا قُوَّةَ · لَا حَوْلٌ وَلَا قُوَّةٌ اِلَّا بِاللّٰهِ (reasons and tarkib: Day 24).
 
-**Taught:** Day 22 · **Related:** Ma and la resembling laysa, Particles resembling the verb (6)
+**Taught:** Day 22, Day 23 · **Related:** Ma and la resembling laysa, Particles resembling the verb (6), Vocative particles (five)
 
-### 90. Difference between inna and anna
+### 90. Vocative particles (five)
+
+*حروفِ ندا (پانچ) · huroof-e-nida*
+
+**Meaning:** The fifth (last) kind of particles that put a noun in nasb: yā, ayā, hayā, ay and hamzah with fathah. "Ay and hamzah are for the near, ayā and hayā for the far, and yā for both."
+
+**Example:** يَا عَبْدَ اللّٰهِ · اَزَيْدُ (near) · اَيَا زَيْدُ (far). Tarkib: yā is a vocative particle standing for اَدْعُوْ.
+
+**Taught:** Day 23 · **Related:** Munada — four states, La of absolute negation — four states
+
+### 91. Munada — four states
+
+*منادیٰ کی چار حالتیں · munaada ki chaar haalatein*
+
+**Meaning:** Munada = the one called. Nasb in three states: annexed, like-annexed, unspecified indefinite; built on dammah in one: single definite (on the sign of raf').
+
+**Example:** يَا عَبْدَ اللّٰهِ · يَا طَالِعًا جَبَلًا · يَا رَجُلًا خُذْ بِيَدِيْ (said by a blind man) · يَا زَيْدُ، يَا زَيْدَانِ، يَا مُسْلِمُوْنَ.
+
+**Taught:** Day 23 · **Related:** Vocative particles (five), Like-annexed (mushabah bil-mudaf), Four opposites of mufrad, Accusative by position (mahallan mansub)
+
+### 92. Like-annexed (mushabah bil-mudaf)
+
+*مشابہ مضاف · mushaabeh-e-muzaaf*
+
+**Meaning:** "Just as the mudaf needs the mudaf ilayh, so until another noun is joined to it its meaning is not understood" — a mudaf ilayh is not needed, another noun is.
+
+**Example:** يَا طَالِعًا — O climber (of what?) · يَا طَالِعًا جَبَلًا — O you climbing a mountain.
+
+**Taught:** Day 23 · **Related:** Munada — four states
+
+### 93. Four opposites of mufrad
+
+*مفرد کے چار مقابل · mufrad ke chaar muqaabil*
+
+**Meaning:** Mufrad is used against four things: compound, dual and plural, annexed and like-annexed, and sentence. In the munada "single" means not annexed or like-annexed — dual and plural are allowed.
+
+**Example:** يَا زَيْدُ (single) · يَا زَيْدَانِ (dual) · يَا مُسْلِمُوْنَ (plural) — all "single definite", built on dammah.
+
+**Taught:** Day 23 · **Related:** Munada — four states, Mufrad (single word = kalimah)
+
+### 94. Accusative by position (mahallan mansub)
+
+*محلاً منصوب · mahallan mansoob*
+
+**Meaning:** No nasb shows on the word, but its place in the sentence is nasb. "Had it not been on the sign of raf', it would be mansub — so we say mahallan mansub."
+
+**Example:** يَا زَيْدُ — Zaydu is built on dammah, object of اَدْعُوْ, mansub by position.
+
+**Taught:** Day 23 · **Related:** Munada — four states, I'rab / place of i'rab
+
+### 95. Difference between inna and anna
 
 *اِنَّ اور اَنَّ کا فرق · inna aur anna*
 
@@ -937,7 +987,7 @@
 
 **Taught:** Day 22 · **Related:** Particles resembling the verb (6)
 
-### 91. Governing of the active participle (support)
+### 96. Governing of the active participle (support)
 
 *اسمِ فاعل کا عمل (اعتماد) · ism-e-faa'il ka amal*
 
@@ -947,7 +997,7 @@
 
 **Taught:** Day 13 · **Related:** Governors of i'rab: verbal / abstract
 
-### 92. Condition and apodosis · fa' on the apodosis
+### 97. Condition and apodosis · fa' on the apodosis
 
 *شرط و جزا · جزا پر فا · shart-o-jazaa*
 
@@ -957,7 +1007,7 @@
 
 **Taught:** Day 12, Day 19 · **Related:** Ma / man, Why the weak letter drops
 
-### 93. Sharh Mi'at 'Amil
+### 98. Sharh Mi'at 'Amil
 
 *شرحِ مائۃ عامل · sharh-e-mi'ata aamil*
 
