@@ -1176,9 +1176,9 @@
 
 *عادِلہ / عائِلہ / ناقِصہ · aadila / aaila / naaqisa*
 
-**Meaning:** If the shares add up to the makhraj: 'adilah ("'adl" = equal); more: 'a'ilah ('awl); less: naqisah (radd).
+**Meaning:** The Ustaz: "A masla with neither 'awl nor radd is 'adilah" ("'adl" = equal). Whether the fixed shares exactly fill the makhraj or the remainder goes to a residuary ('asabah), both are 'adilah. Shares exceeding the makhraj: 'a'ilah ('awl); falling short with no residuary: naqisah (radd).
 
-**Example:** Masla 12: shares 3 + 4 + 5 = 12 → 'adilah, nothing further needed.
+**Example:** Masla 12: shares 3 + 4 + 5 = 12 → 'adilah · mother and full brother: masla 3, mother 1, the rest 2 to the brother (residuary); 1 + 2 = 3 → 'adilah · husband and 2 full sisters: 3 + 4 = 7 → 'a'ilah · 2 daughters: 2 (of 3) → radd.
 
 **Taught:** Day 18, Day 19 · **Related:** 'Awl (proportional increase), Radd (return)
 
