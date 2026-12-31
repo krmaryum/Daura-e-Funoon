@@ -34,6 +34,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 20 | Mudari ke aerab: 4 aqsam (sahih, mutal wawi/yai, mutal alifi, noon-e-aerabi), 14 seeghon ki taqseem, nawasib aur jawazim, yarda ki taleel, aam ghaltiyan, ghair munsarif ke qawaid, Surah Naba ijra | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day20-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day20-Flashcards.html) |
 | Day 21 | Huroof-e-amila: jarra 17, mushabbah bil-fe'l 6, ma/la mushabbah bi-laisa; alam tara ki taleel, arina amr; mudari ki 4 aqsam ka ijra | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day21-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day21-Flashcards.html) |
 | Day 22 | La-e-nafi-e-jins ki 4 halatein, la haula ki 5 wajhein; inna aur anna ka farq, 10 maqam jahan inna maksoor; Baqara se mudari aur huroof-e-jarra ka ijra; tarjama | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day22-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day22-Flashcards.html) |
+| Day 23 | Huroof-e-nida (5), munada ki 4 halatein, mushabbah muzaf, mufrad 4 cheezon ke muqabil; la-e-nafi-e-jins aur nida ki tarkeebein | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Nahaw/Nahaw-Day23-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Nahaw/Nahaw-Day23-Flashcards.html) |
 
 ## How it works
 
@@ -46,12 +47,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day23-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day24-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Nahaw-Day23-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Nahaw-Day24-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---

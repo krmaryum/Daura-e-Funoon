@@ -34,6 +34,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 20 | Reciting from the start, full tables of iktasaba/inṣarafa/istakhraja, pattern 9 ifʿilāl, three ways in the jussive, muḥmarrun as agent and patient | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day20-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day20-EN-Flashcards.html) |
 | Day 21 | Pattern 10 ifʿīlāl (iḥmīrār), one form in the full table, fatḥa or kasra in past/imperfect, meeting of two silent letters | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day21-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day21-EN-Flashcards.html) |
 | Day 22 | Reciting the paradigms; chapter 10 with a clear alif, kasra/fatḥa when assimilation breaks, the nūn with lam; chapter 11 ifʿīʿāl (iḥdīdāb, ikhshīshān); daily revision; the importance of Sarf; exam 9–14 January | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day22-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day22-EN-Flashcards.html) |
+| Day 23 | Reciting the tables; a printing error in pattern 4; pattern 12 ifʿiwwāl; bare quadriliteral daḥraja and augmented tadaḥruj; atayna and the four patterns with ḍamma; naḥt: basmala, ḥawqala | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Sarf/Sarf-Day23-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Sarf/Sarf-Day23-EN-Flashcards.html) |
 
 ## How it works
 
@@ -42,7 +43,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day23-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Sarf-Day24-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---

@@ -34,6 +34,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 20 | Four kinds of imperfect case marks, the 14 forms, subjunctive and jussive particles, derivation of yarḍā, common reading mistakes, diptote rules, Sūrat al-Nabaʾ analysis | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day20-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day20-EN-Flashcards.html) |
 | Day 21 | Governing particles: 17 prepositions, 6 like-verb particles, mā/lā like laysa; derivation of a-lam tara, arinā as a command; analysis of the four kinds of imperfect | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day21-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day21-EN-Flashcards.html) |
 | Day 22 | Four cases of lā of generic negation, five readings of lā ḥawla; inna vs anna, ten places where inna takes kasra; practice from al-Baqara: present tense and prepositions; translation | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day22-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day22-EN-Flashcards.html) |
+| Day 23 | The five vocative particles, four cases of the munādā, like-iḍāfa, mufrad against four things; parsing lā of generic negation and the vocative | English + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/English/Quizzes/Nahaw/Nahaw-Day23-EN-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/English/Quizzes/Nahaw/Nahaw-Day23-EN-Flashcards.html) |
 
 ## How it works
 
@@ -42,7 +43,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day23-EN-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Nahaw-Day24-EN-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ---

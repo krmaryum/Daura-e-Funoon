@@ -34,6 +34,7 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 | Day 20 | Tamathul, tadakhul, tawafuq, tabayun; wafq ka naam; Siraji ka kam karne ka tareeqa | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day20-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day20-Flashcards.html) |
 | Day 21 | Tasheeh ka aaghaz: adad-e-ruoos aur siham, pehle teen qawaneen (istiqamat, muwafaqat, mubayanat), likhne ka tareeqa, nau masail | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day21-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day21-Flashcards.html) |
 | Day 22 | Ek se zyada jagah kasr: agle chaar qawaneen (ru'oos aur ru'oos) — tamasul, tadakhul, tawafuq, tabayun; paanch masail; li-juz'il-wafq izafat-e-bayani; bab ut-tasheeh ki ibarat | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day22-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day22-Flashcards.html) |
+| Day 23 | Tasheeh ke saat qawaneen ka i'aada; siham o ru'oos mein tadakhul bhi tawafuq ki tarah; adad-e-ru'oos; kai jagah kasr: do kaam; har fard ka hissa; chaar masail | Urdu + Arabic | [▶️ Open quiz](https://krmaryum.github.io/Daura-e-Funoon/Quizzes/Wirasat/Wirasat-Day23-Flashcards.html) | [View file](https://github.com/krmaryum/Daura-e-Funoon/blob/main/Quizzes/Wirasat/Wirasat-Day23-Flashcards.html) |
 
 ## How it works
 
@@ -46,12 +47,12 @@ Click **Open quiz** to use it in your browser (no download needed). It works on 
 
 ## Adding a new quiz
 
-1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day23-Flashcards.html`.
+1. Put the `.html` file in this folder. Use a name **without spaces**, e.g. `Wirasat-Day24-Flashcards.html`.
 2. Commit and push. This table and the online page update **automatically** in about a minute.
 
 ### Naya quiz kaise daalein
 
-1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Wirasat-Day23-Flashcards.html`.
+1. `.html` file is folder mein rakhein; naam mein **space na ho**, maslan `Wirasat-Day24-Flashcards.html`.
 2. `git add -A` → `git commit -m "..."` → `git push`. Table aur online page **khud** update ho jayenge.
 
 ---
