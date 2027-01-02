@@ -300,4 +300,4 @@
 | نہیں (نمبر 8) | نہی | |
 | و (مجموعہ) | وای | |
 
-<div class="kk-md-footer" align="right">تیار کردہ: محمد خالد خان</div>
+<div class="kk-md-footer" align="right">تیار کردہ: مولانا محمد خالد خان</div>

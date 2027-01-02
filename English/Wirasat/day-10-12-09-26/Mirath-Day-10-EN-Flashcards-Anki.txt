@@ -1,7 +1,7 @@
 ﻿#separator:tab
 #html:false
 #notetype:Basic
-Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Prepared by: Maulana Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
 Attendance needed for the certificate?	80%.
 Two forms of certificate?	Online (instant verification) + original by post.
 Where to check attendance?	Student portal — contact the admin if there's a problem.

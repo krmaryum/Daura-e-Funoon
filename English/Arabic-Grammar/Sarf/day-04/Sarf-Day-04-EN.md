@@ -389,4 +389,4 @@ Past active, past passive and present active heard from beginners.
 | Ism maf'ul | اِسْمُ الْمَفْعُوْل | passive participle (one acted on) |
 | Tasghir | تَصْغِيْر | diminutive |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

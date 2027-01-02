@@ -741,4 +741,4 @@
 
 > [ریکارڈنگ یہاں ختم ہو جاتی ہے۔]
 
-<div class="kk-md-footer" align="right">تیار کردہ: محمد خالد خان</div>
+<div class="kk-md-footer" align="right">تیار کردہ: مولانا محمد خالد خان</div>

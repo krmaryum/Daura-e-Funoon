@@ -311,4 +311,4 @@
 | Ijrāʾ | إجراء | applied analysis of a text |
 | Īṣāl ath-thawāb | إيصال الثواب | gifting the reward of good deeds |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

@@ -1,7 +1,7 @@
 ﻿#separator:tab
 #html:false
 #notetype:Basic
-Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Prepared by: Maulana Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
 Daughter, mother, both grandmothers, mother's grandmother, father's grandmother?	6 → radd 4: daughter 3, mother 1; all grandmothers excluded by the mother.
 Who is umm al-jadd?	The grandfather's mother — great-grandmother.
 Father and great-grandmother (umm al-jadd)?	Father takes all — she is excluded by her link, the father.

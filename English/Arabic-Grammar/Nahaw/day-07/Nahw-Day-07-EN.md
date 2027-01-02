@@ -336,4 +336,4 @@ Page 15 of the teacher's file is today's lesson. In English:
 | Mawṣūf / ṣifa | مَوْصُوْف / صِفَة | qualified noun / adjective |
 | Ḍamīr marfū' muttaṣil | ضَمِيْر مَرْفُوْع مُتَّصِل | attached nominative pronoun |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

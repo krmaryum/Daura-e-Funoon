@@ -517,4 +517,4 @@ An example: 7 and 9. Take the smaller from the larger — **Student:** 2. — 7 
 | 4 & 10: "zero" | **half** | |
 | "25 and 9, 18 · 35" | **35 and 45** | example |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

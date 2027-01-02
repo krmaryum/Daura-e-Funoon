@@ -330,4 +330,4 @@ Now the son has full possession. After that the father may bring his things back
 | Hibah | هِبَة | gift |
 | Maf'ul mutlaq | مَفْعُوْلٌ مُطْلَق | absolute object (grammar) |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

@@ -405,4 +405,4 @@ Attendance: «A message appears for a minute — enter your **registered WhatsAp
 | Nun i'rabi | نُوْن إِعْرَابِي | the inflectional nun |
 | Mithal ya'i | مِثَال يَائِي | ya' at the fa' |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

@@ -41,7 +41,7 @@ https://krmaryum.github.io/Daura-e-Funoon/App-Nisf-ul-Ilm/engine/test.html
 
 Yeh taleemi jawab hai, fatwa nahi — amal se pehle mufti sahib se tasdeeq karein.
 © 2026 Nisf-ul-Ilm — Muhammad Khalid Khan · Raye: nisfulilm.app [at] gmail.com
-Tayyar kardah: Muhammad Khalid Khan · ZIP banayi: {d}
+Tayyar kardah: Maulana Muhammad Khalid Khan · ZIP banayi: {d}
 """
 
 with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED) as z:

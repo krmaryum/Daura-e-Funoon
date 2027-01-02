@@ -390,4 +390,4 @@ They are in order; the aim is that all are fulfilled. If you first divide among 
 | Bayt al-Mal | بَيْتُ الْمَال | public treasury |
 | Thuluth / thuluthan | ثُلُث / ثُلُثَان | 1/3 / 2/3 |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

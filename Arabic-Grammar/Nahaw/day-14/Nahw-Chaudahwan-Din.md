@@ -263,4 +263,4 @@
 | کم (کم کتاب کا) | كُمْ (حرفِ خطاب) | |
 | کثرت نسبتی | تفضیل | |
 
-<div class="kk-md-footer" align="right">تیار کردہ: محمد خالد خان</div>
+<div class="kk-md-footer" align="right">تیار کردہ: مولانا محمد خالد خان</div>

@@ -1,7 +1,7 @@
 ﻿#separator:tab
 #html:false
 #notetype:Basic
-Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Prepared by: Maulana Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
 How often should a lesson be revised?	At least 3 times — Sunnah; the Prophet ﷺ repeated a point three times.
 Kind 13?	The maqṣūr noun — ending in alif maqṣūra: مُوْسٰی، عِیْسٰی، یَحْیٰی.
 Kind 14?	A non-sound-masculine-plural noun annexed to the 'my'-yā — غُلَامِیْ.

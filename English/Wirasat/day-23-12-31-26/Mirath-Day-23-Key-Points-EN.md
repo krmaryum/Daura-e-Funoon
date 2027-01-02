@@ -66,4 +66,4 @@ Example: 10 : 7 · 7 : 4 · 5 : 3 → 10, 7, 5 → (5 and 10 *tadākhul*) 10 →
 - The Sirājī text says **the same things** — nothing new.
 - Exam leave: message an admin with **student number, name, roll number** and the **days**.
 
-<div class="kk-md-footer" align="left">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="left">Prepared by: Maulana Muhammad Khalid Khan</div>

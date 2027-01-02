@@ -353,4 +353,4 @@ The command: <span class="ar">اِحْمَرَّ، اِحْمَرِّ، اِحْ
 | لم تحمری | **لَمْ تَحْمَرِّيْ** |
 | محمر (original, active / passive) | **مُحْمَرِرٌ** · **مُحْمَرَرٌ** |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

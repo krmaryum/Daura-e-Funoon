@@ -1,7 +1,7 @@
 ﻿#separator:tab
 #html:false
 #notetype:Basic
-Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Prepared by: Maulana Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
 How many kinds of governors of case?	Two: verbal (lafẓī) and abstract (maʿnawī).
 Kinds of verbal governors?	Three: particles, verbs, nouns — in three chapters.
 What is Chapter 1 about?	Governing particles — it has two sections.

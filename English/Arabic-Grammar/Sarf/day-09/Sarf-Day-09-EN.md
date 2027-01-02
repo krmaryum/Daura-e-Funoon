@@ -211,4 +211,4 @@
 | Ṣarf ṣaghīr / kabīr | صَرْف صَغِيْر / كَبِيْر | short / full conjugation |
 | 'Ilm nāfi' | عِلْم نَافِع | beneficial knowledge |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

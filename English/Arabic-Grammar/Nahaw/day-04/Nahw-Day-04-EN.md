@@ -238,4 +238,4 @@ The Persian texts of amr, nahy, istifham and tarajji were then read; the next te
 | Af'al at-ta'ajjub | أَفْعَالُ التَّعَجُّب | verbs of wonder |
 | Af'al al-madh wa adh-dhamm | أَفْعَالُ الْمَدْحِ وَالذَّمّ | verbs of praise and blame (نِعْمَ / بِئْسَ) |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

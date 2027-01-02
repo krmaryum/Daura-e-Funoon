@@ -337,4 +337,4 @@ And the proper kind is allowed: the first silent letter is long and the second i
 | فارون · خویصہ | **فَارٌّ** · **خُوَيْصَّةٌ** |
 | جامعہ شفیہ | 🤖 **Jamia Ashrafiyya** (Lahore) |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

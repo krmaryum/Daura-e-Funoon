@@ -522,4 +522,4 @@ Remember: any name that ends in a round tā is always a diptote — <span class=
 | ابوا · لابتی احکاب | **اَبْوَابًا** · **لّٰبِثِيْنَ فِيْهَآ اَحْقَابًا** |
 | ہمادان | **hama-dān** (all-knowing) |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

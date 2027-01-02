@@ -288,4 +288,4 @@ Example: **«ضَرَبَ زَيْدٌ»** — Zaid hit.
 | Hukm | حُكْم | judgement |
 | Lafzan / taqdiran | لَفْظًا / تَقْدِيْرًا | stated / implied |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

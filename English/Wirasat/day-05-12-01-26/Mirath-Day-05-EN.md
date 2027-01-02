@@ -394,4 +394,4 @@
 | Wala' | وَلَاء | inheritance of emancipation |
 | Mutaakhkhirin | مُتَأَخِّرِيْن | later scholars |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

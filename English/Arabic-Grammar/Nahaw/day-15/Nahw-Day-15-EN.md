@@ -222,4 +222,4 @@ Task: broken or sound (masculine/feminine), paucity or abundance, triliteral or 
 | lahn | **laḥn** |
 | kandaqāʾī · al-jahra al-nayyira | **Kanz al-Daqāʾiq · al-Jawhara al-Nayyira** |
 
-<div class="kk-md-footer">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer">Prepared by: Maulana Muhammad Khalid Khan</div>

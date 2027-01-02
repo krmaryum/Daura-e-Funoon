@@ -70,4 +70,4 @@ Subtract the smaller from the larger, **from both sides in turn**, until the sam
 
 > ⚠️ These points were compiled from the lecture recording with the help of AI. If in doubt, check with the book and the teacher's recording. This is not a fatwa.
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

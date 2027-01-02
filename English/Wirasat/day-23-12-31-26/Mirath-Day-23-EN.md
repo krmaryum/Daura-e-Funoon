@@ -342,4 +342,4 @@
 | "48 × 7 = 560 / 570, say" | 🤖 **336** (placeholder in class) |
 | "666 … 5550, suppose" | 🤖 36 × 25 = **900**; with 18 → **900** |
 
-<div class="kk-md-footer" align="left">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="left">Prepared by: Maulana Muhammad Khalid Khan</div>

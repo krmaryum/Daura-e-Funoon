@@ -318,4 +318,4 @@ Yesterday the pronunciation of «sukhan» (speech) came up. Today:
 | Be-lam / ba-lam | بے لام / با لام | without lam / with lam |
 | Afsah | أَفْصَح | most eloquent |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

@@ -294,4 +294,4 @@ Nov 26, 2026
 | ویلڈ                                    | ویلڈ (valid / درست)                                                                                       |
 | سلف کے حوالے سے                         | صرف کے حوالے سے                                                                                           |
 
-<div class="kk-md-footer" align="right">تیار کردہ: محمد خالد خان</div>
+<div class="kk-md-footer" align="right">تیار کردہ: مولانا محمد خالد خان</div>

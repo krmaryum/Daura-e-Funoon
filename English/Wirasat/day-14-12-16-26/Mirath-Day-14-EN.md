@@ -358,4 +358,4 @@
 2. **Basis in the Qur'an — Sūrat al-Nisāʾ 4:11:** «وَوَرِثَهُ أَبَوَاهُ فَلِأُمِّهِ الثُّلُثُ» ("and his parents inherit from him, then for his mother is one-third"). The Companions understood this third to be of what the two parents inherit together. After the husband's or wife's share is taken out, the rest belongs to the parents, so the mother takes one-third of that rest.
 3. **The dissent of Ibn ʿAbbās (may Allah be pleased with them both):** he gave the mother one-third of the whole estate even here — e.g. husband + both parents (problem of 6): husband 3, mother 2, father 1. The majority of the Companions (ʿUmar, ʿUthmān, Zayd ibn Thābit, may Allah be pleased with them) held "one-third of the rest", and the Hanafi fatwa follows them.
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

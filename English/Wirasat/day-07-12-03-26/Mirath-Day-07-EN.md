@@ -309,4 +309,4 @@ The student: «If you explain **with examples like this** we understand quickly.
 | Mas'alah | مَسْأَلَة | the problem (number of parts the estate is divided into) |
 | Tashih | تَصْحِيْح | correcting the problem so shares divide evenly |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

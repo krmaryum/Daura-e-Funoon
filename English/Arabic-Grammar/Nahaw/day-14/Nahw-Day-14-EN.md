@@ -242,4 +242,4 @@
 | Mā mawṣūlah / mawṣūfah / maṣdariyyah | ما موصولة / موصوفة / مصدرية | relative / indefinite / verbal-noun *mā* |
 | Ḥarf al-khiṭāb | حرف الخطاب | particle of address |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

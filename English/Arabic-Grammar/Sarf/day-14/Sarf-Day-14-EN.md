@@ -418,4 +418,4 @@
 | Gumān kardan (Persian) | to think, suppose |
 | Shinīdan (Persian) | to hear |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

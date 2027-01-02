@@ -300,4 +300,4 @@
 | Tāʾ al-taʾnīth | تَاءُ التَّأْنِيْث | feminine marker -t |
 | Iʿrāb al-Qurʾān | إِعْرَابُ الْقُرْآن | grammatical analysis of the Qurʾān (reference work) |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

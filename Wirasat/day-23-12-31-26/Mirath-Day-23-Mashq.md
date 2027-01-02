@@ -112,4 +112,4 @@
 | D7 | ہر فرد کا حصہ کیسے نکالیں؟ |  |
 | D8 | عول ہو تو ضرب کس کو؟ |  |
 
-<div class="kk-md-footer" align="right">تیار کردہ: محمد خالد خان</div>
+<div class="kk-md-footer" align="right">تیار کردہ: مولانا محمد خالد خان</div>

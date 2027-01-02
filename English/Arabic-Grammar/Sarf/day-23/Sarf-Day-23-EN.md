@@ -349,4 +349,4 @@
 | *ḥar wālā bāb* | 🤖 probably the (*iḥmārra*) pattern (10) |
 | last answer under "Fayaz Uddin" | 🤖 the **teacher's** answer |
 
-<div class="kk-md-footer" align="left">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="left">Prepared by: Maulana Muhammad Khalid Khan</div>

@@ -221,4 +221,4 @@ So the **brothers' grandsons** come **after** both nephews: first the **full** b
 | Quwwat al-qarāba | قوة القرابة | strength of kinship |
 | Mutaḥādhiyāt | متحاذيات | equal in level |
 
-<div class="kk-md-footer">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer">Prepared by: Maulana Muhammad Khalid Khan</div>

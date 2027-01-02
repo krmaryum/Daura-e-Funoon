@@ -395,4 +395,4 @@
 | "mutawāfiqayn bi-l-arbaʿ" | **bi-r-rubʿ** | |
 | "it will not be an explanatory iḍāfa" (yesterday, Lesson 21) | **it is explanatory** | the teacher's revision today |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

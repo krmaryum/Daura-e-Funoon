@@ -412,4 +412,4 @@ Recite it to me **in one breath**:
 | Mudhakkar / mu'annath | مُذَكَّر / مُؤَنَّث | masculine / feminine |
 | Ta'lil | تَعْلِيْل | phonetic change (weak letters) |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

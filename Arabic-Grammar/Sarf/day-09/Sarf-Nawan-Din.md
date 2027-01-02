@@ -209,4 +209,4 @@
 | ظرف یا فعل، مفعول، استلا … | (شعر غیر واضح) | |
 | پول | Poll | |
 
-<div class="kk-md-footer" align="right">تیار کردہ: محمد خالد خان</div>
+<div class="kk-md-footer" align="right">تیار کردہ: مولانا محمد خالد خان</div>

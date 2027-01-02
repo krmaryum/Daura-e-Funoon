@@ -330,4 +330,4 @@
 | Ijāzah | إجازة | permission (to transmit/recite) |
 | Ḍarb | ضرب | multiplying (the whole problem) |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

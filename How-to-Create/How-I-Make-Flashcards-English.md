@@ -3,7 +3,7 @@ title: "How I Make My Lecture Notes & Flashcards"
 subtitle: "From a recorded lecture to shareable flashcards and quizzes — a step-by-step guide"
 ---
 
-**Prepared by:** محمد خالد خان (Muhammad Khalid Khan) · Daura-e-Funoon\
+**Prepared by:** مولانا محمد خالد خان (Maulana Muhammad Khalid Khan) · Daura-e-Funoon\
 **Live flashcards:** <https://krmaryum.github.io/Daura-e-Funoon/>
 
 > ⚠️ This guide and the files it describes are made with the help of AI (Claude). They may contain errors — always check against the book and the teacher's recording.
@@ -68,7 +68,7 @@ I am a student of the Daura-e-Funoon course (Sarf, Nahw, Ilm-ul-Mirath / Siraji)
    - If I attach an exercise / class-work page, solve it separately in the same file in a table, with the reason ("kyun") for every answer.
 
 2. HEADER OF EVERY FILE
-   - Prepared by: محمد خالد خان
+   - Prepared by: مولانا محمد خالد خان
    - Disclaimer: "This file is made with the help of AI, so it might have some errors or mistakes. Please check with the book and the teacher's recording."
    - The YouTube link of the lecture, if I give one.
 

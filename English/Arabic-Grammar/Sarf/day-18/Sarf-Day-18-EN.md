@@ -220,4 +220,4 @@
 | Ẓarf | ظرف | noun of place/time |
 | Ṣarf ṣaghīr / kabīr | صرف صغير / كبير | short / full conjugation table |
 
-<div class="kk-md-footer" align="left">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="left">Prepared by: Maulana Muhammad Khalid Khan</div>

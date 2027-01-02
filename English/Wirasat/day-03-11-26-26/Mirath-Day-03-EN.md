@@ -277,4 +277,4 @@ Debt of health first, then debt of illness; dayn Allah comes at the third step (
 | Fidyah | فِدْيَة | compensation for missed fasts |
 | Wajib / mustahabb / makruh / haram | وَاجِب / مُسْتَحَبّ / مَكْرُوْه / حَرَام | obligatory / recommended / disliked / forbidden |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

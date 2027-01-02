@@ -1,7 +1,7 @@
 ﻿#separator:tab
 #html:false
 #notetype:Basic
-Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Prepared by: Maulana Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
 How many rules of taṣḥīḥ?	7 — three between parts and heads (one fraction), four between heads and heads (several).
 When do the first three apply?	When a fraction falls on only one class of heirs.
 Names of the first three?	istiqāma · muwāfaqa · mubāyana

@@ -1,7 +1,7 @@
 ﻿#separator:tab
 #html:false
 #notetype:Basic
-Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Prepared by: Maulana Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
 Translate «جملہ اقسامِ اسم و فعل از ہفت قسم بیرون نیست»?	All kinds of noun and verb are not outside seven kinds.
 Persian: jumla / haft / birun / nist?	jumla = all; haft = seven; birun = outside; nist = is not.
 Names of the seven kinds?	Sahih, mahmuz, mudaaf, mithal, ajwaf, naqis, lafif.

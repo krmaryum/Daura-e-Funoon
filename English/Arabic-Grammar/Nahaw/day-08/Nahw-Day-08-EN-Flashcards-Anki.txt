@@ -1,7 +1,7 @@
 ﻿#separator:tab
 #html:false
 #notetype:Basic
-Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Prepared by: Maulana Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
 How many kinds of ism ghayr mutamakkin?	8 — all mabni.
 The 8 kinds in order?	Pronouns, demonstratives, relatives, verbal nouns, sound nouns, adverbs, allusive nouns, murakkab bina'i.
 First kind?	Mudmarat (pronouns).

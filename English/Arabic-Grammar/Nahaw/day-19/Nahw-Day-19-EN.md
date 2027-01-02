@@ -349,4 +349,4 @@
 | Waqf | وقف | pause |
 | Kullī / aktharī | کلی / اکثری | universal / mostly |
 
-<div class="kk-md-footer" align="left">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="left">Prepared by: Maulana Muhammad Khalid Khan</div>

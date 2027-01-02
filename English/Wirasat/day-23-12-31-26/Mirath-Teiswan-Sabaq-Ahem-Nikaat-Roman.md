@@ -66,4 +66,4 @@ Misaal: 10 : 7 · 7 : 4 · 5 : 3 → 10, 7, 5 → (5 aur 10 tadakhul) 10 → (10
 - Siraji ki ibarat mein **yahi baatein** hain — koi nayi cheez nahi.
 - Imtihan ki rukhsat: admin ko **talib-e-ilm number, naam, roll number** aur **din** likh kar bhejein.
 
-<div class="kk-md-footer" align="left">Tayyar karda: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="left">Tayyar karda: Maulana Muhammad Khalid Khan</div>

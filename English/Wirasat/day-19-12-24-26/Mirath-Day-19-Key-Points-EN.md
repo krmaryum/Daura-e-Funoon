@@ -155,4 +155,4 @@ When the father (or grandfather) receives ⅙ and is also a residuary, call it *
 
 > ⚠️ These points were compiled with AI help from the lecture recording. If in doubt, check the book and the teacher's recording. This is not a fatwa.
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

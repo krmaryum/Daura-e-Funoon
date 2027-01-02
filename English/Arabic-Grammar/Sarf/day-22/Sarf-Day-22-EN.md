@@ -302,4 +302,4 @@ And here — senior students, teachers and female teachers will all know — if 
 | "yaḍ-, yaḍrib and yaḍrib" | **yaḍribu** and **yuḍrabu** |
 | "then we start ʿilm al-ṣarf" | 🤖 (context: finish Sarf, then start **ʿIlm al-Mīrāth**) |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

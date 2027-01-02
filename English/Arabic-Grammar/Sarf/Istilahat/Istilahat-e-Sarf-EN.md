@@ -1,6 +1,6 @@
 # Glossary of Sarf (Morphology) Terms — Abwab al-Sarf
 
-**Teacher:** Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · **Compiled by:** Muhammad Khalid Khan · **Source:** Daura-e-Funoon lessons, Day 1–23
+**Teacher:** Maulana Muhammad Zuhair Rohani Bazi (hafizahullah ta’ala) · **Compiled by:** Maulana Muhammad Khalid Khan · **Source:** Daura-e-Funoon lessons, Day 1–23
 
 > 93 terms in 6 sections. Each term has: a simple meaning, the Ustaz's example, the day it was taught, and related terms. The same list is searchable in the Nisf-ul-Ilm app (page "Istilahat — Lughat"); new terms are added with every lesson.
 

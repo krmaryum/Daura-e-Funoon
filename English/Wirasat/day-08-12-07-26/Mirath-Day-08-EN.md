@@ -308,4 +308,4 @@
 | Akh li-umm / ukht li-ab | أخ لأم / أخت لأب | maternal half-brother / paternal half-sister |
 | Masʼalah | مسألة | problem (its base number) |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

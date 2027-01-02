@@ -285,4 +285,4 @@ A student asked: **MM + father's grandmother** — is the latter excluded? Yes: 
 | naṣb-e-dhabīḥ al-furūz | **nasabī dhawī al-furūḍ** (blood sharers) |
 | ḥurūb | **maḥjūb** |
 
-<div class="kk-md-footer">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer">Prepared by: Maulana Muhammad Khalid Khan</div>

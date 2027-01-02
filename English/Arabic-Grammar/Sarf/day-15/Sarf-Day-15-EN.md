@@ -335,4 +335,4 @@
 
 > **At the end:** a student: "Yesterday I checked my attendance on the **student portal** — I attended the whole class, but it showed **36 minutes**; the admin said to tell the teacher in the period" (attendance issue).
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

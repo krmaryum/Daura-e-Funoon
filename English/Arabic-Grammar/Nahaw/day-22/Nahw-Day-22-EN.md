@@ -439,4 +439,4 @@ Look here: <span class="ar">اَلَآ</span> — what does *alā* mean? — **S
 | "adab al-marʿī, khayr" | ***adabu-l-marʾi khayrun min dhahabin*** |
 | "irshād" | 🤖 **inshāʾ** (composition) |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

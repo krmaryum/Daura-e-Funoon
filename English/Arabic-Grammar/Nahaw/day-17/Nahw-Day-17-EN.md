@@ -251,4 +251,4 @@
 | Ijrāʾ | إجراء | applied analysis |
 | Muḍāf ilayh | مضاف إليه | the second term of a construct |
 
-<div class="kk-md-footer">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer">Prepared by: Maulana Muhammad Khalid Khan</div>

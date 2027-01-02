@@ -356,4 +356,4 @@
 | Mafqūd | مَفْقُوْد | missing person |
 | Kalālah | كَلَالَة | one with no ascendants or descendants |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

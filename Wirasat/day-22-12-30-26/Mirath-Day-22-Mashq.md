@@ -80,4 +80,4 @@
 | D10 | 8 اور 20 — «بالاربع» یا «بالربع»؟ |  |
 | D11 | «3 اخوات» کیسے لکھیں؟ |  |
 
-<div class="kk-md-footer" align="right">تیار کردہ: محمد خالد خان</div>
+<div class="kk-md-footer" align="right">تیار کردہ: مولانا محمد خالد خان</div>

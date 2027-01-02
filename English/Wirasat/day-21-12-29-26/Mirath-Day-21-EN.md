@@ -337,4 +337,4 @@
 | 33 لکھ کر 45 | write **taṣḥīḥ**, then 45 |
 | "each sister 5, 5 … 4, 4" | **4** each (20 ÷ 5) |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

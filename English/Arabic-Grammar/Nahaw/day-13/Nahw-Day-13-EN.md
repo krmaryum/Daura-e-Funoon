@@ -339,4 +339,4 @@
 | Shibh fiʿl | شبه فعل | verb-like noun (e.g. *thābit*) |
 | Inshāʾ / khabar | إنشاء / خبر | non-informative (question, command…) / informative |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

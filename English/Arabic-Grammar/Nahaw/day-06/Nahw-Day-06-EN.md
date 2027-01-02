@@ -377,4 +377,4 @@ The teacher gave a **handwritten translation** of *Nahw Meer* (`Ustad-Tarjama-Na
 | Mumayyaz / tamyiz | مُمَيَّز / تَمْيِيْز | specified word / specifier |
 | Khabar muqaddam / mubtada' mu'akhkhar | خَبَر مُقَدَّم / مُبْتَدَأ مُؤَخَّر | fronted predicate / delayed subject |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

@@ -1,7 +1,7 @@
 ﻿#separator:tab
 #html:false
 #notetype:Basic
-Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Prepared by: Maulana Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
 Third kind of ghayr mutamakkin?	The relative nouns (asmāʾ mawṣūlah).
 Definition of a relative noun?	One that needs a pronoun in its ṣilah that refers back to the relative noun.
 Mistake in the book's definition?	It says 'refers to the ṣilah' — correct: 'refers to the relative noun' (scribe's error).

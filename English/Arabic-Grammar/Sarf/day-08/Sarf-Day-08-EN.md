@@ -296,4 +296,4 @@ Yesterday's conjugations: the one with **lan**, the **active 2nd-person imperati
 | Shawāhid | شَوَاهِد | evidence from Arab usage |
 | Ṣarfī | صَرْفِي | one skilled in Sarf |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

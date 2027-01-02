@@ -370,4 +370,4 @@
 
 > **At the start:** the teacher asked for a **co-host** among the sisters (someone who knows Zoom). **At the end:** attendance was taken.
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

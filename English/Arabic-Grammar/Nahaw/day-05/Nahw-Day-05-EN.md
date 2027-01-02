@@ -236,4 +236,4 @@ A female student asked how one would know. Teacher: «It is understood as **أَ
 | Mabni 'ala al-fath | مَبْنِي عَلَى الْفَتْح | fixed on fathah |
 | Istihdar | اِسْتِحْضَار | keeping knowledge present in mind |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

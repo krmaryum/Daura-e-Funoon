@@ -338,4 +338,4 @@
 | fatḥ ḥarīr raqabāt muʾmina | **fa-taḥrīru raqabatin muʾminatin** |
 | Ibrāhīm Muḥī al-Darwīsh | 🤖 **Muḥyī al-Dīn** al-Darwīsh |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

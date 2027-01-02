@@ -291,4 +291,4 @@ iyyāka, iyyānā … — "it always comes **separately** — **you can see it**
 | Tamrin | تَمْرِيْن | drill, exercise |
 | Ijra' | إِجْرَاء | application (practice on texts) |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

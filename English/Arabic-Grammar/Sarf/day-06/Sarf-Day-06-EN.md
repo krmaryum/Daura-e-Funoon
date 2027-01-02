@@ -279,4 +279,4 @@ Female students and a beginner recited **fi'l jahd**. Correction: «لَمْ أ�
 | Mukhatab / mukhatib | مُخَاطَب / مُخَاطِب | addressee / addresser |
 | Sukhan | سخن | speech (Persian) |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

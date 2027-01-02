@@ -277,4 +277,4 @@
 | Banū al-ʿallāt | بنو العلات | paternal half-siblings |
 | Umm al-jadd | أم الجد | great-grandmother (grandfather's mother) |
 
-<div class="kk-md-footer">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer">Prepared by: Maulana Muhammad Khalid Khan</div>

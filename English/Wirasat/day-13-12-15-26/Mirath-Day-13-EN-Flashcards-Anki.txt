@@ -1,7 +1,7 @@
 ﻿#separator:tab
 #html:false
 #notetype:Basic
-Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Prepared by: Maulana Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
 Hardest part of ʿilm al-mīrāth?	The cases — revise daily; then the rest is easy.
 What does 'ascendants' always mean?	Males — mother and grandmothers have no effect.
 Full sister: difference between case 1 and case 2 conditions?	Case 1: 'male' descendant · case 2: any descendant (male or female).

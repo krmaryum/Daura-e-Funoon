@@ -345,4 +345,4 @@ Then the Mirath lesson began.
 | Madi / mudari' | مَاضِي / مُضَارِع | past / present-future |
 | Mutakallim ma'a al-ghayr | مُتَكَلِّم مَعَ الْغَيْر | speaker with others ("we") |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

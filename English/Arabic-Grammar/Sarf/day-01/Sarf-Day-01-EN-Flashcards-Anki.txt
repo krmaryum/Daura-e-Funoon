@@ -1,7 +1,7 @@
 ﻿#separator:tab
 #html:false
 #notetype:Basic
-Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Prepared by: Maulana Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
 Why can't students read Arabic texts? (teacher's experience)	The real cause is weak sarf. One whose sarf is weak can never get nahw right; one with good sarf learns nahw quickly.
 What does Ilm-us-Sarf teach?	How to read a word — e.g. whether «مكرم» is mukram, mukrim, mukarram or mukarrim.
 Relation between form (sighah) and meaning?	Sometimes the meaning shows the form, sometimes the form shows the meaning; first know the form and its meaning.

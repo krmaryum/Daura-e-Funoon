@@ -371,4 +371,4 @@ In both cases slavery is a barrier to inheritance.
 | Nisf, Rubu', Thumun | نِصْف، رُبُع، ثُمُن | 1/2, 1/4, 1/8 |
 | Thuluthan, Thuluth, Sudus | ثُلُثَان، ثُلُث، سُدُس | 2/3, 1/3, 1/6 |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

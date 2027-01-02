@@ -83,4 +83,4 @@ File names end with **-EN** (e.g. `Sarf-Day-07-EN.pdf`), so they never mix with 
 
 > ⚠️ **Important:** These notes and flashcards were prepared with the help of AI from the lecture recordings, so they may contain mistakes. If in doubt, check the original book and the teacher's recording. The inheritance notes are **not a fatwa** — for a real case, consult a qualified Mufti.
 
-Prepared by: Muhammad Khalid Khan (محمد خالد خان)
+Prepared by: Maulana Muhammad Khalid Khan (مولانا محمد خالد خان)

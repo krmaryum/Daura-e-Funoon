@@ -287,4 +287,4 @@ The student then read and translated the section correctly. **Teacher:** «**Mas
 | Dalalah | دَلَالَة | indication |
 | Tarkib | تَرْكِيْب | parsing |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

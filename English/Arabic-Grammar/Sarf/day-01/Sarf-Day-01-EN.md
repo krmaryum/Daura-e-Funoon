@@ -289,4 +289,4 @@ The teacher read «و حرف بر دو قسم است» (and a particle is of two
 | Thulathi / Ruba'i / Khumasi | ثُلَاثِي / رُبَاعِي / خُمَاسِي | 3- / 4- / 5-lettered |
 | Mizan / Wazn | مِيْزَان / وَزْن | scale / pattern |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

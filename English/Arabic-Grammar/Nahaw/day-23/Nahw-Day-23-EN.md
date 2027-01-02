@@ -398,4 +398,4 @@
 | *maḥal mansūb* | ***maḥallan manṣūb*** |
 | "fourth *nau*" | 🤖 **fourth type** |
 
-<div class="kk-md-footer" align="left">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="left">Prepared by: Maulana Muhammad Khalid Khan</div>

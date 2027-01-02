@@ -435,4 +435,4 @@
 | Kushādan (Persian) | to open |
 | Mithāl / nāqiṣ | verb with first root wāw/yāʾ / with last root wāw/yāʾ |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

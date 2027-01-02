@@ -417,4 +417,4 @@ For a Muslim, **three** things prevent inheriting (such a person is called **mah
 | Haqiqi / 'allati / akhyafi | حَقِيْقِي / عَلَّاتِي / أَخْيَافِي | full / consanguine / uterine |
 | Hajib / mahjub | حَاجِب / مَحْجُوْب | blocker / blocked heir |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

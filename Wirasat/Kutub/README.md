@@ -18,6 +18,6 @@ Daura-e-Funoon ke meeraas (Siraji) ke sabaq ki saari kitabein ek jagah. Sab kita
 
 > Yeh taleemi madad hai, fatwa nahi — amli masail mein mufti hazraat se rujoo karein.
 
-<div align="right">تیار کردہ: محمد خالد خان</div>
+<div align="right">تیار کردہ: مولانا محمد خالد خان</div>
 
 > 🗂️ **Purane version:** sirf record ke liye [Purane-Version](Purane-Version/) folder mein hain (maslan Duroos v5). Yahan hamesha aakhri version hota hai.

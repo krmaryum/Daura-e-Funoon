@@ -351,4 +351,4 @@
 | دو بے نظریوں | 🤖 دو **غیر حاضریوں** |
 | مور · پول | **More** · **Poll** (Zoom) |
 
-<div class="kk-md-footer" align="right">تیار کردہ: محمد خالد خان</div>
+<div class="kk-md-footer" align="right">تیار کردہ: مولانا محمد خالد خان</div>

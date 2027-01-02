@@ -337,4 +337,4 @@
 | Nāʾib al-fāʿil | نائب الفاعل | deputy agent (subject of a passive verb) |
 | Hamzat al-waṣl | همزة الوصل | connecting hamza |
 
-<div class="kk-md-footer" align="left">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="left">Prepared by: Maulana Muhammad Khalid Khan</div>

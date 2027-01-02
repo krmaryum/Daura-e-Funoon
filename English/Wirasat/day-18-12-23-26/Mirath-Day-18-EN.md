@@ -372,4 +372,4 @@ The Quran mentions **six** shares: ½, ¼, ⅛, ⅔, ⅓, ⅙. Scholars divide t
 | 2 maternal sisters "sudus" | **⅓** | 🤖 board |
 | ʿawl = "to help" | literally **inclining, excess, prevailing** | 🤖 margin |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

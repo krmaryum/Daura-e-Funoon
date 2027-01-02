@@ -70,4 +70,4 @@ Bare mein se chhota kam karein, **dono jaanib se baari baari**, yahan tak ke don
 
 > ⚠️ Yeh nikaat lecture ki recording se AI ki madad se murattab kiye gaye hain. Kisi baat mein shak ho to kitab aur Ustaz sahib ki recording se tasdeeq kar lein. Yeh fatwa nahi hai.
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

@@ -66,4 +66,4 @@
 - The book: "yuḥtāju … ilā sabʿati uṣūl … fa-lā ḥājata ilā ḍ-ḍarb" — the rest **tomorrow**.
 - **All relations are relative to the deceased.**
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

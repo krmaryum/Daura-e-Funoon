@@ -460,4 +460,4 @@
 | ʿIlm aṣ-Ṣīghah | علم الصيغة | a well-known Ṣarf book |
 | Wifāq | وفاق المدارس | the madrasa examination board |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

@@ -306,4 +306,4 @@ The girls asked: to whom is the **-kum** of *dhālikum* addressed?
 | raqabat · aghribat | **raqaba · aghriba** |
 | dhālikum ash-shayṭān yukhfīf | **dhālikumu sh-shayṭānu yukhawwifu** |
 
-<div class="kk-md-footer">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer">Prepared by: Maulana Muhammad Khalid Khan</div>

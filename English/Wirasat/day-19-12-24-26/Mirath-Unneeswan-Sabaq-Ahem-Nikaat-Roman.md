@@ -155,4 +155,4 @@ Jab baap (ya dada) ko suddus bhi mile aur woh asaba bhi ho, to use **farz ma'al-
 
 > ⚠️ Yeh nikaat lecture ki recording se AI ki madad se murattab kiye gaye hain. Kisi baat mein shak ho to kitaab aur Ustaz sahib ki recording se tasdeeq kar lein. Yeh fatwa nahi hai.
 
-<div class="kk-md-footer" align="left">Tayyar karda: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="left">Tayyar karda: Maulana Muhammad Khalid Khan</div>

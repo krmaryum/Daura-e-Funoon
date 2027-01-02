@@ -208,4 +208,4 @@ Definitions **on Monday** (the author didn't define them; the teacher has them w
 | Muta'addi / lazim | مُتَعَدِّي / لَازِم | transitive / intransitive |
 | Marfu' | مَرْفُوْع | in the nominative |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

@@ -454,4 +454,4 @@ But remember: these two verbs are mixed — called *mukhtalaṭāt* and *mutajā
 | "lā tulhī · tulhiyū · tafʿīlū" | **lā tulhī(him)** · origin **tulhiyu** · 🤖 Form IV |
 | "nablūkum" (as kind 4) | **nablūkum** — kind 2, wāwī |
 
-<div class="kk-md-footer" align="right">Prepared by: Muhammad Khalid Khan</div>
+<div class="kk-md-footer" align="right">Prepared by: Maulana Muhammad Khalid Khan</div>

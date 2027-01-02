@@ -64,4 +64,4 @@ Urdu mein Islami wirasat (Siraji, Hanafi) ka hisaab — waris chunein → hisse,
 
 > ⚠️ **Zaroori baat:** Yeh notes aur flashcards AI ki madad se lecture recordings se tayyar kiye gaye hain, is liye in mein ghalatiyan ho sakti hain. Koi masla ho to asal kitab aur ustad sahab ki recording se tasdeeq kar lein; amali masail mein mufti hazraat se rehnumai lein.
 
-Tayyar karda: محمد خالد خان (Muhammad Khalid Khan)
+Tayyar karda: مولانا محمد خالد خان (Maulana Muhammad Khalid Khan)

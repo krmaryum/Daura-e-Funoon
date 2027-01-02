@@ -1,7 +1,7 @@
 ﻿#separator:tab
 #html:false
 #notetype:Basic
-Prepared by: Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
+Prepared by: Maulana Muhammad Khalid Khan — یہ فائل AI کی مدد سے بنی ہے، غلطیاں ہو سکتی ہیں	(اصل کتاب اور ریکارڈنگ سے تصدیق کریں)
 How many rules of taṣḥīḥ?	7 — "yuḥtāju fī taṣḥīḥ al-masāʾil ilā sabʿati uṣūl"
 The first three rules are between…?	parts and heads — a fraction in one place only
 The next four rules are between…?	heads and heads — "wa-arbaʿatun bayna r-ruʾūsi wa-r-ruʾūs"
